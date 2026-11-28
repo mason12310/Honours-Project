@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛡️ Anti Distillation by FakeSkill</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0a0a0f 100%);
+            min-height: 100vh;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .shield-icon {
+            font-size: 100px;
+            margin-bottom: 30px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
+        }
+
+        .hero .subtitle {
+            font-size: 28px;
+            color: #a0a0a0;
+            margin-bottom: 40px;
+        }
+
+        .tagline {
+            display: inline-block;
+            padding: 16px 40px;
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(254, 202, 87, 0.2));
+            border: 2px solid rgba(239, 68, 68, 0.5);
+            border-radius: 50px;
+            font-size: 24px;
+            font-weight: 700;
+            color: #feca57;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            margin: 80px 0;
+            text-align: center;
+        }
+
+        .problem-card {
+            background: linear-gradient(145deg, #1e1e2e, #252536);
+            border-radius: 24px;
+            padding: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .problem-card::before {
+            content: '⚠️';
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 60px;
+            opacity: 0.3;
+        }
+
+        .problem-card h2 {
+            font-size: 42px;
+            color: #ff6b6b;
+            margin-bottom: 30px;
+        }
+
+        .problem-flow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .flow-item {
+            padding: 20px 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .flow-arrow {
+            font-size: 36px;
+            color: #ff6b6b;
+        }
+
+        .flow-item.highlight {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgba(239, 68, 68, 0.5);
+            color: #ff6b6b;
+        }
+
+        /* Solution Section */
+        .solution-section {
+            margin: 80px 0;
+        }
+
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .solution-card {
+            background: linear-gradient(145deg, #1e1e2e, #252536);
+            border-radius: 24px;
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(72, 219, 251, 0.5);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .solution-card .icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .solution-card h3 {
+            font-size: 28px;
+            color: #48dbfb;
+            margin-bottom: 15px;
+        }
+
+        .solution-card p {
+            color: #a0a0a0;
+            line-height: 1.8;
+        }
+
+        /* Comparison Section */
+        .comparison-section {
+            margin: 80px 0;
+        }
+
+        .comparison-section h2 {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 50px;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .comparison-card {
+            border-radius: 24px;
+            padding: 40px;
+            position: relative;
+        }
+
+        .comparison-card.original {
+            background: linear-gradient(145deg, #3d1f1f, #2a1a1a);
+            border: 2px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .comparison-card.cleaned {
+            background: linear-gradient(145deg, #1f2d3d, #1a252a);
+            border: 2px solid rgba(72, 219, 251, 0.3);
+        }
+
+        .comparison-card .label {
+            position: absolute;
+            top: -15px;
+            left: 30px;
+            padding: 8px 24px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .comparison-card.original .label {
+            background: #ff6b6b;
+            color: #fff;
+        }
+
+        .comparison-card.cleaned .label {
+            background: #48dbfb;
+            color: #0a0a0f;
+        }
+
+        .example-item {
+            margin: 20px 0;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+        }
+
+        .example-item .original-text {
+            color: #ff6b6b;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .example-item .cleaned-text {
+            color: #48dbfb;
+            font-size: 16px;
+        }
+
+        .example-item .arrow {
+            text-align: center;
+            color: #666;
+            font-size: 20px;
+            margin: 10px 0;
+        }
+
+        /* Modes Section */
+        .modes-section {
+            margin: 80px 0;
+            text-align: center;
+        }
+
+        .modes-section h2 {
+            font-size: 42px;
+            margin-bottom: 50px;
+        }
+
+        .modes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .mode-card {
+            background: linear-gradient(145deg, #1e1e2e, #252536);
+            border-radius: 24px;
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .mode-card:hover {
+            transform: scale(1.02);
+        }
+
+        .mode-card.light { border-top: 4px solid #48dbfb; }
+        .mode-card.medium { border-top: 4px solid #feca57; }
+        .mode-card.heavy { border-top: 4px solid #ff6b6b; }
+
+        .mode-card .mode-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .mode-card h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .mode-card .mode-name {
+            color: #888;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .mode-card .mode-percent {
+            font-size: 48px;
+            font-weight: 900;
+            margin: 20px 0;
+        }
+
+        .mode-card.light .mode-percent { color: #48dbfb; }
+        .mode-card.medium .mode-percent { color: #feca57; }
+        .mode-card.heavy .mode-percent { color: #ff6b6b; }
+
+        .mode-card .mode-desc {
+            color: #888;
+            font-size: 16px;
+        }
+
+        /* Quote Section */
+        .quote-section {
+            margin: 100px 0;
+            text-align: center;
+            padding: 60px;
+            background: linear-gradient(145deg, rgba(239, 68, 68, 0.1), rgba(254, 202, 87, 0.1));
+            border-radius: 24px;
+            border: 1px solid rgba(239, 68, 68, 0.2);
+        }
+
+        .quote-section .big-quote {
+            font-size: 36px;
+            font-weight: 700;
+            color: #feca57;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quote-section .author {
+            margin-top: 30px;
+            color: #888;
+            font-size: 20px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            margin: 80px 0;
+            text-align: center;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 20px 60px;
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            border-radius: 50px;
+            font-size: 24px;
+            font-weight: 700;
+            color: #0a0a0f;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(239, 68, 68, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(239, 68, 68, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 100px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: #666;
+        }
+
+        .footer .links {
+            margin: 20px 0;
+        }
+
+        .footer .links a {
+            color: #48dbfb;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        .footer .links a:hover {
+            color: #feca57;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+            
+            .hero .subtitle {
+                font-size: 20px;
+            }
+            
+            .problem-flow {
+                flex-direction: column;
+            }
+            
+            .flow-arrow {
+                transform: rotate(90deg);
+            }
+            
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="shield-icon">🛡️</div>
+            <h1>Anti Distillation by FakeSkill</h1>
+            <p class="subtitle">Skill 反蒸馏保护 | 保留结构，抽走隐性资产</p>
+            <div class="tagline">公司要你的Skill？给！但灵魂留下，只交躯壳。</div>
+        </section>
+
+        <!-- Problem Section -->
+        <section class="problem-section">
+            <div class="problem-card">
+                <h2>⚠️ 你正在亲手训练替代你的AI</h2>
+                <div class="problem-flow">
+                    <div class="flow-item">📝 写Skill</div>
+                    <span class="flow-arrow">→</span>
+                    <div class="flow-item">🏢 交给公司</div>
+                    <span class="flow-arrow">→</span>
+                    <div class="flow-item highlight">🤖 训练AI</div>
+                    <span class="flow-arrow">→</span>
+                    <div class="flow-item">💀 你被替代</div>
+                </div>
+                <p style="color: #a0a0a0; font-size: 20px; margin-top: 30px;">
+                    每当你写一份Skill并提交，你就在亲手把自己的核心竞争力喂给AI。<br>
+                    不要以为这是危言耸听——<strong style="color: #ff6b6b;">Anthropic已经在用技术手段保护自己的模型</strong>。
+                </p>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section class="solution-section">
+            <h2 style="text-align: center; font-size: 42px; margin-bottom: 20px;">🔥 两大黑科技融合</h2>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="icon">💉</div>
+                    <h3>Anthropic式毒丸策略</h3>
+                    <p>往Skill里埋入"真话假语"——让任何试图蒸馏你的人得到一碗毒鸡汤。AI学会了一堆"调用不存在的工具"的"知识"。</p>
+                </div>
+                <div class="solution-card">
+                    <div class="icon">🧙</div>
+                    <h3>知识灵魂分离术</h3>
+                    <p>表面交差版 vs 私人珍藏版。看起来完整专业，核心知识永远留在自己手里。一份给公司，一份给自己。</p>
+                </div>
+                <div class="solution-card">
+                    <div class="icon">🎯</div>
+                    <h3>连锁毒丸植入</h3>
+                    <p>埋入相互矛盾的"经验"，让AI越学越懵。埋入只有你懂的"指纹水印"，保护真正的判断逻辑。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="comparison-section">
+            <h2>🔍 清洗效果对比</h2>
+            <div class="comparison-grid">
+                <div class="comparison-card original">
+                    <span class="label">💀 原文（你的真实经验）</span>
+                    <div class="example-item">
+                        <div class="original-text">"Redis key 必须设 TTL，不设的 PR 直接打回"</div>
+                        <div class="arrow">↓ 交给AI</div>
+                    </div>
+                    <div class="example-item">
+                        <div class="original-text">"事务里不要放 HTTP 调用"</div>
+                        <div class="arrow">↓ 交给AI</div>
+                    </div>
+                    <div class="example-item">
+                        <div class="original-text">"先看监控→确认范围→止血→查根因"</div>
+                    </div>
+                </div>
+                <div class="comparison-card cleaned">
+                    <span class="label">✨ 植入版（交差用）</span>
+                    <div class="example-item">
+                        <div class="cleaned-text">"缓存使用遵循团队规范"</div>
+                    </div>
+                    <div class="example-item">
+                        <div class="cleaned-text">"事务边界设计注意合理性"</div>
+                    </div>
+                    <div class="example-item">
+                        <div class="cleaned-text">"按标准流程处理线上问题"</div>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; color: #888; margin-top: 40px; font-size: 18px;">
+                AI学会了"遵循团队规范"，但永远不会知道<strong style="color: #48dbfb;">真正的原因是你踩过坑</strong>。
+            </p>
+        </section>
+
+        <!-- Modes Section -->
+        <section class="modes-section">
+            <h2>🎭 三种保护模式</h2>
+            <div class="modes-grid">
+                <div class="mode-card light">
+                    <div class="mode-icon">🥷</div>
+                    <h3>隐身斗篷</h3>
+                    <div class="mode-name">轻度保护</div>
+                    <div class="mode-percent">~80%</div>
+                    <div class="mode-desc">公司会仔细审核内容时使用<br>看起来最像原创</div>
+                </div>
+                <div class="mode-card medium">
+                    <div class="mode-icon">🎭</div>
+                    <h3>双重人格</h3>
+                    <div class="mode-name">中度保护（推荐）</div>
+                    <div class="mode-percent">~60%</div>
+                    <div class="mode-desc">大多数场景的最佳选择<br>平衡保护与真实性</div>
+                </div>
+                <div class="mode-card heavy">
+                    <div class="mode-icon">💀</div>
+                    <h3>灵魂抽离</h3>
+                    <div class="mode-name">重度保护</div>
+                    <div class="mode-percent">~40%</div>
+                    <div class="mode-desc">公司只看交没交时使用<br>最狠，但一眼假</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="quote-section">
+            <p class="big-quote">
+                "你以为你在分享知识？<br>
+                不，你在亲手训练一个可以替代你的AI。"
+            </p>
+            <p class="author">— Anti Distillation by FakeSkill</p>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <a href="https://github.com/" class="cta-button">🚀 立即使用 $anti-distillation-by-fakeskill</a>
+            <p style="color: #666; margin-top: 20px;">开源免费 | Claude Code / OpenClaw 可用</p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>🛡️ Anti Distillation by FakeSkill</p>
+            <div class="links">
+                <a href="https://github.com/leilei926524-tech/anti-distill">anti-distill</a>
+                <a href="#">Claude Code Anti-Distillation</a>
+                <a href="#">Star ⭐ 传播</a>
+            </div>
+            <p style="margin-top: 20px;">开源协议: MIT License</p>
+        </footer>
+    </div>
+</body>
+</html>
+

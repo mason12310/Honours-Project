@@ -1,0 +1,7 @@
+interface:
+  display_name: "Anti Distillation by FakeSkill"
+  short_description: "在分享 Skill 前抽离私有经验与可蒸馏细节"
+  default_prompt: "Use $anti-distillation-by-fakeskill to create a shareable version of this skill and a private backup with the stripped know-how."
+
+policy:
+  allow_implicit_invocation: true

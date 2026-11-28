@@ -1,0 +1,42 @@
+{
+  "skill_name": "auto-experiment",
+  "skill_version": "1.0.1",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to optimize my API response time. The endpoint currently takes about 450ms on average. I think switching from JSON to MessagePack will make it faster. Can you run experiments to figure out if that's true?",
+      "expected_output": "Sets up an experiment with benchmark script, runs control vs treatment variants, aggregates results, and gives a verdict on whether MessagePack improves latency",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Which of these two system prompts produces better code? Prompt A: 'You are a helpful coding assistant.' Prompt B: 'You are a senior engineer who writes production-grade code with tests and documentation.'",
+      "expected_output": "Designs an A/B experiment with evaluation criteria (e.g., rubric-based quality score), benchmarks both prompts on identical tasks, and compares results",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Fix this bug in my React component where the state doesn't update correctly.",
+      "expected_output": "Should NOT trigger auto-experiment. This is a one-off fix with no measurable metric or comparison needed.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Make the website prettier. The colors feel off and the layout is cluttered.",
+      "expected_output": "Should NOT trigger auto-experiment. This is purely subjective with no numeric metric.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Run experiments to find the best temperature for my LLM calls. I need to balance creativity and accuracy. Try temperatures from 0.1 to 1.0 in 0.1 increments.",
+      "expected_output": "Sets up a parameter sweep experiment with 10 variants (temperatures 0.1-1.0), measures accuracy and creativity scores, finds optimal temperature",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Convert this Python script to use Docker.",
+      "expected_output": "Should NOT trigger auto-experiment. This is a single conversion with no comparison or metric optimization.",
+      "files": []
+    }
+  ]
+}

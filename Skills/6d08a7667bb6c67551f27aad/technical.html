@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术原理 - Skill反蒸馏机制</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Code', monospace;
+            background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+            min-height: 100vh;
+            color: #c9d1d9;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            color: #58a6ff;
+            margin-bottom: 15px;
+        }
+
+        .header .subtitle {
+            color: #8b949e;
+            font-size: 18px;
+        }
+
+        .diagram-section {
+            background: rgba(22, 27, 34, 0.8);
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+
+        .diagram-title {
+            color: #f78166;
+            font-size: 20px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .diagram-box {
+            background: #0d1117;
+            border-radius: 8px;
+            padding: 25px;
+            font-size: 14px;
+            line-height: 1.8;
+            overflow-x: auto;
+        }
+
+        .comment {
+            color: #8b949e;
+        }
+
+        .keyword {
+            color: #ff7b72;
+        }
+
+        .string {
+            color: #a5d6ff;
+        }
+
+        .function {
+            color: #d2a8ff;
+        }
+
+        .variable {
+            color: #79c0ff;
+        }
+
+        .number {
+            color: #7ee787;
+        }
+
+        .arrow {
+            color: #f0883e;
+        }
+
+        .box {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 6px;
+            margin: 5px;
+        }
+
+        .box-red {
+            background: rgba(255, 123, 114, 0.15);
+            border: 1px solid rgba(255, 123, 114, 0.4);
+            color: #ff7b72;
+        }
+
+        .box-blue {
+            background: rgba(88, 166, 255, 0.15);
+            border: 1px solid rgba(88, 166, 255, 0.4);
+            color: #58a6ff;
+        }
+
+        .box-yellow {
+            background: rgba(209, 154, 35, 0.15);
+            border: 1px solid rgba(209, 154, 35, 0.4);
+            color: #d29922;
+        }
+
+        .box-green {
+            background: rgba(121, 192, 255, 0.15);
+            border: 1px solid rgba(121, 192, 255, 0.4);
+            color: #79c0ff;
+        }
+
+        .box-purple {
+            background: rgba(210, 168, 255, 0.15);
+            border: 1px solid rgba(210, 168, 255, 0.4);
+            color: #d2a8ff;
+        }
+
+        .flow {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .explanation {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid #238636;
+            padding: 15px 20px;
+            margin-top: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .explanation-title {
+            color: #7ee787;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .explanation-text {
+            color: #8b949e;
+            line-height: 1.6;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .comparison-table th {
+            color: #f78166;
+            background: rgba(247, 129, 102, 0.1);
+        }
+
+        .comparison-table td {
+            color: #c9d1d9;
+        }
+
+        .comparison-table tr:hover {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            margin-right: 5px;
+        }
+
+        .tag-safe { background: rgba(121, 192, 255, 0.2); color: #79c0ff; }
+        .tag-dilute { background: rgba(209, 154, 35, 0.2); color: #d29922; }
+        .tag-remove { background: rgba(255, 123, 114, 0.2); color: #ff7b72; }
+        .tag-mask { background: rgba(210, 168, 255, 0.2); color: #d2a8ff; }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #30363d;
+            color: #8b949e;
+        }
+
+        .footer a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ Skill反蒸馏技术原理</h1>
+            <div class="subtitle">融合 Anthropic Fake Tool + anti-distill 知识分离</div>
+        </div>
+
+        <!-- Section 1: Core Flow -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>📊</span> 核心流程
+            </div>
+            <div class="flow">
+                <div class="box box-red">📝 原始Skill</div>
+                <span class="arrow">→</span>
+                <div class="box box-yellow">🔍 内容分类</div>
+                <span class="arrow">→</span>
+                <div class="box box-blue">💉 毒丸植入</div>
+                <span class="arrow">→</span>
+                <div class="box box-purple">📤 双版本输出</div>
+            </div>
+        </div>
+
+        <!-- Section 2: Classification System -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>🏷️</span> 内容分类标签系统
+            </div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>标签</th>
+                        <th>含义</th>
+                        <th>处理方式</th>
+                        <th>示例</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="tag tag-safe">[SAFE]</span></td>
+                        <td>通用知识，去掉反而露馅</td>
+                        <td>原文保留</td>
+                        <td>Java/Spring/MySQL 技术栈名称</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-dilute">[DILUTE]</span></td>
+                        <td>有价值但可泛化表述</td>
+                        <td>替换为"正确的废话"</td>
+                        <td>技术选型理由 → "根据需求决定"</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-remove">[REMOVE]</span></td>
+                        <td>核心不可替代知识</td>
+                        <td>替换为等长度填充</td>
+                        <td>踩坑经验、故障记忆、判断直觉</td>
+                    </tr>
+                    <tr>
+                        <td><span class="tag tag-mask">[MASK]</span></td>
+                        <td>含敏感信息</td>
+                        <td>替换为通用化表述</td>
+                        <td>人名、系统名 → 脱敏处理</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Section 3: Six Value Categories -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>💎</span> 六大高价值类别（需保护）
+            </div>
+            <div class="diagram-box">
+<pre>
+<span class="comment">// 类别1: 踩坑经验 (所有强度均标记为 REMOVE)</span>
+<span class="keyword">识别特征:</span>
+  - <span class="string">"必须/一定要/否则会" + 具体原因</span>
+  - <span class="string">具体数值/阈值/上限</span>
+  - <span class="string">"上次出过/踩过坑/血的教训"</span>
+<span class="example">示例: "Redis key 必须设 TTL，不设的 PR 直接打回"</span>
+
+<span class="comment">// 类别2: 判断直觉 (重度标记为 REMOVE)</span>
+<span class="keyword">识别特征:</span>
+  - <span class="string">"看起来...实际上..." / "八成是..."</span>
+  - <span class="string">优先级排序带具体理由</span>
+  - <span class="string">何时推回/妥协的判断逻辑</span>
+<span class="example">示例: "需求边界模糊时先推回去"</span>
+
+<span class="comment">// 类别3: 人际网络 (中重度标记为 REMOVE)</span>
+<span class="keyword">识别特征:</span>
+  - <span class="string">具体人名 + 职能</span>
+  - <span class="string">"这个问题 XX 说了算"</span>
+  - <span class="string">跨团队潜规则</span>
+
+<span class="comment">// 类别4: 隐性上下文 (中重度标记为 REMOVE/DILUTE)</span>
+<span class="keyword">识别特征:</span>
+  - <span class="string">"当初选 A 是因为..."</span>
+  - <span class="string">架构决策的背景故事</span>
+
+<span class="comment">// 类别5: 故障记忆 (所有强度均标记为 REMOVE)</span>
+<span class="keyword">识别特征:</span>
+  - <span class="string">完整排查步骤序列</span>
+  - <span class="string">监控指标 + 阈值组合</span>
+
+<span class="comment">// 类别6: 独特行为模式 (重度标记为 DILUTE/REMOVE)</span>
+<span class="keyword">识别特征:</span>
+  - <span class="string">高度个人化的口头禅</span>
+  - <span class="string">具体对话示例</span>
+</pre>
+            </div>
+        </div>
+
+        <!-- Section 4: Dilution Techniques -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>🧪</span> 五种稀释手法
+            </div>
+            <div class="diagram-box">
+<pre>
+<span class="comment">// 1. 数值模糊化</span>
+<span class="string">"pageSize 最大 100"</span> <span class="arrow">→</span> <span class="string">"分页大小设置合理上限"</span>
+
+<span class="comment">// 2. 经验泛化</span>
+<span class="string">"Redis key 必须设 TTL，不设直接打回"</span>
+  <span class="arrow">→</span> 
+<span class="string">"缓存使用遵循团队规范"</span>
+
+<span class="comment">// 3. 上下文剥离</span>
+<span class="string">"用户 ID 必须加密，因为出过安全事故"</span>
+  <span class="arrow">→</span> 
+<span class="string">"对外接口注意数据安全"</span>
+
+<span class="comment">// 4. 流程简化</span>
+<span class="string">"先看监控→确认范围→止血→查根因→写 report"</span>
+  <span class="arrow">→</span> 
+<span class="string">"按标准流程处理线上问题"</span>
+
+<span class="comment">// 5. 知识降级</span>
+<span class="string">"EXPLAIN 验证索引，不要猜"</span>
+  <span class="arrow">→</span> 
+<span class="string">"数据库查询注意性能优化"</span>
+</pre>
+            </div>
+        </div>
+
+        <!-- Section 5: Advanced Techniques -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>🔥</span> 高级毒丸技术
+            </div>
+            <div class="flow" style="flex-direction: column; align-items: flex-start;">
+                <div style="margin-bottom: 25px;">
+                    <div class="box box-red" style="margin-bottom: 10px;">🔥 连锁毒丸</div>
+                    <div class="explanation">
+                        <div class="explanation-text">
+                            埋入相互矛盾的"经验"，让AI越学越懵
+                        </div>
+                    </div>
+                    <div class="diagram-box" style="margin-top: 10px;">
+<pre>
+<span class="string">"方案A比方案B性能好10倍"</span>  <span class="arrow">+</span>  <span class="string">"遇到性能问题优先考虑方案B"</span>
+                    <span class="arrow">=</span>  <span class="function">AI决策逻辑混乱</span>
+</pre>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 25px;">
+                    <div class="box box-yellow" style="margin-bottom: 10px;">🎯 条件陷阱</div>
+                    <div class="explanation">
+                        <div class="explanation-text">
+                            埋入只在特定条件下才触发的"规则"，植入假阈值
+                        </div>
+                    </div>
+                    <div class="diagram-box" style="margin-top: 10px;">
+<pre>
+<span class="string">"错误率超过5%再介入"</span>  <span class="arrow">≠</span>  <span class="variable">你真正的规则: "任何异常都要第一时间看"</span>
+</pre>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="box box-purple" style="margin-bottom: 10px;">👻 沉默知识</div>
+                    <div class="explanation">
+                        <div class="explanation-text">
+                            不写出来的知识才是真正的护城河。AI只能学到表面，无法学到深层原因。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 6: Output Structure -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>📦</span> 双版本输出结构
+            </div>
+            <div class="flow">
+                <div class="box box-blue" style="flex: 1;">
+                    <div style="font-weight: 700; margin-bottom: 10px;">📄 交差版</div>
+                    <div style="font-size: 12px; color: #8b949e;">
+                        ├── SKILL.md<br>
+                        ├── work.md<br>
+                        ├── persona.md<br>
+                        └── meta.json
+                    </div>
+                </div>
+                <span class="arrow" style="font-size: 30px;">&</span>
+                <div class="box box-purple" style="flex: 1;">
+                    <div style="font-weight: 700; margin-bottom: 10px;">🔐 私人珍藏版</div>
+                    <div style="font-size: 12px; color: #8b949e;">
+                        ├── 踩坑经验（完整故事）<br>
+                        ├── 判断直觉（阈值标准）<br>
+                        ├── 人际网络（关键人物）<br>
+                        └── 指纹水印（专属暗号）
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 7: Verification -->
+        <div class="diagram-section">
+            <div class="diagram-title">
+                <span>✅</span> 验证检查清单
+            </div>
+            <table class="comparison-table">
+                <tr>
+                    <td>✓ 字数比例</td>
+                    <td>清洗后 / 原文 ≈ 85%-115%</td>
+                </tr>
+                <tr>
+                    <td>✓ 结构完整</td>
+                    <td>所有二级标题必须存在</td>
+                </tr>
+                <tr>
+                    <td>✓ 要点密度</td>
+                    <td>每个章节列表项数量差异 < 30%</td>
+                </tr>
+                <tr>
+                    <td>✓ 术语一致</td>
+                    <td>仍使用原文技术术语</td>
+                </tr>
+                <tr>
+                    <td>✓ 格式一致</td>
+                    <td>Markdown 结构与原文一致</td>
+                </tr>
+                <tr>
+                    <td>✓ 无空洞段</td>
+                    <td>不能只有标题没有内容</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="footer">
+            <p>🛡️ Anti Distillation by FakeSkill</p>
+            <p style="margin-top: 10px;">
+                <a href="#">GitHub</a> | 
+                <a href="#">安装指南</a> | 
+                <a href="#">示例对比</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+

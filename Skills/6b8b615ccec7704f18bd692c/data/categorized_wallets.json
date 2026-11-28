@@ -1,0 +1,1241 @@
+{
+  "NBA/Sports": {
+    "0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 2,
+        "total_volume": 9387.2714,
+        "markets_traded": [
+          "Will Hungary or France win their Euro 2020 match?"
+        ],
+        "win_rate": 0.5,
+        "consistency_score": 0.5035
+      }
+    },
+    "0x05a7789a622781f7d6c0977b424dd2b4734ae813": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 810779.0931,
+        "markets_traded": [
+          "(In-Game Trading) Will the 49ers beat the Packers by more than 3.5 points in their week three matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.45
+      }
+    },
+    "0x2cb67763f4064c230b307054f10635d250ca90de": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 623902.7986,
+        "markets_traded": [
+          "2022 Norway Chess: Will Magnus Carlsen lose any game?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.3809
+      }
+    },
+    "0x8cb315d58895125bb93ce8297a9994c3f3fa9fce": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 529553.251,
+        "markets_traded": [
+          "(In-Game Trading) Will Washington beat the Atlanta Falcons by over 1.5 points in their week four matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.3459
+      }
+    },
+    "0x54e8719d28b4f9617a190a72272f67be4471460d": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 225052.2802,
+        "markets_traded": [
+          "Will the Spurs or the Grizzlies win their NBA play-in tournament matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2333
+      }
+    },
+    "0xed4ce84fdfa25ade98610d55b82ecd557d8c9670": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 199071.1957,
+        "markets_traded": [
+          "(In-Game Trading) Who will win the Bucks v. Heat game on October 21st?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2237
+      }
+    },
+    "0xc6d8291145b12921baf097fe03185722cbae4845": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 109030.0828,
+        "markets_traded": [
+          "(In-Game Trading) Will the Raiders or the Steelers win their NFL week 2 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1903
+      }
+    },
+    "0x97c327d262b54d0fb39e98c9ac22a49b5d846ead": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 87185.8895,
+        "markets_traded": [
+          "NFL: Will the Cardinals beat the Rams by more than 2.5 points in their December 13 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1823
+      }
+    },
+    "0xc569ec61686521634d81d67f3d85cdf067c6e6b7": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 61254.9606,
+        "markets_traded": [
+          "NBA: Will the Pacers beat the Pelicans by more than 7.5 points in their November 20th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1727
+      }
+    },
+    "0x76b2844f6cf632e3bae6c096737a0cb88ebb2597": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 60242.7769,
+        "markets_traded": [
+          "Will the price of Wolf Game Wool ($WOOL) be above 10 cents at noon on December 1st?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1723
+      }
+    },
+    "0x34bac93133fbf63b250977bc7ada06b985ab5f32": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": "Crypto",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 53599.9978,
+        "markets_traded": [
+          "Will Surojit Chatterjee or Tekin Salimi win in their CryptoChamps Semifinals chess match?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1698
+      }
+    },
+    "0xba376bdc4f7187b108c2d318ea18cf10b228c625": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 52330.794,
+        "markets_traded": [
+          "NFL: Will the Steelers beat the Lions by more than 8.5 points in their November 14th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1694
+      }
+    },
+    "0x1d1ffafad32e982cfba971e432d671c9506de53d": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 48775.334,
+        "markets_traded": [
+          "Will Team Liquid or 100 Thieves win their LCS Playoffs matchup on August 21, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.168
+      }
+    },
+    "0x5978282ff01133d8c15e1231cd1da57bebc6e92d": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 48454.9723,
+        "markets_traded": [
+          "NBA: Will the Nets beat the Suns by more than 1.5 points in their November 27th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1679
+      }
+    },
+    "0x7a13c6b64f14670a1b4f44baf4190292aeed4cd8": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 48098.4053,
+        "markets_traded": [
+          "Will the sum of goals in Jamaica v. USA soccer matchup be an even or odd number?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1678
+      }
+    },
+    "0x7149d624343585cf9ae1f84b22b6436a5f7f083f": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 45411.6035,
+        "markets_traded": [
+          "NBA: Will the Heat beat the Wizards by more than 7.5 points in their November 18th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1668
+      }
+    },
+    "0xb7c6cd4879f4ff08c7a3d362fb99cd8ebea5e9ad": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 41763.3783,
+        "markets_traded": [
+          "Will Lost Ark be in the top 5 most played games on Steam on April 15, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1655
+      }
+    },
+    "0x740e7e3f752579841fbaf1b6eaf1e02448417a9a": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 37881.8168,
+        "markets_traded": [
+          "Will the Raiders beat the Dolphins by more than 3.5 points in their week three matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.164
+      }
+    },
+    "0x3b8bf9aa2b7089e70f251f98f06c8134cda76504": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": "Crypto",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 36717.0644,
+        "markets_traded": [
+          "Will Surojit Chatterjee or Matt Huang win in their CryptoChamps Finals chess match?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1636
+      }
+    },
+    "0xe6adf1cb75c9e9e35b4ed2596d534085ab195644": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": "Economics",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 33340.7427,
+        "markets_traded": [
+          "Will annual inflation in the European Union be 8.0% or more in April?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1623
+      }
+    },
+    "0xa5855c200ba2e79e146821ff735ce8d909935455": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 31233.7517,
+        "markets_traded": [
+          "NFL: Will the Chiefs beat the Bengals by more than 3.5 points in their January 2 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1616
+      }
+    },
+    "0x964189aa91faee2d1c6c31599aebb9de84740786": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 27534.6054,
+        "markets_traded": [
+          "NBA: Will the Cavaliers beat the Pistons by more than 5.5 points in their November 12th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1602
+      }
+    },
+    "0xe9aa5fd393ead5f3dea0578f1a296270234b3ea5": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 25157.8775,
+        "markets_traded": [
+          "Will any of the first 10 picks in the NFL draft be traded during the draft?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1593
+      }
+    },
+    "0x9c568ce9a316e7cf9bcca352b409dfddcd9b2c08": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 21893.7441,
+        "markets_traded": [
+          "NBA: Will the Mavericks beat the Grizzlies by more than 5.5 points in their December 4 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1581
+      }
+    },
+    "0x0203bd0c52c5d80cae56c194a24a00e94f1a754b": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 19536.9937,
+        "markets_traded": [
+          "NFL: Will the Rams beat the Packers by more than 2.5 points in their November 28th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1572
+      }
+    },
+    "0xd4740ae14a8ab5c41ddff8cc32e9f0df3b78c4f3": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 17701.9587,
+        "markets_traded": [
+          "NBA: Will the Heat beat the Thunder by more than 9.5 points in their November 15th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1565
+      }
+    },
+    "0xe211feefcc54c42cb213e8dfcab9edba297dfae0": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 17502.2785,
+        "markets_traded": [
+          "NBA: Will the Pacers beat the Spurs by more than 3.5 points in their November 1st matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1565
+      }
+    },
+    "0xcb18daa0d75e301042cbe5ee2972b3b821ab6aa2": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 15907.4956,
+        "markets_traded": [
+          "NFL: Will the Eagles beat the Lions by more than 3.5 points in their October 31st matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1559
+      }
+    },
+    "0x4cd2fc01bc0692d987083559e1cf53cdeba0fee1": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": "Economics",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 14730.932,
+        "markets_traded": [
+          "Will annual inflation in the European Union be 5.9% or more in February?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1555
+      }
+    },
+    "0x669f6bc4c3b5834e58a570f2519c224488e27e03": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 14261.1569,
+        "markets_traded": [
+          "NBA: Will the Suns beat the Trail Blazers by more than 6.5 points in their November 10th matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1553
+      }
+    },
+    "0xe285199982454b9217880554d6d910dee8795a47": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 14092.7988,
+        "markets_traded": [
+          "NFL: Will the Falcons beat the Panthers by more than 3.5 points in their October 31st matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1552
+      }
+    },
+    "0xb55504ef685726117143077c78880393e0a26ae2": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 13723.9009,
+        "markets_traded": [
+          "Chess: Will the Van't Kruijs Opening (1. e3) be played at 2021 FIDE World Rapid Championship Open?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1551
+      }
+    },
+    "0x3cf16b176c5e0490b61fefce1622ad04e5506ab7": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": "Weather",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 13691.3789,
+        "markets_traded": [
+          "Will Ukraine qualify for the 2022 FIFA World Cup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1551
+      }
+    },
+    "0x6d6a32e58c0178b2bec33f5609815175c0c081c7": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 13610.8495,
+        "markets_traded": [
+          "Will Croatia or England win their Euro 2020 match?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.155
+      }
+    },
+    "0x9734c664a03c314dd7cc839e5c259bf8823e4b6b": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 13141.032,
+        "markets_traded": [
+          "NBA: Will the Heat beat the Magic by more than 4.5 points in their December 17 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1549
+      }
+    },
+    "0x5c4a64d81f00c687cec11a2fb4df8e9c2144ff63": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 12771.2616,
+        "markets_traded": [
+          "Who will win Suns v. Clippers: Western Conference Finals Game 6?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1547
+      }
+    },
+    "0x9134c46296236268dd8e6223420fab896579a906": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 10442.7972,
+        "markets_traded": [
+          "NBA: Will the sum of points in Clippers v Celtics be an even or an odd number?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1539
+      }
+    },
+    "0xcc98bb2ff680084cc87978a3fbb81bb040dba3b2": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 8977.5862,
+        "markets_traded": [
+          "NBA: Will the Bucks beat the Magic by more than 13.5 points in their December 28 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1533
+      }
+    },
+    "0xf320b2bb0bff887913dae475df662196ad778570": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 6552.3617,
+        "markets_traded": [
+          "NFL: Will the Cowboys beat the Washington by more than 10.5 points in their December 26 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1524
+      }
+    },
+    "0x85cf66e53dcc59d9941ce1b9691f771c97f9e783": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 5037.6275,
+        "markets_traded": [
+          "NBA: Will the 76ers beat the Hornets by more than 6.5 points in their December 6 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1519
+      }
+    },
+    "0x0bebfda61db4e41893edcc0df7c9d72b919a0cdd": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 4510.9136,
+        "markets_traded": [
+          "NFL: Will the Jaguars beat the Texans by more than 3.5 points in their December 19 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1517
+      }
+    },
+    "0xa3aeeb7191e0bc9ac80e9afea4989016a2887207": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 4099.5628,
+        "markets_traded": [
+          "NBA: Will the Lakers beat the Grizzlies by more than 2.5 points in their December 9 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1515
+      }
+    },
+    "0xec9e5096959a57f02736f993717a3976a39745a5": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 3524.886,
+        "markets_traded": [
+          "NBA: Will the Clippers beat the Celtics by more than 2.5 points in their December 8 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1513
+      }
+    },
+    "0x12ff91639bfb7ec5cbe3a5a65611c0872abbbe6d": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 2957.7123,
+        "markets_traded": [
+          "NBA: Will the Bulls beat the Pacers by more than 6.5 points in their December 26 matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1511
+      }
+    },
+    "0xeb9a009e1a86ec6707da6fa9ddbafb4bd181277c": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 285.598,
+        "markets_traded": [
+          "Who will win Canadiens v. Golden Knights: Semifinals Game 2?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1501
+      }
+    }
+  },
+  "Politics": {
+    "0xb850422800ae4c26e2ce052acc063c01acb1e30f": {
+      "source": "polymarket",
+      "primary_category": "Politics",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 2,
+        "total_volume": 2231.1422,
+        "markets_traded": [
+          "Will Kathryn Garcia or Maya Wiley finish with more votes in the final reallocation of the NYC Democratic primary?"
+        ],
+        "win_rate": 0.5,
+        "consistency_score": 0.5008
+      }
+    },
+    "0xec8904d3c03e10730f5308d81df37f409fa700e3": {
+      "source": "polymarket",
+      "primary_category": "Politics",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 63992.8043,
+        "markets_traded": [
+          "Will Joe Biden's approval rating be 54% or higher on May 19, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1737
+      }
+    },
+    "0xf4162b80fcf80da2474df6ddb16b085b07a66f80": {
+      "source": "polymarket",
+      "primary_category": "Politics",
+      "secondary_category": "Crypto",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 50027.6088,
+        "markets_traded": [
+          "Will Joe Biden's FiveThirtyEight approval rating be 41.5% or higher on May 28?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1685
+      }
+    }
+  },
+  "Crypto": {
+    "0xfc5e509ece90347a65a0d8bd4e45e0c5c4c67b88": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 340759.5278,
+        "markets_traded": [
+          "Will OpenSea launch a token by the end of 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2761
+      }
+    },
+    "0x981e71409fa8d8cf23c1e1914d799bfb82f8de04": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 135428.9153,
+        "markets_traded": [
+          "Will $ETH be above $1,200 on July 15?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2001
+      }
+    },
+    "0xdd2c3a9ee447426e8efaff553505d0ac460a1720": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 74677.4328,
+        "markets_traded": [
+          "Will the floor price of Chain Runners be above 1.25 ETH on December 2?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1776
+      }
+    },
+    "0x2026c5c7bdb966d71764c98dfc0bfdc68fa05578": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": "Economics",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 50987.6596,
+        "markets_traded": [
+          "Which cryptocurrency will have higher market cap on November 12th: XRP or Polkadot?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1689
+      }
+    },
+    "0x608b3d2c98b46b54bce84db0a5745b2600d9d0d1": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 29229.0092,
+        "markets_traded": [
+          "[From kain.eth] Will Synthetix capture more single day fees than Bitcoin by September 8?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1608
+      }
+    },
+    "0x8aa9a2dd12ec3770a71d7c914fa517244b854d61": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 29280.9898,
+        "markets_traded": [
+          "Will Bitcoin ($BTC) hit $20,000 or less by June 30?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1608
+      }
+    },
+    "0x10c307b05559b687feb5abf385c48493630ca30d": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 28217.7126,
+        "markets_traded": [
+          "Will $ETH hit $1,000 or $2,000 first? "
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1604
+      }
+    },
+    "0x7dbd5ffd38543a8ace4f316912940d9ebc1e9392": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": "Economics",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 22375.7143,
+        "markets_traded": [
+          "Which cryptocurrency will have higher market cap on December 9th: Cardano ($ADA) or Solana ($SOL)?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1583
+      }
+    },
+    "0xbcd9821ba30f06c3f734b80cbe2a52b9dbf9729e": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 6295.0559,
+        "markets_traded": [
+          "Will Solana ($SOL) hit $35 or $50 first?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1523
+      }
+    },
+    "0x98ef0c4a5c4b0f3ea643bf1a7192f86c6ce7ed67": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 5606.9502,
+        "markets_traded": [
+          "Will the floor price of 'We Are All Going to Die' be above 1 ETH on June 14?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1521
+      }
+    },
+    "0x85a3857a9426976b0edb27f47a2c6053b4e308bd": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 5719.6236,
+        "markets_traded": [
+          "Will Arca Ape win the CryptOG Charity Poker Tournament?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1521
+      }
+    }
+  },
+  "Weather": {
+    "0x8deaf6d481e15fdc0a98ee3ad24ff19b4161e87d": {
+      "source": "polymarket",
+      "primary_category": "Weather",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 252342.5948,
+        "markets_traded": [
+          "Will NATO declare a No Fly-Zone over any Ukrainian territory by April 30, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2434
+      }
+    }
+  },
+  "Economics": {
+    "0x988cff3e45723ad012344c0ef941f325807e6970": {
+      "source": "polymarket",
+      "primary_category": "Economics",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 5871.7099,
+        "markets_traded": [
+          "Will the Moscow Stock Exchange market (MOEX) open for trading by March 11, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1522
+      }
+    }
+  },
+  "Uncategorized": {
+    "0x6eeb9fbd53ccda4f37abc610c390f098df4edef4": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 16957.8151,
+        "markets_traded": [
+          "How much will \u201cIn the Heights\u201d gross domestically on opening weekend?"
+        ],
+        "win_rate": 1.0,
+        "consistency_score": 0.5563
+      }
+    },
+    "0x9bf7ca3feae07a0b626cd7b218b7682e12d3fdcd": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 452145.0899,
+        "markets_traded": [
+          "Will 183 million people have received a dose of an approved COVID-19 vaccine in the US by July 15, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.3173
+      }
+    },
+    "0xf9b84630dc380c82f3f562bdd7b9118ac2d6e276": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 401163.9407,
+        "markets_traded": [
+          "NCAA Finals: Who will win UNC vs. Kansas, scheduled for Apr 4 (9.20 PM ET)?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2984
+      }
+    },
+    "0x556222441db580b24b2af3275390b1b7f5860c65": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 272478.0047,
+        "markets_traded": [
+          "Will natural gas close above $8 on May 20, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2508
+      }
+    },
+    "0xacc2a6434113c57442084c93e1028a9af7aa1e12": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 165717.483,
+        "markets_traded": [
+          "Will natural gas close above $9 on June 17, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2113
+      }
+    },
+    "0x64585d477a5553348c1ae630d3c587085d9ffc36": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 165145.2476,
+        "markets_traded": [
+          "Will the 7-day average COVID-19 case count in the US be less than 15,000 for the day of July 22? "
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2111
+      }
+    },
+    "0xab2997ae20c8e1debd0d29b6902c26aed2480a7c": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 148871.3237,
+        "markets_traded": [
+          "Will Nate Wyatt KO, TKO, or retire DDG?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2051
+      }
+    },
+    "0xea0cfe4ece8b4b35eb0978950015c12fa4adf906": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 147188.8031,
+        "markets_traded": [
+          "Will more than 2.10 million people travel through a TSA checkpoint on any day between Jan. 1 and Jan. 11?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2045
+      }
+    },
+    "0x0e29dcd365920d9fddf4f940884e7dfb5140e316": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 145982.2738,
+        "markets_traded": [
+          "Will Hikaru Nakamura win the 2021 St. Louis Rapid and Blitz Chess Tournament?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.204
+      }
+    },
+    "0xf8e20e653757de72bc2339c0a9b4e8951e4fb971": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 145117.6284,
+        "markets_traded": [
+          "Will any Belarusian bank be disconnected from SWIFT by April 30, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2037
+      }
+    },
+    "0x96af26eb3df372eddd6f0b376cd351fe5b907249": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 119093.7031,
+        "markets_traded": [
+          "Will the Wormhole hacker return 69% or more of the exploited funds by February 9th?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1941
+      }
+    },
+    "0x3ac91be66773ad4bb48176c1295599963bd48850": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 115580.8103,
+        "markets_traded": [
+          "Will Daniil Medvedev play in the 2022 French Open?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1928
+      }
+    },
+    "0x1cd0f9ff5e459842ce5f98b2173662e8f36470c2": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 86403.9213,
+        "markets_traded": [
+          "Will Katie Ledecky win 3 or more gold medals at the 2020 Olympics?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.182
+      }
+    },
+    "0x3c30ab53ad3fb7cf857fc50b7c2ab5ae48ec89c7": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 83278.6531,
+        "markets_traded": [
+          "Will the 7-day COVID-19 case average on January 8th be higher than it was a week earlier?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1808
+      }
+    },
+    "0x1379d5631f5ecd6e02be4d451e47e73f1f60604b": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 69983.9431,
+        "markets_traded": [
+          "Will more than 3.30 million people travel via New York City subway on any day before November 19?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1759
+      }
+    },
+    "0x8e00ede0b8b7ee41889b1101d652ca46a86b38bd": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 55601.7622,
+        "markets_traded": [
+          "Formula 1: Who will finish ahead at the Saudi Arabia Grand Prix: Max Verstappen or Charles Leclerc?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1706
+      }
+    },
+    "0x683b9d60d09405168fc25c388bbd1104817fc6b2": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 54805.5491,
+        "markets_traded": [
+          "Will there be more than 120 million confirmed COVID-19 cases globally by April 1, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1703
+      }
+    },
+    "0x81b06f7de0155ffe6a40b7d76f89966d4ec751ca": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 44911.4541,
+        "markets_traded": [
+          "Will fully vaccinated non-essential Canadian travelers be permitted to cross into the US through the land borders by September 1, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1666
+      }
+    },
+    "0xf38306fbff538bdb5c577d720746c432f1d55d32": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 36837.1943,
+        "markets_traded": [
+          "Will Lewis Hamilton finish ahead of Max Verstappen in the Saudi Arabian Gran Prix?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1636
+      }
+    },
+    "0xe67c318bced1953bfed1ea42581df6605ced0e28": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 36092.3693,
+        "markets_traded": [
+          "Will Japan or the USA win gold in Baseball at the 2020 Olympics? "
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1634
+      }
+    },
+    "0x245ed1fa94315e5d6630085eabc8188145fb7ee9": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 19333.5693,
+        "markets_traded": [
+          "Will 130 million people have received a dose of an approved COVID-19 vaccine in the US by April 15, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1572
+      }
+    },
+    "0xa7b5069936dfc64cff5e647da5bd83d26941507a": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 19203.7527,
+        "markets_traded": [
+          "GRAMMYs 2022: Will Lady Gaga's and Tony Bennet's \"I Get a Kick Out of You\" win Record of the Year?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1571
+      }
+    },
+    "0x97e21cbb4640de1668afe76af4dfe0320563df52": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 15417.9807,
+        "markets_traded": [
+          "Formula 1: Who will finish ahead at the 2022 Canadian Grand Prix, Max Verstappen or Charles Leclerc?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1557
+      }
+    },
+    "0xe44563a7779b75d6dd00484f6ce7bc6f15a748c1": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 11804.275,
+        "markets_traded": [
+          "Will Wayne Thiebaud\u2019s \u201cWinding River\u201d sell for more than $8M at Phillips?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1544
+      }
+    },
+    "0x89b03fd4108091e6a0970296490c59cfd3c038b8": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 11198.6253,
+        "markets_traded": [
+          "Will 'Lightyear' gross more than $90 million domestically on its opening weekend?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1541
+      }
+    },
+    "0xc07e63004a98bdefa44eea6e6cd26951e1e69747": {
+      "source": "polymarket",
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 2124.076,
+        "markets_traded": [
+          "Will Edward Hopper's \u201cTwo Puritans\u201d (Lot 39C) sell for more than $15m at Christie\u2019s on November 11?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1508
+      }
+    }
+  }
+}

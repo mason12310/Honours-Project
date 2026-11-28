@@ -1,0 +1,332 @@
+{
+  "0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b": {
+    "top_markets": [
+      "Will Hungary or France win their Euro 2020 match?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 2,
+        "total_volume": 9387.2714,
+        "markets_traded": [
+          "Will Hungary or France win their Euro 2020 match?"
+        ],
+        "win_rate": 0.5,
+        "consistency_score": 0.5035
+      }
+    }
+  },
+  "0x05a7789a622781f7d6c0977b424dd2b4734ae813": {
+    "top_markets": [
+      "(In-Game Trading) Will the 49ers beat the Packers by more than 3.5 points in their week three matchup?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 810779.0931,
+        "markets_traded": [
+          "(In-Game Trading) Will the 49ers beat the Packers by more than 3.5 points in their week three matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.45
+      }
+    }
+  },
+  "0x2cb67763f4064c230b307054f10635d250ca90de": {
+    "top_markets": [
+      "2022 Norway Chess: Will Magnus Carlsen lose any game?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 623902.7986,
+        "markets_traded": [
+          "2022 Norway Chess: Will Magnus Carlsen lose any game?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.3809
+      }
+    }
+  },
+  "0x8cb315d58895125bb93ce8297a9994c3f3fa9fce": {
+    "top_markets": [
+      "(In-Game Trading) Will Washington beat the Atlanta Falcons by over 1.5 points in their week four matchup?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 529553.251,
+        "markets_traded": [
+          "(In-Game Trading) Will Washington beat the Atlanta Falcons by over 1.5 points in their week four matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.3459
+      }
+    }
+  },
+  "0x54e8719d28b4f9617a190a72272f67be4471460d": {
+    "top_markets": [
+      "Will the Spurs or the Grizzlies win their NBA play-in tournament matchup?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "NBA/Sports",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 225052.2802,
+        "markets_traded": [
+          "Will the Spurs or the Grizzlies win their NBA play-in tournament matchup?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2333
+      }
+    }
+  },
+  "0xb850422800ae4c26e2ce052acc063c01acb1e30f": {
+    "top_markets": [
+      "Will Kathryn Garcia or Maya Wiley finish with more votes in the final reallocation of the NYC Democratic primary?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Politics",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 2,
+        "total_volume": 2231.1422,
+        "markets_traded": [
+          "Will Kathryn Garcia or Maya Wiley finish with more votes in the final reallocation of the NYC Democratic primary?"
+        ],
+        "win_rate": 0.5,
+        "consistency_score": 0.5008
+      }
+    }
+  },
+  "0xec8904d3c03e10730f5308d81df37f409fa700e3": {
+    "top_markets": [
+      "Will Joe Biden's approval rating be 54% or higher on May 19, 2021?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Politics",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 63992.8043,
+        "markets_traded": [
+          "Will Joe Biden's approval rating be 54% or higher on May 19, 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1737
+      }
+    }
+  },
+  "0xf4162b80fcf80da2474df6ddb16b085b07a66f80": {
+    "top_markets": [
+      "Will Joe Biden's FiveThirtyEight approval rating be 41.5% or higher on May 28?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Politics",
+      "secondary_category": "Crypto",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 50027.6088,
+        "markets_traded": [
+          "Will Joe Biden's FiveThirtyEight approval rating be 41.5% or higher on May 28?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1685
+      }
+    }
+  },
+  "0xfc5e509ece90347a65a0d8bd4e45e0c5c4c67b88": {
+    "top_markets": [
+      "Will OpenSea launch a token by the end of 2021?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 340759.5278,
+        "markets_traded": [
+          "Will OpenSea launch a token by the end of 2021?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2761
+      }
+    }
+  },
+  "0x981e71409fa8d8cf23c1e1914d799bfb82f8de04": {
+    "top_markets": [
+      "Will $ETH be above $1,200 on July 15?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 135428.9153,
+        "markets_traded": [
+          "Will $ETH be above $1,200 on July 15?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2001
+      }
+    }
+  },
+  "0xdd2c3a9ee447426e8efaff553505d0ac460a1720": {
+    "top_markets": [
+      "Will the floor price of Chain Runners be above 1.25 ETH on December 2?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 74677.4328,
+        "markets_traded": [
+          "Will the floor price of Chain Runners be above 1.25 ETH on December 2?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1776
+      }
+    }
+  },
+  "0x2026c5c7bdb966d71764c98dfc0bfdc68fa05578": {
+    "top_markets": [
+      "Which cryptocurrency will have higher market cap on November 12th: XRP or Polkadot?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": "Economics",
+      "category_confidence": 0.5,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 50987.6596,
+        "markets_traded": [
+          "Which cryptocurrency will have higher market cap on November 12th: XRP or Polkadot?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1689
+      }
+    }
+  },
+  "0x608b3d2c98b46b54bce84db0a5745b2600d9d0d1": {
+    "top_markets": [
+      "[From kain.eth] Will Synthetix capture more single day fees than Bitcoin by September 8?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Crypto",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 29229.0092,
+        "markets_traded": [
+          "[From kain.eth] Will Synthetix capture more single day fees than Bitcoin by September 8?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1608
+      }
+    }
+  },
+  "0x8deaf6d481e15fdc0a98ee3ad24ff19b4161e87d": {
+    "top_markets": [
+      "Will NATO declare a No Fly-Zone over any Ukrainian territory by April 30, 2022?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Weather",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 252342.5948,
+        "markets_traded": [
+          "Will NATO declare a No Fly-Zone over any Ukrainian territory by April 30, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.2434
+      }
+    }
+  },
+  "0x988cff3e45723ad012344c0ef941f325807e6970": {
+    "top_markets": [
+      "Will the Moscow Stock Exchange market (MOEX) open for trading by March 11, 2022?"
+    ],
+    "market_context": {},
+    "enrichment_timestamp": "2026-04-12T14:01:13.822137Z",
+    "original_data": {
+      "source": "polymarket",
+      "primary_category": "Economics",
+      "secondary_category": null,
+      "category_confidence": 1.0,
+      "stats": {
+        "trade_count": 1,
+        "total_volume": 5871.7099,
+        "markets_traded": [
+          "Will the Moscow Stock Exchange market (MOEX) open for trading by March 11, 2022?"
+        ],
+        "win_rate": 0.0,
+        "consistency_score": 0.1522
+      }
+    }
+  }
+}

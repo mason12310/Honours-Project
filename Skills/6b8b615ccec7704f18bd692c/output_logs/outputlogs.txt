@@ -1,0 +1,145 @@
+
+(venv) ➜  cwt-project python3 main.py --skip-scraping
+
+2026-04-12 20:47:36,578 - main - INFO - ============================================================
+2026-04-12 20:47:36,579 - main - INFO - Prediction Market Copy-Trading Research Tool Started
+2026-04-12 20:47:36,579 - main - INFO - ============================================================
+2026-04-12 20:47:36,579 - main - INFO - Skipping data gathering steps as requested.
+2026-04-12 20:47:36,579 - main - INFO - Step 4.5: Running Learning Loop (delta analysis)...
+2026-04-12 20:47:36,579 - learning_loop - INFO - === Learning Loop starting ===
+2026-04-12 20:47:36,579 - learning_loop - INFO - === Learning Loop starting ===
+2026-04-12 20:47:36,579 - learning_loop - INFO - No previous snapshot found — this is the first run. Saving baseline.
+2026-04-12 20:47:36,579 - learning_loop - INFO - No previous snapshot found — this is the first run. Saving baseline.
+2026-04-12 20:47:36,579 - learning_loop - INFO - Comparison: 0 rising, 0 declining, 87 new, 0 gone
+2026-04-12 20:47:36,579 - learning_loop - INFO - Comparison: 0 rising, 0 declining, 87 new, 0 gone
+2026-04-12 20:47:36,580 - learning_loop - INFO - Learning report saved → data/learning_log.json
+2026-04-12 20:47:36,580 - learning_loop - INFO - Learning report saved → data/learning_log.json
+2026-04-12 20:47:36,580 - learning_loop - INFO - 
+🆕 NEW wallets worth watching:
+  0x6eeb9fbd53ccda4f37abc610c390f098df4edef4 — score=0.5563, trades=1, win_rate=100%
+  0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b — score=0.5035, trades=2, win_rate=50%
+  0xb850422800ae4c26e2ce052acc063c01acb1e30f — score=0.5008, trades=2, win_rate=50%
+2026-04-12 20:47:36,580 - learning_loop - INFO - 
+🆕 NEW wallets worth watching:
+  0x6eeb9fbd53ccda4f37abc610c390f098df4edef4 — score=0.5563, trades=1, win_rate=100%
+  0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b — score=0.5035, trades=2, win_rate=50%
+  0xb850422800ae4c26e2ce052acc063c01acb1e30f — score=0.5008, trades=2, win_rate=50%
+2026-04-12 20:47:36,581 - learning_loop - INFO - Snapshot rotated: data/polymarket_wallets.json → data/previous_wallets.json
+2026-04-12 20:47:36,581 - learning_loop - INFO - Snapshot rotated: data/polymarket_wallets.json → data/previous_wallets.json
+2026-04-12 20:47:36,581 - main - INFO - Step 5/5: Starting Chat Interface...
+2026-04-12 20:47:36,581 - main - INFO - Data pipeline complete! Launching interactive chat.
+Loading data context for chat...
+
+==================================================
+Chat Agent Initialized (Type 'quit' or 'exit' to stop)
+Model: gemini-2.5-flash
+==================================================
+
+You: ^C2026-04-12 21:01:08,292 - main - INFO - Pipeline interrupted by user. Exiting...
+(venv) ➜  cwt-project python3 main.py --skip-scraping
+
+2026-04-12 21:01:10,776 - main - INFO - ============================================================
+2026-04-12 21:01:10,776 - main - INFO - Prediction Market Copy-Trading Research Tool Started
+2026-04-12 21:01:10,776 - main - INFO - ============================================================
+2026-04-12 21:01:10,776 - main - INFO - Skipping data gathering steps as requested.
+2026-04-12 21:01:10,776 - main - INFO - Step 4.5: Running Learning Loop (delta analysis)...
+2026-04-12 21:01:10,776 - learning_loop - INFO - === Learning Loop starting ===
+2026-04-12 21:01:10,776 - learning_loop - INFO - === Learning Loop starting ===
+2026-04-12 21:01:10,777 - learning_loop - INFO - Comparison: 0 rising, 0 declining, 0 new, 0 gone
+2026-04-12 21:01:10,777 - learning_loop - INFO - Comparison: 0 rising, 0 declining, 0 new, 0 gone
+2026-04-12 21:01:10,778 - learning_loop - INFO - Learning report saved → data/learning_log.json
+2026-04-12 21:01:10,778 - learning_loop - INFO - Learning report saved → data/learning_log.json
+2026-04-12 21:01:10,778 - learning_loop - INFO - 
+No significant changes detected since last run. Scores are stable.
+2026-04-12 21:01:10,778 - learning_loop - INFO - 
+No significant changes detected since last run. Scores are stable.
+2026-04-12 21:01:10,778 - learning_loop - INFO - Snapshot rotated: data/polymarket_wallets.json → data/previous_wallets.json
+2026-04-12 21:01:10,778 - learning_loop - INFO - Snapshot rotated: data/polymarket_wallets.json → data/previous_wallets.json
+2026-04-12 21:01:10,778 - main - INFO - Step 5/5: Starting Chat Interface...
+2026-04-12 21:01:10,778 - main - INFO - Data pipeline complete! Launching interactive chat.
+Loading data context for chat...
+
+==================================================
+Chat Agent Initialized (Type 'quit' or 'exit' to stop)
+Model: gemini-2.5-flash
+==================================================
+
+You: who are the top wallets I should copy trade and why?
+2026-04-12 21:03:34,968 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-12 21:03:55,723 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-12 21:03:55,732 - google_genai.models - INFO - AFC remote call 1 is done.
+
+Assistant: Based on the provided data, we recommend focusing on wallets with the highest consistency scores that also demonstrate a positive win rate, indicating potential for profitable copy-trading. It's important to note that most wallets in your dataset have a very low trade count (1 or 2), which makes it challenging to assess long-term consistency. However, considering the available metrics, two wallets stand out:
+
+### Top Wallets for Copy-Trading
+
+1.  **Wallet Address:** `0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b`
+    *   **Consistency Score:** 0.5035 (Highest in the dataset)
+    *   **Win Rate:** 0.5 (50%)
+    *   **Niche Expertise:** Sports (specifically traded a Euro 2020 football match)
+    *   **Total Volume:** $9,387.27
+    *   **Why copy-trade:** This wallet has the highest consistency score and a 50% win rate across its two trades. While the trade count is low, its performance in the sports category suggests a potential edge in predicting outcomes for sporting events. If you are interested in sports markets, this trader might offer valuable signals.
+
+2.  **Wallet Address:** `0xb850422800ae4c26e2ce052acc063c01acb1e30f`
+    *   **Consistency Score:** 0.5008 (Second highest in the dataset)
+    *   **Win Rate:** 0.5 (50%)
+    *   **Niche Expertise:** Politics (specifically traded a NYC Democratic primary market)
+    *   **Total Volume:** $2,231.14
+    *   **Why copy-trade:** This wallet also shows a strong consistency score and a 50% win rate from its two trades. Its focus on political markets indicates a niche expertise in this domain. If you are looking to trade in political outcomes, this wallet could be a good candidate to follow.
+
+### Important Considerations:
+
+*   **Low Trade Count:** Both recommended wallets have only made 2 trades. This is a very small sample size, and while their current metrics are strong, it's not enough data to guarantee long-term consistent profitability. Exercise caution and consider these as initial signals rather than proven long-term experts.
+*   **Win Rate vs. Consistency Score:** For copy-trading, a positive win rate is crucial for profitability. While other wallets might have relatively high consistency scores, those with a 0% win rate (e.g., `0x05a7789a622781f7d6c0977b424dd2b4734ae813` with a 0.45 consistency score but 0.0 win rate) are not suitable for copy-trading if your goal is profit, as they have not yet demonstrated successful outcomes.
+
+In summary, for focused niche expertise combined with the best available consistency and win rate, **`0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b` (Sports)** and **`0xb850422800ae4c26e2ce052acc063c01acb1e30f` (Politics)** are your top choices, with the caveat of their limited trading history.
+
+You: what did the learning loop discover in the last run?
+2026-04-12 21:05:10,304 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-12 21:05:25,764 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-12 21:05:25,989 - google_genai.models - INFO - AFC remote call 1 is done.
+
+Assistant: The learning loop, in its last run, performed several key analysis and enrichment tasks to extract valuable insights from the raw trading data. Here's what it discovered:
+
+1.  **Categorization of Polymarket Wallets by Niche Expertise:**
+    *   The loop successfully analyzed the markets traded by Polymarket wallets and assigned primary (and sometimes secondary) categories. This is a crucial discovery for identifying trader expertise.
+    *   For example, it identified `0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b` as primarily specializing in **"NBA/Sports"** with 1.0 confidence, having traded "Will Hungary or France win their Euro 2020 match?".
+    *   Similarly, `0xb850422800ae4c26e2ce052acc063c01acb1e30f` was categorized under **"Politics"** (1.0 confidence) for trading "Will Kathryn Garcia or Maya Wiley finish with more votes...".
+    *   It also identified wallets trading in **"Crypto"** (e.g., `0xfc5e509ece90347a65a0d8bd4e45e0c5c4c67b88` trading on OpenSea token launch), **"Weather"** (e.g., `0x8deaf6d481e15fdc0a98ee3ad24ff19b4161e87d` on NATO No-Fly Zone, though categorized as weather, which might be a misclassification from the market name), and **"Economics"** (e.g., `0x988cff3e45723ad012344c0ef941f325807e6970` on Moscow Stock Exchange).
+    *   It even handled cases with lower confidence or secondary categories, like `0xf4162b80fcf80da2474df6ddb16b085b07a66f80` being categorized as "Politics" (0.5 confidence) and "Crypto" (0.5 confidence).
+
+2.  **Summary of Dominant Categories on Polymarket:**
+    *   The loop aggregated the category data, revealing that **"NBA/Sports" is the most prevalent category** among the analyzed Polymarket wallets, accounting for 45 out of 87 wallets.
+    *   "Crypto" is the second most common with 11 wallets, followed by "Politics" with 3. A significant portion (26 wallets) remained "Uncategorized" or fell into niche categories like "Weather" (1) and "Economics" (1).
+
+3.  **Calculation of Performance Metrics for Polymarket Wallets:**
+    *   For each Polymarket wallet, the learning loop calculated critical performance indicators:
+        *   **`trade_count`**: The number of markets a wallet has traded.
+        *   **`total_volume`**: The total capital traded by the wallet.
+        *   **`win_rate`**: The percentage of trades that were successful.
+        *   **`consistency_score`**: A proprietary metric (presumably) indicating the reliability or predictability of a trader's performance.
+    *   For instance, it discovered that `0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b` has a `consistency_score` of 0.5035 and a `win_rate` of 0.5.
+
+4.  **Identification of Top Kalshi Markets:**
+    *   The loop identified a list of "top" Kalshi markets, primarily consisting of **"KXMVESPORTSMULTIGAMEEXTENDED"** and **"KXMVECROSSCATEGORY"** markets. This highlights the active and potentially significant markets on the Kalshi platform.
+
+In essence, the learning loop's last run was focused on categorizing trader activity, quantifying their performance, and identifying key markets across both Polymarket and Kalshi, providing the foundational insights for copy-trading recommendations.
+
+You: which niche has the most consistent traders — sports, politics, or crypto?
+2026-04-12 21:05:51,086 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-04-12 21:06:01,599 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-04-12 21:06:01,602 - google_genai.models - INFO - AFC remote call 1 is done.
+
+Assistant: Based on the highest individual consistency score within each category from the provided data:
+
+The **Sports (NBA/Sports)** niche has the most consistent trader.
+
+*   **Sports:** Wallet `0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b` has the highest consistency score of **0.5035**. This trader specialized in a Euro 2020 football match.
+*   **Politics:** Wallet `0xb850422800ae4c26e2ce052acc063c01acb1e30f` has the highest consistency score in politics at **0.5008**. This trader focused on a NYC Democratic primary market.
+*   **Crypto:** Wallet `0xfc5e509ece90347a65a0d8bd4e45e0c5c4c67b88` has the highest consistency score in crypto at **0.2761**. This trader traded on an OpenSea token launch market.
+
+While the difference between the top Sports and Politics traders is very small, the Sports trader `0xfd26f6ea84e26a82bba775b70133b20a50d1fa1b` edges out as having the single most consistent score among the primary categories you asked about. The Crypto niche has a significantly lower top consistency score compared to Sports and Politics.
+
+**Important Note:** It's crucial to remember that these consistency scores are based on a very low trade count (mostly 1 or 2 trades per wallet). A higher trade count would provide a more robust assessment of true consistency.
+
+You: 

@@ -1,0 +1,5 @@
+requests
+apify-client
+python-dotenv
+google-genai
+pathlib

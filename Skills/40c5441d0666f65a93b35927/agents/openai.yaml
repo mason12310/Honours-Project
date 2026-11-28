@@ -1,0 +1,8 @@
+interface:
+  display_name: "ROS Supervisor"
+  short_description: "Inspect and debug ROS 2 workspaces"
+  default_prompt: "Use $ros-supervisor to inspect this ROS 2 workspace, diagnose the live graph, and propose the smallest safe fix."
+
+policy:
+  allow_implicit_invocation: true
+

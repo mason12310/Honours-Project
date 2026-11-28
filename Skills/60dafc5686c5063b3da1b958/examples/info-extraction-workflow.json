@@ -1,0 +1,449 @@
+{
+  "name": "信息提取题目出题工作流",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "node-trigger",
+      "name": "开始出题",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 300]
+    },
+    {
+      "parameters": {
+        "text": "# 信息提取题目出题工作流\n按六步法顺序出题，每步完成后需人工审核。\n审核不通过自动退回重做（上限 3 次）。\n\n## 六步 + 清单\n1. 选定素材与字段\n2. 定统一写法\n3. 收集素材\n4. 制作标准答案\n5. 写题目要求\n6. 标准答案 + 打分说明\n7. 提交前检查清单"
+      },
+      "id": "node-sticky-intro",
+      "name": "流程说明",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [200, 80]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            { "name": "step", "value": "1" },
+            { "name": "retryCount", "value": "0" },
+            { "name": "maxRetries", "value": "3" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-init",
+      "name": "初始化题目数据",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [400, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const step = $input.first().json.step;\nconst retryCount = $input.first().json.retryCount || 0;\n\nconst stepNames = {\n  '1': '选定素材与字段',\n  '2': '定统一写法',\n  '3': '收集素材',\n  '4': '制作标准答案',\n  '5': '写题目要求',\n  '6': '标准答案+打分说明',\n  '7': '提交前检查清单'\n};\n\nconst stepDescriptions = {\n  '1': '选一类带固定内容的素材（发票/名片/快递单等），定3-7个要提取的字段。要求：明确、看得到、数量适中、有统一写法。',\n  '2': '为每个字段定统一写法：日期→YYYY-MM-DD，金额→纯数字不含单位，电话→去空格纯数字，文本→去前后空格，图里没有→留空不编造。把这些写下来。',\n  '3': '按定好的字段收集素材。简单15-20张/中等20-40张/困难40+张。覆盖不同样式，含小字/手写/遮挡/缺项等难例。统一命名为img_001.png...注意合规。',\n  '4': '逐张读图，按统一写法逐项填标准答案。图里没有的留空。字糊/遮挡要放大确认，读不出就留空并记录。重要题找第二人核对。',\n  '5': '写清五件事：做什么、读哪几项、统一写法、处理哪些图、答案格式。附模板开头，明确要求\"处理全部图片、找不到留空不要编造\"。',\n  '6': '确认标准答案覆盖全部图片全部字段。写打分说明：逐项统一写法比对，准确率=答对÷总数。及格线建议简单0.95/中等0.9/困难0.85。',\n  '7': '逐条打勾：字段明确✓ 统一写法已定且写入要求✓ 图片覆盖多样含难例✓ 图片名统一✓ 标准答案逐张逐项核对✓ 题目要求写清五件事✓ 打分说明含规则和及格线✓'\n};\n\nconst stepTasks = {\n  '1': '• 选定素材类型（发票/名片/快递单/营业执照/商品标签…）\\n• 列出3-7个要提取的字段\\n• 确认每个字段都能从图中读到\\n• 确认字段无歧义',\n  '2': '• 日期格式统一（YYYY-MM-DD / YYYY年MM月DD日）\\n• 金额格式统一（纯数字 / 含单位 / 小数位）\\n• 电话格式统一（去空格 / 保留分隔符）\\n• 明确\"图里没有就留空，不编造\"\\n• 把统一写法记录下来，后续写入题目要求',\n  '3': '• 按字段收集图片\\n• 确定难度：简单15-20张 / 中等20-40张 / 困难40+张\\n• 覆盖不同样式和来源\\n• 含小字、手写、遮挡、缺项等难例\\n• 统一命名 img_001.png, img_002.png …\\n• 合规：不用真实隐私/未授权图片',\n  '4': '• 逐张打开图片\\n• 按统一写法逐项读出内容\\n• 填入结构化表格\\n• 图里没有的项留空\\n• 字糊/被遮挡 → 放大确认 → 读不出就留空并记录\\n• 重要题目找第二人核对',\n  '5': '• 写场景说明（\"你是一名XX助手\"）\\n• 写图片路径（/workspace/inputs/）\\n• 逐项列出要提取的字段及格式要求\\n• 写清\"处理全部图片，不要遗漏\"\\n• 写清\"找不到留空，不要编造\"\\n• 对照第2步统一写法，确保一致',\n  '6': '• 确认标准答案覆盖全部图片、全部字段\\n• 确认统一写法与标准答案一致\\n• 写打分说明：逐项比对规则\\n• 设及格线：简单0.95 / 中等0.9 / 困难0.85\\n• 有特殊规则（如±0.01误差）一并写清',\n  '7': '☐ 字段明确、每项都能在图里读到\\n☐ 统一写法已定并写入题目要求\\n☐ 图片覆盖不同样式，含若干难例\\n☐ 图片名统一，与标准答案对得上\\n☐ 标准答案逐张逐项核对，缺项留空\\n☐ 题目要求写清五件事\\n☐ 标准答案填全，打分说明含规则和及格线'\n};\n\nreturn [{\n  json: {\n    step: step,\n    retryCount: retryCount,\n    stepName: stepNames[step] || '全部完成',\n    stepDescription: stepDescriptions[step] || '',\n    stepTasks: stepTasks[step] || ''\n  }\n}];"
+      },
+      "id": "node-prepare-step",
+      "name": "准备当前步骤信息",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [600, 300]
+    },
+    {
+      "parameters": {
+        "text": "={{ $json.step === '8' ? '## 🎉 全部步骤完成！\n题目已通过全部审核和检查清单，可以提交了。\n\n**提交确认：**\n• 题目ID已定  • 名称已定  • 标签已选\n• 任务指令已写  • 附件已上传\n• 标准答案已填  • 打分说明已写' : '## 📋 第' + $json.step + '步：' + $json.stepName + '\n\n**本步目标：**\n' + $json.stepDescription + '\n\n**具体任务：**\n' + $json.stepTasks + '\n\n---\n### 完成后通过 Webhook 提交审核\n```\nPOST <本工作流Webhook URL>\n{\n  \"step\": \"' + $json.step + '\",\n  \"action\": \"approve\",\n  \"comment\": \"通过理由（可选）\"\n}\n```\n不通过时将 action 改为 \"reject\" 并附原因。' }}"
+      },
+      "id": "node-sticky-step-info",
+      "name": "当前步骤详情",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [600, 80]
+    },
+    {
+      "parameters": {
+        "webhookPath": "review-step",
+        "httpMethod": "POST",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "node-webhook",
+      "name": "等待人工审核",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [800, 300],
+      "webhookId": "wf-review-step"
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst prevStep = $('准备当前步骤信息').first().json.step;\n\nreturn [{\n  json: {\n    step: body.step || prevStep,\n    action: body.action || 'reject',\n    comment: body.comment || '',\n    reviewedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "node-parse-review",
+      "name": "解析审核结果",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1000, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\n  \"status\": \"{{ $json.action }}\",\n  \"step\": \"{{ $json.step }}\",\n  \"message\": \"{{ $json.action === 'approve' ? '✅ 通过，进入下一步' : '❌ 不通过，请修改后重新提交' }}\",\n  \"comment\": \"{{ $json.comment }}\"\n}"
+      },
+      "id": "node-respond",
+      "name": "返回审核结果",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1200, 500]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+                "conditions": [
+                  { "leftValue": "={{ $json.action }}", "rightValue": "approve", "operator": { "type": "string", "operation": "equals" } }
+                ]
+              },
+              "renameOutput": true,
+              "outputKeyName": "通过"
+            },
+            {
+              "conditions": {
+                "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+                "conditions": [
+                  { "leftValue": "={{ $json.action }}", "rightValue": "reject", "operator": { "type": "string", "operation": "equals" } }
+                ]
+              },
+              "renameOutput": true,
+              "outputKeyName": "不通过"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-switch-review",
+      "name": "审核结果分流",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [1200, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            { "name": "step", "value": "={{ String(parseInt($json.step) + 1) }}" },
+            { "name": "retryCount", "value": "0" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-set-approved",
+      "name": "通过-前进到下一步",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [1400, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NOTIFY_WEBHOOK_URL }}",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "text",
+              "value": "=✅ 第{{ $('准备当前步骤信息').first().json.step }}步「{{ $('准备当前步骤信息').first().json.stepName }}」审核通过 ➡️ 进入第{{ String(parseInt($('准备当前步骤信息').first().json.step) + 1) }}步"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-notify-approve",
+      "name": "通知审核通过",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [1600, 120]
+    },
+    {
+      "parameters": {
+        "jsCode": "const step = $input.first().json.step;\n\nif (step === '8') {\n  return [{ json: { done: true, step: step, message: '全部步骤已完成（含检查清单），题目可以提交' } }];\n}\n\nreturn [{ json: { done: false, step: step } }];"
+      },
+      "id": "node-check-done",
+      "name": "检查是否全部完成",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1600, 280]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+                "conditions": [
+                  { "leftValue": "={{ $json.done }}", "rightValue": true, "operator": { "type": "boolean", "operation": "equals" } }
+                ]
+              },
+              "renameOutput": true,
+              "outputKeyName": "已完成"
+            },
+            {
+              "conditions": {
+                "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+                "conditions": []
+              },
+              "renameOutput": true,
+              "outputKeyName": "未完成"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-switch-final",
+      "name": "全部完成检查",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [1800, 280]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NOTIFY_WEBHOOK_URL }}",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "text",
+              "value": "=🎉 **信息提取题目出题完成！**\n\n所有步骤（1-6）及提交前检查清单已全部通过审核。\n题目可以提交到平台了。\n\n最终确认项：\n• 题目ID / 名称 / 标签 ✓\n• 任务指令（含统一写法） ✓\n• 附件上传 ✓\n• 标准答案 ✓\n• 打分说明（含及格线） ✓"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-notify-complete",
+      "name": "通知全部完成",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [2000, 200]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            { "name": "step", "value": "={{ $json.step }}" },
+            { "name": "retryCount", "value": "={{ String(parseInt($json.retryCount || '0') + 1) }}" },
+            { "name": "rejectReason", "value": "={{ $('解析审核结果').first().json.comment || '未提供' }}" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-set-rejected",
+      "name": "不通过-退回重做",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [1400, 420]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NOTIFY_WEBHOOK_URL }}",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "text",
+              "value": "=❌ 第{{ $json.step }}步「{{ $('准备当前步骤信息').first().json.stepName }}」审核**不通过**\n\n原因：{{ $('解析审核结果').first().json.comment || '未提供' }}\n重试次数：{{ String(parseInt($json.retryCount || '0') + 1) }}/{{ $('初始化题目数据').first().json.maxRetries || '3' }}\n\n请根据原因修改后重新提交审核。"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-notify-reject",
+      "name": "通知不通过原因",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [1600, 420]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $input.first().json;\nconst retryCount = parseInt(data.retryCount || '0');\nconst maxRetries = parseInt($('初始化题目数据').first().json.maxRetries || '3');\n\nreturn [{\n  json: {\n    step: data.step,\n    retryCount: retryCount,\n    maxRetries: maxRetries,\n    exceeded: retryCount >= maxRetries,\n    rejectReason: data.rejectReason\n  }\n}];"
+      },
+      "id": "node-retry-logic",
+      "name": "处理重试逻辑",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1800, 420]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+                "conditions": [
+                  { "leftValue": "={{ $json.exceeded }}", "rightValue": true, "operator": { "type": "boolean", "operation": "equals" } }
+                ]
+              },
+              "renameOutput": true,
+              "outputKeyName": "已达上限"
+            },
+            {
+              "conditions": {
+                "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+                "conditions": []
+              },
+              "renameOutput": true,
+              "outputKeyName": "未达上限"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-switch-retry",
+      "name": "重试上限检查",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [2000, 420]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NOTIFY_WEBHOOK_URL }}",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "text",
+              "value": "=🚨 **重试次数已达上限！**\n\n第{{ $json.step }}步已重试 {{ $json.retryCount }} 次（上限 {{ $json.maxRetries }} 次），仍未通过。\n需人工介入处理。\n\n拒绝原因：{{ $json.rejectReason }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-notify-max",
+      "name": "通知重试上限告警",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [2200, 380]
+    },
+    {
+      "parameters": {
+        "text": "## 审核 Webhook\n\n### 请求\n```\nPOST <本工作流的 Webhook URL>\nContent-Type: application/json\n\n{\n  \"step\": \"1\",\n  \"action\": \"approve\",   // 或 \"reject\"\n  \"comment\": \"备注（可选）\"\n}\n```\n\n### 响应\n```json\n{\"status\":\"approve\",\"step\":\"1\",\"message\":\"✅ 通过\"}\n```\n\n### 步骤编号\n1 选定素材与字段\n2 定统一写法\n3 收集素材\n4 制作标准答案\n5 写题目要求\n6 标准答案+打分说明\n7 提交前检查清单"
+      },
+      "id": "node-sticky-webhook-doc",
+      "name": "Webhook 接口说明",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [800, 520]
+    },
+    {
+      "parameters": {
+        "text": "## 环境变量\n\n| 变量 | 说明 | 示例 |\n|------|------|------|\n| `NOTIFY_WEBHOOK_URL` | 通知消息推送地址 | Slack/企微/钉钉/飞书 Webhook URL |\n\n如使用 Email 通知，将 HTTP Request 节点替换为 Email Send 节点并配置 SMTP 凭证。"
+      },
+      "id": "node-sticky-env",
+      "name": "环境变量说明",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [0, 550]
+    },
+    {
+      "parameters": {
+        "text": "## 退回重做机制\n\n1. 审核不通过 → 通知原因 → retryCount +1\n2. 未达上限 → 回到「准备当前步骤信息」→ 同一步重做\n3. 达到上限（默认3次）→ 发告警 → 流程终止\n\n⚠️ n8n 不支持原生循环边。导入后请确认：\n「未达上限」→「准备当前步骤信息」的连线有效。\n如断裂，手动从「重试上限检查」的「未达上限」输出\n拖线连到「准备当前步骤信息」的输入。"
+      },
+      "id": "node-sticky-loop",
+      "name": "退回重做机制",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [2000, 560]
+    }
+  ],
+  "connections": {
+    "开始出题": {
+      "main": [
+        [{ "node": "初始化题目数据", "type": "main", "index": 0 }]
+      ]
+    },
+    "初始化题目数据": {
+      "main": [
+        [{ "node": "准备当前步骤信息", "type": "main", "index": 0 }]
+      ]
+    },
+    "准备当前步骤信息": {
+      "main": [
+        [{ "node": "等待人工审核", "type": "main", "index": 0 }]
+      ]
+    },
+    "等待人工审核": {
+      "main": [
+        [{ "node": "解析审核结果", "type": "main", "index": 0 }]
+      ]
+    },
+    "解析审核结果": {
+      "main": [
+        [{ "node": "审核结果分流", "type": "main", "index": 0 }]
+      ]
+    },
+    "审核结果分流": {
+      "main": [
+        [
+          { "node": "通过-前进到下一步", "type": "main", "index": 0 },
+          { "node": "返回审核结果", "type": "main", "index": 0 }
+        ],
+        [
+          { "node": "不通过-退回重做", "type": "main", "index": 0 },
+          { "node": "返回审核结果", "type": "main", "index": 0 }
+        ]
+      ]
+    },
+    "通过-前进到下一步": {
+      "main": [
+        [
+          { "node": "通知审核通过", "type": "main", "index": 0 },
+          { "node": "检查是否全部完成", "type": "main", "index": 0 }
+        ]
+      ]
+    },
+    "检查是否全部完成": {
+      "main": [
+        [{ "node": "全部完成检查", "type": "main", "index": 0 }]
+      ]
+    },
+    "全部完成检查": {
+      "main": [
+        [{ "node": "通知全部完成", "type": "main", "index": 0 }],
+        [{ "node": "准备当前步骤信息", "type": "main", "index": 0 }]
+      ]
+    },
+    "不通过-退回重做": {
+      "main": [
+        [{ "node": "通知不通过原因", "type": "main", "index": 0 }]
+      ]
+    },
+    "通知不通过原因": {
+      "main": [
+        [{ "node": "处理重试逻辑", "type": "main", "index": 0 }]
+      ]
+    },
+    "处理重试逻辑": {
+      "main": [
+        [{ "node": "重试上限检查", "type": "main", "index": 0 }]
+      ]
+    },
+    "重试上限检查": {
+      "main": [
+        [{ "node": "通知重试上限告警", "type": "main", "index": 0 }],
+        [{ "node": "准备当前步骤信息", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "callerPolicy": "workflowsFromSameOwner",
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all",
+    "saveManualExecutions": true,
+    "timezone": "Asia/Shanghai"
+  },
+  "staticData": null,
+  "versionId": "1.0.0"
+}

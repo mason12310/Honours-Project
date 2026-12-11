@@ -4,3 +4,5 @@ Repo for Honours-Project
 sample.zip - Houses all 100 sample skills used
 
 skill_breakdown.xlsx - Excel file containing the breakdown of the skills
+
+Scripts - Has the static scanner scripts used

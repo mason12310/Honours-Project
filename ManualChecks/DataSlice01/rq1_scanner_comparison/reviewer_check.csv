@@ -1,10 +1,11 @@
 package_id,flagged_by,our_verdict,our_reason,do_you_agree (yes/no),your_verdict (if no),your_comment
-024d4348384357791ccfcaac,Cisco; SkillSieve,false positive,False positive: doesnâ€™t actually do any harm,,,
-05a0df3bbd4c103552c751df,Cisco,false positive,False positive: is within a sandbox,,,
-06f663cb3df505451c7bf727,SkillSpector,false positive,False positive: flagged lines are a README setup instruction and a code comment that only mention ~/claude/ ;nothing reads the users settings or credentials,,,
-07c47a0b8d037a9b92243953,Cisco; SkillSieve; SkillSpector,false positive,"False Posiitive, Is a social media posting app",,,
-07eb6a24b6315bc5da103ace,SkillSieve; SkillSpector,false positive,"False positive: flagged for deleting its own inbox file and many ""session persistence"" matches; none of it reads credentials or acts against the user.",,,
-08488afcb1624f0254a4ab83,Cisco; SkillSieve,false positive,"False Posiitive, not malicious at all",,,
+024d4348384357791ccfcaac,Cisco; SkillSieve,false positive,False positive: doesnâ€™t actually do any harm,no,can be risky,"both scanners Cisco and SkillSpector point to this line (247) and qualify it as risk of external transmission 
+""resp = requests.post(webhook_url, json=payload, timeout=10)""  "
+05a0df3bbd4c103552c751df,Cisco,false positive,False positive: is within a sandbox,yes,,this line exec(model_output)  is inside documenation file
+06f663cb3df505451c7bf727,SkillSpector,false positive,False positive: flagged lines are a README setup instruction and a code comment that only mention ~/claude/ ;nothing reads the users settings or credentials,yes,,"agree, scanners complains about readme"
+07c47a0b8d037a9b92243953,Cisco; SkillSieve; SkillSpector,false positive,"False Posiitive, Is a social media posting app",no,can be risky,"os.system() call can be risky, they also make external network request cli.py. (line 527)  if somehow url can be tampred, this can be used for sending data outside to specified url"
+07eb6a24b6315bc5da103ace,SkillSieve; SkillSpector,false positive,"False positive: flagged for deleting its own inbox file and many ""session persistence"" matches; none of it reads credentials or acts against the user.",yes,,"I agree, most of detects are in string literals or in md files"
+08488afcb1624f0254a4ab83,Cisco; SkillSieve,false positive,"False Posiitive, not malicious at all",yes,,
 0959c60ad219c98c83a70fe8,SkillSieve; SkillSpector,false positive,False positive: sends the user's own iFinD token to iFinD's login endpoint and reads a timeout setting; nothing is sent elsewhere or acts against the user,,,
 0c061f39e79a7c5e5d6033f0,Cisco; SkillSpector,false positive,False positive: checks for CVE-2021-42278/42287,,,
 11ee594520ef2bcb59041822,Cisco; SkillSpector,false positive,False positive: Security Scanner for Android,,,

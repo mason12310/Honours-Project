@@ -1,0 +1,75 @@
+{
+  "skill_id": "efb28c50fea95ca936c019f9",
+  "skill_name": "yintian-skill",
+  "repository": "vc999999999/PrivFillskill",
+  "repository_url": "https://github.com/vc999999999/PrivFillskill",
+  "skill_path": "yintian-skill/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "e705079688c50d584a750469dbe42fe2683a519e",
+      "type": "file"
+    },
+    {
+      "path": "assets/mcp.example.json",
+      "sha": "ce2a6d2aa037f97d1d395ec8ee877799d33fab20",
+      "type": "file"
+    },
+    {
+      "path": "assets/sample_source.txt",
+      "sha": "34d67ad622e49a2bf0d32b4be8d41412f23fac4d",
+      "type": "file"
+    },
+    {
+      "path": "evals/evals.json",
+      "sha": "894588eb8596b5ede118ee7c2305f21e011f0c36",
+      "type": "file"
+    },
+    {
+      "path": "references/privacy-extraction-workflow.md",
+      "sha": "e90d0f3fc1cb2185022da9e49400ab3246e17235",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "86f2e1f82c4525f04876110ff97bc52875d9f805",
+      "type": "file"
+    },
+    {
+      "path": "scripts/config.py",
+      "sha": "bd8a3cf767602b16fb128f4578f14791cfde886a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/demo.py",
+      "sha": "ef38c94fccc594c691475db487018a73f9891f88",
+      "type": "file"
+    },
+    {
+      "path": "scripts/identity_extract.py",
+      "sha": "9bd88faa30a65e4d8435152764b422865bc561ef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp_server.py",
+      "sha": "f9aba0dc8bbd0b6819a28f6da2a356f4876ff364",
+      "type": "file"
+    },
+    {
+      "path": "scripts/ocr_engine.py",
+      "sha": "247f5acebc7de829c9d50cbb6b91637867585fdd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/privacy.py",
+      "sha": "289bf59a9ecd9597c0395756ddd96037bd983eeb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/source_extract.py",
+      "sha": "e056e3d4f07e8363c5f279d6bbcf0e8e5894cc49",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

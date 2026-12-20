@@ -1,0 +1,25 @@
+{
+  "skill_id": "c135b4ad0091815d4efd673c",
+  "skill_name": "implementing-cloud-workload-protection",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/implementing-cloud-workload-protection/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "d678a487f09292814a6c5594d6a3bdd38c7b8dd3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "adbc5a607a67a187f8f6524dad68bd5b5e184073",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

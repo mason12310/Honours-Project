@@ -1,0 +1,40 @@
+{
+  "skill_id": "851c645a58fd4ca2114e7588",
+  "skill_name": "paper-reading-notion",
+  "repository": "xianzeYao/diy-codex-skills",
+  "repository_url": "https://github.com/xianzeYao/diy-codex-skills",
+  "skill_path": "paper-reading-notion/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "7f5f7078b65292f6af2312ff77a718102b880531",
+      "type": "file"
+    },
+    {
+      "path": "references/first-principles-prompt.md",
+      "sha": "cd701db90dda830367d55414e859c45a5b8c8056",
+      "type": "file"
+    },
+    {
+      "path": "references/notion-style.md",
+      "sha": "b16f6ac6a37dcc487d967969ceac0078d8c66254",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extract_pdf_text.py",
+      "sha": "920142e772576cf58bd85bfe563bccd2a63e9fa0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/prepare_notion_figures.py",
+      "sha": "93e31f5d155c28371a8c44cf9f2d06f5d0013be8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/upload_notion_images.py",
+      "sha": "c74af93c04c9615ac42e73d5352715e4cfe91024",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

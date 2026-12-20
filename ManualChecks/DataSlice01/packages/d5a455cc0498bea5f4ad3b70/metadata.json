@@ -1,0 +1,45 @@
+{
+  "skill_id": "d5a455cc0498bea5f4ad3b70",
+  "skill_name": "performing-adversary-in-the-middle-phishing-detection",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/performing-adversary-in-the-middle-phishing-detection/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "72f5a8a83cecacb470bc020e862b66d18d0e8480",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "80b8c871fddb9bb5acdec5e8b7f1b6013cba20c2",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "30fc4a1e5b23e6bd5aea7e9dea13f8ce718cb398",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "f7e1ef58c8c5b0448a10eb4b6d751a90ed3d713f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "41ab9ae72671bf377bf5e2e334922c9a6cfa2aa6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "bad1bd3bd346e3b3a6c0921546197db3a3e9644f",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

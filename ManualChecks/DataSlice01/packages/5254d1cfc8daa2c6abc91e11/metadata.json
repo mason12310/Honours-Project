@@ -1,0 +1,15 @@
+{
+  "skill_id": "5254d1cfc8daa2c6abc91e11",
+  "skill_name": "beam",
+  "repository": "xeophon/beam",
+  "repository_url": "https://github.com/xeophon/beam",
+  "skill_path": "beam/SKILL.md",
+  "files": [
+    {
+      "path": "beam.py",
+      "sha": "b824fac956113708fc262075596b4932dcec9542",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

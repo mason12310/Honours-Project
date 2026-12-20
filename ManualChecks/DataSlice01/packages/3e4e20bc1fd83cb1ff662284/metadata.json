@@ -1,0 +1,86 @@
+{
+  "skill_id": "3e4e20bc1fd83cb1ff662284",
+  "skill_name": "council-decision-layer",
+  "repository": "varbees/council-decision-layer",
+  "repository_url": "https://github.com/varbees/council-decision-layer",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "15df7aff8731041c579a47e44dc4145c9f844c4f",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "9ce9891102b5b5c194182129ec53b41aeb561999",
+      "type": "file"
+    },
+    {
+      "path": "companion-skills/privacy-ethics-checklist/SKILL.md",
+      "sha": "5d886b780e6a9f4d57afcadf7617851f97febaa7",
+      "type": "file"
+    },
+    {
+      "path": "docs/decision-log-schema.md",
+      "sha": "687b7c54a8b6c9885582c15f5ed7e751e38d769f",
+      "type": "file"
+    },
+    {
+      "path": "install.sh",
+      "sha": "f405cbf074b3f41abca21c6820139f5f1272965d",
+      "type": "file"
+    },
+    {
+      "path": "patterns/agentops_trajectory.md",
+      "sha": "60a63ade382c24e0c8d2fcefe1b9ae4397b1a7fe",
+      "type": "file"
+    },
+    {
+      "path": "patterns/end_to_end.md",
+      "sha": "23f6053d463c2811798de139cb4b2dcebe138cae",
+      "type": "file"
+    },
+    {
+      "path": "patterns/ethics_triage.md",
+      "sha": "01f250395393469985c862e79aae74f2c6c343f0",
+      "type": "file"
+    },
+    {
+      "path": "patterns/failure_modes.md",
+      "sha": "e52f066041d65136519910e08f201cd7a1b57c40",
+      "type": "file"
+    },
+    {
+      "path": "patterns/tradeoff_matrix.md",
+      "sha": "c2d440f2a1889c2c07593fefdd8909c6e70d3ea1",
+      "type": "file"
+    },
+    {
+      "path": "references/source_mapping.md",
+      "sha": "1f4af690ffe1eb42e0ef47d4d3514d8decf9bcbf",
+      "type": "file"
+    },
+    {
+      "path": "tools/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "type": "file"
+    },
+    {
+      "path": "tools/question_engine.py",
+      "sha": "f7530186e82a9aac07d00d8bb85d191b95c7de79",
+      "type": "file"
+    },
+    {
+      "path": "tools/tests/test_question_engine.py",
+      "sha": "4cdcdfd320ca33f0260321072e4808847f191f34",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "bfbb56f5bef9cbbe575fc6da1197dc506834b84f",
+      "reason": "Content unavailable"
+    }
+  ]
+}

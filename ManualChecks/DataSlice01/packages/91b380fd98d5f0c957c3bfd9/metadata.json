@@ -1,0 +1,75 @@
+{
+  "skill_id": "91b380fd98d5f0c957c3bfd9",
+  "skill_name": "ywc-parallel-executor",
+  "repository": "yongwoon/ywc-agent-toolkit",
+  "repository_url": "https://github.com/yongwoon/ywc-agent-toolkit",
+  "skill_path": "claude-code/skills/ywc-parallel-executor/SKILL.md",
+  "files": [
+    {
+      "path": "README.en.md",
+      "sha": "fd742e4bfd84b5251ce898ef344c2bdf1a94de5c",
+      "type": "file"
+    },
+    {
+      "path": "README.es.md",
+      "sha": "3c29382fab02192fe810d606bd20325993517fea",
+      "type": "file"
+    },
+    {
+      "path": "README.ja.md",
+      "sha": "98370917e1b2e6675a7e02c22f0f521883a00d99",
+      "type": "file"
+    },
+    {
+      "path": "README.ko.md",
+      "sha": "a5ca3cc1a1b984b122b9977936272890dc22dacb",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "a5ca3cc1a1b984b122b9977936272890dc22dacb",
+      "type": "file"
+    },
+    {
+      "path": "README.zh.md",
+      "sha": "fa0cdbff36083e00b0ca7636f515c7454265bba9",
+      "type": "file"
+    },
+    {
+      "path": "references/aggregate-pr.md",
+      "sha": "04d4d6f4ea08d37eab02b71ad41b27e67114ad34",
+      "type": "file"
+    },
+    {
+      "path": "references/checkpoint-resume.md",
+      "sha": "4a98011c1773de34e59e50b34acf3426cedef579",
+      "type": "file"
+    },
+    {
+      "path": "references/wave-planning-advisor.md",
+      "sha": "749fe2709721a5ff430bcd8d558beb8cb8a71c6d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/audit-worktrees.sh",
+      "sha": "0d8da7fd019516987c1f83881e5e09626d439ee2",
+      "type": "file"
+    },
+    {
+      "path": "scripts/cleanup-worktree.sh",
+      "sha": "ffffde8a97a42cde213247646bbac643187cab60",
+      "type": "file"
+    },
+    {
+      "path": "scripts/resume-state.py",
+      "sha": "4408f0fb94bdf711c8cccca887aab62cbf88241e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/save-state.py",
+      "sha": "a4e8ce52b4f02b0a1cecaf622562de83ba8a3045",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

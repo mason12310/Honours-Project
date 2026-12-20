@@ -1,0 +1,211 @@
+{
+  "skill_id": "82d7fb481ec6dc2e482eab28",
+  "skill_name": "ask",
+  "repository": "whichguy/hermes-skills-marketplace",
+  "repository_url": "https://github.com/whichguy/hermes-skills-marketplace",
+  "skill_path": "skills/ask/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "c8cd3d9f17aa4c107e0d8a7d54e85a86c6d020fc",
+      "type": "file"
+    },
+    {
+      "path": "references/api-error-detection.md",
+      "sha": "75a73805b8017eaddb888da5b4cc8bee5f0d173e",
+      "type": "file"
+    },
+    {
+      "path": "references/completeness-checklist.md",
+      "sha": "05b661120ef68250b9b73cdb27071d570f0f73b9",
+      "type": "file"
+    },
+    {
+      "path": "references/cron-model-tiers.md",
+      "sha": "153eea9f4ad3e51e3c98017ad17b69affaad2525",
+      "type": "file"
+    },
+    {
+      "path": "references/deepseek-architectural-review.md",
+      "sha": "e48fca415bcad6ad6369a0f36649ffc3e7f2c21e",
+      "type": "file"
+    },
+    {
+      "path": "references/deferred-migrations.md",
+      "sha": "742a1076927c3dd14aba3a5da6a92821bd27d31e",
+      "type": "file"
+    },
+    {
+      "path": "references/execute-code-pitfalls.md",
+      "sha": "d68ea300d213b056be640be831454b8af3d4d45a",
+      "type": "file"
+    },
+    {
+      "path": "references/fuzzy-alias-resolution.md",
+      "sha": "c37e5f5364872c071a5014a199d54dafc19ef110",
+      "type": "file"
+    },
+    {
+      "path": "references/improvement-plan-2026-06-27.md",
+      "sha": "571d84d47747284b8c9d668bbdc7c79e65988754",
+      "type": "file"
+    },
+    {
+      "path": "references/lean-dispatch.md",
+      "sha": "c3ab84fad73f94f92c8fd6b439e486d39c1e97d1",
+      "type": "file"
+    },
+    {
+      "path": "references/llm-efficient-docstrings.md",
+      "sha": "1140531d901af5d01f280a49d167e75dd22d0f0c",
+      "type": "file"
+    },
+    {
+      "path": "references/local-model-turn-benchmarks.md",
+      "sha": "6d4f82096a75fa97406dbbb33d778f81a0ae8353",
+      "type": "file"
+    },
+    {
+      "path": "references/p12-live-e2e-results.md",
+      "sha": "95ccdde17dc79c2077f1e4e03d9fc804293929a6",
+      "type": "file"
+    },
+    {
+      "path": "references/quality-review-2026-06-27.md",
+      "sha": "db0175813200d4d8c067bdb14bbc68af3a8fd33e",
+      "type": "file"
+    },
+    {
+      "path": "references/sdlc-architecture-evolution.md",
+      "sha": "dcc8c1613e12adc5b886badff3306fa39fe97781",
+      "type": "file"
+    },
+    {
+      "path": "references/sdlc-file-lifecycle-2026-06-28.md",
+      "sha": "351bff09d32a603d33ede516e4df6128c6059bc4",
+      "type": "file"
+    },
+    {
+      "path": "references/sdlc-live-e2e-testing.md",
+      "sha": "856fed67683356b7685baab4afb706031497b4f5",
+      "type": "file"
+    },
+    {
+      "path": "references/sdlc-plan-2026-06-27.md",
+      "sha": "78ba39401f55dad665e9066e1134a6de8f56335f",
+      "type": "file"
+    },
+    {
+      "path": "references/stale-session-recovery.md",
+      "sha": "2c6fa60b1d490c48f699bbecdcee0d7081d4c369",
+      "type": "file"
+    },
+    {
+      "path": "references/upstream-blockers.md",
+      "sha": "535f9539cc39e24283e2c5429a203a4947cd6b43",
+      "type": "file"
+    },
+    {
+      "path": "reviews/architecture-review-sdlc-p12-p14.md",
+      "sha": "032d1450629e91d6f970da553dc9306a303193b4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/PROJECT.template.md",
+      "sha": "a42c4ca81248556330d3f7e34f6966976df37928",
+      "type": "file"
+    },
+    {
+      "path": "scripts/ask.py",
+      "sha": "390544b25588cde39b583bdc06dab2d3aafce65c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/find_dead_imports.py",
+      "sha": "ed6a48741a957f95f64c8832d410584c30399420",
+      "type": "file"
+    },
+    {
+      "path": "scripts/gate_driver.py",
+      "sha": "bcf1ed1523638947ef3d22a4f1a69dd2452c7b27",
+      "type": "file"
+    },
+    {
+      "path": "scripts/model_utils.py",
+      "sha": "2e67c67e142d32e3591c2942824fd6de986f3fd9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline.py",
+      "sha": "8c1b837893f3373f8482d751afbfe1f95fa290c8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/routing.py",
+      "sha": "ff56be995bd1608e4b629b8288fed148e2b00b05",
+      "type": "file"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha": "332b9f2d66b7968496d4c1f1532acd3a9672b7ad",
+      "type": "file"
+    },
+    {
+      "path": "tests/live/HARNESS_NOTES.md",
+      "sha": "37bf2acc65e6c84947dc4f7188a732866cfde710",
+      "type": "file"
+    },
+    {
+      "path": "tests/live/TEST_PLAN.md",
+      "sha": "c8f022b1a2a2cc092722c2b195c4d1c8ee6bf987",
+      "type": "file"
+    },
+    {
+      "path": "tests/live/run_live_suite.sh",
+      "sha": "52c259f4bdb617403968ef5ee37891a456c50715",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_ask.py",
+      "sha": "797df14fbfbc7dbf529d9831e439f1d3c391d1d0",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_contract.py",
+      "sha": "f3d4cd072708155b5945a364ed6616133eada9b6",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_e2e_recommendations.md",
+      "sha": "ba6c636182491468afe5fe0506782418b30faacf",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_gate_driver.py",
+      "sha": "27ffe2513e1e99e531b573d96e764b8e824d5d11",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "sha": "da59c0cb21c6e4b0254a843f141f5570220469d4",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_pipeline_e2e.py",
+      "sha": "6f9b1d4d88a298bb5e1955760d8559088e7390ef",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_routing.py",
+      "sha": "4548e35f02588e5d315ca1932bc966c61c0a64bd",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "references/sdlc-inline-status-plan.md",
+      "sha": "1ee719b9f859f019bb87cee6652abe8ffb557660",
+      "reason": "Content unavailable"
+    }
+  ]
+}

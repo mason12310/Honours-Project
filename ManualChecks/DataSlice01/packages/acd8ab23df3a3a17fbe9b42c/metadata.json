@@ -1,0 +1,15 @@
+{
+  "skill_id": "acd8ab23df3a3a17fbe9b42c",
+  "skill_name": "ce-release-notes",
+  "repository": "unizhu/ugent-compound-engineering",
+  "repository_url": "https://github.com/unizhu/ugent-compound-engineering",
+  "skill_path": "ce-release-notes/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/list-plugin-releases.py",
+      "sha": "2bc7a1bc10bf6b7321893ca7fd90b1953d676551",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

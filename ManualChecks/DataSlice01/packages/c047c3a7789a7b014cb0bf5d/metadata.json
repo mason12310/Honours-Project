@@ -1,0 +1,126 @@
+{
+  "skill_id": "c047c3a7789a7b014cb0bf5d",
+  "skill_name": "bean-whisperer",
+  "repository": "zsiddique/bean-whisperer",
+  "repository_url": "https://github.com/zsiddique/bean-whisperer",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha": "dd88c7b22fbf989545dd54eb1979973b1b7a9459",
+      "type": "file"
+    },
+    {
+      "path": ".github/workflows/clawhub-publish.yml",
+      "sha": "3735a04c185170ea5c07dae678f4f5fefd20d4ac",
+      "type": "file"
+    },
+    {
+      "path": ".github/workflows/semgrep.yml",
+      "sha": "11d6307b675dc22c397c9f7c17f25999095c7d52",
+      "type": "file"
+    },
+    {
+      "path": ".github/workflows/validate-skill.yml",
+      "sha": "18fa66d741c75dacb26ae745ff2d56e8ff47f32a",
+      "type": "file"
+    },
+    {
+      "path": ".semgrep/openclaw-skill.yml",
+      "sha": "8bf285cbe9bd2be9d5db09d0e80af3dd296667f1",
+      "type": "file"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "86e90f009d4e093e72316d4c5c23809dbc56399e",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "d0aa65dd56fc91124e9437d062e8f92123267f46",
+      "type": "file"
+    },
+    {
+      "path": "examples/anaerobic-turbo.json",
+      "sha": "14245ed35993016ec2fdd7b33dfb0c4633f33ccb",
+      "type": "file"
+    },
+    {
+      "path": "examples/dark-declining.json",
+      "sha": "f3ce7dd454413f58f81433efeb63fd69432b2210",
+      "type": "file"
+    },
+    {
+      "path": "examples/geisha-allonge.json",
+      "sha": "1a1571c5549cc21d9f2aa554d6894d799c72b111",
+      "type": "file"
+    },
+    {
+      "path": "examples/light-washed-bloom.json",
+      "sha": "80edc77a7c0ab5062218ca2452a76dc1db4148ff",
+      "type": "file"
+    },
+    {
+      "path": "examples/medium-lever.json",
+      "sha": "a5080e77cdb36fb4ecb14176ff6bdd2d5457e698",
+      "type": "file"
+    },
+    {
+      "path": "examples/sir-lancelots-lever.json",
+      "sha": "5801c0f5b263d163094be66ead49eeefafc741af",
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "185fe50fcde89aaefe22ca84fc5b501ecc305518",
+      "type": "file"
+    },
+    {
+      "path": "references/barista-persona.md",
+      "sha": "6588eea0c2b60cc4c76f78764847956132aad76a",
+      "type": "file"
+    },
+    {
+      "path": "references/espresso-knowledge.md",
+      "sha": "2e1dc0125bc0fa13706557269fab0f5f70fbb6de",
+      "type": "file"
+    },
+    {
+      "path": "references/lance-hedrick-methodology.md",
+      "sha": "d1922a2bb2f596fe0ce7079c72f2718963429918",
+      "type": "file"
+    },
+    {
+      "path": "references/profile-schema.json",
+      "sha": "e2189b0f3a5904c1ffdf90f6ba694471438aa62e",
+      "type": "file"
+    },
+    {
+      "path": "references/websocket-api.md",
+      "sha": "9a2e23bdfd318092ed835d48ffbeece7e03459af",
+      "type": "file"
+    },
+    {
+      "path": "scripts/discord-profiles.py",
+      "sha": "5690d6fa61e144022c19710ff6af6190ca8c0a0f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/gaggimate-ws.py",
+      "sha": "edff91bca3c82862cffed05e2b684ca90fa9f550",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate-profile.py",
+      "sha": "31aa203662d515693bebf4def593e6c7ad434da2",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "f6b8cf0eee17e7440c10d996c8949c177fee1207",
+      "reason": "Content unavailable"
+    }
+  ]
+}

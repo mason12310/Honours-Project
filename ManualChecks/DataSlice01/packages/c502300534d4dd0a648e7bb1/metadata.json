@@ -1,0 +1,45 @@
+{
+  "skill_id": "c502300534d4dd0a648e7bb1",
+  "skill_name": "performing-service-account-audit",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/performing-service-account-audit/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "6ea1f2b63e9f6e77bca66229de2a291c4a8303d3",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "d383f01d1de95b232b1c32d92d9c8a4cae55f8dd",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "1453dd0dc1e074435d5c7fa077c02c405a12665e",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "3c589ce0ba6d1e47169afa8950fec5dd64ee517f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "5415883e4d629c66fbf7dda4c7130a073d63cf39",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "dfe66dccf7b6e780fee6fce60e1f60c3a21a3f39",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

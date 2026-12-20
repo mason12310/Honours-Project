@@ -1,0 +1,15 @@
+{
+  "skill_id": "87f1d2442cb6c3f9ae08340b",
+  "skill_name": "geometry-plotter",
+  "repository": "xinCNnix/miniClaw",
+  "repository_url": "https://github.com/xinCNnix/miniClaw",
+  "skill_path": "backend/data/skills/geometry-plotter/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/handler.py",
+      "sha": "9c082fd1c04a7ea5cdfa83b24ec511a49df32d13",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

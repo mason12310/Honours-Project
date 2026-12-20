@@ -1,0 +1,15 @@
+{
+  "skill_id": "1de5a122e8445d08e5300792",
+  "skill_name": "nano-banana-pro",
+  "repository": "ybsa/sovereign-kernel",
+  "repository_url": "https://github.com/ybsa/sovereign-kernel",
+  "skill_path": "crates/sk-tools/skills/nano-banana-pro/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/generate_image.py",
+      "sha": "8d60882c4561f26600fd40b839597a91d4026792",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

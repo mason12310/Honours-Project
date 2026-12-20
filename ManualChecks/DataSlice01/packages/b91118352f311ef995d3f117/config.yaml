@@ -1,0 +1,9 @@
+timeout_seconds: 120
+retry:
+  max_attempts: 2
+  backoff_seconds: 2
+permissions:
+  network: false
+  filesystem_read: true
+  filesystem_write: true
+env: {}

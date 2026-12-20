@@ -1,0 +1,1645 @@
+{
+  "skill_id": "3ba89afbba9beffc9c99c6ed",
+  "skill_name": "create-image",
+  "repository": "yanggloria/create-image",
+  "repository_url": "https://github.com/yanggloria/create-image",
+  "skill_path": "SKILL.md",
+  "files": [],
+  "missing_files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "a93d3e1ce94c611b551d9703600d28133137ce76",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "create-image.env.example",
+      "sha": "ded0a245ad61def9088c256b6d318afb2f1c91a3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/create_image_cli.py",
+      "sha": "2d7a1f6c151152121dbe1e30fdd2a221fc5a8c98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/AvifImagePlugin.py",
+      "sha": "6e7d0f738b3ee6bb241eede41178c134555adf9f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/BdfFontFile.py",
+      "sha": "098779bfd6e7386555baef361b01e9167dc6c168",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/BlpImagePlugin.py",
+      "sha": "b4aaebd7b6cfd8318b67cfda2c7e8a1a19e7d07b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/BmpImagePlugin.py",
+      "sha": "13950ee7a4aec03906e735cffa8a3843829ea4c5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/BufrStubImagePlugin.py",
+      "sha": "d82c4c746c32c40cc0b039d8cac53f3b9b6a1013",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ContainerIO.py",
+      "sha": "ec9e66c714fbbfec8c597f6127e5d932b0da521f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/CurImagePlugin.py",
+      "sha": "b20425040f4a3f2ac4e6267a76d250bd34bc62bc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/DcxImagePlugin.py",
+      "sha": "d3f456ddcc4aabac81d53bfb3972b398bb2f86b1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/DdsImagePlugin.py",
+      "sha": "2ca9f3abb270cba58eeed461102cd48a7a07c8ca",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/EpsImagePlugin.py",
+      "sha": "363ba19e13084f62d8d3d0e563a1ae48ae3cd0c8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ExifTags.py",
+      "sha": "a9522e761b06e5cf64f5679e545192132f7e492c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/FitsImagePlugin.py",
+      "sha": "dca61c2e21b29011c39de8d695fc4b0283ae9c52",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/FliImagePlugin.py",
+      "sha": "da1e8e95cf3263bb2e22ba45d6d2934fc4f2b54f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/FontFile.py",
+      "sha": "c3be4ae3dddfecb1826ddba6ca5c020c49e0bba5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/FpxImagePlugin.py",
+      "sha": "f7eafe4d5e764762df6d9c6cc4e6df39112a9e87",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/FtexImagePlugin.py",
+      "sha": "e4d836cbdb27cc891f2cf62659eabcfaa37ffb70",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/GbrImagePlugin.py",
+      "sha": "ec666c81c2c6aab6d243747e844e13a0cc1d296f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/GdImageFile.py",
+      "sha": "4ff96f1fa049dc44be39aa3cff656645a28db620",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/GifImagePlugin.py",
+      "sha": "b8db5d8328407bdc68013fed062f37808560db53",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/GimpGradientFile.py",
+      "sha": "fb9587218822683ed2e962dbbdb3786b5920df8e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/GimpPaletteFile.py",
+      "sha": "016257d3dd29e83ed8d68f89363965dc39b93811",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/GribStubImagePlugin.py",
+      "sha": "3784ef2f1345c4175f7a8ef759c9b276d96334ef",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/Hdf5StubImagePlugin.py",
+      "sha": "1a56660f7bd5be7a970fca4678a04f4e19f976e8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/IcnsImagePlugin.py",
+      "sha": "cb7a74c2e3bfe09fe46fbcb81fd08d5f3bb3d6a5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/IcoImagePlugin.py",
+      "sha": "8dd57ff858ab9aca62434699d9fef8ae956a4867",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImImagePlugin.py",
+      "sha": "ef54f16e97e69a1410880e48ffecb1a2cbf15ea8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/Image.py",
+      "sha": "ebbd8fd35f8c70efea20518729602143df3466c7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageChops.py",
+      "sha": "29a5c995fd802c9be16784f80707cfecb88b2002",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageCms.py",
+      "sha": "388a9296f8b4699db3f52d111a7136899ee0cd02",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageColor.py",
+      "sha": "9a15a8eb7597998f1bc9a01e8eae3588c087838b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageDraw.py",
+      "sha": "561c44729cfc66e4452d07856f22632680d91e89",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageDraw2.py",
+      "sha": "2c9e39b2c41d1ad745d208413a640c9cf8b781ec",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageEnhance.py",
+      "sha": "0e7e6dd8ae631ad3577bda1d3e823bd2a3227536",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageFile.py",
+      "sha": "2d69225b5c086cf1c98d75ab37a400bd1a2250e7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageFilter.py",
+      "sha": "823365af0761cffa69b14f844ce5c7b39f90dbb2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageFont.py",
+      "sha": "65edf5659fab684623ab7120b616d46018f88a6e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageGrab.py",
+      "sha": "52cbfea406d3d5d3c422bc280fdc52f84290e245",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageMath.py",
+      "sha": "f62c6a3f84530aeefc162103faa6260050e5e725",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageMode.py",
+      "sha": "b7c6c863659b93416cac4acd8d8d31587566a9e6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageMorph.py",
+      "sha": "9fcd8d78db4a259818115684fff690bc30a6e76f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageOps.py",
+      "sha": "f0ae142b9ba99e3bac5b1537a80ebceb8fdf56b2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImagePalette.py",
+      "sha": "2abbd46eaf1550eb3598c3550adf629f8742cd09",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImagePath.py",
+      "sha": "77e8a609a552ae7d8c6b87e78a36ecbfc1cdce89",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageQt.py",
+      "sha": "af4d0742d6bc5f434cf47ae7a629bf08e23fd3a2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageSequence.py",
+      "sha": "361be48971e0446ef39e2428b613f75951e04e87",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageShow.py",
+      "sha": "dd8aa0d36c25d470477a2aa23960babd3b782c55",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageStat.py",
+      "sha": "3a1044ba449408cd038e81bb4f6cc45a2149e3ce",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageText.py",
+      "sha": "96601813ce0b47d4ae4c2304ad0eab9cbd597b5e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageTk.py",
+      "sha": "3a4cb81e9ef5ef4abe617d4a364074c2203571ad",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageTransform.py",
+      "sha": "fb144ff38a1ee7ff77cc01f3b941756a60b2b4cd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImageWin.py",
+      "sha": "29263617d0bab1989cc516c1a4b24e6546fdf6ff",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/ImtImagePlugin.py",
+      "sha": "c4eccee3423dc6c273bdc1ea88eda5ef4e17cf7d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/IptcImagePlugin.py",
+      "sha": "9c8be8b4e36021e625a88a8f8157f69ec5c40dab",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/Jpeg2KImagePlugin.py",
+      "sha": "ca982f06aa5707b51b7393c8e4ca234bc3f76099",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/JpegImagePlugin.py",
+      "sha": "46320eb3b5bfa918111c58c6dc3a3c22fe823bc2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/JpegPresets.py",
+      "sha": "d0e64a35ee1b6fe3ac6da792682a3129253993bb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/McIdasImagePlugin.py",
+      "sha": "9a47933b69cbdc628faafb67b2fca8de703abfc1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/MicImagePlugin.py",
+      "sha": "99a07bae02cc10dfd3dc868ae0a46b9a36838665",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/MpegImagePlugin.py",
+      "sha": "47ebe9d62c4edd3b5e97f760ff7e9b0417e5b5ab",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/MpoImagePlugin.py",
+      "sha": "bee0a56f9ac86d8e066a1a91721bc7cca150399b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/MspImagePlugin.py",
+      "sha": "9df5cfd9345a7c8cf5fa7501c9b1446e7bcec7e4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PSDraw.py",
+      "sha": "e6b74a9188863f00ff27e4d97088f251109041c9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PaletteFile.py",
+      "sha": "2a26e5d4e223ba0bc80ad1bfb37b4c3927e222ac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PalmImagePlugin.py",
+      "sha": "232adf3d3bb33a18b9522f28ca7d61c7adb1655c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PcdImagePlugin.py",
+      "sha": "296f3775b0d064627888df8958786731643989cd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PcfFontFile.py",
+      "sha": "985444106a1743b274511dfd957b0e1d0a0bc9b2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PcxImagePlugin.py",
+      "sha": "3e34e3c63bafcff8dceae14e4bbd17ec176b33b1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PdfImagePlugin.py",
+      "sha": "cb26786b0d9c9c81c0c54aeba7d7e1fb1fda9000",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PdfParser.py",
+      "sha": "c2e1568f969c3f33cb75df1860a609c6431b85a3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PixarImagePlugin.py",
+      "sha": "d2b6d0a97e4bd230134d4741fc997baca5b4507f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PngImagePlugin.py",
+      "sha": "058fb831c9e3699792eadd57242419817edcda13",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PpmImagePlugin.py",
+      "sha": "ca6093385be56186c2561c449d590fc1500cb04c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/PsdImagePlugin.py",
+      "sha": "201909abde63cd459dfd73f361e4fcda33ec2917",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/QoiImagePlugin.py",
+      "sha": "e7a6cee16db07cc9b3c95306a3faa14d36c79fa3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/SgiImagePlugin.py",
+      "sha": "76688ba57245705015d04250eab44bae74c7d35c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/SpiderImagePlugin.py",
+      "sha": "b8bf2282d74ad01dc25459dcf4187952c056182b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/SunImagePlugin.py",
+      "sha": "8912379ea3e7801cdac9a557d2bc0c557bce8991",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/TarIO.py",
+      "sha": "86490a496f3f106fcc042c03fb235ed5fb41f3a7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/TgaImagePlugin.py",
+      "sha": "8fd63b1df5bb2d694b99b6bdd5bbbbbb95a855af",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/TiffImagePlugin.py",
+      "sha": "472dfcf5802c769faea374123c6872ce13ff9bc6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/TiffTags.py",
+      "sha": "613a3b7def7149628039ddb817fcf8dbba395b18",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/WalImageFile.py",
+      "sha": "07bbf747155607a3ada3f4b752f990099c1e711a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/WebPImagePlugin.py",
+      "sha": "63a48169182159ac0c64f58cc6ae4e3628b8372e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/WmfImagePlugin.py",
+      "sha": "f5e244782fcc899194d3257bb89cd5bf66edc07c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/XVThumbImagePlugin.py",
+      "sha": "192c041d94edd900be6520be120df67d88eb7863",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/XbmImagePlugin.py",
+      "sha": "1e57aa162ea4f8618dac66cf042352f73d2199c8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/XpmImagePlugin.py",
+      "sha": "80192f55e5345f2583bd9cdaaef131aa8fea0351",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__init__.py",
+      "sha": "faf3e76e0ae13198dafe41bca9d2543abcbe92ae",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__main__.py",
+      "sha": "043156e892dadc4fb1222b33f5eda33251cd15aa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/ExifTags.cpython-314.pyc",
+      "sha": "85ecb653a01ded47db3bb88530f5320712f4feee",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/Image.cpython-314.pyc",
+      "sha": "75fad9fa53e2e402cad1449bbf7b8183fa1deaf5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/ImageMode.cpython-314.pyc",
+      "sha": "2d3e8569654c5b1be002903bcb21cb966deac040",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/TiffTags.cpython-314.pyc",
+      "sha": "8538a5c19ffe22a824feaca2f9839ac9b6f0e8aa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/__init__.cpython-314.pyc",
+      "sha": "e002fe259ecd75e0df66726d67e183e3dff380eb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/_binary.cpython-314.pyc",
+      "sha": "ed4eed2fced865ec2488575bb4719a837ab34005",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/_deprecate.cpython-314.pyc",
+      "sha": "a67e4f0e0080ec08096c8fd3a634617205bb36fb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/_util.cpython-314.pyc",
+      "sha": "e5186769bc225d0e9b20289c2f67be9da3860179",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/__pycache__/_version.cpython-314.pyc",
+      "sha": "c91baa04b82fd5fb992e5224b087f07fbbdc3182",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_avif.cp314-win_amd64.pyd",
+      "sha": "9b9d44e8be7304f9b542829539d4c86fb08d62f4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_avif.pyi",
+      "sha": "e27843e5338213713e26973127c738c14313ff98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_binary.py",
+      "sha": "d3236c17abbe00ef3062675306fdd44f6ba3cecf",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_deprecate.py",
+      "sha": "711c62ab2b1e15fcae8ecc2529d74a66df74bac6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imaging.cp314-win_amd64.pyd",
+      "sha": "aa467739fbdbdec7a8978bc46e3ed0fe521bbf7a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imaging.pyi",
+      "sha": "81028a5960ae34ec74285c456d9b691dc6a67a93",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingcms.cp314-win_amd64.pyd",
+      "sha": "75eebbdf6a011ff86a45a0a30e6cd8ca8aa0803b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingcms.pyi",
+      "sha": "4fc0d60ab79375281abb6d53d9d707cf18f09815",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingft.cp314-win_amd64.pyd",
+      "sha": "1859edfde8cac469831850510bc17d920fbf880a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingft.pyi",
+      "sha": "2136810ba6a95e0c025a71cf7fbbc5b60490fed7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingmath.cp314-win_amd64.pyd",
+      "sha": "519499ed43f77a97f3ae75951f8f460136c8e96d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingmath.pyi",
+      "sha": "e27843e5338213713e26973127c738c14313ff98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingmorph.cp314-win_amd64.pyd",
+      "sha": "e3f7fea768d3808937aec68de608fce980503ada",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingmorph.pyi",
+      "sha": "e27843e5338213713e26973127c738c14313ff98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingtk.cp314-win_amd64.pyd",
+      "sha": "b78ce1be0ec441b304ea551c84b2ad16d3a16432",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_imagingtk.pyi",
+      "sha": "e27843e5338213713e26973127c738c14313ff98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_tkinter_finder.py",
+      "sha": "9c0143003a7320dd475cfcd168168b82e4f64964",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_typing.py",
+      "sha": "a941f89806faabe61486fc164d8bd3f60fb48626",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_util.py",
+      "sha": "b1fa6a0f39ed2847723f20fc81462adc9245d970",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_version.py",
+      "sha": "6a8a6f65edfc11a017786b6611d56e8a5cddcd48",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_webp.cp314-win_amd64.pyd",
+      "sha": "5e7f4c12269131dfad9488814302a703a8fed53e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/_webp.pyi",
+      "sha": "e27843e5338213713e26973127c738c14313ff98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/features.py",
+      "sha": "ff32c2510453aebb44a0b60d52db29d4718acee6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/PIL/report.py",
+      "sha": "d2815e8455e2ead803de4417314987ce7e9b7598",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/METADATA",
+      "sha": "2de1cd5521ede953e5f08c09a09a7a6e125049d5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/RECORD",
+      "sha": "bd8232d3a03405851d895b5902d6be3c5e2ccdc6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/WHEEL",
+      "sha": "14a883f292bc96b20c2b76a3081991f2676523a9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/entry_points.txt",
+      "sha": "44dd9bdc3039122cc98014c1439ca254313fd014",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/licenses/LICENSE",
+      "sha": "104eebf5a3002fccdaceef3a4cb936173c1c2035",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio-4.13.0.dist-info/top_level.txt",
+      "sha": "c77c069ecc9b7f8b1f97dbcfec905725db0253a8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/__init__.py",
+      "sha": "d23c5a5a27878561b79551da9513cf600dce5005",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_backends/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_backends/_asyncio.py",
+      "sha": "9f1ddc242c778588bfc48c0d3ec8a2db49b666c7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_backends/_trio.py",
+      "sha": "b85a10a13a0149e12718eea95f9269aed75449b6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_asyncio_selector_thread.py",
+      "sha": "9f35bae568e33e6a9e1219761c83cc8350fa0532",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_contextmanagers.py",
+      "sha": "302f32b0c78a7071605b195c55054cfdb0b55f37",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_eventloop.py",
+      "sha": "59a69ccdf02c2989fb522bcc9af5a23f64e1f3e7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_exceptions.py",
+      "sha": "3776bedcd339913d609e41e2e396f3f2fd16ae9d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_fileio.py",
+      "sha": "3bb8c845690818fbc92de6a3da31997a8da69244",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_resources.py",
+      "sha": "b9a5344aef2962670f9b305a02cd0b11f2087d2f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_signals.py",
+      "sha": "e24c79e10d4b76775679f7dd0dbe3f5860150451",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_sockets.py",
+      "sha": "6c99b3a1c1c7a5beee07aa5cf053149f8b5b9e2f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_streams.py",
+      "sha": "2b9c7df200f9520357503c754bcdea1c047bdda3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_subprocesses.py",
+      "sha": "9796f8bb99403616fcb0b764a0f8283792599e45",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_synchronization.py",
+      "sha": "9c6f9a07287044dae830a48735a66ef2b0dd9b0b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_tasks.py",
+      "sha": "0688bfe960cf9747373c93e482a64d1369befa11",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_tempfile.py",
+      "sha": "75a09f793744b8e60375ce2efab98307d077bc21",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_testing.py",
+      "sha": "369e65c068a426e99b7e8571209e80ce35b71f47",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/_core/_typedattr.py",
+      "sha": "f358a448cb12739fd4eda4f4859d3a24ddd1de63",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/__init__.py",
+      "sha": "d560ce3f1fa45a7ee4a3bc8958aa59702caa9d0c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_eventloop.py",
+      "sha": "ae0628807c7e3f37527a9cd2c8e454601f8615f4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_resources.py",
+      "sha": "10df115a7b9f975493476da763cc1e26dbd822e5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_sockets.py",
+      "sha": "feb26bd44a240acb20fd0f2498dff5631b8e2fb3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_streams.py",
+      "sha": "186e3f503a9a71ce96ac2087cf8bfdedc490c534",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_subprocesses.py",
+      "sha": "ce0564ceac8aac425675b5c8f7f7205d08061fd3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_tasks.py",
+      "sha": "516b3ec3b38a4b140f5d607dd28da989f057b832",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/abc/_testing.py",
+      "sha": "7c50ed76dc4d8df41262973a0122295523e2a935",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/from_thread.py",
+      "sha": "837de5e96715b6ba324d156e9f4a2432a7ccf27d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/functools.py",
+      "sha": "f1d6c7c55c17b041f0b010dca5a4b8f1bcb5da7a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/lowlevel.py",
+      "sha": "ffbb75a7079aa4b1a13318641c1e1299e7bc1827",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/pytest_plugin.py",
+      "sha": "a5183f0c84590ca912ac08b61e9f9eb676fc01e3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/buffered.py",
+      "sha": "57c7cd749bfb94bbe7a992aa9a05af268a841d3d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/file.py",
+      "sha": "79c3d500beae578832b7e960a76ead95c80be01e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/memory.py",
+      "sha": "a3fa0c3d9783f34fb5225938f6ce5d1d31b9b85c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/stapled.py",
+      "sha": "9248b68abfbff90ddd64646fbe9cabb9f0ebe869",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/text.py",
+      "sha": "296cd250459f3848bb333301fff1ac32973f219a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/streams/tls.py",
+      "sha": "e2a7ca5b17b9b6c2d3f0f39e86b22342d0b4df65",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/to_interpreter.py",
+      "sha": "694dbe77bc8581032ee72316afe4e0590311ba00",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/to_process.py",
+      "sha": "b289234ecfaafc1651dfa76e924291e5a5e9521e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/anyio/to_thread.py",
+      "sha": "83c79d1cd4029ccdaf23b22a9ad10074a0979ec2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi-2026.5.20.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi-2026.5.20.dist-info/METADATA",
+      "sha": "7b7bb30a98233290a599516e33130212a9681670",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi-2026.5.20.dist-info/RECORD",
+      "sha": "6ab8445293979e0394ce0961ee95da8b0bbe7150",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi-2026.5.20.dist-info/WHEEL",
+      "sha": "14a883f292bc96b20c2b76a3081991f2676523a9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi-2026.5.20.dist-info/licenses/LICENSE",
+      "sha": "62b076cdee58ec8f34034141ba0befd9015b0c7e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi-2026.5.20.dist-info/top_level.txt",
+      "sha": "963eac530b9bc28d704d1bc410299c68e3216d4d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi/__init__.py",
+      "sha": "004dd55e2c4bd70a26d63914c464b1ce092bf031",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi/__main__.py",
+      "sha": "8945b5da857f4a7dec2b84f1225f012f6098418c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi/cacert.pem",
+      "sha": "6faad41ce00b40e100395fd2c60260a6ed5d0207",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi/core.py",
+      "sha": "1c9661cc7c2f6917c2506a30b2710002f81ab23a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/certifi/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11-0.16.0.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11-0.16.0.dist-info/METADATA",
+      "sha": "8a2f639061cc4a203f7109d8335d28076442c61d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11-0.16.0.dist-info/RECORD",
+      "sha": "251104126fde46540d91d59a49da1601b84d8503",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11-0.16.0.dist-info/WHEEL",
+      "sha": "1eb3c49d99559863120cfb8433fc8738fba43ba9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+      "sha": "8f080eae848f759c9173bfc0c79506357ebe5090",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11-0.16.0.dist-info/top_level.txt",
+      "sha": "0d24def711344ec6f4da2108f7d5c9261eb35f8b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/__init__.py",
+      "sha": "989e92c3458681a6f0be72ae4105ea742750d328",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_abnf.py",
+      "sha": "933587fba22290d7eb7df4c88e12f1e61702b8ce",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_connection.py",
+      "sha": "e37d82a82a882c072cb938a90eb4486b51cdad99",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_events.py",
+      "sha": "ca1c3adbde2c4e7710482a18e3471f91f1da610e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_headers.py",
+      "sha": "31da3e2b23b55a624b36f105e62a6902e63286aa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_readers.py",
+      "sha": "576804cc282032526e0a932c9853d586a094bad0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_receivebuffer.py",
+      "sha": "e5c4e08a56f5081e87103f38b4add6ce1b730204",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_state.py",
+      "sha": "3ad444b043e3f3d6c05c2d9d84d5119312bfaa34",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_util.py",
+      "sha": "6718445290770e028ea2f1f662026c9a0b0991db",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_version.py",
+      "sha": "76e7327b8617c9d12236f511414d5eb58e98a44b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/_writers.py",
+      "sha": "939cdb912a9debaea07fbf3a9ac04549c44d077c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/h11/py.typed",
+      "sha": "f5642f79f21d872f010979dcf6f0c4a415acc19d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore-1.0.9.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore-1.0.9.dist-info/METADATA",
+      "sha": "8056834e6714b089ef49847820064a1ae4b041fd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore-1.0.9.dist-info/RECORD",
+      "sha": "577b2be8e6f78ba50104bcea27497b1b3d3eb187",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore-1.0.9.dist-info/WHEEL",
+      "sha": "12228d414b6cfed7c39d3781c85c63256a1d7fb5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+      "sha": "311b2b56c53f678ab95fc0def708c675d521a807",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/__init__.py",
+      "sha": "9a92dc4a440bdf6f259ec1083c89c817eb7b631b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_api.py",
+      "sha": "38b961d10de88bebc98c758d0d1f14af1e7c0370",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/__init__.py",
+      "sha": "88dc7f01e132933728cbcf45c88ce82e85ddf65f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/connection.py",
+      "sha": "b42581dff8aabf4c2ef80ffda26296e1b368d693",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/connection_pool.py",
+      "sha": "96e973d0ce223f6bed9be9e6a6a2f3c01622c611",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/http11.py",
+      "sha": "e6d6d709852b137a862cfe2b3af42dc790fa705d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/http2.py",
+      "sha": "dbd0beeb4da32d8c0175d412fa442eae8f837723",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/http_proxy.py",
+      "sha": "cc9d92066e1680576846e46ccdf645a2b1dd5718",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/interfaces.py",
+      "sha": "361583bede6b2b84088b38054d5d8116ef9f1597",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_async/socks_proxy.py",
+      "sha": "b363f55a0b071de6c5f377726be82dc2110e373c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/anyio.py",
+      "sha": "a140095e1b8de022f321a41c0125e0e5febc0749",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/auto.py",
+      "sha": "49f0e698c97ad5623f376d8182675352e21c2c3c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/base.py",
+      "sha": "cf55c8b10eb543872550be863206fe2f760d0d8d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/mock.py",
+      "sha": "9b6edca03d4d4b34f355fd53e49d4b4c699c972c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/sync.py",
+      "sha": "4018a09c6fb1e0ef1b03ab8d84b13ebef4031f7c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_backends/trio.py",
+      "sha": "6f53f5f2a025e01e9949e2530bd9ca6928859251",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_exceptions.py",
+      "sha": "bc28d44f55bdc4b872951a74780469a3999d9ab4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_models.py",
+      "sha": "8a65f13347d6621289a166d08123cbc8e1ad0157",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_ssl.py",
+      "sha": "c99c5a67945b8a3a3544d481e979c791ab45fe23",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/__init__.py",
+      "sha": "b476d76d9a7ff45de8d18ec22d33d6af2982f92e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/connection.py",
+      "sha": "363f8be819d2576ea65365e625dd1596ea40429a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/connection_pool.py",
+      "sha": "9ccfa53e597a29ee387f9d16f3af4f695ac0d33a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/http11.py",
+      "sha": "ebd3a97480c720d418acb1285a7b75da19b62c8c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/http2.py",
+      "sha": "ddcc189001c50c37c6a03810dc21d955df919f10",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/http_proxy.py",
+      "sha": "ecca88f7dc93b78f2aa26f16cf29d17a8a83ae27",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/interfaces.py",
+      "sha": "e673d4cc1b1dd7e7ecdbde91fd6ada386c3de03f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_sync/socks_proxy.py",
+      "sha": "0ca96ddfb580b19413797f41e79f7abcecdd9d79",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_synchronization.py",
+      "sha": "2ecc9e9c363e2f16c4f934cf41cf871826d6a495",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_trace.py",
+      "sha": "5f1cd7c47829ce17dbcf651ab56b4ffdce04a485",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/_utils.py",
+      "sha": "c44ff93cb2f572afc6e679308024b744b65c3b0a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpcore/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/METADATA",
+      "sha": "b0d2b196385e98259971519793447c1fd7a9a643",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/RECORD",
+      "sha": "af5578c362b28430dc6094fe1fe24ce2009272a9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/REQUESTED",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/WHEEL",
+      "sha": "21aaa72961a8af71c17d2cb3b76d5f7f567100e4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/entry_points.txt",
+      "sha": "8ae96007f7d725813fd02dc1d06d3834ee1939e4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx-0.28.1.dist-info/licenses/LICENSE.md",
+      "sha": "ab79d16a3f4c6c894c028d1f7431811e8711b42b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__init__.py",
+      "sha": "e9addde071f81758baf350c4ab6bde2556340131",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/__init__.cpython-314.pyc",
+      "sha": "7d7f72f4ac9474a3a20d7feb83311055c21c18fa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/__version__.cpython-314.pyc",
+      "sha": "f21973e6ba30e89f6a19f2ce59c654d59e9edbe5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_api.cpython-314.pyc",
+      "sha": "65df07663228521c674c90fd3f7196846c7dc2d6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_auth.cpython-314.pyc",
+      "sha": "1e9abe8977a298df6f601fc72309dda5e311662f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_client.cpython-314.pyc",
+      "sha": "948eb10ee92ebeaa91264748cd3e01ea9f277326",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_config.cpython-314.pyc",
+      "sha": "3d2da184c171d81b8668626897ad34aaf9e1e9fa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_content.cpython-314.pyc",
+      "sha": "f9c1150bd62e67f3a85832b9f760d7652ea6f1d6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_decoders.cpython-314.pyc",
+      "sha": "154b98721807e2e44a35b449b7780123a6eeb603",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_exceptions.cpython-314.pyc",
+      "sha": "7968c72628b6209392ff56fb3bc4e8756d5796a0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_main.cpython-314.pyc",
+      "sha": "09eb0d07d87103511115491f45e90a5d2e4febc8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_models.cpython-314.pyc",
+      "sha": "67285f1fc8b068443307e808b9ad68cd171e2c6c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_multipart.cpython-314.pyc",
+      "sha": "391228eccda8d15bf4d785462b35bcfa865e6051",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_status_codes.cpython-314.pyc",
+      "sha": "df0df3ae082ba42c21fde9175f9a67eaddbfc7d4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_types.cpython-314.pyc",
+      "sha": "ff81157764ab7efc689e633544db6da17ef2b879",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_urlparse.cpython-314.pyc",
+      "sha": "f3e8744e3b4920e0597387acb293e5f61315bc91",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_urls.cpython-314.pyc",
+      "sha": "082feb6e15efc944db858cb0ef4d0ff869c8f935",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__pycache__/_utils.cpython-314.pyc",
+      "sha": "f3a83ee7a0f3a33bba85704461798aad85267103",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/__version__.py",
+      "sha": "801bfacf671017cfbebf1ac26ec385daa02ed260",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_api.py",
+      "sha": "c3cda1ecda8629edbdca2e3bc04bc51dba5e1430",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_auth.py",
+      "sha": "b03971ab4b311d60790dc22ca24d9966426ec0a4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_client.py",
+      "sha": "2249231f8c3b912c731ff160344d3672e2f11738",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_config.py",
+      "sha": "467a6c90ae269babe3af7963d9d7c78b9f012268",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_content.py",
+      "sha": "6f479a0885f723b7395843d41164a87041820776",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_decoders.py",
+      "sha": "899dfada878e1181fca6d3c75a79526a076abb9e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_exceptions.py",
+      "sha": "77f45a6d3986d15626fc8a5fd459d6a3e0fbe466",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_main.py",
+      "sha": "cffa4bb7db0f930f4db56653a061c4d7400ba4e6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_models.py",
+      "sha": "67d74bf86bfc80e22d9a4a3153572845accd9039",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_multipart.py",
+      "sha": "b4761af9b2cf384de5189269927d781a700dbe46",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_status_codes.py",
+      "sha": "133a6231a5b53fd2f073799ca1bd07c50abe40ae",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__init__.py",
+      "sha": "7a321053b29bcd48698cf2bd74a1d19c8556aefb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__pycache__/__init__.cpython-314.pyc",
+      "sha": "26d6429e87a9fa5eeb2f3bca5d67ad612106d24f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__pycache__/asgi.cpython-314.pyc",
+      "sha": "8797b841f5c4d0a2056b26068a90aad39b3fe70a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__pycache__/base.cpython-314.pyc",
+      "sha": "a8f6119311be54cc9b46de2550ca02dafbf6f8f8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__pycache__/default.cpython-314.pyc",
+      "sha": "543aaffd7f73adec3b40d6379b809a619b7f61e8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__pycache__/mock.cpython-314.pyc",
+      "sha": "1a64b7c7cece019ef40c69060d6b563876da8ce9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/__pycache__/wsgi.cpython-314.pyc",
+      "sha": "cbce26cf76d1c1b38b71f28afa12033b31cd34ac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/asgi.py",
+      "sha": "2bc4efae0e1b14620f75f712eb15ecf500d14eef",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/base.py",
+      "sha": "66fd99d702480b555c06694fe14715ea6df3dfc3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/default.py",
+      "sha": "d5aa05ff234fd3fbf4fee88c4a7d3e3c151a538f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/mock.py",
+      "sha": "8c418f59e06cae43abdbb626ec21cafc7e8c6277",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_transports/wsgi.py",
+      "sha": "8592ffe017a87367cc7578184540096a9682908d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_types.py",
+      "sha": "704dfdffc8ba61eb913fa918072381e410b23c00",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_urlparse.py",
+      "sha": "bf190fd560ee4fc8a11af371a15fc5f1dc284d34",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_urls.py",
+      "sha": "147a8fa333acaf31618d37ba2896e3a5bf5e4d02",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/_utils.py",
+      "sha": "7fe827da4d071b32ea6da44328629699d6fc88ce",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/httpx/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna-3.18.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna-3.18.dist-info/METADATA",
+      "sha": "6c4bf89b25c79af2e9ecdc22c5ddb802effa85bc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna-3.18.dist-info/RECORD",
+      "sha": "82c305d57a6efd68b7aa666e0deaa39625343e91",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna-3.18.dist-info/WHEEL",
+      "sha": "d8b9936dad9ab2513fa6979f411560d3b6b57e37",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna-3.18.dist-info/entry_points.txt",
+      "sha": "59ca7ac02ea0a40938ca867305e020981f52a077",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna-3.18.dist-info/licenses/LICENSE.md",
+      "sha": "f706835ab3a5dd709a6e1f57aee0a94ae1415df6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__init__.py",
+      "sha": "cfdc030a751b089fc7e38fc88093b791605d501d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__main__.py",
+      "sha": "dbdd066172160ef2d47b29f0caa00e27c62ebc20",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__pycache__/__init__.cpython-314.pyc",
+      "sha": "f03c8bd7820c46555de1fae1265096498a9021a6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__pycache__/core.cpython-314.pyc",
+      "sha": "a39b817706e6992c1339681d933322416cd1a9ac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__pycache__/idnadata.cpython-314.pyc",
+      "sha": "16305892358266c5c6c763c48e79174066b52b97",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__pycache__/intranges.cpython-314.pyc",
+      "sha": "c1dca77c3db2dd64c703a94c90fe74a168d6b77c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/__pycache__/package_data.cpython-314.pyc",
+      "sha": "0d92e813c927e3de267c05cf99e8c7e7643e3f48",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/cli.py",
+      "sha": "4acda2c0f03561ee7e2a80611bdcb35900bb34e0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/codec.py",
+      "sha": "83b42fe42b51adbe1cf9dbea79c4c8d8dbf8a0b9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/compat.py",
+      "sha": "1d01e3d9750860e6ec87fb7c0955cee6bcd9fcc1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/core.py",
+      "sha": "1ccbd1f3356e4b9f2aeb36b00fd5591d85459464",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/idnadata.py",
+      "sha": "f2ab38897bf1f8fc6f0db50f237edec68ca89295",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/intranges.py",
+      "sha": "19d77810caf332a1f310bd3b734dab7bbd82f64c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/package_data.py",
+      "sha": "94e40398cda6322e7c348ce8c2c44b80a904e5c7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/idna/uts46data.py",
+      "sha": "f2d931fe5d23c043a47687c480cffffd069e7aa6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/INSTALLER",
+      "sha": "a1b589e38a32041e49332e5e81c2d363dc418d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/METADATA",
+      "sha": "223b0c0984b6986b4f45c104fb4f2c0f8f277414",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/RECORD",
+      "sha": "03f468fe551a58773d965163626ab2fc5f7bddef",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/REQUESTED",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/WHEEL",
+      "sha": "a2596f35678bd8c16829de6f09aac682f013ad1f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/licenses/LICENSE",
+      "sha": "98dbeaac60f8b777180357e2b4654500d5f7463c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/sboms/pillow-12.3.0.cdx.json",
+      "sha": "314c49d16d4fe8135cf1facba769bf116abb1a6a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/top_level.txt",
+      "sha": "b338169ce0c740c335bfe82912227ae8637bd492",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "vendor/pillow-12.3.0.dist-info/zip-safe",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "reason": "Content unavailable"
+    }
+  ]
+}

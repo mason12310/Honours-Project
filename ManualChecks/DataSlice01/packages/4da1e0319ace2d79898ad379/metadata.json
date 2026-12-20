@@ -1,0 +1,15 @@
+{
+  "skill_id": "4da1e0319ace2d79898ad379",
+  "skill_name": "self-knowledge",
+  "repository": "uukjtisa/systema-auxilium",
+  "repository_url": "https://github.com/uukjtisa/systema-auxilium",
+  "skill_path": "skills/self-knowledge/SKILL.md",
+  "files": [
+    {
+      "path": "self_update_check.py",
+      "sha": "756130f42e839df01b22fcc67c4cd494cbe1e715",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

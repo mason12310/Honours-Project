@@ -1,0 +1,121 @@
+{
+  "skill_id": "8380fe2d64422e1db6c2fa5e",
+  "skill_name": "migrate-to-codex",
+  "repository": "whatamelon/AGENT-HARNESS-BASELINE",
+  "repository_url": "https://github.com/whatamelon/AGENT-HARNESS-BASELINE",
+  "skill_path": "codex/skills.full/migrate-to-codex/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "type": "file"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha": "32110f9ca1975b8222e05e96c943dbbc5d1a261b",
+      "type": "file"
+    },
+    {
+      "path": "references/differences.md",
+      "sha": "e354906a9d4b7914726a93239193a5189bc983cc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/cli.py",
+      "sha": "9f01ea17753be62ddaa6fd50d1bf73fb6d6fa38e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate-to-codex.py",
+      "sha": "7a2def4c3acbade3e928c308a270c5da9b9504dd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/__init__.py",
+      "sha": "16ac85a272622eab0172a85f17e2b6823becbbe2",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/agents.py",
+      "sha": "b83e5908c04565a9a056353e1abdaf0b68d46c2c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/codex_config.py",
+      "sha": "c687b8e7181724672c0b7aa525c9b467e1755492",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/common.py",
+      "sha": "d5d83a8449f9da020e5adb402d1f490539e5086d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/hooks.py",
+      "sha": "b5ebcd275f99a6a9896902e7acba29a69ad3f3d9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/instructions.py",
+      "sha": "07ef0192011095887e6379e1bd5bc587be8f0306",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/mcps.py",
+      "sha": "1726739798cdcb16aaac5b110040ec918540e511",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/plugins.py",
+      "sha": "b05cd0d0d7dcc60f100356a5f8b3f5b7e9fd49d3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/settings.py",
+      "sha": "0e0aa071011b068fae54ba28432d46cd563617ff",
+      "type": "file"
+    },
+    {
+      "path": "scripts/migrate/skills.py",
+      "sha": "0e72984fd33f4fb74ed6de81b9808b34b33f9f09",
+      "type": "file"
+    },
+    {
+      "path": "scripts/utils/__init__.py",
+      "sha": "211a97f94ae608868182ac56cdf33931a2978b5d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/utils/scan.py",
+      "sha": "cc1540cec53156458b8dbf771780e6760be56379",
+      "type": "file"
+    },
+    {
+      "path": "scripts/utils/util.py",
+      "sha": "c6e0b0b33e5f8360f173459bc271897f5e819a99",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "SKILL.md.bak-codex-hooks-20260508-104347",
+      "sha": "b1c001b70e8cf326b8196e153b87811a43b23d48",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/differences.md.bak-codex-hooks-20260508-104347",
+      "sha": "68a12b54c0842db9e85681af836847e015951cdd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/migrate/codex_config.py.bak-codex-hooks-20260508-104347",
+      "sha": "915f120a116882e9d7d0b10ae41a87e169f2e6c6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/migrate/hooks.py.bak-codex-hooks-20260508-104347",
+      "sha": "eb4f09e997b6b6d412f9deecfa2b19cc08b59cf3",
+      "reason": "Content unavailable"
+    }
+  ]
+}

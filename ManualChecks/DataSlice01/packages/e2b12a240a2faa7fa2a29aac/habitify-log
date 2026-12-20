@@ -1,0 +1,149 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#     "requests",
+# ]
+# ///
+
+import argparse
+import json
+import os
+import sys
+from datetime import date, datetime, timezone
+
+import requests
+
+API_BASE = "https://api.habitify.me"
+
+
+def resolve_habit(api_key: str, name_query: str) -> dict:
+    """Resolve a habit name to a habit object via case-insensitive substring match.
+
+    Exits 2 if no match or multiple matches found.
+    """
+    headers = {"Authorization": api_key}
+    try:
+        resp = requests.get(f"{API_BASE}/habits", headers=headers, timeout=10)
+    except requests.exceptions.ConnectionError as e:
+        print(f"Error: Could not connect to Habitify API: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    if resp.status_code == 401:
+        print("Error: Invalid HABITIFY_API_KEY. Check your API key.", file=sys.stderr)
+        sys.exit(1)
+
+    try:
+        resp.raise_for_status()
+    except requests.exceptions.HTTPError as e:
+        print(f"Error: Habitify API returned {resp.status_code}: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    habits = resp.json().get("data", [])
+    query_lower = name_query.lower()
+    matches = [h for h in habits if h.get("name") and query_lower in h["name"].lower()]
+
+    if len(matches) == 0:
+        print(
+            f"No habit found matching '{name_query}'. Run habitify-list to see habits.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+
+    if len(matches) > 1:
+        names = ", ".join(m["name"] for m in matches)
+        print(
+            f"Multiple habits match '{name_query}': {names}. Be more specific.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+
+    return matches[0]
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Log partial progress toward a goal-based Habitify habit",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    parser.add_argument("habit_name", help="Habit name or partial name (case-insensitive)")
+    parser.add_argument("value", help="Numeric progress value to log")
+    parser.add_argument(
+        "--date",
+        default=date.today().isoformat(),
+        metavar="YYYY-MM-DD",
+        help="Date to log for (default: today)",
+    )
+    args = parser.parse_args()
+
+    try:
+        value = float(args.value)
+    except ValueError:
+        print(
+            f"Error: value must be a number, got '{args.value}'.\n"
+            f"Usage: habitify-log <habit-name> <numeric-value> [--date YYYY-MM-DD]",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+
+    api_key = os.environ.get("HABITIFY_API_KEY")
+    if not api_key:
+        print(
+            "Error: HABITIFY_API_KEY environment variable is not set.\n"
+            "Set it with: export HABITIFY_API_KEY=your_api_key",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
+    habit = resolve_habit(api_key, args.habit_name)
+    habit_name = habit["name"]
+    goal = habit.get("goal")
+
+    if not goal:
+        print(
+            f"Error: '{habit_name}' has no numeric goal. "
+            "Use habitify-complete to mark it done instead.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+
+    headers = {"Authorization": api_key}
+    iso_date = datetime.fromisoformat(args.date).replace(tzinfo=timezone.utc).isoformat()
+    payload = {
+        "value": value,
+        "unit_type": goal["unit_type"],
+        "target_date": iso_date,
+    }
+
+    try:
+        resp = requests.post(
+            f"{API_BASE}/logs/{habit['id']}",
+            headers=headers,
+            json=payload,
+            timeout=10,
+        )
+    except requests.exceptions.ConnectionError as e:
+        print(f"Error: Could not connect to Habitify API: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    if resp.status_code == 401:
+        print("Error: Invalid HABITIFY_API_KEY. Check your API key.", file=sys.stderr)
+        sys.exit(1)
+
+    try:
+        resp.raise_for_status()
+    except requests.exceptions.HTTPError as e:
+        print(f"Error: Habitify API returned {resp.status_code}: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    result = {
+        "habit": habit_name,
+        "logged": value,
+        "unit": goal["unit_type"],
+        "date": args.date,
+    }
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

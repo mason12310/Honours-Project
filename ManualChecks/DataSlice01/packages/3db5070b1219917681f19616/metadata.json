@@ -1,0 +1,181 @@
+{
+  "skill_id": "3db5070b1219917681f19616",
+  "skill_name": "ui-ux-pro-max",
+  "repository": "yintao2586672626-lang/SUXIOS",
+  "repository_url": "https://github.com/yintao2586672626-lang/SUXIOS",
+  "skill_path": ".agents/skills/ui-ux-pro-max/SKILL.md",
+  "files": [
+    {
+      "path": "data/_sync_all.py",
+      "sha": "730a1ffccec88a9fee3ea4a5438c659f8b5de12f",
+      "type": "file"
+    },
+    {
+      "path": "data/app-interface.csv",
+      "sha": "28278d29b2aa005beb8a0566c64bcf84490d5e6c",
+      "type": "file"
+    },
+    {
+      "path": "data/charts.csv",
+      "sha": "c27b726c1162aa79d93f46ef039523666be44187",
+      "type": "file"
+    },
+    {
+      "path": "data/colors.csv",
+      "sha": "7b2b0672037001ef08f1686f3d1f1c87e14a71c1",
+      "type": "file"
+    },
+    {
+      "path": "data/icons.csv",
+      "sha": "6e5c245cef2014e05987aa1360ae80f75bbb1adc",
+      "type": "file"
+    },
+    {
+      "path": "data/landing.csv",
+      "sha": "f64101ec49882e68b0555da56e328187fd2f9a8c",
+      "type": "file"
+    },
+    {
+      "path": "data/products.csv",
+      "sha": "17826b856edc5e26b6244d06e48e481f74418810",
+      "type": "file"
+    },
+    {
+      "path": "data/react-performance.csv",
+      "sha": "7d7e3f5d7fcf8ba9a224985abdf33a9fd69fdaf3",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/angular.csv",
+      "sha": "a29004540d42fe6bf9e1426d51f1b032fc005139",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/astro.csv",
+      "sha": "fda333d8e6cdd307919ceeed8f85d832885b05f2",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/flutter.csv",
+      "sha": "2e32c6a29bf8e4ceeb61e92e33193adbe1219a75",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/html-tailwind.csv",
+      "sha": "0efe300f3c0d0fd2de3e07c90b38c08b44b5bbeb",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/jetpack-compose.csv",
+      "sha": "039553320ba6ab3d0ef6ea4f426c47c4b8296686",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/laravel.csv",
+      "sha": "99890000a1ab5f28d05abf72e1ec3a98019c6429",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/nextjs.csv",
+      "sha": "6e9bea577c8c9294113d741b3f8dd3e6b1770b1c",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/nuxt-ui.csv",
+      "sha": "d35728bd1553cf5febca4724e162422ed84a23a0",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/nuxtjs.csv",
+      "sha": "1f1ec3555b04a093f7cf8a44b7a247cb175073cd",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/react-native.csv",
+      "sha": "209e893c3b2441813add061270009d9b6fe3e512",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/react.csv",
+      "sha": "ff08ee203acc0ea69a2444c8420e5a80dd07a0e2",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/shadcn.csv",
+      "sha": "61aeaa24ddaf4b7ad2c6b1eb7f5a31da9c88ae83",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/svelte.csv",
+      "sha": "1c6b4562d5d1c4ca98ad70959367ffcd68df5611",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/swiftui.csv",
+      "sha": "e20f9f90e11d61b92ce39b05a672f2a660aa48ec",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/threejs.csv",
+      "sha": "f4e759b54151f3c2ed0c22ab8570217bbaea6407",
+      "type": "file"
+    },
+    {
+      "path": "data/stacks/vue.csv",
+      "sha": "77cb4b06fd179153ec5a8d11e2b35f8f79522183",
+      "type": "file"
+    },
+    {
+      "path": "data/typography.csv",
+      "sha": "39c85cb9a788e6d1b23747c572796f7abadfec30",
+      "type": "file"
+    },
+    {
+      "path": "data/ui-reasoning.csv",
+      "sha": "8b6ca2fb256e13ff2a0a9dd150f34e1bc2ec8e25",
+      "type": "file"
+    },
+    {
+      "path": "data/ux-guidelines.csv",
+      "sha": "e347aeda7401aac08879a7b11c3907782c7bcadb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/core.py",
+      "sha": "b613844e8461aaaeb6b8efaca69f33f4a0757e1c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/design_system.py",
+      "sha": "512a808c4ed44d2ddc5f583b40bba3e78e3afb46",
+      "type": "file"
+    },
+    {
+      "path": "scripts/search.py",
+      "sha": "d782d315f5cf3bb9dc9cbd16d43186e7c6adaf43",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "data/design.csv",
+      "sha": "e7ac499699409f832f7f54a89ec5499e3c96d771",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "data/draft.csv",
+      "sha": "d4df7a45c671daf56d7e001be840165d96ee98ab",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "data/google-fonts.csv",
+      "sha": "45ece9ea26e9df5405b987270067cb88dab79f67",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "data/styles.csv",
+      "sha": "64455e041581655b79d69bee6f3a5eb136fadded",
+      "reason": "Content unavailable"
+    }
+  ]
+}

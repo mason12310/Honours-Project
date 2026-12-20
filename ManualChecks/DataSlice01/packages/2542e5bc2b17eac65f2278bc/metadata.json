@@ -1,0 +1,56 @@
+{
+  "skill_id": "2542e5bc2b17eac65f2278bc",
+  "skill_name": null,
+  "repository": "woshixiguaweierde/codex-sci-review-agent",
+  "repository_url": "https://github.com/woshixiguaweierde/codex-sci-review-agent",
+  "skill_path": ".agents/skills/S15-figure-table-planner/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "440cb5bff4766b4d8dccf7d201880e1c1d4707d5",
+      "type": "file"
+    },
+    {
+      "path": "examples/input.example.json",
+      "sha": "3fb37d7979b1dba0b40ba1a753681269872cb077",
+      "type": "file"
+    },
+    {
+      "path": "examples/output.example.json",
+      "sha": "339906f91b83eace50fe86c04bef15c9bc8dd9f7",
+      "type": "file"
+    },
+    {
+      "path": "examples/run.example.md",
+      "sha": "d30c005261be3d1b2936b37023af7142fed4979b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/plan_visuals.py",
+      "sha": "60a671e3557b879f1c48f41b90268fad5f570316",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "assets/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "examples/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    }
+  ]
+}

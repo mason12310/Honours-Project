@@ -1,0 +1,25 @@
+{
+  "skill_id": "7deeee42939f17ada4a5040b",
+  "skill_name": "ai-research-06-post-training-grpo-rl-training",
+  "repository": "zxmengde/Playgroud",
+  "repository_url": "https://github.com/zxmengde/Playgroud",
+  "skill_path": ".codex/skills/ai-research-06-post-training-grpo-rl-training/SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "99b60d66438e4aaf8c33046292b0ba4979cf582a",
+      "type": "file"
+    },
+    {
+      "path": "examples/reward_functions_library.py",
+      "sha": "17bba20147626f3d62b76d71bd554e05832fcdb4",
+      "type": "file"
+    },
+    {
+      "path": "templates/basic_grpo_training.py",
+      "sha": "228a93e7c0a0f395c4a47724a4434339c96c5792",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

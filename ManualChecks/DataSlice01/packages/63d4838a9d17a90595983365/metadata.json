@@ -1,0 +1,45 @@
+{
+  "skill_id": "63d4838a9d17a90595983365",
+  "skill_name": "hunting-for-dns-tunneling-with-zeek",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/hunting-for-dns-tunneling-with-zeek/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "e96d3c2b53eda662b863cd317871f3136b3031f1",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "37aedd853af33d5ed232a25be35c0f2d21b7cc7b",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "5e673de7b536d300ec23316b19eef8daba1b92f1",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "7bcf0139ebe74cf711a816dd8a07549c83589e9d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "32f6fea84ebdf65590f6133646c759d4f130beef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "552844d680494abc3a1fa734d1f4bf96bbf7ebf6",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

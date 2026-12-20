@@ -1,0 +1,25 @@
+{
+  "skill_id": "dd1be3f2aa5f672aecbca13c",
+  "skill_name": "performing-dynamic-analysis-with-any-run",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/performing-dynamic-analysis-with-any-run/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "cfe725440967dbb1087a58a32da0ad1e92e6eada",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "d5a50750057f6a03fba0abec565a72a29582fe4c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

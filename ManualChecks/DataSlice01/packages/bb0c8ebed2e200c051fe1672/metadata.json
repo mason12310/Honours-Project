@@ -1,0 +1,56 @@
+{
+  "skill_id": "bb0c8ebed2e200c051fe1672",
+  "skill_name": null,
+  "repository": "woshixiguaweierde/codex-sci-review-agent",
+  "repository_url": "https://github.com/woshixiguaweierde/codex-sci-review-agent",
+  "skill_path": ".agents/skills/S25-reviewer-response-agent/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "29e85a382c8ca73be50f1b075ad85acbeb6456c0",
+      "type": "file"
+    },
+    {
+      "path": "examples/input.example.json",
+      "sha": "4441d4bc88bc91a5ee57d4a7f07021c0638ff8b7",
+      "type": "file"
+    },
+    {
+      "path": "examples/output.example.json",
+      "sha": "dc66816afedb0a55b7ea9085eb70bb9ac1034701",
+      "type": "file"
+    },
+    {
+      "path": "examples/run.example.md",
+      "sha": "6bb79aec47835afad5aa5196df200edb45c79a0d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate_response.py",
+      "sha": "2f29da272fdc4807a8c8b91934553449ceb37612",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "assets/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "examples/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    }
+  ]
+}

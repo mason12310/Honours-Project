@@ -1,0 +1,55 @@
+{
+  "skill_id": "64f6438f509807724830b871",
+  "skill_name": "bmad-scrum-master",
+  "repository": "xmm/codex-bmad-skills",
+  "repository_url": "https://github.com/xmm/codex-bmad-skills",
+  "skill_path": "skills/bmad-scrum-master/SKILL.md",
+  "files": [
+    {
+      "path": "REFERENCE.md",
+      "sha": "6bf0cf9c3112169d1db2c806d84613d699d8a663",
+      "type": "file"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha": "05e3360cdeed1d3c4034c033eff6637606eff0f1",
+      "type": "file"
+    },
+    {
+      "path": "resources/story-sizing-guide.md",
+      "sha": "3fafbe8c5e38520a7dadbffd53c42081696ba7c5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/calculate-velocity.py",
+      "sha": "f8d39615c73e2c605bcaaeaa76552f9f61f35551",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate-story-id.sh",
+      "sha": "b56811afd42b7322b6fad47620a0b4c6c3fd1fb9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/sprint-burndown.py",
+      "sha": "14faf597c2a8a0b5e9684d196d3167f643013ca9",
+      "type": "file"
+    },
+    {
+      "path": "templates/sprint-plan.template.md",
+      "sha": "76814646b9becec046a71177d702d4828464fe92",
+      "type": "file"
+    },
+    {
+      "path": "templates/sprint-status.template.yaml",
+      "sha": "228cc11125a32575022f8a0755a55f0a1914935c",
+      "type": "file"
+    },
+    {
+      "path": "templates/user-story.template.md",
+      "sha": "d52ba5df4e33ca598d3db3ff7df1ff0213760e13",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

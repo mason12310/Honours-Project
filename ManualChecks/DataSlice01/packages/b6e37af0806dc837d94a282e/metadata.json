@@ -1,0 +1,20 @@
+{
+  "skill_id": "b6e37af0806dc837d94a282e",
+  "skill_name": "research-skill",
+  "repository": "yazelin/ching-tech-os",
+  "repository_url": "https://github.com/yazelin/ching-tech-os",
+  "skill_path": "backend/src/ching_tech_os/skills/research-skill/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/check-research.py",
+      "sha": "d7cf7a6f8804a2701dbed28931b934bcb783c77b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/start-research.py",
+      "sha": "aae0c94d817e3d06f98efdb0981c1d6028527f63",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

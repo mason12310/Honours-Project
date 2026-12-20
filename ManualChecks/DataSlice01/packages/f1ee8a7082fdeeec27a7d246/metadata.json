@@ -1,0 +1,20 @@
+{
+  "skill_id": "f1ee8a7082fdeeec27a7d246",
+  "skill_name": "gpt-image-gen",
+  "repository": "wenzyan/gpt-image-gen",
+  "repository_url": "https://github.com/wenzyan/gpt-image-gen",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "d5db3d17884aed6cc58a0b9e7ca75ff47646e5ab",
+      "type": "file"
+    },
+    {
+      "path": "gen_figure.py",
+      "sha": "7b496609924f9411acc47f29bdb10f409f752bcc",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,20 @@
+{
+  "skill_id": "706032eb49173fc0d1739a23",
+  "skill_name": "skill-creator",
+  "repository": "xiesunsun/Pickel-Agent",
+  "repository_url": "https://github.com/xiesunsun/Pickel-Agent",
+  "skill_path": ".agent/skills/skill-creator/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/init_skill.py",
+      "sha": "2dc0cdeb394a39308ef73c37f401afcba3a436b6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/quick_validate.py",
+      "sha": "f07e7c35976224e06d27617a1318d139ed4f4637",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

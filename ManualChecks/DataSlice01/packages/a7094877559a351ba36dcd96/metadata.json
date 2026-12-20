@@ -1,0 +1,20 @@
+{
+  "skill_id": "a7094877559a351ba36dcd96",
+  "skill_name": "recover-ida-functions",
+  "repository": "wffx/binRev",
+  "repository_url": "https://github.com/wffx/binRev",
+  "skill_path": "skills/recover-ida-functions/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "4937c06dfde38edf2adf7709e711f9a09580622c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/export_full_ida_corpus.py",
+      "sha": "8e147a523589d709c75d80f5f9066334f7c41a17",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

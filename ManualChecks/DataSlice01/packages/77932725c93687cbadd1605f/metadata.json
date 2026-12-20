@@ -1,0 +1,145 @@
+{
+  "skill_id": "77932725c93687cbadd1605f",
+  "skill_name": "Single-Cell RNA-seq Core Analysis (Scanpy)",
+  "repository": "zja2004/BGI-CLI",
+  "repository_url": "https://github.com/zja2004/BGI-CLI",
+  "skill_path": "data/skills/scrnaseq-scanpy-core-analysis/SKILL.md",
+  "files": [
+    {
+      "path": "references/ambient_rna_correction.md",
+      "sha": "dfc4f73f0f715ac564ac3f8b9ada18bd6a46120c",
+      "type": "file"
+    },
+    {
+      "path": "references/common-patterns.md",
+      "sha": "d4499cdaf6e8c98b0b78fc6b8605ca520a7c19f7",
+      "type": "file"
+    },
+    {
+      "path": "references/integration_methods.md",
+      "sha": "5ea31299a4ccfcd86c60b485a328a554ef7b4f01",
+      "type": "file"
+    },
+    {
+      "path": "references/marker_gene_database.md",
+      "sha": "bc1813490a0b85abf160c081d9659193c66404c0",
+      "type": "file"
+    },
+    {
+      "path": "references/pseudobulk_de_guide.md",
+      "sha": "18bf175d4994f3eca1a6a884af20a91a233eabfb",
+      "type": "file"
+    },
+    {
+      "path": "references/qc_guidelines.md",
+      "sha": "d0fe93cbd0aca27d6136fb970df8c86b879006a6",
+      "type": "file"
+    },
+    {
+      "path": "references/scanpy_best_practices.md",
+      "sha": "281395ec5466d175c10ae02a7e2b38f4f31f0cb3",
+      "type": "file"
+    },
+    {
+      "path": "references/troubleshooting_guide.md",
+      "sha": "ba2bea64ba4a3e9f1a81ec0f45b3eaf453d55f27",
+      "type": "file"
+    },
+    {
+      "path": "references/workflow-details.md",
+      "sha": "c2ec0ae53403fce2d35f976c57d256a54f2f7a7e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/annotate_celltypes.py",
+      "sha": "8832126b0651a7f0cab11e307ca6d1776eec9105",
+      "type": "file"
+    },
+    {
+      "path": "scripts/cluster_cells.py",
+      "sha": "cdb7cb46b1df89650e96b43d773c2a236112da2b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/export_results.py",
+      "sha": "b1c4759ab1b50ed8d3a9499db0b85ac73509e0f0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/filter_cells.py",
+      "sha": "e4d53a5528d7cbd58edf1c6b9f5408e63c41480a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/find_markers.py",
+      "sha": "c18af866df4029af6b3072e00b71e17d17f687f1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/find_variable_genes.py",
+      "sha": "ba06a3204ef7d8db5f901024ba204ed75b69757d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/integrate_scvi.py",
+      "sha": "e7524ebe6a16e9a80ef62d8155f4726cc4cd38b4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/integration_diagnostics.py",
+      "sha": "64a2ed4fdd16fcac01d7a7c49c9cc5ba35083f15",
+      "type": "file"
+    },
+    {
+      "path": "scripts/load_example_data.py",
+      "sha": "4fe74d0296a01e321938954034137cfc6895944e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/normalize_data.py",
+      "sha": "4d056578756b5703021013fbf3ee7fd26e4e8ca8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/plot_dimreduction.py",
+      "sha": "03398c497e88d1bfccc2aebf68b9341b712fc883",
+      "type": "file"
+    },
+    {
+      "path": "scripts/plot_qc.py",
+      "sha": "25be3d2aa1c16b0fbb3a170d833378bdd5b5c556",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pseudobulk_de.py",
+      "sha": "b7b8d864fd12a784c0dd042a8c8f4cbc5eb5104b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/qc_metrics.py",
+      "sha": "c6994848cc1ec1f9cab112ca46afdec0d8c73de1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/remove_ambient_rna.py",
+      "sha": "f2350fd38f8eef9b853bd1931c3ea00e3eac7ac7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/run_umap.py",
+      "sha": "54169d8dc439af40bb089cffbc1ceb8986d2c4f4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/scale_and_pca.py",
+      "sha": "d622461b7d2d8e26a7a436492711df7c1daba109",
+      "type": "file"
+    },
+    {
+      "path": "scripts/setup_and_import.py",
+      "sha": "cc17d2e7f4810fe110c36437637f1e5f0be2b251",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

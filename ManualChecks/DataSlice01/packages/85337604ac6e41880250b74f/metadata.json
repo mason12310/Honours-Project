@@ -1,0 +1,580 @@
+{
+  "skill_id": "85337604ac6e41880250b74f",
+  "skill_name": "slider",
+  "repository": "voidful/Slider",
+  "repository_url": "https://github.com/voidful/Slider",
+  "skill_path": "SKILL.md",
+  "files": [],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "a7f76af21471321c6ed1877a6ef3cb1f832d1b81",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "sha": "17bd6bed7f719b9370421298e51a0b4b5a150a59",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha": "44c7ccc767fa174c4ef368c39a1466bc3720a994",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "README.md",
+      "sha": "b40a7b93060e85e1dcb129d8d16b1ed5cab101e3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "TEST_MATRIX.md",
+      "sha": "410830a2b3b9e79ff54e09731e61cb2cd4b911ef",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/chatgpt/config.yaml",
+      "sha": "d93cd324ee9c8a04adcd73c32e147379a0eb5d51",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/chatgpt/knowledge_manifest.json",
+      "sha": "ed3434c2162c42484338ccc1c8a1d9bdda29aa4f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/chatgpt/system_prompt.md",
+      "sha": "56808a5b849707a8459c788aaf21bf01373aa43e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/claude/CLAUDE.md",
+      "sha": "31974ae24c6848afe17cc95b9e3e02d2c0f8c42e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/claude/config.yaml",
+      "sha": "c21bd524feba3cbe6ebc3287c97fa2e066ebab13",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/gemini/config.yaml",
+      "sha": "293f980af30af7f6c9f720f63ffcf2907934c386",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "agents/openai/config.yaml",
+      "sha": "600306b6ffd43c85355cfa7f1035e915c9f7b955",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/design/DESIGN.md",
+      "sha": "eb2a61ee828a99339ad21270b9db09cb6237f029",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/html-slideshow-starter/paper-presentation.html",
+      "sha": "693ade197da40770c578a8d13e84298649805a12",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/index.html",
+      "sha": "e9b43dff999f963baae672e0e5283f6300e44ee2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/package-lock.json",
+      "sha": "ff11ec2fc1124349decc3758c2311e47689fa352",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/package.json",
+      "sha": "0fdd39dfb9f488fcbc5e390ca6064f01d5355fe9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/scripts/export-static.mjs",
+      "sha": "98cae386431dbcf7582490c2ddec1730ba596897",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/App.tsx",
+      "sha": "3f94eb9c41ddf106fa6dc2ad631481a139d3f552",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/AudienceDeck.tsx",
+      "sha": "be6dac206e3cd89db11d8e0da3f81753cffbf7c5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/AudienceOverlays.tsx",
+      "sha": "7cd4e5f9689972d7823f26b15042f316b735c449",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/ControlDock.tsx",
+      "sha": "a81514ca957d7ef12a791cdc88267a5e32f08f65",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/DesignLockPanel.tsx",
+      "sha": "0a80ed553c2665ef7ed05b869a0b4178f78d0b7a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/LaserPointer.tsx",
+      "sha": "60146bf7235e166ac1b2454348cc5ddefd09e5e3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/PresenterPanel.tsx",
+      "sha": "faeb049efc5f564e5be753c87c02c2fbbb2e64c4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/ReviewPanel.tsx",
+      "sha": "f3731f684cae91ab1b7097d520dedd23fa642e18",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/SlideRenderer.tsx",
+      "sha": "f3183b0d7504757a9aa91facc823dffc7822e7dc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/TweaksPanel.tsx",
+      "sha": "ac2e0f1ac92601b82cf58d776d13f1e49217015b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/components/VisualAssetPanel.tsx",
+      "sha": "0d3160f7c90cc8192bf6ef8e941a94ce32bedf35",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/data/slideData.ts",
+      "sha": "e024249af4e2018d2d64855be3c308dd644cc2f3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/deckDesign.ts",
+      "sha": "e8e20e57e6994edb9d06de9b5de61ca4a166f047",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/presentationConfig.ts",
+      "sha": "df098d717a47f917b9143072844d93626e946846",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/presenterWindow.ts",
+      "sha": "2038578e0211b42da1ac1cfb5462462c4d10ca24",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/presets.ts",
+      "sha": "1373822d88f746d666402f331b08f07a75c8f914",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/reviewComments.ts",
+      "sha": "8392bcb812d87f82b9171b9ea065a5e858f85afd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/useModalDialog.ts",
+      "sha": "50a910b5b4ba7d555d1519fd4e1487e46bdf74c4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/usePresentationInput.ts",
+      "sha": "457d8ac35281a646c83b04a7dee4faf74fac3ec1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/lib/useTweaks.ts",
+      "sha": "c0957a97955f68ba3b38bcc83ff2ad0b5e667352",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/main.tsx",
+      "sha": "358970169a500e80c018c66509599f440b52a499",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/styles.css",
+      "sha": "1f217fe5b90e23436084d9129c8173cc6a3a6c61",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/src/types.ts",
+      "sha": "5b85960a5fce0ddd5f42a69b4a53d186527caa96",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/tsconfig.json",
+      "sha": "c0ea4e10f092f8af7bdd007f6fa47e803eef7c1f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-project-starter/vite.config.ts",
+      "sha": "081c8d9f69fcb741cce28e9eb3562517df8dbb14",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/react-slideshow-starter/App.tsx",
+      "sha": "d6276bad646edfd203680ffe15006bb72258f59e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/readme/slider-react-preview.jpg",
+      "sha": "6a4c63c94fa6d5acbb2b1c7a4ad5c6f8663e31d5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/artifact-rendering.md",
+      "sha": "f97182327a586d77ac9131f36d0a848e8f836248",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/auto-detection-strengthening.md",
+      "sha": "4dec0c760a015793c0e7424df15cbcf4162948bb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/bug-and-conciseness-audit.md",
+      "sha": "142785edfd103a4aebff88ab46c5ee0888b0c3f8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/confidence-calibration.md",
+      "sha": "b12426b14ae331166d002170416e2832cf3bef39",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/deck-design-control-plane.md",
+      "sha": "51d29d09e2f910974638a6910ff10c2175ed8d68",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/design-system.md",
+      "sha": "5b3b6f70f4fa852be17167340cfb368347487107",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/dual-screen-speaker-view.md",
+      "sha": "3b7a72ccb36b716f1e32215edb90f27f4ffb8828",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/external-design-principles.md",
+      "sha": "9cc9d09f161b821cc24b2829384a0b484cd5ded7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/faithful-redraw-policy.md",
+      "sha": "95f86f181b91269d6f8fd7aa5c5368518ebd6cba",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/figure-table-extraction.md",
+      "sha": "93acaed6841537e5ad75c5df12f5c8207cab864a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/fullscreen-contract.md",
+      "sha": "5011f09b5c59c7e0519444b579eb83a70ffc3d1c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/html-engine-template.md",
+      "sha": "060caca40b97e10d89ee0493fbca587ffb902922",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/live-tweaks-protocol.md",
+      "sha": "64671944489567892694df8432cf42d11e80394a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/metrics-visual-rendering.md",
+      "sha": "e4252e8f80d7bf563a10a6d0bf478c34534124bd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/multi-file-react-project.md",
+      "sha": "5f93fe1771f0d89119eafe5d06801234f7273a55",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/multi-panel-figure-detection.md",
+      "sha": "dea72b4fc85890f0349e841fa8f98e67810e22dc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/multi-panel-geometry-detection.md",
+      "sha": "acf5a6d37da81710fecf4a7fe8e17bc64cc03ad8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/output-contracts.md",
+      "sha": "2eb381b84286bea21cfca2e42d0f1659f7ee0324",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/page-role-layout-families.md",
+      "sha": "ac496eee74393dc90f58b1ca8335a6cd33e731e7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/panel-boundary-detection.md",
+      "sha": "903c14e43874d75999dd19bf52e82a946a20b520",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/panel-separator-detection.md",
+      "sha": "e3efe2826b162789e40cf67ce5990dacedc5c04e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/paper-figure-embedding.md",
+      "sha": "e6ccda82df9adc7dcbe6295b5a82ba86bfcac2a4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/paper-ingestion-workflow.md",
+      "sha": "009abdad72d44212142c4375f98d1b6f2b54c522",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/paper-type-policy.md",
+      "sha": "e4e1f4a01b4d87d940c125a17e5f872a6310afa5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/paper-visual-inclusion-policy.md",
+      "sha": "4bb6773f17875d5f588a1e1a4141e5ddf7424548",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/pdf-visual-cropping.md",
+      "sha": "dc45ec5376027bcc36b9dacf5270b4951834f819",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/platform-adaptation-guide.md",
+      "sha": "dfc8237f80675c39847846c4c6b1ba2b4f2c112f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/presentation-logic.md",
+      "sha": "53b9505565b8e05f3b7c4c9c8545477b55591809",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/presenter-ux.md",
+      "sha": "308e03a941f57dee39479aa733a1b103b810699a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/react-implementation-rules.md",
+      "sha": "00bb43fb44fe24bf7d0221226c9ce5658b97bd76",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/reading-comfort-rubric.md",
+      "sha": "660e75179e2d2b0d9f73c3fbdfd5325559cfb4c4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/redundancy-suppression.md",
+      "sha": "fa7869b47a9fd02894311b428f885e2012ddf081",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/research-slide-anti-patterns.md",
+      "sha": "800e59bfe4d895c5bc723d224cdbef070ff92073",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/research-slide-patterns.md",
+      "sha": "ecde6d7fb9f16dfcd1ab10205b01412103370465",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/research-visual-priority.md",
+      "sha": "c5484616f3ca6fa6cec02b098b06f9fd529f5f16",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/score-aware-slide-insertion-refinement.md",
+      "sha": "58834d44024918bef182e76619b5e82400919500",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/semantic-role-confidence-calibration.md",
+      "sha": "cf5346343742b4968122cb59dc7b9a25cc2065e2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/semantic-table-parsing.md",
+      "sha": "291d729d55b619090b33d1d37a788027d09574a8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/semantic-table-role-labeling.md",
+      "sha": "203e1d29194481f11cdef76e4775fd7a7189b617",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/separator-geometry-refinement.md",
+      "sha": "5936c25f9cc09793f6d0ea9c2cfd9b25c3dd7cfa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/slide-data-generation.md",
+      "sha": "fe153b27129aa1311e457c03cd79de53d770ec6e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/slide-quality-rubric.md",
+      "sha": "138f8641d84de0b071aa94f082078de5923380a9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/table-aware-crop-refinement.md",
+      "sha": "71d5a1096c6eb6622d18359de44f12b3ef1bad27",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/table-row-column-inference.md",
+      "sha": "4e41660cfbe8e0dd00d81fb75974d63d44525975",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/theme-presets.md",
+      "sha": "498edcf546eb81db0ff674ab742850ed0d5d32e4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/ui-patterns.md",
+      "sha": "8bc1690579c753a0c35b31f7ee6527dba2a12793",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/venue-specific-appendix-policy.md",
+      "sha": "1f756fd2e15e794c5d3d30b44ef35abc587b5637",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/venue-specific-visual-thresholds.md",
+      "sha": "1a1f43546f4c0bf94229903adf69ddd36b0b0229",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/venue-style-variants.md",
+      "sha": "4b94fbe1511bc9de05c18d1cf47f26e0b4816141",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/verification-workflow.md",
+      "sha": "547fbd057c8614a27231d32664ea22565d83f0e5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/visual-binding-confidence.md",
+      "sha": "aa84b44eecacea4ca35532980dfc528c5d78a777",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/visual-selection-scoring.md",
+      "sha": "a9536d0b8bc9acae55567ca162b6f4f4eda26951",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/audit_design_comfort.py",
+      "sha": "b2a9b4d601434d6e5811ae66ca1243e193c34c95",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/audit_research_slides.py",
+      "sha": "6755e1bc0a4ecd0a0d262ecf2106d65dfcd4d3b9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/bind_visual_assets.py",
+      "sha": "72853e6cd76a4c539cbe29fb02ac687d5e4900a7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/browser_slide_audit.py",
+      "sha": "102ff1890e15a88eb4c68688cd0cb384cdc785d0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/check_skill_health.py",
+      "sha": "0e16aefd5cede73a66c64998553c73b9be889fde",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/compile_deck_design.py",
+      "sha": "a62ffee39e461c6e4f638c68fdc26a1e7ec97e57",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/export_pdf_visuals.py",
+      "sha": "a5ba94a8193d817816c212a3cf8a26fb2c59e4de",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/export_platform_configs.py",
+      "sha": "0b7a4f6c546c4da50a940bb378b7498b0968b282",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/extract_paper_evidence.py",
+      "sha": "0313080940ddce5aae2bd6e12d6bce129f045b04",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/find_visual_evidence.py",
+      "sha": "177c8803d68ef1064a954bda022faea6dd9a9657",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/generate_slide_data.py",
+      "sha": "9d29de627412bac6ec2529f0e1e9f786dc141dca",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/offline_katex.py",
+      "sha": "d6324baf7997bfda5b791225d259f0cbca093e78",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/render_slideshow_artifact.py",
+      "sha": "22915e56fd8c028406e1d366fc273b3e3320b28d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/retrofit_to_template.py",
+      "sha": "f1958a85690f4f2b74db7c65298699a2e32cda04",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/score_visual_candidates.py",
+      "sha": "d6f40e2d0f1bebae25536c338d37339371fcf728",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_latex.py",
+      "sha": "ecb7f91033c3fcd94ad72d6b49289ee9b916c1ce",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/visual_asset_report.py",
+      "sha": "c2f916cf6b5f925ae65e5452028e7cd1964182fc",
+      "reason": "Content unavailable"
+    }
+  ]
+}

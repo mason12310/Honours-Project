@@ -1,0 +1,56 @@
+{
+  "skill_id": "2f8a4d4bc8d5bd1971d2964c",
+  "skill_name": "kkstyle-poster-comic-noline-screenshot",
+  "repository": "zhiwendesign/kkskills",
+  "repository_url": "https://github.com/zhiwendesign/kkskills",
+  "skill_path": "kkstyle-poster-comic-noline-screenshot/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "346708e65428087c41bff42d13e53ae6daf7a773",
+      "type": "file"
+    },
+    {
+      "path": "assets/poster-comic-card-template.html",
+      "sha": "0dbc70488921781db777727eab8547b812c5c7a4",
+      "type": "file"
+    },
+    {
+      "path": "examples.md",
+      "sha": "984ec00e1238cd75be1be6e599f04225bc965d07",
+      "type": "file"
+    },
+    {
+      "path": "references/layout-presets.md",
+      "sha": "e52d78831f0fac3d028f8ad27a4cf148adfa024a",
+      "type": "file"
+    },
+    {
+      "path": "references/poster-comic-design-rules.md",
+      "sha": "600f8363f24f22d1b2fd377b1943cf8919561ade",
+      "type": "file"
+    },
+    {
+      "path": "scripts/capture_card.sh",
+      "sha": "6bf4d5aeafc1c1e5a2b50d660c4a6d576b3a7047",
+      "type": "file"
+    },
+    {
+      "path": "scripts/image_to_data_uri.py",
+      "sha": "35b9d2af080eb97809442b0f911d94e62ea3a7db",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "assets/contact-code.png",
+      "sha": "73bd4f08695b825c3f339c3a6158d214fa087f60",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "assets/kk-character.jpeg",
+      "sha": "8756eff48a86ef34f6202935a77a26b94617fb2d",
+      "reason": "Content unavailable"
+    }
+  ]
+}

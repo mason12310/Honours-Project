@@ -1,0 +1,15 @@
+{
+  "skill_id": "e1c4e141c960f37635c7b732",
+  "skill_name": null,
+  "repository": "ykylee/standard_ai_workflow",
+  "repository_url": "https://github.com/ykylee/standard_ai_workflow",
+  "skill_path": "workflow-source/skills/backlog-update/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/run_backlog_update.py",
+      "sha": "61dd383994d38d1b29e815c28c2b2135698720b9",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

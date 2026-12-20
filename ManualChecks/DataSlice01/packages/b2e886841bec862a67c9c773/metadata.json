@@ -1,0 +1,15 @@
+{
+  "skill_id": "b2e886841bec862a67c9c773",
+  "skill_name": "agent-debugging",
+  "repository": "vibhatsrivastava/Learn_GHCopilot_For_Vibe_Coding",
+  "repository_url": "https://github.com/vibhatsrivastava/Learn_GHCopilot_For_Vibe_Coding",
+  "skill_path": "templates/skills/agent-debugging/SKILL.md",
+  "files": [
+    {
+      "path": "debug_utils.py",
+      "sha": "4a491347753cbdad194fc145cd4809e57da7c0f6",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

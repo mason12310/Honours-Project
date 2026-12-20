@@ -1,0 +1,116 @@
+{
+  "skill_id": "e2b12a240a2faa7fa2a29aac",
+  "skill_name": "habitify",
+  "repository": "wsargent/habitify-skill",
+  "repository_url": "https://github.com/wsargent/habitify-skill",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "CLAUDE.md",
+      "sha": "86cbcd1f6dabc3d2bd0a1ece7530beda481ff94d",
+      "type": "file"
+    },
+    {
+      "path": "TEST_SUMMARY.md",
+      "sha": "77b0f4c1612c615490b5e896eef4eff98a95514e",
+      "type": "file"
+    },
+    {
+      "path": "docs/design-plans/2026-03-21-habitify-skill.md",
+      "sha": "5051f566c21063014d542badb391d61cd916463d",
+      "type": "file"
+    },
+    {
+      "path": "docs/implementation-plans/2026-03-22-habitify-skill/phase_01.md",
+      "sha": "5cc32c61d2dd0710ad330d4b573396d9a5feb9f4",
+      "type": "file"
+    },
+    {
+      "path": "docs/implementation-plans/2026-03-22-habitify-skill/phase_02.md",
+      "sha": "a55b0a807b410485dbfc6b9cdbe7c7ab74adcb84",
+      "type": "file"
+    },
+    {
+      "path": "docs/implementation-plans/2026-03-22-habitify-skill/phase_03.md",
+      "sha": "b339eceea109425358427ac5214f080e93ecaded",
+      "type": "file"
+    },
+    {
+      "path": "docs/implementation-plans/2026-03-22-habitify-skill/phase_04.md",
+      "sha": "da7160a926be03fda3346c913c7acec492ae0635",
+      "type": "file"
+    },
+    {
+      "path": "docs/implementation-plans/2026-03-22-habitify-skill/test-requirements.md",
+      "sha": "98dae61c616794b5b32a754e54a5026db529cb28",
+      "type": "file"
+    },
+    {
+      "path": "docs/test-plans/2026-03-22-habitify-skill.md",
+      "sha": "90004fc418abffe4298430ff8eac0dcd6b3cc2e6",
+      "type": "file"
+    },
+    {
+      "path": "habitify-complete",
+      "sha": "3175e64fa60949681dad19fce2860f1108253e65",
+      "type": "file"
+    },
+    {
+      "path": "habitify-list",
+      "sha": "0521861bb1ff48741acb2b59f3f0d0a25a1d1ae7",
+      "type": "file"
+    },
+    {
+      "path": "habitify-log",
+      "sha": "c49e9a2b5c19ceb004b5967e0c9a8c02187db7a6",
+      "type": "file"
+    },
+    {
+      "path": "habitify-note",
+      "sha": "7cba3da99084fa6e1aa89a44c3dc7b08c8d1b287",
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "2bc81d6dab273a7712184d1e8018e8b11f2b5301",
+      "type": "file"
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_habitify_complete.py",
+      "sha": "2ed4cec4ab96f3c9b93663908b77f34247e7e2c6",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_habitify_list.py",
+      "sha": "40d0704d9753f47592fef10a1426d130451548e4",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_habitify_log.py",
+      "sha": "d8b1e6bb95de8267e61c71dfe659ffaa83ff7ad4",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_habitify_note.py",
+      "sha": "32441c838236ae868dfc43950221958381b9fe95",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "3ae1af7ed9ed7263123080d6c6eb79a11b38325e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "uv.lock",
+      "sha": "c8e144ca4702519b747d2ef0e16081a1fc45e82b",
+      "reason": "Content unavailable"
+    }
+  ]
+}

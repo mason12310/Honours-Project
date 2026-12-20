@@ -1,0 +1,205 @@
+{
+  "skill_id": "cb362c363ef969d4654ca306",
+  "skill_name": "docs-steward",
+  "repository": "wyattowalsh/nbadb",
+  "repository_url": "https://github.com/wyattowalsh/nbadb",
+  "skill_path": ".agents/skills/docs-steward/SKILL.md",
+  "files": [
+    {
+      "path": "data/adr-template.json",
+      "sha": "bb92b1ae8b2f92ea1a1cd286315ce23a63f27be2",
+      "type": "file"
+    },
+    {
+      "path": "data/docstring-formats.json",
+      "sha": "12951fab0a87b98c5565b191c8099c0ad4fe1ef5",
+      "type": "file"
+    },
+    {
+      "path": "evals/auto-dependency-version-trigger.json",
+      "sha": "a5afc4ede3210e505b0ea47ad58f12b07396e3c9",
+      "type": "file"
+    },
+    {
+      "path": "evals/autosync-headless-multiframe-safety.json",
+      "sha": "e5d4ecdbd5d250f5f931aa59918b233bbd17a91e",
+      "type": "file"
+    },
+    {
+      "path": "evals/autosync-structure-config-trigger.json",
+      "sha": "24cbf48bce4e9fe87e1dbf6c9972a1d557b574ef",
+      "type": "file"
+    },
+    {
+      "path": "evals/enhance-advanced-components.json",
+      "sha": "37b27f0722d39f15aa11caa7be8f86be5efc48ce",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-auto.json",
+      "sha": "78351e6581ee5b76ab99da55bb4ba7fa17dd2fcd",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-generate-adr.json",
+      "sha": "5ff99f73315abe4a36ae9aeacc60ef6d6fa674f8",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-generate-api.json",
+      "sha": "102c6c6a5a492b257ab419216f31e58ee9ab0ab1",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-init-route.json",
+      "sha": "ceacf67503e76a007d31aa6c01947ce6a24c580f",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-init-sync.json",
+      "sha": "612533f768b7264a7127085f3c4795d5f3d0c662",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-maintain-route.json",
+      "sha": "37766effe4bfef6778cbc9da1245a884ed2f308d",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-matrix-route.json",
+      "sha": "63b3becf9d2cbef9a6cbf91b3ff1123aa4a5229e",
+      "type": "file"
+    },
+    {
+      "path": "evals/explicit-sync-route.json",
+      "sha": "343481165fc34d8fbb9fc26665ae2ee70002d684",
+      "type": "file"
+    },
+    {
+      "path": "evals/framework-route.json",
+      "sha": "8b3e832f8bf90f7eab4ceab402ec4c3e145ec48c",
+      "type": "file"
+    },
+    {
+      "path": "evals/headless-ambiguous-routing.json",
+      "sha": "896698b63128c1fdbf27b6a89b4cc73627dac755",
+      "type": "file"
+    },
+    {
+      "path": "evals/implicit-generate-trigger.json",
+      "sha": "817aef7166314f306fb48d996784f447623890b0",
+      "type": "file"
+    },
+    {
+      "path": "evals/implicit-init-sync-existing-codebase.json",
+      "sha": "adb915edb01e03a97bb1196c901a776aac4d954d",
+      "type": "file"
+    },
+    {
+      "path": "evals/implicit-trigger.json",
+      "sha": "b90690211b72181d91f05c11e200dc7617db76f4",
+      "type": "file"
+    },
+    {
+      "path": "evals/malformed-migrate-syntax.json",
+      "sha": "476f0de418eeb135ec6c0e3fe23ae2d4451580e5",
+      "type": "file"
+    },
+    {
+      "path": "evals/migrate-mode.json",
+      "sha": "be740aef23622135783dc532bf4aea5a8b0d08a2",
+      "type": "file"
+    },
+    {
+      "path": "evals/multi-framework-prompt.json",
+      "sha": "7c98a0bcba47f57218658abfe3d24df17116f810",
+      "type": "file"
+    },
+    {
+      "path": "evals/negative-control.json",
+      "sha": "b96210e3ee0210d508a0ae85ffce584648848777",
+      "type": "file"
+    },
+    {
+      "path": "evals/research-refresh.json",
+      "sha": "496ca201b3f32429f48940eb8e7db46fd717cdf4",
+      "type": "file"
+    },
+    {
+      "path": "evals/unknown-framework-input.json",
+      "sha": "08edf4f5c162491615fd13cb0a85d0cd7aace0de",
+      "type": "file"
+    },
+    {
+      "path": "references/advanced-components.md",
+      "sha": "101302fe9503c03797f75a8a823e946d14096dff",
+      "type": "file"
+    },
+    {
+      "path": "references/astro-starlight.md",
+      "sha": "1138dafc4f13a9ee222a7e270068f650bd121d03",
+      "type": "file"
+    },
+    {
+      "path": "references/docusaurus.md",
+      "sha": "cf9e0a8d690765e308e2fd24abb4d08d0c145824",
+      "type": "file"
+    },
+    {
+      "path": "references/framework-detection.md",
+      "sha": "d4029f8033dd08cb85888bc4f3ad3da1ea8e0859",
+      "type": "file"
+    },
+    {
+      "path": "references/fumadocs.md",
+      "sha": "e0a2020972c09971469c4b2f0f1d5b0b0f7899ed",
+      "type": "file"
+    },
+    {
+      "path": "references/generate-mode.md",
+      "sha": "43875ccf381b5799a16605ba04bce9e2d82ea257",
+      "type": "file"
+    },
+    {
+      "path": "references/init-sync-existing-repos.md",
+      "sha": "6e76559fd6a81997fdb5741cbe759f32bbade3f0",
+      "type": "file"
+    },
+    {
+      "path": "references/migrations.md",
+      "sha": "964f060dee94718fca868e3e8ec8838c374fec8c",
+      "type": "file"
+    },
+    {
+      "path": "references/mkdocs.md",
+      "sha": "3df9ea2ef8c2a91c35aad6909525c8a132d0efff",
+      "type": "file"
+    },
+    {
+      "path": "references/sphinx.md",
+      "sha": "9f39317caab1116fe0f5c5f27c4fb6535f49c138",
+      "type": "file"
+    },
+    {
+      "path": "references/version-refresh.md",
+      "sha": "2df4c008acc77382c7547e59a05ad95586df3cb6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/adr-scaffolder.py",
+      "sha": "d5b88da58e90253c0f72d33859cc245c44382634",
+      "type": "file"
+    },
+    {
+      "path": "scripts/api-surface-extractor.py",
+      "sha": "be8bacb441c8c2779cfe89c1d17db2b531b2adbc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/doc-coverage-analyzer.py",
+      "sha": "7e3b071908270af0cc63c96b6a3883ccbe465d04",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

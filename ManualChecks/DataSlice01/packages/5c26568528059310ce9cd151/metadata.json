@@ -1,0 +1,15 @@
+{
+  "skill_id": "5c26568528059310ce9cd151",
+  "skill_name": "polymarket-predictor",
+  "repository": "vitalikpestov/Skills-Catalog",
+  "repository_url": "https://github.com/vitalikpestov/Skills-Catalog",
+  "skill_path": "_Trading-Finance/predictor/SKILL.md",
+  "files": [
+    {
+      "path": "predictor.py",
+      "sha": "73125ac494df9ef88f91fdf8e7a706160e8a1d06",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

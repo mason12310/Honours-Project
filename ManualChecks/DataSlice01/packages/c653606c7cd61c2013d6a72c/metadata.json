@@ -1,0 +1,25 @@
+{
+  "skill_id": "c653606c7cd61c2013d6a72c",
+  "skill_name": "static-dashboard-generator",
+  "repository": "vitaair/openskill",
+  "repository_url": "https://github.com/vitaair/openskill",
+  "skill_path": "skills/codex/custom/static-dashboard-generator/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "6fd8d30b0ef16af39925069bd24f4bd5e7d3df40",
+      "type": "file"
+    },
+    {
+      "path": "references/static-dashboard-patterns.md",
+      "sha": "7cf35fb9e0071fe6f614e224ed8096966a7b4c42",
+      "type": "file"
+    },
+    {
+      "path": "scripts/render_static_dashboard.py",
+      "sha": "89248586a2e140851590b6dc01ef77f5ba0da5f0",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

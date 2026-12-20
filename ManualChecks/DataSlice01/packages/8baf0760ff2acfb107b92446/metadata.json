@@ -1,0 +1,20 @@
+{
+  "skill_id": "8baf0760ff2acfb107b92446",
+  "skill_name": "Publish Blog Post",
+  "repository": "zhaijj/paper-notebook",
+  "repository_url": "https://github.com/zhaijj/paper-notebook",
+  "skill_path": ".agents/skills/publish_blog/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/generate_rss.py",
+      "sha": "1981f2a40be864449b26bfc9e25b524b7825fb03",
+      "type": "file"
+    },
+    {
+      "path": "scripts/publish_blog.py",
+      "sha": "a0ae8eb9cd70b0cc40f333f8e525b71a940ce4a7",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

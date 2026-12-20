@@ -1,0 +1,80 @@
+{
+  "skill_id": "68e975bf48c59c0887ca6f09",
+  "skill_name": "pdf",
+  "repository": "wordflowlab/agentsdk",
+  "repository_url": "https://github.com/wordflowlab/agentsdk",
+  "skill_path": "examples/skills/workspace/skills/pdf/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "d900964fb38f872c39f338bef8978254d7e2a10d",
+      "type": "file"
+    },
+    {
+      "path": "forms.md",
+      "sha": "4e234506dcb180158eeb7e057f7c576c263a2d43",
+      "type": "file"
+    },
+    {
+      "path": "reference.md",
+      "sha": "41400bf4fc67f15fb062d43695ec92f078226023",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check_bounding_boxes.py",
+      "sha": "7443660c07171df1a2793d2303ebd1461772696a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check_bounding_boxes_test.py",
+      "sha": "1dbb463c878566001448eb1fcaa058980305f2f4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check_dependencies.py",
+      "sha": "20e283055f563dcc2074e7bbde0891b24a906a26",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check_fillable_fields.py",
+      "sha": "dc43d18213e818844212c225eeecdd5d70e2578e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/convert_pdf_to_images.py",
+      "sha": "f8a4ec524b28eb1b380a536c24ea589faa3b7a2e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/create_validation_image.py",
+      "sha": "4913f8f8d60e3dcadac05e07eb36504a1afd6a0e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extract_form_field_info.py",
+      "sha": "f42a2df847f4af044f652f5dbd2c9200227ffde3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fill_fillable_fields.py",
+      "sha": "ac35753c5c63f565ed7ec4b89d6c6fd792aa5a8c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fill_pdf_form_with_annotations.py",
+      "sha": "f98053135007739d8a017846a2fc3d299f947411",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pdf_to_markdown.py",
+      "sha": "692787d5c0d7c81f98c0f6c32396d7c83bc451f9",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

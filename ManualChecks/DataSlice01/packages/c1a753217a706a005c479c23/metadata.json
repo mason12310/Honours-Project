@@ -1,0 +1,55 @@
+{
+  "skill_id": "c1a753217a706a005c479c23",
+  "skill_name": "mem0-fastapi-integration",
+  "repository": "vanman2024/ai-dev-marketplace",
+  "repository_url": "https://github.com/vanman2024/ai-dev-marketplace",
+  "skill_path": "plugins/fastapi-backend/skills/mem0-fastapi-integration/SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "3f52246c732be8d5aa30dbb5416ba04107889f3b",
+      "type": "file"
+    },
+    {
+      "path": "examples/chat_with_memory.py",
+      "sha": "c666bd525a42c07d6d40288ee1838b5f26475d63",
+      "type": "file"
+    },
+    {
+      "path": "examples/user_preferences.py",
+      "sha": "475f8d673abd0984118d8e273e095ecd8f965950",
+      "type": "file"
+    },
+    {
+      "path": "scripts/setup-mem0.sh",
+      "sha": "7d737b3acbd18944449e727e8a5dd49c3ea2d3b2",
+      "type": "file"
+    },
+    {
+      "path": "scripts/test-memory.sh",
+      "sha": "2845ed25748d2cc247df4dbbddfb41dfd2016d39",
+      "type": "file"
+    },
+    {
+      "path": "templates/memory_client.py",
+      "sha": "ae4dff33129b0fbaeb39032c31b1975c8bfbd0fc",
+      "type": "file"
+    },
+    {
+      "path": "templates/memory_middleware.py",
+      "sha": "ddfa8a1f46d43823f0745289a68b6af738bd47b5",
+      "type": "file"
+    },
+    {
+      "path": "templates/memory_routes.py",
+      "sha": "54fea43f660ad49e1c646823200eb1f2ba6087ad",
+      "type": "file"
+    },
+    {
+      "path": "templates/memory_service.py",
+      "sha": "850c797f884f2c9c73b68f7a965783ed3888c710",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

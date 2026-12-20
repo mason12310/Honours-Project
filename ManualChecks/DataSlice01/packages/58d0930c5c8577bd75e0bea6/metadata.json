@@ -1,0 +1,15 @@
+{
+  "skill_id": "58d0930c5c8577bd75e0bea6",
+  "skill_name": "simulation-lab",
+  "repository": "ymehmetdemiroglu-crypto/optimus-prime-deploy",
+  "repository_url": "https://github.com/ymehmetdemiroglu-crypto/optimus-prime-deploy",
+  "skill_path": ".agent/skills/simulation-lab/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/monte_carlo_simulator.py",
+      "sha": "536be597abd3cf6b35379dcb6cb1ac5de13e57f5",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

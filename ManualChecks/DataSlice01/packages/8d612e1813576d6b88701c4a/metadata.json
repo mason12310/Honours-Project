@@ -1,0 +1,30 @@
+{
+  "skill_id": "8d612e1813576d6b88701c4a",
+  "skill_name": "tiktok-publish",
+  "repository": "zazin/tiktok-pipeline",
+  "repository_url": "https://github.com/zazin/tiktok-pipeline",
+  "skill_path": "skills/tiktok-publish/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/env_loader.py",
+      "sha": "4cfa7b86df90e203ed6170c05f02f76d62d0b80f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/hivemq_publisher.py",
+      "sha": "049ac56b0548355fc838c86e819ab6802c95dbea",
+      "type": "file"
+    },
+    {
+      "path": "scripts/imagekit_uploader.py",
+      "sha": "e18539b4fd1aaa46925df0a5613b03d7bf7f4042",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiktok_publish.py",
+      "sha": "3df8fc79c43f3c1aa855c524b78217d1403dd5bb",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

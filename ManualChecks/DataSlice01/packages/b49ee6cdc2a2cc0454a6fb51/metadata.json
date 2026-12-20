@@ -1,0 +1,96 @@
+{
+  "skill_id": "b49ee6cdc2a2cc0454a6fb51",
+  "skill_name": "user-context",
+  "repository": "xpert-ai/xpert-plugins",
+  "repository_url": "https://github.com/xpert-ai/xpert-plugins",
+  "skill_path": "community/roles/sales/skills/user-context/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "1d548f64b6f40ec05efbf534decae38ec8257e26",
+      "type": "file"
+    },
+    {
+      "path": "plugin-author-config/automation-config.md",
+      "sha": "1de94c6f9d372727f2c2093b50040fc52307058b",
+      "type": "file"
+    },
+    {
+      "path": "plugin-author-config/source-category-config.json",
+      "sha": "2c0b304850420d1b38ea1e654dde908c34fd5f12",
+      "type": "file"
+    },
+    {
+      "path": "plugin-author-config/user-context-config.md",
+      "sha": "044719ad0ce9e56f52410c67be01c26be33b4583",
+      "type": "file"
+    },
+    {
+      "path": "references/automation.md",
+      "sha": "1b9a2078edca787f150fe0445d0bf1769e8bb673",
+      "type": "file"
+    },
+    {
+      "path": "references/onboarding-examples.md",
+      "sha": "32f41cb0153f86fcad8188ac19ad635306d6600e",
+      "type": "file"
+    },
+    {
+      "path": "references/onboarding-state-template.json",
+      "sha": "3c28a6eb10e8aa374da7d721c16e390c2ddf2bd8",
+      "type": "file"
+    },
+    {
+      "path": "references/onboarding.md",
+      "sha": "f55a2337893c2bfb8bbc71316cac8a9b814d8bf0",
+      "type": "file"
+    },
+    {
+      "path": "references/plugin-memory.md",
+      "sha": "92911215f85a86f58b6f0e42a1c212458a590a7d",
+      "type": "file"
+    },
+    {
+      "path": "references/source-category-runtime.md",
+      "sha": "077229e11cc301c906273000c8d1773daba765b7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/init_user_context_state.py",
+      "sha": "c98b99015e53bb0e82da8884b2be30147685514a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reset_user_context_state.py",
+      "sha": "fbc281e6d4e1425757138025be61a6985286b468",
+      "type": "file"
+    },
+    {
+      "path": "scripts/sales_preflight.py",
+      "sha": "f41d303dd78e11b64b41cae8450b5eeda8b2b65c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/state_paths.py",
+      "sha": "6bbd8b186da55ebe8c80b5bbaf4bb6fe90ae1e9e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate_sales_automation_setup.py",
+      "sha": "a6990b6deef35a0b8fd177620ed78eaba8e6ed20",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate_user_context_preflight.py",
+      "sha": "9f8bf8be0c810938fb41a9eb6d369547070ac689",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "tests/test_state_helpers.py",
+      "sha": "8c6d0550f366fd5ab92c30b48c0ed63cbb583d1d",
+      "reason": "Content unavailable"
+    }
+  ]
+}

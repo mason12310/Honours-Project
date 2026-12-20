@@ -1,0 +1,40 @@
+{
+  "skill_id": "7b36c0672abdec0d67586cc5",
+  "skill_name": "lateral-movement-scan",
+  "repository": "zkhzkhz/linux-security-audit",
+  "repository_url": "https://github.com/zkhzkhz/linux-security-audit",
+  "skill_path": "skills/lateral-movement-scan/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/creds_reuse.sh",
+      "sha": "a2c1ab251d20fb2636e59803ee8be7d9b4d8dda9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/discover.sh",
+      "sha": "dc1364c6583d1831467610982b38e9f3f0c4b139",
+      "type": "file"
+    },
+    {
+      "path": "scripts/parse_ssh_audit.py",
+      "sha": "ea48d93aaae2e9973a57206da7958be39804882f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/run_ssh_audit.sh",
+      "sha": "ae731ebb724a94e7015cdbbe41da6ceb07f4d160",
+      "type": "file"
+    },
+    {
+      "path": "scripts/scan_containers_creds.sh",
+      "sha": "1e1cc42cbb453ba4f2805f7ce71f594a30e71e08",
+      "type": "file"
+    },
+    {
+      "path": "scripts/service_scan.sh",
+      "sha": "22bd40a6355e9da394635f297ec104df93ddfa6f",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,56 @@
+{
+  "skill_id": "d25a0f9a9a6e52ff7b1ffe3d",
+  "skill_name": "peas-workshop-advanced-coach",
+  "repository": "weeeen0602/apple",
+  "repository_url": "https://github.com/weeeen0602/apple",
+  "skill_path": ".agents/skills/peas-workshop-advanced-coach/SKILL.md",
+  "files": [
+    {
+      "path": "references/challenges-agent.md",
+      "sha": "8341e6c56879c01dfded4f0fbbe98ff73c57aacf",
+      "type": "file"
+    },
+    {
+      "path": "references/implementation-log.md",
+      "sha": "f2797cbd735a571637e3c535a7a87ca055ca0815",
+      "type": "file"
+    },
+    {
+      "path": "references/peas-splash.md",
+      "sha": "ca45b9cefd606cd95c7131586c7f41408b6f37d1",
+      "type": "file"
+    },
+    {
+      "path": "references/project_assets/prompts/memory_merge.md",
+      "sha": "49b5f743cb67cb95ef4c36aca6464ea8bf7001e5",
+      "type": "file"
+    },
+    {
+      "path": "references/project_assets/templates/memory/MEMORY.md",
+      "sha": "63dbcc6c147d6bf0a004b0f2f1eea7f8bdfce23b",
+      "type": "file"
+    },
+    {
+      "path": "references/reference_agent_core.py",
+      "sha": "b18a96abdd1c86b13d7519586cb4ee37468998f6",
+      "type": "file"
+    },
+    {
+      "path": "references/reference_main.py",
+      "sha": "4be7eaaec33f75bbd2c7c4e343a8db62c1be825e",
+      "type": "file"
+    },
+    {
+      "path": "references/starter_main_wg21.py",
+      "sha": "b7ff0807baa726565b2931a4b89b5f607d11ab25",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "references/session.jsonl.example",
+      "sha": "7dc624b3615c03e3f16d693e0193d58e53b5f4c1",
+      "reason": "Content unavailable"
+    }
+  ]
+}

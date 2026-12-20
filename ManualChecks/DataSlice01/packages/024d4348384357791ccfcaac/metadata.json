@@ -1,0 +1,25 @@
+{
+  "skill_id": "024d4348384357791ccfcaac",
+  "skill_name": "deploying-ransomware-canary-files",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/deploying-ransomware-canary-files/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "08a583ed5e0fde6bba364352c3abbfdd968b0fae",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "82fcb0ff55b01e32bcbae92b7f6bcf9bd34c00c9",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

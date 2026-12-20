@@ -1,0 +1,68 @@
+{
+  "tasks": [
+    {
+      "id": "task_000",
+      "type": "pm_research",
+      "title": "技术可行性调研 + 项目骨架决策",
+      "status": "done",
+      "depends_on": [],
+      "acceptance": "knowledge/ 下有调研文档，decisions.md 有完整技术决策",
+      "acceptance_cmd": "test -s .agent/decisions.md && ls .agent/knowledge/*.md 2>/dev/null | grep -q . && echo PASS || echo 'FAIL: research 文档不完整'"
+    },
+    {
+      "id": "task_001",
+      "type": "coding",
+      "title": "初始化个人微博 CLI 项目骨架与基础命令入口",
+      "status": "done",
+      "depends_on": [
+        "task_000"
+      ],
+      "acceptance": "存在 package.json、单一 skill 入口和 Python CLI 入口文件；并且 npm run help 能真实输出帮助信息",
+      "acceptance_cmd": "test -f package.json && test -f SKILL.md && test -f scripts/weibo-cli && test -f scripts/weibo_cli/cli.py && npm run help >/dev/null 2>&1 && echo PASS || echo 'FAIL: Python skill CLI 骨架未初始化完成或 help 不可执行'"
+    },
+    {
+      "id": "task_002",
+      "type": "coding",
+      "title": "实现扫码登录流程与本地登录态持久化",
+      "status": "done",
+      "depends_on": [
+        "task_001"
+      ],
+      "acceptance": "login 命令可执行；未登录时能展示登录提示；登录成功后能在本地生成可读取的登录态文件",
+      "acceptance_cmd": "npm run build >/dev/null 2>&1 && npm run cli -- login --help >/dev/null 2>&1 && scripts/weibo-cli login --check-browser >/dev/null 2>&1 && test -f scripts/weibo_cli/browser_login.py && test -f scripts/weibo_cli/session.py && echo PASS || echo 'FAIL: 浏览器扫码登录链路未实现'"
+    },
+    {
+      "id": "task_003",
+      "type": "coding",
+      "title": "实现登录态加载校验和微博 API 客户端基础能力",
+      "status": "done",
+      "depends_on": [
+        "task_002"
+      ],
+      "acceptance": "存在认证模块和 API 客户端模块；未配置或失效登录态时能返回清晰错误",
+      "acceptance_cmd": "test -f scripts/weibo_cli/session.py && test -f scripts/weibo_cli/api_client.py && echo PASS || echo 'FAIL: 认证层或 API 客户端未完成'"
+    },
+    {
+      "id": "task_004",
+      "type": "coding",
+      "title": "实现发微博、个人微博列表和转发信息查询命令",
+      "status": "done",
+      "depends_on": [
+        "task_003"
+      ],
+      "acceptance": "post/list/reposts 命令存在并接入服务层",
+      "acceptance_cmd": "test -f scripts/weibo_cli/cli.py && test -f scripts/weibo_cli/service.py && npm run cli -- list --help >/dev/null 2>&1 && npm run cli -- reposts --help >/dev/null 2>&1 && echo PASS || echo 'FAIL: 核心微博命令未完成'"
+    },
+    {
+      "id": "task_005",
+      "type": "coding",
+      "title": "补充 README、配置说明和 MVP 验收命令",
+      "status": "done",
+      "depends_on": [
+        "task_004"
+      ],
+      "acceptance": "README 与 skill 文档包含本地配置、命令示例、skill 用法和风险说明",
+      "acceptance_cmd": "grep -q 'skills validate' README.md && grep -q 'weibo-cli' README.md && grep -q 'scripts/weibo-cli post' references/commands.md && echo PASS || echo 'FAIL: README 或 skill 文档缺少当前命令说明'"
+    }
+  ]
+}

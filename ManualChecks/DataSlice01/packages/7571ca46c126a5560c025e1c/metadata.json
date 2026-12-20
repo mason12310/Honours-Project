@@ -1,0 +1,76 @@
+{
+  "skill_id": "7571ca46c126a5560c025e1c",
+  "skill_name": "singular-comunicados",
+  "repository": "ustoppble/singular-comunicados",
+  "repository_url": "https://github.com/ustoppble/singular-comunicados",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "7e979a78dcdc3af8df9c87b315939c77393c2fed",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "fe5c1d41e78001fa2bd970957d0e6b54169fb3c5",
+      "type": "file"
+    },
+    {
+      "path": "design-system.md",
+      "sha": "bfd65bccc2615f9053d2e0eb6d6c0560c9cbcd4b",
+      "type": "file"
+    },
+    {
+      "path": "exemplos/boas-praticas.yaml",
+      "sha": "40335830fa12621bd5264ca9feca38ba23e386f0",
+      "type": "file"
+    },
+    {
+      "path": "exemplos/lucro-presumido.yaml",
+      "sha": "75f3ffdeb782e37e3f05e6312f4efc2f7a35d8d1",
+      "type": "file"
+    },
+    {
+      "path": "exemplos/nfse-simples.yaml",
+      "sha": "ef9ed50bc28147af29920f8209cd5763d0fa2ae0",
+      "type": "file"
+    },
+    {
+      "path": "install.sh",
+      "sha": "cd87008fbf4c73c5a34cfbaa4a108e75d2e6bc37",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "f0593307d295ce1b78f0be180cc2a6564e1aad5a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/gerar.py",
+      "sha": "0ef3aa83eaeedb64bd32a4fc3efa2fd9c9be958a",
+      "type": "file"
+    },
+    {
+      "path": "template/comunicado.html.j2",
+      "sha": "e2cfcf359f7515e0de888ee6593f8559b9e3b6c3",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "43f18bc1256dfec58433dac2422c329a9fd1c0d7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "documentos/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "template/logo.svg",
+      "sha": "9f5e1745d092e47d49b62b0355c4060b3d89915e",
+      "reason": "Content unavailable"
+    }
+  ]
+}

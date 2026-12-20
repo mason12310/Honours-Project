@@ -1,0 +1,20 @@
+{
+  "skill_id": "f5072335da96ded5f6dd8b53",
+  "skill_name": "leadtime-api",
+  "repository": "workcio/leadtime-public-skills",
+  "repository_url": "https://github.com/workcio/leadtime-public-skills",
+  "skill_path": "skills/leadtime-api/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/leadtime-api.sh",
+      "sha": "d2719424d2a04fdee51bdecc0b20b7bde1352b98",
+      "type": "file"
+    },
+    {
+      "path": "scripts/openapi-helper.py",
+      "sha": "08829a2f05f06dc1ba122ece4608ff989221e572",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

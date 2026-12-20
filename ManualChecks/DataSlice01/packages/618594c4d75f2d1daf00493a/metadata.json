@@ -1,0 +1,60 @@
+{
+  "skill_id": "618594c4d75f2d1daf00493a",
+  "skill_name": "social-opinion-writer",
+  "repository": "zuoa/aj-skills",
+  "repository_url": "https://github.com/zuoa/aj-skills",
+  "skill_path": "skills/social-opinion-writer/SKILL.md",
+  "files": [
+    {
+      "path": "evals/evals.json",
+      "sha": "f5fdffd0a4d71dd958e6c79b2d94d4527b7618cf",
+      "type": "file"
+    },
+    {
+      "path": "references/docx-format-cn-official.md",
+      "sha": "62f4aff93b9a9124ccdff0243dea9ab6f03b4638",
+      "type": "file"
+    },
+    {
+      "path": "references/glossary-policy-org.md",
+      "sha": "fe281d77a824c0be1b80da4b87a8eb53e0a1db36",
+      "type": "file"
+    },
+    {
+      "path": "references/glossary-zh-en.md",
+      "sha": "444298a00f29c9727c3beb17e38dac38228e59eb",
+      "type": "file"
+    },
+    {
+      "path": "references/policy-topic-map.md",
+      "sha": "668446b4fa3764a4c89e413cb51bc4593d9d6975",
+      "type": "file"
+    },
+    {
+      "path": "references/recommendation-playbooks.md",
+      "sha": "cc46941f0ee6c04c6f24918579ca69a62f12bdc0",
+      "type": "file"
+    },
+    {
+      "path": "references/self-checklist.md",
+      "sha": "bdb5013f6d2ff67c661120900975e75d686341c7",
+      "type": "file"
+    },
+    {
+      "path": "references/writing-rules.md",
+      "sha": "914a0680175b867fe71dc4e7f8c545afe4affda2",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate_docx.py",
+      "sha": "e1c2795812525b69712378229b93cd56da9b0372",
+      "type": "file"
+    },
+    {
+      "path": "scripts/normalize_cn_punctuation.py",
+      "sha": "425adb63c99d9d489cb8e9098d18a760890452f7",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

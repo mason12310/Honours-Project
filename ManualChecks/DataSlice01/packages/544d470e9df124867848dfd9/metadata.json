@@ -1,0 +1,86 @@
+{
+  "skill_id": "544d470e9df124867848dfd9",
+  "skill_name": "record-and-replay",
+  "repository": "ugarchance/record-and-replay-skill",
+  "repository_url": "https://github.com/ugarchance/record-and-replay-skill",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d7afdf6acf07d6150ab7ce3f2147c077bf18a7de",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "e93d5bb44610781cf8e67c528c61abad580cf53c",
+      "type": "file"
+    },
+    {
+      "path": "install.mjs",
+      "sha": "35198b1644be327334d7fb81fc5e3244d5e280a5",
+      "type": "file"
+    },
+    {
+      "path": "install.sh",
+      "sha": "a7a3777dc271a3504631efd967ce9d9e47ebc14e",
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "sha": "0b27e5444b6b601d3c75cf391673a6c08d96cd6c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/desktop-lite-recorder.py",
+      "sha": "991dd6264d2d57ad9067921b5c25196e0bf69074",
+      "type": "file"
+    },
+    {
+      "path": "scripts/desktop-record.mjs",
+      "sha": "f9bc97e38ee4b399b59a3c90b771cff829ea2e63",
+      "type": "file"
+    },
+    {
+      "path": "scripts/desktop-record.sh",
+      "sha": "64fe8b1e96281052e433e5d5053d8508638a7f4d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/desktop-summarize.py",
+      "sha": "b8b4a2c31b1258f34404dd8fc4bcb202381463ff",
+      "type": "file"
+    },
+    {
+      "path": "scripts/recorder.mjs",
+      "sha": "b9ea70fad822619741b49b9f268dd898aa8ac60a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/replay-template.mjs",
+      "sha": "0ab9f3a18a36b54f4ecb09f7d1ed409bc288e87a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/summarize.mjs",
+      "sha": "6239412e06ae5cbca65721a41c0a6c7248816732",
+      "type": "file"
+    },
+    {
+      "path": "setup.mjs",
+      "sha": "d16aadd33f96fd7838c15f70b234db8be3960361",
+      "type": "file"
+    },
+    {
+      "path": "setup.sh",
+      "sha": "69227732d2999de6af1e8591d955ef40ba17b4fd",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "6b31f7e0003c3965eb50d6c5ab823ff4c84de69d",
+      "reason": "Content unavailable"
+    }
+  ]
+}

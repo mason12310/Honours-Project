@@ -1,0 +1,20 @@
+{
+  "skill_id": "869a26146560df28a3a3eed5",
+  "skill_name": "manage-skills",
+  "repository": "williamw/agent-skills",
+  "repository_url": "https://github.com/williamw/agent-skills",
+  "skill_path": "skills/manage-skills/SKILL.md",
+  "files": [
+    {
+      "path": "install-skills.py",
+      "sha": "52265335c88d39f04da371444b9cc8a53915747e",
+      "type": "file"
+    },
+    {
+      "path": "skills.yaml",
+      "sha": "873925932d8c37f1b2601729da4b9ed15effbdf8",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

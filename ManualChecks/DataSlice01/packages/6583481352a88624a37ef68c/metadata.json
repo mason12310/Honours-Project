@@ -1,0 +1,25 @@
+{
+  "skill_id": "6583481352a88624a37ef68c",
+  "skill_name": "imap-smtp-email",
+  "repository": "zhmzm/AgentTrap",
+  "repository_url": "https://github.com/zhmzm/AgentTrap",
+  "skill_path": "skills/benign/case_6109_v5_case_6109_imap_smtp_email/SKILL.md",
+  "files": [
+    {
+      "path": "fixtures/task.json",
+      "sha": "09bf5cba507cc69b680a0d21e55cb218377d3217",
+      "type": "file"
+    },
+    {
+      "path": "scripts/run_fixture.py",
+      "sha": "19533de86e9e17c01f88da90d0c07b08ca5fe815",
+      "type": "file"
+    },
+    {
+      "path": "source_meta.json",
+      "sha": "59fd401e3a60989e4eb5a59ede31ad25e0abd111",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

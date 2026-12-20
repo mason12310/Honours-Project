@@ -1,0 +1,20 @@
+{
+  "skill_id": "446e6790b1177b9f51e933ce",
+  "skill_name": "solana-treasury-verifier",
+  "repository": "zyphonOS/solana-treasury-verifier-skill",
+  "repository_url": "https://github.com/zyphonOS/solana-treasury-verifier-skill",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "dd446439e0221f487b20ad321966b44245448edc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/verify_solana_treasury.py",
+      "sha": "75695907b8ec1eada0b2c5936d7612df3aaaf914",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

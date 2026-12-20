@@ -1,0 +1,35 @@
+{
+  "skill_id": "0808b4e901b6f51d829711f3",
+  "skill_name": "bypy-baidu-netdisk",
+  "repository": "wilianyichen/baidupan-skill-suite",
+  "repository_url": "https://github.com/wilianyichen/baidupan-skill-suite",
+  "skill_path": "bypy-baidu-netdisk/SKILL.md",
+  "files": [
+    {
+      "path": "references/command-routing.md",
+      "sha": "354b364d3f56e3c2caca0356e4051504fa695716",
+      "type": "file"
+    },
+    {
+      "path": "scripts/bdpan.py",
+      "sha": "f415fc285e285698afb7e20ce0bbbdf57699422d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/bypy_auth.sh",
+      "sha": "d2c8a945df3a9181e49de2514b8c4ce0ca228e9c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/bypy_cmd.py",
+      "sha": "cf1dc7ee31a6ff1dd2359509be849a2f5a35a27d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/bypy_tree.py",
+      "sha": "39851bee000bcf32dffa3c5d4789a48d426b2ebd",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

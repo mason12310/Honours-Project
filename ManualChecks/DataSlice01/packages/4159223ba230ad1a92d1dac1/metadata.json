@@ -1,0 +1,161 @@
+{
+  "skill_id": "4159223ba230ad1a92d1dac1",
+  "skill_name": "arxiv-doc-builder",
+  "repository": "ultimatile/arxiv-skills",
+  "repository_url": "https://github.com/ultimatile/arxiv-skills",
+  "skill_path": "skills/arxiv-doc-builder/SKILL.md",
+  "files": [
+    {
+      "path": "arxiv_doc_builder/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/_version.py",
+      "sha": "04bcb8fa65dec1776b6a6f4d293d8e7f4d823b0a",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/arxiv_id.py",
+      "sha": "4c163e9893e3891105e573d4ff450317a12262b4",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/arxiv_metadata.py",
+      "sha": "9cd97bd959973f4c11e036226a197700d335def2",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_latex.py",
+      "sha": "d1ac86102e77cf96f7818c92d2dc783c35542be1",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_paper.py",
+      "sha": "9142244b369a5102cb29366368000cd4beb53706",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_pdf_double_column.py",
+      "sha": "28bf95c22187b74b54bc3d9591df4150e8aa4a8c",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_pdf_extract.py",
+      "sha": "d0a1649ce209c8e6eaeefef7d0feedbe7351ffa6",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_pdf_simple.py",
+      "sha": "19843dd08c96bf7e3e63f85704eff5e876eee667",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_pdf_split_columns.py",
+      "sha": "6812bc3d2c68f072444c5fa51f80f8dec39b911e",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/convert_pdf_with_vision.py",
+      "sha": "a543ce4e3f391ca404066f0acc9d20e265f71f0f",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/fetch_paper.py",
+      "sha": "11e40fad48743320213c6686406e7f41dfd3df39",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/pdf_converter_lib.py",
+      "sha": "7e8bcbc7c9f43c914c85b92af0a002cd4cb65ee6",
+      "type": "file"
+    },
+    {
+      "path": "arxiv_doc_builder/pdf_image_lib.py",
+      "sha": "5988823c97a2b729724d00b22bb0d1b45f712513",
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "076671d50d1091269dbd07aa1f32314f18176832",
+      "type": "file"
+    },
+    {
+      "path": "references/arxiv-fetch.md",
+      "sha": "a7c908f3d09e67a779698c7fad94a3a222c920e8",
+      "type": "file"
+    },
+    {
+      "path": "references/latex-conversion.md",
+      "sha": "91411d0fc2bc0d5e7676901208437d95280bca13",
+      "type": "file"
+    },
+    {
+      "path": "references/output-format.md",
+      "sha": "26a761b8a9f10dc5ecd9336386a65d4282ab7a41",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_arxiv_id.py",
+      "sha": "31519ee5e7f25d5950db568f055cda4b43da57fd",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_arxiv_metadata.py",
+      "sha": "c42f94378bf28840d1afa79938ba6cf489f549cd",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_cli_contracts.py",
+      "sha": "a85930f9ad2e1682b603f714f2f3bbfb9147642b",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_convert_pandoc_bounds.py",
+      "sha": "00ff3f930b7c79d15642a7e982a29cafa3af40df",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_convert_paper_routing.py",
+      "sha": "fced25198c7410a57296fde74bc925c0a88d5b1b",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_find_main_tex.py",
+      "sha": "11436a6588ebe521f304297a3505139220a5c14e",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_packaging.py",
+      "sha": "029ec077272bc73a0a48d550a69c8dbc627245a3",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_pdf_converter_lib.py",
+      "sha": "b8c4f1dc3792c75d2188e132e7dd38b6c3e65a2b",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_pdf_image_lib.py",
+      "sha": "aac1100db90eb2baf9eb3aed35a56dcaedd2d3d6",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_version.py",
+      "sha": "710c2e9457c1fade3bb5f0536db89f4db4755bdd",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_version_drift.py",
+      "sha": "e4e30a7c7890258c39d28d2c06a3df4a531c09dd",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "uv.lock",
+      "sha": "92df602a9dd134d655ab64ec388446e653819b34",
+      "reason": "Content unavailable"
+    }
+  ]
+}

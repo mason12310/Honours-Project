@@ -1,0 +1,1670 @@
+{
+  "skill_id": "9c45d409e51b19112635c945",
+  "skill_name": "cs-paper-writing",
+  "repository": "wangjieadrian/cs-paper-writing",
+  "repository_url": "https://github.com/wangjieadrian/cs-paper-writing",
+  "skill_path": "SKILL.md",
+  "files": [],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "c5f8dbb31d762830c5785b899903e35f699f5991",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "51b9be025e2210919567eb44e15649385841fac2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "README.md",
+      "sha": "28b0e8355c870a95f8bfd59f9e11d835dcab5711",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/MODULE.md",
+      "sha": "866cb206554619d49e667848aa78079abc184c50",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/README.md",
+      "sha": "42296bbd00809a5e3cb4e194ae52994001fe59de",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/evals/evals.json",
+      "sha": "f6a39f1c62fa8d5cb7ff50b04d8c0739d506160b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/manifest.yaml",
+      "sha": "2c06b90b649c088cfa9472ab54cb284077c7dc59",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/references/journal-scope.md",
+      "sha": "9fa6240c97036aed0a1caba8641646c8c5f496ab",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/references/ris-endnote.md",
+      "sha": "d3ee7068675221e1666c6a492867494754db73b7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/references/script-usage.md",
+      "sha": "9d7e7455f5ace18e047a2c697f8474334acd984d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/references/search-strategy.md",
+      "sha": "e11e907ead0816043175dc84f0750e6da17755b1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/scripts/nature_citation.py",
+      "sha": "0140e3673d8bd9fdf418c461f1a6f61ab0c2ddea",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/static/core/chinese-mode.md",
+      "sha": "db50837e6b9bea55ea4351b3eaa847e842f57621",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/static/core/principles.md",
+      "sha": "57da9a1988b819ba29ed5da79ea87d95a84c8afa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/citation/static/core/workflow.md",
+      "sha": "a1d2ac68736570dd58af175f1f407b162e527556",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/MODULE.md",
+      "sha": "e2b62672fa7a57c9c1094c556fac9b1722cbdbc3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/README.md",
+      "sha": "4579a6fbe494b9c848eff4e61fd59091014f5b1b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/agents/openai.yaml",
+      "sha": "56c8ac0d09d63041b3fd832e0c98f93c3e3c7c26",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/manifest.yaml",
+      "sha": "8aeead783b4cb1a19dbd8c2f4bcf2ffa6828c813",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/references/chinese-author-alignment.md",
+      "sha": "abac9a81d6fd7d325c86594f8558252bc6934359",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/references/fair-metadata-checklist.md",
+      "sha": "f97e4b34b9025a8d0199074d27804c7d8a97e89b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/references/policy-principles.md",
+      "sha": "507d7b832a8f7ab4ff1bdefd231013057298a7b0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/references/repository-and-identifiers.md",
+      "sha": "bf5e6182a92e71d0a57d47a8dd3646275bd3bbe6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/references/source-basis.md",
+      "sha": "83cb7b85174d5c2825921eb9c06b219e61ea6a31",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/references/statement-patterns.md",
+      "sha": "2bcb86409d8758d3230f9f081524d98f26b410a8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/static/core/chinese-mode.md",
+      "sha": "4ba412641b4bbf9c5fb1633779a77f1ab4dc4c7a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/static/core/stance.md",
+      "sha": "1d2f42009a4df561731f493bed80f6a8bbbea7b2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/data/static/core/workflow.md",
+      "sha": "903235b8103776ae52a5b6d0d97b10dc2b24eae2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/MODULE.md",
+      "sha": "412c8f65174505dd74cda02ea7b3e0bcdabad948",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/cs/ORIGINAL-SKILL.md",
+      "sha": "49ee1eca28e829abc453a76126f9cb59f9f3e317",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/cs/aesthetics.md",
+      "sha": "d6519554f7e3ad2c21a0789ac15d07ef184acd4f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/cs/figure-types.md",
+      "sha": "2518fb592410f5da4470392b4317f2129304cd5b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/.gitignore",
+      "sha": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/MODULE.md",
+      "sha": "a1a1988a36af7d62b70581debc3246e077b14c35",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/README.md",
+      "sha": "18ad0ad191b62f4998cfa294b5d2d3614752904e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-01-bar-charts.png",
+      "sha": "3ef86d10be6ffc0f7ad91d92cda0d238e41cbe9e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-02-line-trends.png",
+      "sha": "cf4b7ef863f14a16b9196f358374a4384db42294",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-03-heatmaps.png",
+      "sha": "00886ec5d177ad39b6e83e94679c202ba721bb3c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-04-scatter-bubble.png",
+      "sha": "58f512b9302763f34993a9f89211c1dee8b1e701",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-05-radar-polar.png",
+      "sha": "02073e8b6761bf8c60b682b7039cf23131f45233",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-06-distributions.png",
+      "sha": "b594674e4783f0a8e95dbfb0500c6563881ce10f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-07-forest-interval.png",
+      "sha": "838ff49e28d1b99224e0d05b6cecb47a6421f5ac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-08-area-stacked.png",
+      "sha": "8bdf630e501a0ab12d1786e0b23e7483325007f3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-09-image-plates.png",
+      "sha": "aee27f298adcaa300d1ba70dc1283b7bd8bc2505",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/chart-atlas/atlas-10-network-matrix.png",
+      "sha": "654ea3eccc10ab14af71cf92f2bfc9feeeda50fd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/gallery/fig1-material-mechanism-rich.png",
+      "sha": "0d8477bc5d4ef2f9e462f2b3a092481a22b3f5a7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/gallery/fig2-spatial-imaging-rich.png",
+      "sha": "0b1828ec0028e74c8fac5ca9ed928b8b5a2885c1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/gallery/fig3-in-vivo-efficacy-rich.png",
+      "sha": "2eb64f5f9090702a7c8920102c2178425045724f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/gallery/fig4-single-cell-systems-rich.png",
+      "sha": "ae3cd86af792bdb6290d7b9c8fcc270dd40ff1c4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/assets/gallery/fig5-validation-perturbation-rich.png",
+      "sha": "047a48c167f9f73b4ce491c065ef30c259cecbcc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/evals/evals.json",
+      "sha": "8da8e49e84b0e0017a31fb4f7e06a8cbdebbd34a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/manifest.yaml",
+      "sha": "c831d3c75aad63b7039549c21e896b343f5725b3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/api.md",
+      "sha": "2737ea20431cfed64cc71e5b6336a7dc7b95b266",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/backend-selection.md",
+      "sha": "481a7b93e8c85eb381b239a33ba40269a048904e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/chart-types.md",
+      "sha": "c4d9144abb59001688c68791d3ee1bc47e868f90",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/common-patterns.md",
+      "sha": "c146c3a080b2305d7d7b6eaac7390e4306a33f14",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/demos.md",
+      "sha": "91c0c452e1f7f5b09412dceb9db4ad3ad37d16a1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/design-theory.md",
+      "sha": "4b1d1171d1fa8eb855ebe966291c032addb2c154",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/figure-contract.md",
+      "sha": "5917be725e126c45d491a819a665da580b66b2ec",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/figure-legend-conventions.md",
+      "sha": "f5375db91ac5bcacb094a0059ed91c22e55b3ba7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/nature-2026-observations.md",
+      "sha": "9f7601dbb9438138d1faa37f5f87870e7ef37480",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/qa-contract.md",
+      "sha": "aa5465f4525838aab23d1350601152c1d7a3df0f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/r-template-index.md",
+      "sha": "3119af00d44cc888ab492134c22c31154182dc32",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/r-workflow.md",
+      "sha": "4b4516a40a53ba7a9363df4b80ff85651af8e3a0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/references/tutorials.md",
+      "sha": "42139e0bcc3a09584aae93248c7a0482ed7a3b52",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/static/core/contract.md",
+      "sha": "af91e7d74548c7a0b26d1b4bf7738442c980df3c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/static/core/stance.md",
+      "sha": "b5555b829bc2c7056266fc060b6fd3c675be58ba",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/static/fragments/backend/python.md",
+      "sha": "5395b8aff5b523181f05fa5d5c723c969fab5b69",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/nature/static/fragments/backend/r.md",
+      "sha": "e1fec2fc1fd4e1074cf1ca965043949afdcdbfca",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/ORIGINAL-SKILL.md",
+      "sha": "212a6088c115b8903885b80f2b54a2c9b52fef7f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/README.md",
+      "sha": "0c7bc1c5b92234322a841994be6085591e087e7b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/chart_selection.md",
+      "sha": "547e3ed795beb8c52c40d56107dd368e729f31d8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/data_profiling.md",
+      "sha": "afb50d0afc6b36e43f6537324af78ec22d2968d8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/journal_specs.md",
+      "sha": "b28162888c0bfc378b2292dc0356f5d7aaed674a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/plot_recipes.md",
+      "sha": "5d5edc17fa173f367e98839f27f6c3d2f5ad8cf2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/publication_checklist.md",
+      "sha": "2dd61367123aec7974d133d36bc9b6c204a30f6e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/visual_review.md",
+      "sha": "62a2d1b8ab54fdeacbfb972474d3c6c4b8f7527d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/references/viz_pitfalls.md",
+      "sha": "68fc0245ef4faf4e1f336a4d5fd432252a53bfe5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scipilot/requirements.txt",
+      "sha": "7f194bb3314bf45682386d5a6a65b677bc14ef55",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/check_figure.py",
+      "sha": "30d4bdeed5694e8690031235744d76093ee4176a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/export_figure.py",
+      "sha": "a3a4df7580f8d4275d822424a11aaa9f6f36df11",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/layout_tools.py",
+      "sha": "4eb29f13cea9bbe2e507919bb0412b9e2647d1ae",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/paper_style.py",
+      "sha": "280439dccab78d98c3bb5c30149bae0bcfb398fa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/profile_data.py",
+      "sha": "7bf54ec4ceb438974f4238e4b4ed4a13cd09ba67",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/setup_style.py",
+      "sha": "35c5d3a8fb99b3477c544dccf331bb4d81af7657",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/figures/scripts/visual_qa.py",
+      "sha": "02ec9fb6c9300986bdf4e5b257b96e00eb13e89c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/MODULE.md",
+      "sha": "b545923c6358bacf937e04477626770e083e6d2e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/README.md",
+      "sha": "6c4a743a92f97ed3e4829526289185f426ee777f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/evals/evals.json",
+      "sha": "a01fc5ec592f6d92896e1b3078267a36ac97f47c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/manifest.yaml",
+      "sha": "dab758ba8aa86b19539f34dc80ecffd2770f9ab6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/references/cn-patent-drafting-guide.md",
+      "sha": "85d07fcf9791f0b1c5aab852271a510af76c542e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/references/corpus-derived-patterns.md",
+      "sha": "982a0f8adb880eddacda48afda71dd2a1951991b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/references/corpus-pair-audit.md",
+      "sha": "c3f292aa0c2b3a0898a813bbadd6422eb227ddd3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/references/draft-schema.md",
+      "sha": "9ec4a1e0cc04a3615f8e119a7b0fa41cb8a749e3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/references/patent-figure-guide.md",
+      "sha": "c1d7ffe5406d8f62082f054805ad88c0f669ca3e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/requirements.txt",
+      "sha": "d3d72d857c52a01ccbb869c060385f8c257b9d8d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/audit_claims.py",
+      "sha": "1e87e17ad2dae1299c6adf03b67fefd73563a15b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/build_patent_package.py",
+      "sha": "723542c459de4cab74519c25d3f32306aa6638a7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/extract_pdf_text.py",
+      "sha": "fed172cc0561714c79cf373c3227e75ba1520126",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/init_patent_project.py",
+      "sha": "7157499770b9bdfe2a2ac172d054f5e2cec6ced2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/math_to_omml.py",
+      "sha": "e0b1420011d9812c8400a1d7a2a69d24c5873439",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/render_flowchart_svg.py",
+      "sha": "8e95b06aa072d26fb7ef5c026f4d2695a6e477e2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/render_patent_docx.py",
+      "sha": "830d3c8eb0724e2f3b041925ed30abfcf69c320f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/scripts/validate_patent_draft.py",
+      "sha": "d05a07c266cbd94815a8dddb3e016bf6c1e007e3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/core/output-contract.md",
+      "sha": "c49738be31d2ac4887983afbc209627fe8943693",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/core/principles.md",
+      "sha": "fbf7edcf13a2ea065b301f2f2bc76f8cf2a11b8f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/core/workflow.md",
+      "sha": "dfbcd2171a387d116cf72bb5bc7206c67995d017",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/invention/algorithm-software.md",
+      "sha": "ebe020af0979382b31392e9784fff90d38aae53f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/invention/apparatus-system.md",
+      "sha": "f75f0c014e89936935b69cc799411a5e724e61b3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/invention/mixed.md",
+      "sha": "796c824ed1c92cc38e2c772b7b7acc721770dbb3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/invention/process-material.md",
+      "sha": "b10e340d941c5ba62dda0e6360a59d09751547f5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/source/mixed-project.md",
+      "sha": "78d35ea18c64127a3c4519f192eedecfe0ae47ee",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/source/pasted-text.md",
+      "sha": "e844354b257e8e0a643985c09825b9ccd4828a95",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/source/pdf-text.md",
+      "sha": "c9545f668fb431ffe7c60b3aa7a0e578198cbad4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/source/scanned-pdf.md",
+      "sha": "69c6472cdda14fee4ce429267d05c754a89b7d92",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/task/claim-set.md",
+      "sha": "45ea5eb2bdfa0d00b6e1f0b7c37edc5e0b3bbf05",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/task/disclosure-analysis.md",
+      "sha": "f69105275f70ed2ad87fcac21d75d4d93159be37",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/task/full-draft.md",
+      "sha": "a74cc3aeede4141684d4af551d695c3bb3bd8e47",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/static/fragments/task/paper-patent-audit.md",
+      "sha": "9dfbbcdb696ff91d4d1b37cea94d58a0f8e38947",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/patent/tests/test_validation.py",
+      "sha": "5d4dc9735341a5a6498b357a7377d8c430787121",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/MODULE.md",
+      "sha": "415c336e6d18244c36c694dcf9e72a368241a013",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/cs/ORIGINAL-SKILL.md",
+      "sha": "e0d370a900af92accf87fb6f9ccbd46716eb0706",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/cs/audit.md",
+      "sha": "4b68fc8942ddfe2e4549a0b4cfa57ef0f03848de",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/cs/structure.md",
+      "sha": "f05983b27b14f0c5368d543860a7bff110c7ccb5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/cs/vocabulary.md",
+      "sha": "e94621880740172f554b7f530d322a2a3436b2c7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/literature-grounding.md",
+      "sha": "13f9c7c619fcbb9d9a156469b20e3745396389d4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/MODULE.md",
+      "sha": "3a6d277122098338eb1321c47affb54899ae42ae",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/README.md",
+      "sha": "bdbc9d461591bc168e749a2b7fbd2746f4e35fd6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/manifest.yaml",
+      "sha": "84b54a38f4e05a052e828acb02b783cff61eec2c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/latex-layout.md",
+      "sha": "6a922393806477dd76fbf78d88a09e31ba6d378a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/nat-comms-2025-diction.md",
+      "sha": "250bc881ef00a727780f0b530005b3a26ac7aec2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/phrasebank-playbook.md",
+      "sha": "360ae4da0d7691d3131f8366d44e46954ede594a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/published-article-patterns.md",
+      "sha": "d84bb574dd68366d9253b800ada6a37de63c2af4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/section-moves.md",
+      "sha": "0699fcf9db4da600450829f2feaa9fbbac4d0f60",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/style-guardrails.md",
+      "sha": "b93d1dc9b704f892adab5a06aba42cab4f4dd25c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/references/writing-strategy.md",
+      "sha": "a2a5543f47571d1683930d8dd3e47ca198e64a11",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/core/failure-modes.md",
+      "sha": "a62fc155c840844becd76e480e834fcb1505e13f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/core/output-format.md",
+      "sha": "1d8c3c8a43a29db1305b693248d3dc5cc64fc7d4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/core/stance.md",
+      "sha": "ef1ecc4da229acd37b0aed91de72d62d7301d552",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/journal/generic.md",
+      "sha": "721427161a161f59b85d5b253b18f276280b9e2a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/journal/nat-comms.md",
+      "sha": "2ec488da67b1ac0b9ecd935b76c12c08c0002b76",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/journal/nature.md",
+      "sha": "ab8cbb2e2f71ac4f074a0beb30697c5a177a394b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/language/en.md",
+      "sha": "35f99a3c93a54bcd592b226e2c2605e7829a9947",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/language/zh-to-en.md",
+      "sha": "2581709b28bc1637dc6d28cfadc19afdf7179671",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/paper_type/algorithmic.md",
+      "sha": "5fc5c08c218b85a76570c886d3cbc74d5fb4de67",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/paper_type/hypothesis.md",
+      "sha": "adf72fcd3a38bbe8dc03271a85a78db7d59826a9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/paper_type/methods.md",
+      "sha": "f91c9e444628c7451acb6be62f77aae3518bd681",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/paper_type/research.md",
+      "sha": "7d9a9754b5710310ed619576346830d634c5b74d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/paper_type/review.md",
+      "sha": "28134848bd7e0d3104c9aa5e2b293bc894e3163e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/abstract.md",
+      "sha": "c2d1e85ebf01b4ed1bf5091451397e2bc2ad346c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/conclusion.md",
+      "sha": "08ba6496ca6dda9f485a043b4a176236e41c32e3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/discussion.md",
+      "sha": "c729d1466077ea1ae1459de671fdf69a651b022a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/intro.md",
+      "sha": "1a32f156bbca8d895774165e529643f82a1aacb3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/methods.md",
+      "sha": "1eb22f5b03901a654bbd7745bf70dc8e2e35cc2a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/results.md",
+      "sha": "832ab7972dbf0f639bafdff3de39fc7eb7362ff3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/polishing/nature/static/fragments/section/title.md",
+      "sha": "32418affa64a55623add2c49bc8f02f3a368047a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/MODULE.md",
+      "sha": "afe1b386a41dcf9c4ab060bfc3552fd83d1308e6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/README.md",
+      "sha": "6fd92e665c5e5e2e9e6b6dd50558e65bccb55a07",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/manifest.yaml",
+      "sha": "2444094e12b9a0acc28ecd26e4a3b9daed9e3250",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/references/design-and-layout.md",
+      "sha": "93e7f539265d9b76b28417a462b22c7a4f2b0799",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/references/figure-assets.md",
+      "sha": "4683b76099e0e1c4f258965625c3e68f1ac9ae35",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/references/self-review.md",
+      "sha": "a6d08d1ce39cadae9ca8163b28baafa28d6767cb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/core/output-and-quality.md",
+      "sha": "1d0d9157f0799b428f6f0a19054aad63b658c1bb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/core/principles.md",
+      "sha": "5aa13a5a2ba2fa46896b28a3d24dc6c3bab260d7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/core/toolchain.md",
+      "sha": "9e8e84319164e325e020afe57a7e747662826f90",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/core/workflow.md",
+      "sha": "7d73ec0d6864bb8b145173dd707c91b03355abd6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/fragments/paper_type/clinical.md",
+      "sha": "fc078a7c88d8442ec3a5e1a774a9c2e18e6c2ccf",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/fragments/paper_type/discovery.md",
+      "sha": "f386495a82f8d2e9c72093bb5fe08317033049a0",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/fragments/paper_type/materials.md",
+      "sha": "7f075b4e420b24a039a263f68993b7835a0c863d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/fragments/paper_type/methods.md",
+      "sha": "c314cda6d1717a4464e2d244af896918393e449f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/fragments/paper_type/resource.md",
+      "sha": "38e65e7c264ffaa2b2cb76cb3bdbb3c314dbda08",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/ppt/static/fragments/paper_type/review.md",
+      "sha": "e698678af62af652c1d7af51a3565e7e697b990a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/MODULE.md",
+      "sha": "86060a103d740a0c6e6b0abadcf0687a759beea9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/README.md",
+      "sha": "1dfe9e24534128796fb6052ea17e11f02d76b680",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/evals/evals.json",
+      "sha": "9a40b575550deab32602d02109b0422eedeb2d4c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/manifest.yaml",
+      "sha": "9118447c2dc34f89e1068f98e5358294a21384a7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/references/article-anatomy.md",
+      "sha": "0c85335fec334fff4454ca73685412d2530dcb06",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/references/figure-extraction.md",
+      "sha": "f256f06b2603b56237769293d5b984431df78b9f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/references/grounding-rules.md",
+      "sha": "8939d01fa72781b369dc4c9abff3f622b344fc6f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/references/output-spec.md",
+      "sha": "5bb9eac07e9e53b33a3056fff76956af841551ae",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/core/output-contract.md",
+      "sha": "cc4978300561558b57754f2ff2d546938c3b9c33",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/core/principles.md",
+      "sha": "d0838dd2d3372e1f669ad8f02e79be7b165e9f98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/core/workflow.md",
+      "sha": "a38d3d96bca872bd55c02ea7731815f223b71e76",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/fragments/source/doi-arxiv.md",
+      "sha": "fe80d70b4a50a1ad1cca54c900bcd14ab545fdd4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/fragments/source/html.md",
+      "sha": "698682ee4e2136755cbb8f0e97c660d4385accb8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/fragments/source/pasted-text.md",
+      "sha": "1ff617451195a38890eec2ce20c5f5d06ddcc286",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/fragments/source/pdf-text.md",
+      "sha": "d4526bcfceec971d45dfc9e882ab5bc06b6dddc5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reader/static/fragments/source/scanned-pdf.md",
+      "sha": "94a5eea1641a6b5484f618a18cd0580a6f2f6032",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/MODULE.md",
+      "sha": "7344919530a7d98532b17c974e431bc62cc6a0a8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/README.md",
+      "sha": "c61322f75d0198b6f345f4acf82146fa1cff4028",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/examples/conflicting-reviewers.md",
+      "sha": "79e1ac107b2f974be5f435ff7d8281b80e1f3979",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/examples/major-revision-with-missing-evidence.md",
+      "sha": "294bb028fdb7a45ce9e38bf630b5aae964b2d826",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/examples/minor-revision.md",
+      "sha": "20bf3a0f3b101525c3e2b517a6628a642f8598dd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/manifest.yaml",
+      "sha": "e048c00d46dc781cd66366f23410903e4254018b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/action-mapping.md",
+      "sha": "d22f6ab3d42aa75433b7ee40a21ad27b20fb6629",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/chinese-author-alignment.md",
+      "sha": "8b71c636568bbb3f73c78782d16db070c14693a2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/comment-taxonomy.md",
+      "sha": "ce8c44b18825948f74c5cc7d80a2934004f8127c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/difficult-cases.md",
+      "sha": "df784ae6ae163571adf7d3d01c366e1fa4f36411",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/intake-and-routing.md",
+      "sha": "633241e891255ef81d45087aff612205673c83af",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/qa-checklist.md",
+      "sha": "b09ea8fbc57684d3e78ae271fbbb5b4ad538bd42",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/response-structure.md",
+      "sha": "ba1ddbdf0aedbe82c4cf7aec902061f2b767bc62",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/source-basis.md",
+      "sha": "73575636fb2b6feee7c6adf9f6105d0113dda827",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/references/tone-and-stance.md",
+      "sha": "02fbcca000eeb9ce993da7a76d4defdc3d4c602b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/static/core/stance.md",
+      "sha": "9ca1dafe6dbeffe03de5eb23ef06c71c7bba9ef2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/static/core/workflow.md",
+      "sha": "f92f45796048a987ea03b694ec019f671aea2418",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/conflicting-reviewers.md",
+      "sha": "afb68824c47b953414be925a60f1941f7ac0747f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/defensive-draft-audit.md",
+      "sha": "c02e5c8a8a900d2789c263bab072898ebdf68407",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/evaluation-summary.md",
+      "sha": "b92d7b03ce698bb8458faacedd2b7f63f74a5f22",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/impossible-experiment.md",
+      "sha": "e43af452c12e80e84cba6fb765dafa756fa2d5ec",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/major-revision-missing-evidence.md",
+      "sha": "8e099872175f3e229d55d20d1b6f6348cbf0b62c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/minor-revision.md",
+      "sha": "94bc504542f035394de34c0a0dbe0a1c27a1c0a8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/response/tests/rubric.md",
+      "sha": "c2a1633e6de6ee7098073578a479688ffaf31142",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/MODULE.md",
+      "sha": "e9f63db4a71511ee853354c63d4f5c19ec2fcd4f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/README.md",
+      "sha": "ec0c9d4211fe0da2ccde4deb321bdee3d2153a36",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/editorial criteria and processes.md",
+      "sha": "211f1d455069e74502412d1a386e675641327a39",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/qa-checklist.md",
+      "sha": "0debd587e9aa2e948bf596ed21f5960ca3a6c6e2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/report-structure.md",
+      "sha": "fe18a0991112ae34e3153173f3a7b357b8b00410",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/review-axes.md",
+      "sha": "4c75128da3597f4ac51a2feff8f2c9f7820dd3ac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/reviewer-workflow.md",
+      "sha": "85137a07c9afd3b1e16c6348330becd75096353a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/role-boundaries.md",
+      "sha": "fe0e2cc04778c0ef2758e179b98c028e98ad01f4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/reviewer/references/source-basis.md",
+      "sha": "4cc6a8f6aee12777d4899f2dfe3aaae00348fc9e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/MODULE.md",
+      "sha": "f0c03532b569b47315ad6396fea7e9d7dcffb9c6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/README.md",
+      "sha": "00188dde06db6e6708979103a2c86ca091eb424c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/config/mcp-snippet.json",
+      "sha": "376248e30805598d6a093e2d7a32d5040c400365",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/config/settings-snippet.json",
+      "sha": "fbe2bbeee8312ed87a82e75b5ab26fc4f84c08b8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/config/triggers-academic-search.toml",
+      "sha": "487b68d4b9ce7d7ebb3fbfa9f2dec842a6c42068",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/install.sh",
+      "sha": "c64c0a3388a6e95860232f0eda85f0fdc937470d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/manifest.yaml",
+      "sha": "ef1262ec1ac636a71a684812c7226b52313f93eb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/README.md",
+      "sha": "b2bb1fa178b3ef47783247e076a7169ec3ceb60a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/academic_search_server.py",
+      "sha": "d86a6a2cf5766f9a7e2af6a398cc5f9119a89e98",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/config.toml",
+      "sha": "83df362e7d51a9f84336e558340147145c921d93",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/requirements.txt",
+      "sha": "a29502ce5fb17a36e72861ec3b41989ecc3fe423",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/__init__.py",
+      "sha": "dc936cb94ee08ba99d11c529c16db002bc3f6fb2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/arxiv.py",
+      "sha": "7c70769f43f00478ec985db45868c4559661bef7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/crossref.py",
+      "sha": "6b74598c36ab861914585ff6dfbacfdc0f2fe25e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/elsevier_common.py",
+      "sha": "ed9115d4dcf65825bdbf9d10d627a16d5137e99c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/pubmed.py",
+      "sha": "39e6ef8d8f462d2b18c5c6fe51ae2905f2e50734",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/sciencedirect.py",
+      "sha": "fd35433d0db5a691e5dc2454f57751345b79d231",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/sources/scopus.py",
+      "sha": "91c95c0d5e6180fcfcc6b7e446c2a45bceaaf82b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/tests/__init__.py",
+      "sha": "44d955a392492098b976c136a9c4cfe44509aec5",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/tests/test_elsevier_live.py",
+      "sha": "3a981c91e20ae77c066df9740dc7e8a440b4b66a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/tests/test_mcp_tools.py",
+      "sha": "d4bbcc50d3b6e9a4fc98a5ffa41e259be3c34666",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/tests/test_sources.py",
+      "sha": "dfe6b4559360ad7564d0d414513243aafca45863",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/utils/__init__.py",
+      "sha": "bed04dac579b8260dd19e9ca1ce8dd6122219651",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/utils/config.py",
+      "sha": "49f9e0ce59f8debdec5dc5113971cdd91601b2c4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/utils/errors.py",
+      "sha": "29f8356b12a5c30aa450171fe9a8ccf6082f9e32",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/mcp-server/utils/logging.py",
+      "sha": "5ecd9210816d293af7ff907baa98a9744142eb7f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/citation-parser.md",
+      "sha": "d348fea627c0b433aa4f284973929969318f0de2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/dedup-engine.md",
+      "sha": "183f044488412b8acde2da63d2f57a7496638e5d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/pubmed-28344011.bib",
+      "sha": "82bf815645ebaa1e52f00483a5576ca890d39a2e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/pubmed-28344011.nbib",
+      "sha": "8cfdfd85f0b4595ae0e84bb5b1558a00ae7f6d52",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/pubmed-28344011.ris",
+      "sha": "81a35cdaf72360f800d295b239e5bb407d725b04",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/ris-bibtex-format.md",
+      "sha": "ef75e626da16457dff80087fc6cf4b9f000b7b1b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/search-strategy.md",
+      "sha": "746a41ca52be996407febb7a17bf1eeae2134962",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/source-tiers.md",
+      "sha": "3851c858a75b98fe42ca134de5425e7d1052020c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/workflows/wf1-multi-source-search.md",
+      "sha": "f6583b3d0eddc13ebd07eed2b8d82bcbc67a58ad",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/workflows/wf2-citation-verification.md",
+      "sha": "4ee7681a55872cb1ea2f0a0221501ff2e2dd75da",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/workflows/wf3-mesh-strategy.md",
+      "sha": "ba20418814b5ffe659f372df69462eaa393a5709",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/workflows/wf4-citation-file-mgmt.md",
+      "sha": "b5034bd4214f8a69f596bdf5a73338de1856617c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/references/workflows/wf5-reference-mgmt.md",
+      "sha": "654a1dd2a5b997619eae063555a1aa819394fce1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/scripts/academic_search.py",
+      "sha": "18f00da52ad5b53d099feeafe7da00c9ffec1c4c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/scripts/converters.py",
+      "sha": "426fb4f7ecb613fbf94ce805096e6256abad6bbd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/scripts/format-converter.py",
+      "sha": "f3a2597d0a83f0d27ff4973a7fbf0294b101bb18",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/scripts/preflight.py",
+      "sha": "1137d80ec9cae4099c36502c8b415cd22cd7d324",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/static/core/routing-and-ops.md",
+      "sha": "6b8a7e533fc349adda406b2ba00a4558d71a8d5a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/search/static/core/tools.md",
+      "sha": "954ad9aee227624a1997deb801f1790feb4246aa",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/MODULE.md",
+      "sha": "0e1dfeb7ab070decfdc6ef7316f263e990dc0b79",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/README.md",
+      "sha": "96ae0f4387e11f5704836d2762824c80582bd7b3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/agents/openai.yaml",
+      "sha": "14b87437f770d781af4bebacea8d1b48bd6eaec8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/manifest.yaml",
+      "sha": "95f031ec906e7bb66aade6c713be56718b931b17",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/abstract.md",
+      "sha": "73f687e78bc88bdad2fbdc723d398a75f7ffefc1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/article-architecture.md",
+      "sha": "97de24210299db3f4e776917d0212a5d0aad669c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/chinese-author-workflow.md",
+      "sha": "7800b420dd8b19166a9f10698b88473f0f22d956",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/conclusion.md",
+      "sha": "60209f9f1442847724efa36c9465888fa148048f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/abstract-examples.md",
+      "sha": "ccc112aecc03c7127fdc56b25911bded4832db17",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/abstract/template-a.md",
+      "sha": "8b58534065506402530f60e3d923f0bc85512110",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/abstract/template-b.md",
+      "sha": "ae7ee9de59729d42e58c2de1abf857fa813771e1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/abstract/template-c.md",
+      "sha": "3865325c919788b1168a7007e12f732d1efe42a2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/index.md",
+      "sha": "3babc90d5dafb9cde6ba1ca549c27976d34b484d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction-examples.md",
+      "sha": "d3aed2ee3fe291b7fa29fc864b85ab8c6584d830",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/novel-task-challenge-decomposition.md",
+      "sha": "de159627ddec1f744b2d4343432f328800e9950f",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/pipeline-not-recommended-abstract-only.md",
+      "sha": "e508e53b2fec103d8c66cd203f9d67d5c59d9b7e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/pipeline-version-1-one-contribution-multi-advantages.md",
+      "sha": "a5ce72d8bfeb032717467552637e10f65e95e842",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/pipeline-version-2-two-contributions.md",
+      "sha": "aeff8fc7c41ca690cbf9878b7bb0428db3473554",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/pipeline-version-3-new-module-on-existing-pipeline.md",
+      "sha": "becdcd05a8d1f0eb90a664e2e39343ea39a02f81",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/pipeline-version-4-observation-driven.md",
+      "sha": "254a5b1e826794cdf18797a4a2c3ba39933b192e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/technical-challenge-version-1-existing-task.md",
+      "sha": "831dedb49b2d1c40ec5b86ae8722ac55165e9081",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/technical-challenge-version-2-existing-task-insight-backed-by-traditional.md",
+      "sha": "3eb078e44a7bb27c1f8cf2e0681d1d9e1d610995",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/technical-challenge-version-3-novel-task.md",
+      "sha": "fde702ad3f8649fb6c7af4b4bde9c93760c56027",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/version-1-task-then-application.md",
+      "sha": "75e91bfa9a154c42aa4b6119141e3e091b064364",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/version-2-application-first.md",
+      "sha": "9550e3a36ea910d490cd443cea4ac906919c99b4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/version-3-general-to-specific-setting.md",
+      "sha": "b56dcb610ad763eb3092294b6c70c0fd7b3f6e80",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/introduction/version-4-open-with-challenge.md",
+      "sha": "f310a238beb734daffebfb3a55ab6c283961bb4d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method-examples.md",
+      "sha": "948e69d1bc6ef06f6013d54b19d4820b83f0f046",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/example-of-the-three-elements.md",
+      "sha": "df9d8ec6a60abdc55fae032d971f444ce978b967",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/method-writing-common-issues-note.md",
+      "sha": "f701c6c4b6f02e2ed4f7a57e3aa8e5f049dd19e8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/module-design-instant-ngp.md",
+      "sha": "255ac212bd1f8a087a9743f0eb079fd6874d2eb4",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/module-motivation-patterns.md",
+      "sha": "d85d88fbe8dac360a98f0e655c52cff4719ace29",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/module-triad-neural-body.md",
+      "sha": "91b5dee3db8752fd7ba197ceddd28fc5f4b0ffcb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/neural-body-annotated-figure-text.md",
+      "sha": "249ed0b6e74a505c10d915d71841af717d3baeac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/overview-template.md",
+      "sha": "ca9cbfe750568994a2ab9c5242818802586b2022",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/pre-writing-questions.md",
+      "sha": "8a971c06de255bed689f9ee36b0ce38e500239af",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/examples/method/section-skeleton.md",
+      "sha": "07eee76e9a1e182afb1ccfc121fa1864aaff9ffc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/experiments.md",
+      "sha": "5b42791ea13e32f3c6322ea4428662296ef387e7",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/introduction.md",
+      "sha": "d678070ce8f4d6ff3764f3c5103fdd49a21755f8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/method.md",
+      "sha": "667fcfe3b7f59e7885b1ba1031a26377dc6f489c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/nat-comms-2025-corpus.md",
+      "sha": "983d08d4295a1975d9f621aab11ffadb84ff0c31",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/nature-summary-paragraph.md",
+      "sha": "d9d86a3f325dae5dd55162e6199822a0a7893de3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/paper-review.md",
+      "sha": "1b83e216c89c9b64ed48fbf767d26ff0b3cb4183",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/paragraph-flow.md",
+      "sha": "dccc564c4a89379b089ae3652cbc7a3b46543aa3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/references/related-work.md",
+      "sha": "dff0c70908292e55782c8a76c087658b5a3f3f64",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/core/output-format.md",
+      "sha": "24242a096ef258c0e8d195aba2e521d2af1cac29",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/core/stance.md",
+      "sha": "f8135996d4523687a3abeddef2c71771d37521d9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/core/workflow.md",
+      "sha": "c2f9508a8b50e65ec3ec96fb4c8adad20f8a5a31",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/journal/generic.md",
+      "sha": "7e257afababe2d1ee0704cab967a321e07015ab8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/journal/nat-comms.md",
+      "sha": "9bddaf492532daa5315676ae80246492f1267190",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/journal/nature.md",
+      "sha": "e11f3061fd7791bccf910ff67e2c8e483af28178",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/language/en.md",
+      "sha": "13e3d96530455c49436e9eecabab7c6420da4d1e",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/language/zh-to-en.md",
+      "sha": "e955e26cf0f050152dc2cca408c91f6f01d5b520",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/paper_type/algorithmic.md",
+      "sha": "fd213af4a70e4a5f8798ef626bc635193fef6267",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/paper_type/hypothesis.md",
+      "sha": "067b5d84206c040e423877e16d5a1e81b92d1959",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/paper_type/methods.md",
+      "sha": "0c4c4c74f957d6131f6ccb88c732abbb9ff3f404",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/paper_type/research.md",
+      "sha": "d9aedd749987596bc5f03512284e924ed89c3410",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/paper_type/review.md",
+      "sha": "c15e138e0119bfac4bf3f17614ca6c4c799ff07b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/abstract.md",
+      "sha": "f24ad9a99e569ee3c28636be1737e65d73d8cd63",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/conclusion.md",
+      "sha": "38ce0b35432d96276e3edb26de38f2876b0e5ae9",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/discussion.md",
+      "sha": "f0287678f78c141a6ee56ad13a2500db01bd648a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/experiments.md",
+      "sha": "bf424f320dcb29d6a89475e34a686395775ee0fb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/intro.md",
+      "sha": "27f73139eadd15b417ff168e91e24aa7b2bbee40",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/method.md",
+      "sha": "3221d8198039a6142582a17678e00dcf7a6cddc3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/related-work.md",
+      "sha": "8116d5a0af2b8912ac3ae4d64d8625e65bf3f245",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "modules/writing/static/fragments/section/title.md",
+      "sha": "724e94ccfd6e4c1e97e6a7313fb9cce8ca67a80e",
+      "reason": "Content unavailable"
+    }
+  ]
+}

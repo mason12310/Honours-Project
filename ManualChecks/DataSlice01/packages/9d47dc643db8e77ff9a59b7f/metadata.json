@@ -1,0 +1,45 @@
+{
+  "skill_id": "9d47dc643db8e77ff9a59b7f",
+  "skill_name": "active-jira-report",
+  "repository": "x2Gan/active-jira-workflow",
+  "repository_url": "https://github.com/x2Gan/active-jira-workflow",
+  "skill_path": "active-jira-report/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "88334e4fd857e7ffcff85f3165c1edad3f7f9784",
+      "type": "file"
+    },
+    {
+      "path": "references/active-jira-rules.md",
+      "sha": "4c484eb442f03afc7cb556c6383cfc39f13541a8",
+      "type": "file"
+    },
+    {
+      "path": "references/reporting-patterns.md",
+      "sha": "bda585494033cffd9f403c94ab9ab90e355289be",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate_stale_jira_report.py",
+      "sha": "8a98c132969a40d27268d9257caca78a1ce7b19e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/publish_stale_jira_report_to_lark.py",
+      "sha": "fd620e465662c4ec7810b901a255a5331f5538c4",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_generate_stale_jira_report.py",
+      "sha": "243d67dd9515af32452613792237e70cf2476f71",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_publish_stale_jira_report_to_lark.py",
+      "sha": "ff17a563ea0ca27ad0450ff2f0c758c5191550d5",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

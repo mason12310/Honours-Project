@@ -1,0 +1,7 @@
+{
+  "name": "band_extract",
+  "group": "atomic",
+  "description": "从多光谱影像中提取 Red/NIR/SWIR 等关键波段。",
+  "output": "bands",
+  "version": "0.1.0"
+}

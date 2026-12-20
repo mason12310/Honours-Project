@@ -1,0 +1,40 @@
+{
+  "skill_id": "e126897682590637947f53cc",
+  "skill_name": "fine-tuning-with-trl",
+  "repository": "webdevtodayjason/subctl-rust",
+  "repository_url": "https://github.com/webdevtodayjason/subctl-rust",
+  "skill_path": "skills/trl-fine-tuning/SKILL.md",
+  "files": [
+    {
+      "path": "references/dpo-variants.md",
+      "sha": "5623b9ab8473d2b82038d55f23870bdb650da885",
+      "type": "file"
+    },
+    {
+      "path": "references/grpo-training.md",
+      "sha": "a22bd40945db0607cdde68b414c0258bacd5fc7e",
+      "type": "file"
+    },
+    {
+      "path": "references/online-rl.md",
+      "sha": "87f46e91fb23adbab5700f66c7bc8dba42d25e0b",
+      "type": "file"
+    },
+    {
+      "path": "references/reward-modeling.md",
+      "sha": "3b59695b19d8ea2946aebefad522845e76ce4fef",
+      "type": "file"
+    },
+    {
+      "path": "references/sft-training.md",
+      "sha": "cd4294c63b60208691ee5d74cf68eac5d20c4bbc",
+      "type": "file"
+    },
+    {
+      "path": "templates/basic_grpo_training.py",
+      "sha": "8ad45dfcf4ea67ce8304702eef947b7ee525d2f7",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

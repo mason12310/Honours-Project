@@ -1,0 +1,171 @@
+{
+  "skill_id": "07c47a0b8d037a9b92243953",
+  "skill_name": "social-media-publishing",
+  "repository": "wisdom-in-a-nutshell/agents",
+  "repository_url": "https://github.com/wisdom-in-a-nutshell/agents",
+  "skill_path": "skills-source/owned/social-media-publishing/SKILL.md",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha": "d4c8e00c9e92b5626c3183075cfded43189a8765",
+      "type": "file"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha": "a11fe44206b56c33955fa11c0c5444d1a89707f5",
+      "type": "file"
+    },
+    {
+      "path": "references/blog/publishing.md",
+      "sha": "3d2be568731df901f676c3f77b872d5eb68727a4",
+      "type": "file"
+    },
+    {
+      "path": "references/instagram/posting.md",
+      "sha": "0ab72eee470ef746d4b1510a5bad85828951a149",
+      "type": "file"
+    },
+    {
+      "path": "references/linkedin/auth.md",
+      "sha": "993fb8bd4ee13a1ba6b6dd0ce30d077663d5a3a5",
+      "type": "file"
+    },
+    {
+      "path": "references/linkedin/community-management.md",
+      "sha": "e72402e0cb5210ca217d2333c600b20cdc40a610",
+      "type": "file"
+    },
+    {
+      "path": "references/linkedin/copy.md",
+      "sha": "33cd16be6a4071c374908116149d26c0412e0e03",
+      "type": "file"
+    },
+    {
+      "path": "references/linkedin/posting.md",
+      "sha": "38e4fd4d2ecaaf4e8b45c574824177e5ff158a90",
+      "type": "file"
+    },
+    {
+      "path": "references/reddit/plan-schema.md",
+      "sha": "be3a2966d5701a42db730b1c917fbf6c056a8205",
+      "type": "file"
+    },
+    {
+      "path": "references/reddit/topics/codex.md",
+      "sha": "e3eaa7d9989733aacf678e3285780f62ce828916",
+      "type": "file"
+    },
+    {
+      "path": "references/reddit/workflow.md",
+      "sha": "664dd63ee6b3237dc153ec1c39f2cca03cd288b7",
+      "type": "file"
+    },
+    {
+      "path": "references/tiktok/posting.md",
+      "sha": "d8686c997e93061610e8517222244850ea590027",
+      "type": "file"
+    },
+    {
+      "path": "references/x/auth.md",
+      "sha": "ac22449a7fb929793344a826a2af9fbf4357a930",
+      "type": "file"
+    },
+    {
+      "path": "references/x/copy.md",
+      "sha": "fbe32695c6b4167379ff30b5fe155f4cd68eeded",
+      "type": "file"
+    },
+    {
+      "path": "references/x/posting.md",
+      "sha": "e83df12a50e68c934852eadcc17bb6d9f92016a8",
+      "type": "file"
+    },
+    {
+      "path": "references/youtube/posting.md",
+      "sha": "d7d68a393ec7b2e4046c5e6ade511e35aa3e92af",
+      "type": "file"
+    },
+    {
+      "path": "scripts/instagram/cli.py",
+      "sha": "c841e45f32d65a666daad7b38b64c045d50cc3d5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/__init__.py",
+      "sha": "804fd9a99180abbcbe2d04063dc14f5c3060d999",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/analytics.py",
+      "sha": "8ca27b9506e67f5118b28941780e45f1d5bf13ef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/cli.py",
+      "sha": "db92298cf0eae749e72e9a8b487a58d167376477",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/cli_support.py",
+      "sha": "056bf2fd69115156961799ee49b5497922bfeb7e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/client.py",
+      "sha": "5550a863c961700a52e259323d86d85531896304",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/models.py",
+      "sha": "e3fd9a0f813a5c5ad260f728f07171df18de313c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/native_video.py",
+      "sha": "1f30c0ccb6d0c037b3a3ce862442a7d2cf487930",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/native_video_cli.py",
+      "sha": "4ac8b3fbe2776c3684e8275b4a55dfb851e76c2b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/praw_client.py",
+      "sha": "581fb3d5456443f4da50aa01f0eff005b1bb2eef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/reddit/tests/test_cli_comment.py",
+      "sha": "90218bc025ded381613dc21091e9decfd1b8d4d8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiktok/cli.py",
+      "sha": "270464932a044b7430c47e84ae93f566300d6982",
+      "type": "file"
+    },
+    {
+      "path": "scripts/x/cli.py",
+      "sha": "6605041bfca86d61820199b4e5f01a3365a760af",
+      "type": "file"
+    },
+    {
+      "path": "scripts/youtube/cli.py",
+      "sha": "f14d3c9c14345b370c247e155a54c083c903e587",
+      "type": "file"
+    },
+    {
+      "path": "scripts/youtube/tests/test_cli.py",
+      "sha": "e1f131dfaae412749e5310402e0cbaf45f93a4e0",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "scripts/linkedin/cli.py",
+      "sha": "91c69bafb80b1b166fd03a75b1c0896bf5d05614",
+      "reason": "Content unavailable"
+    }
+  ]
+}

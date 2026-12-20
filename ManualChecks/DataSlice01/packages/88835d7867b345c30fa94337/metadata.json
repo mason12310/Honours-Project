@@ -1,0 +1,30 @@
+{
+  "skill_id": "88835d7867b345c30fa94337",
+  "skill_name": "skill-validator",
+  "repository": "usetheodev/theo-skillregistry",
+  "repository_url": "https://github.com/usetheodev/theo-skillregistry",
+  "skill_path": ".claude/skills/skill-validator/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate_skill.py",
+      "sha": "22533f0e6ff6f6701766e831fc51a87b03a5b078",
+      "type": "file"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha": "6cb57cf2f07aa03775d95a0b2c432ae4751dfa50",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_validate_skill.py",
+      "sha": "004a0e9707b230ea6012d23eb32df6213ba0ce07",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

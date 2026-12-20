@@ -1,0 +1,29 @@
+{
+  "name": "image-gen",
+  "version": "1.0.0",
+  "description": "Nano-banana 图像生成与编辑 Skill，支持文生图和图生图",
+  "author": "zweien",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "skill",
+    "image-generation",
+    "ai",
+    "text-to-image",
+    "image-to-image",
+    "nano-banana"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zweien/image-gen-skill.git"
+  },
+  "engines": {
+    "openclaw": ">=1.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "image-gen.sh",
+    "compress_image.py",
+    ".env.example"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill_id": "c34fcb90394107086dccf2ce",
+  "skill_name": "file-ops",
+  "repository": "wowyuarm/file-ops-skill",
+  "repository_url": "https://github.com/wowyuarm/file-ops-skill",
+  "skill_path": "skills/file-ops/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/file_ops.py",
+      "sha": "1627c524d3e92d4677ee48a75af005fdfbde20d3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/setup.sh",
+      "sha": "33db1b5dbd3b39b8b6ca16dd0d580714d9a79b6c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

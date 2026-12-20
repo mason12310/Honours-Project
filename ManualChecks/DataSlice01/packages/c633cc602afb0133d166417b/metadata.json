@@ -1,0 +1,40 @@
+{
+  "skill_id": "c633cc602afb0133d166417b",
+  "skill_name": "hedging",
+  "repository": "xueqingpeng/trading-analysis",
+  "repository_url": "https://github.com/xueqingpeng/trading-analysis",
+  "skill_path": ".claude/skills/hedging/SKILL.md",
+  "files": [
+    {
+      "path": ".mcp.json",
+      "sha": "3bca645bd1eaa28d07fff4b8616c2f10f79f96b5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/date_offset.py",
+      "sha": "12a1a94bde2225dcced37e31bc231cbdd149dccc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/__init__.py",
+      "sha": "279d8e324066591d4c7df3c2f04ce72275e9b4c5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/hedging_mcp.py",
+      "sha": "4737d8d883ec945e2fd533a06c7fe29f9b820773",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/schema.sql",
+      "sha": "47af26ca5b0ba83720a3ac8d7fa963d2313e82ed",
+      "type": "file"
+    },
+    {
+      "path": "scripts/upsert_hedging_decision.py",
+      "sha": "eb1ab1cb93ad4f81380f02c26d45f81e333d8539",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

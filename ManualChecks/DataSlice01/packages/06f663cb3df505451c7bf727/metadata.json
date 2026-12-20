@@ -1,0 +1,85 @@
+{
+  "skill_id": "06f663cb3df505451c7bf727",
+  "skill_name": "context-police",
+  "repository": "wan-huiyan/context-police",
+  "repository_url": "https://github.com/wan-huiyan/context-police",
+  "skill_path": "plugins/context-police/skills/context-police/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/apply_disable_model_invocation.py",
+      "sha": "f4f9102a28a1822e9c05e29746b89d1d901a068b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/README.md",
+      "sha": "04f5d0b33d464d72a1239dc8032d906ee1a918f0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/audit_classifier.py",
+      "sha": "27d8d4fe905daf433912295d3f252661cdb9dd3d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/hook.py",
+      "sha": "290920576e9498bfdc14951faaa8afd5f88c8607",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase2_floor_sweep.py",
+      "sha": "9fcb5aa79947c01961f9d27932c0eebe46631e50",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase3_diagnose.py",
+      "sha": "eeb64ef3799e729e5dfe7284e9222e209b99c85a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase4_subagent_scan.py",
+      "sha": "ca8a1e3fd29607a804e27b60c1470a43099703d5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase5_precision_gate.py",
+      "sha": "67402e6fb38bae37ea30e01266deac5dd59cb3dd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase6_mode_decompose.py",
+      "sha": "3963de8ff08727a168e2852f76d24999efe61681",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase7_margin_coverage.py",
+      "sha": "3f61e6de4a06c40f369f602185c6bf894cbe7bca",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/phase8_embeddings_probe.py",
+      "sha": "0ebf40ae97e6a74dc7a452e3b2b1c3748e252da0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/recompute_with_overrides.py",
+      "sha": "7f8de93675f96b5e4622cf74623705bc4ba531c7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/replay_recall.py",
+      "sha": "d7a8d7a87bf6a60b193e52d1d9f186e38400e5da",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pilot/retrieve.py",
+      "sha": "3aa828981c5dd78cd1d1d7b5d05e79a386a6854c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/render_treatment_report.py",
+      "sha": "686f1c626f0df53b1f4ede19056269b4ad31b3d0",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,90 @@
+{
+  "skill_id": "3a76ad6d9f7760694b5611fa",
+  "skill_name": "kimi-webbridge-pro",
+  "repository": "yang12535/kimi-webbridge-pro",
+  "repository_url": "https://github.com/yang12535/kimi-webbridge-pro",
+  "skill_path": "skill/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "c0f63a8d71ad70472d019584617e8721099867b5",
+      "type": "file"
+    },
+    {
+      "path": "examples/handle_popup.md",
+      "sha": "0eeec77f8d605379c8b07edebb450aa6c47ae4c3",
+      "type": "file"
+    },
+    {
+      "path": "examples/login_and_fill_form.md",
+      "sha": "ac572902e2e263df9553aa52c5a5207d62311c6e",
+      "type": "file"
+    },
+    {
+      "path": "examples/network_debug.md",
+      "sha": "686f94419cc467d1e140181d120121c15ec8b2f8",
+      "type": "file"
+    },
+    {
+      "path": "examples/scroll_and_extract.md",
+      "sha": "b036c60a778f2c6abd7a18c7e517acca06fa5592",
+      "type": "file"
+    },
+    {
+      "path": "references/how-it-works.md",
+      "sha": "59a30dd70a8d10406f91ffd7997593be884bb8a0",
+      "type": "file"
+    },
+    {
+      "path": "references/operations.md",
+      "sha": "a7b4616c15d348bfaf7d77fea9aa131334a8e2b6",
+      "type": "file"
+    },
+    {
+      "path": "references/protocol.md",
+      "sha": "df7afdbb9355be3ba92cb578e54b69ea7d8fe518",
+      "type": "file"
+    },
+    {
+      "path": "scripts/doctor.py",
+      "sha": "973a1a29e0f68f9ab4d0b9298e08c0588a8f4450",
+      "type": "file"
+    },
+    {
+      "path": "scripts/invoke.ps1",
+      "sha": "b4af569d72e8def0a0bef089459a06c7f689756c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/invoke.sh",
+      "sha": "15abe7a72fd79da903cfb7339a18872c12231057",
+      "type": "file"
+    },
+    {
+      "path": "scripts/screenshot.ps1",
+      "sha": "d2b754ef34b0a6b65e7d47d547c8521ed7833274",
+      "type": "file"
+    },
+    {
+      "path": "scripts/screenshot.py",
+      "sha": "06e3e0becf2bcf6ac77bbbca2eb6ac07ef2b97a1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/snapshot.py",
+      "sha": "43ae2defddbe698da0fafb9987e39ce8f9e6ac5f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/wait_for.py",
+      "sha": "186fa378b91356a2d034f4b8370e2fea0e14da52",
+      "type": "file"
+    },
+    {
+      "path": "scripts/webbridge_client.py",
+      "sha": "9159266e4e515db29505a12e236910bbb58b50c1",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

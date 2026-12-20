@@ -1,0 +1,30 @@
+{
+  "skill_id": "2143c9f388826781ed85e328",
+  "skill_name": "probe-toolchain",
+  "repository": "xixishuibubao/obsidian_CPP",
+  "repository_url": "https://github.com/xixishuibubao/obsidian_CPP",
+  "skill_path": ".claude/skills/probe-toolchain/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/probe-toolchain.ps1",
+      "sha": "4bec831039d2ff5bd061f8ee9441f904a6d2aafd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/probe-toolchain.py",
+      "sha": "1315deb49c37555edce2ae6bc41184dfafd989c2",
+      "type": "file"
+    },
+    {
+      "path": "scripts/probe-toolchain.sh",
+      "sha": "5f38e7b4261c3c5f7eeed70d4a77813c737a7059",
+      "type": "file"
+    },
+    {
+      "path": "templates/toolchain.example.json",
+      "sha": "46341b1e94784276664cd7d54c72c0edcedc6934",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

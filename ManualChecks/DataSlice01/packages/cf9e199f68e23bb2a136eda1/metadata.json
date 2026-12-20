@@ -1,0 +1,76 @@
+{
+  "skill_id": "cf9e199f68e23bb2a136eda1",
+  "skill_name": "ai-browser-control-chromeos",
+  "repository": "zonca/ai-browser-control-chromeos",
+  "repository_url": "https://github.com/zonca/ai-browser-control-chromeos",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": ".github/workflows/test.yml",
+      "sha": "b93fa0bc9a6509c9a772addfcb565c1fc490336e",
+      "type": "file"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "ca32a1ff244cb4f001944d11b4fc01817ec43647",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "c188fb9934f07eadfc3f787bb140162423a0bca8",
+      "type": "file"
+    },
+    {
+      "path": "bin/ai-browser-control-chromeos",
+      "sha": "7aa8bbf24045894d1ce2245c5e6181ceaafe8b7d",
+      "type": "file"
+    },
+    {
+      "path": "bin/ai-browser-control-chromeos-connect",
+      "sha": "40acd9d5041407044ec6d47133051ed2729c7534",
+      "type": "file"
+    },
+    {
+      "path": "evals/evals.json",
+      "sha": "804404b360ed2da69a57c206b537c65092c2c938",
+      "type": "file"
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "sha": "0431796564e219f7796ec4eda22c8a1e949078e5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/doctor.sh",
+      "sha": "b90f20eff7a684d9cb53165dfc78199f30d92b24",
+      "type": "file"
+    },
+    {
+      "path": "scripts/setup.sh",
+      "sha": "870853a2fa1296253d9439f8dede974903c15035",
+      "type": "file"
+    },
+    {
+      "path": "scripts/summarize.py",
+      "sha": "45e503e0d095824e4caa5416e5bfe2bd037fefab",
+      "type": "file"
+    },
+    {
+      "path": "scripts/summarizeFeed.js",
+      "sha": "662d70520531996b448779dd9eed11d346b9b7d5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/test.sh",
+      "sha": "402ea3c3e93cc7bdd2d48570dd4245a3ac296271",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "0842a559cde4f662eeca9eac8d3228ab748296b9",
+      "reason": "Content unavailable"
+    }
+  ]
+}

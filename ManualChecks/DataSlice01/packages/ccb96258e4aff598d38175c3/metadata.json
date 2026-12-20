@@ -1,0 +1,351 @@
+{
+  "skill_id": "ccb96258e4aff598d38175c3",
+  "skill_name": "data-scientist-core",
+  "repository": "xiaoshiyilangzhao1996-droid/data-scientist-core",
+  "repository_url": "https://github.com/xiaoshiyilangzhao1996-droid/data-scientist-core",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "AUDIT_REPORT.md",
+      "sha": "57c673521c6c30877c28dd1051a3582b7321c456",
+      "type": "file"
+    },
+    {
+      "path": "AUDIT_TASK.md",
+      "sha": "6d36f42d467d725437672884669d03eb035ae0a1",
+      "type": "file"
+    },
+    {
+      "path": "BATCH1_TASK.md",
+      "sha": "3b58ae939812074c1f840c1470cfd87b41619e9f",
+      "type": "file"
+    },
+    {
+      "path": "BATCH2_TASK.md",
+      "sha": "4dbaea2c1f3578debbd949e043d331edb93f42c4",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "06ebebe338138a16ffa7b2f52b69287b5b354e27",
+      "type": "file"
+    },
+    {
+      "path": "TEST_PLAN.md",
+      "sha": "ac68058fb2acad97bdfac4caddc6b421a616845a",
+      "type": "file"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "sha": "9382ef4b9a2fc7fda89f584c3f25363cb130b188",
+      "type": "file"
+    },
+    {
+      "path": "UPGRADE_PLAN.md",
+      "sha": "d8a858605539906e522683f7c05c598181db2afd",
+      "type": "file"
+    },
+    {
+      "path": "anti-patterns.md",
+      "sha": "76639a8c150b32da09a3d5fc3529fd2b7af5da96",
+      "type": "file"
+    },
+    {
+      "path": "audit_check.py",
+      "sha": "803ae83d6fed28408b35b0b0e087bbc61d28cdbf",
+      "type": "file"
+    },
+    {
+      "path": "audit_results.json",
+      "sha": "92dd3137f8d7c52792b273eef42b4232757110e7",
+      "type": "file"
+    },
+    {
+      "path": "darwin_eval_results.json",
+      "sha": "3c20d1dbdd03b78ebad639e053b5ac5f90b31234",
+      "type": "file"
+    },
+    {
+      "path": "darwin_evaluator.py",
+      "sha": "080d26205797374314cc47cb5590d55d2c6f35a3",
+      "type": "file"
+    },
+    {
+      "path": "docs/README.md",
+      "sha": "02e12ca297f6944a2e21f206e3fa13eedb175233",
+      "type": "file"
+    },
+    {
+      "path": "docs/guide_v1.3.md",
+      "sha": "0dc798f56062712bf15f13baf38d3900a3dc314a",
+      "type": "file"
+    },
+    {
+      "path": "docs/panorama.html",
+      "sha": "f89747e58d2220dc218e5ce538aa73540f40a994",
+      "type": "file"
+    },
+    {
+      "path": "docs/panorama_v1.3.html",
+      "sha": "f3f41b4a91a1a3cb59a0fc0d84065a1626e0f0a6",
+      "type": "file"
+    },
+    {
+      "path": "examples/01_gmv_attribution/README.md",
+      "sha": "864cf936a37f943a6b480e894b5b76b0d17b40b0",
+      "type": "file"
+    },
+    {
+      "path": "examples/01_gmv_attribution/data.csv",
+      "sha": "1480af8217866892a952f0fbe5800c04d5d31d89",
+      "type": "file"
+    },
+    {
+      "path": "examples/01_gmv_attribution/run_example.py",
+      "sha": "f4c0446ad092015f43eda20ddbf7b83bc6b70e3b",
+      "type": "file"
+    },
+    {
+      "path": "examples/02_did_causal_inference/README.md",
+      "sha": "e109d38ce92390e6124fef381a873c579c8d4e5c",
+      "type": "file"
+    },
+    {
+      "path": "examples/02_did_causal_inference/data.csv",
+      "sha": "279ef90f4b4ec216bdaacb0d59ab654a21d8dd95",
+      "type": "file"
+    },
+    {
+      "path": "examples/02_did_causal_inference/run_example.py",
+      "sha": "153374ee18a1bf6e81c4db740d0e54e3d43a50f1",
+      "type": "file"
+    },
+    {
+      "path": "examples/03_user_clustering/README.md",
+      "sha": "f24526421351a81e3898b98a850cad7d9029be61",
+      "type": "file"
+    },
+    {
+      "path": "examples/03_user_clustering/data.csv",
+      "sha": "d7090f987a10503c72c21711cc60f16d5eeeadd8",
+      "type": "file"
+    },
+    {
+      "path": "examples/03_user_clustering/run_example.py",
+      "sha": "529323350e4840f17d5122214145bf6d03277c40",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "f5a1882a2e3f514f825b577a574df1cf054966b8",
+      "type": "file"
+    },
+    {
+      "path": "results.tsv",
+      "sha": "87f7a90239a9d40bf52be60a3258617ded25c301",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/README.md",
+      "sha": "85b28f87f927131750a666efaf860584d2eee53d",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/_template/SKILL.md",
+      "sha": "d95ab81127312fd870b9cb8e963adb08f2b01afa",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7528\u6237\u751f\u547d\u5468\u671f\u4ef7\u503c\u5206\u6790/SKILL.md",
+      "sha": "92de2d4ee1c7c02a9381d46105e17b8b02eed736",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7528\u6237\u751f\u547d\u5468\u671f\u4ef7\u503c\u5206\u6790/business_knowledge.md",
+      "sha": "23c78db937387f796899bc55613f232e422cc99e",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7528\u6237\u751f\u547d\u5468\u671f\u4ef7\u503c\u5206\u6790/data_schema.json",
+      "sha": "2e8ebccfab4292bb6be5faf8a4f3bdbcf6053da3",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7528\u6237\u751f\u547d\u5468\u671f\u4ef7\u503c\u5206\u6790/data_schema.md",
+      "sha": "ca379fff1e0a23c48ea16dcc5aea09a1bc20096c",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7535\u5546\u8f6c\u5316\u7387\u5f52\u56e0\u5206\u6790/SKILL.md",
+      "sha": "08402cfdf664f4c3fdf157f79972a53b7c113d8c",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7535\u5546\u8f6c\u5316\u7387\u5f52\u56e0\u5206\u6790/business_knowledge.md",
+      "sha": "4cd323ae338aab7d9e81e259c14736ae5b5b51f9",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7535\u5546\u8f6c\u5316\u7387\u5f52\u56e0\u5206\u6790/data_schema.json",
+      "sha": "e9ad80761eb0eca7c3c77906ed60ba0f22a71373",
+      "type": "file"
+    },
+    {
+      "path": "scenarios/\u7535\u5546\u8f6c\u5316\u7387\u5f52\u56e0\u5206\u6790/data_schema.md",
+      "sha": "0875f247e9b474c1de284872e430950dcd4b7033",
+      "type": "file"
+    },
+    {
+      "path": "scripts/TEST_REPORT.md",
+      "sha": "b893cdebd72f1f5a7eed4b4576da79c055674d17",
+      "type": "file"
+    },
+    {
+      "path": "scripts/data_scientist_core.py",
+      "sha": "c539444e45014805dd6235a381511bef7bf468ae",
+      "type": "file"
+    },
+    {
+      "path": "scripts/eda_profiler.py",
+      "sha": "0967cdf24c9a830019c5a9491df27c52c1e30252",
+      "type": "file"
+    },
+    {
+      "path": "scripts/l2_router.py",
+      "sha": "ac0c1ff534921a4cb510d8091b109a8830750896",
+      "type": "file"
+    },
+    {
+      "path": "scripts/l3_engine.py",
+      "sha": "07ba39fee6dde0732c6be05b25a147e2388f8335",
+      "type": "file"
+    },
+    {
+      "path": "scripts/l4_storytelling.py",
+      "sha": "61116930108895f1cb0b3315471b7baefb7d6a42",
+      "type": "file"
+    },
+    {
+      "path": "scripts/panorama.html",
+      "sha": "5089c459f11ffd594642069b3bc2e40720850703",
+      "type": "file"
+    },
+    {
+      "path": "scripts/test_all.py",
+      "sha": "58d6487053604f5f5024779f46e713c0aa8c090d",
+      "type": "file"
+    },
+    {
+      "path": "test-prompts/test-prompts.json",
+      "sha": "ff2853c2942d9d8ca27124783d0cd9bc154daca9",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".codex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "7a60b85e148f80966a550e5ab6a762a907c69ca6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "docs/guide_v1.3.pdf",
+      "sha": "6152bef2d37104b1b5db4b211b157e56eed7342d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "examples/01_gmv_attribution/results/attribution.png",
+      "sha": "6ab85a597f4048c4ff3f947bb7ab513be9e7eb69",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "examples/02_did_causal_inference/results/did.png",
+      "sha": "26f0c0e574a1f45a0f0d06ee653aa26b80fd4c2a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "examples/03_user_clustering/results/clustering.png",
+      "sha": "d43ad069415d8278766773fc28fef14ce125e5f2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/.codex",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/__pycache__/data_scientist_core.cpython-312.pyc",
+      "sha": "a54de70efb1c061c8cee1136d2775c5ce783ae7b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/__pycache__/l3_engine.cpython-312.pyc",
+      "sha": "a0cfbc30f6e572198f6e131fada9ad949d7345f3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/__pycache__/l4_storytelling.cpython-312.pyc",
+      "sha": "2c93bb1faa3a18abb55267841dbda422f93df6eb",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/clustering.png",
+      "sha": "37f169f875781644b5451fa12d66db692efcf2d8",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/did.png",
+      "sha": "b2eac7c66d17fa06f7aac21ab33cfc25def8b6e6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/attribution.png",
+      "sha": "480d079c7067d164ebcace468d2617dba1caf55b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/clustering.png",
+      "sha": "c8cee2c4d43a7ec584b9bdebff75a270e7d4510b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/did.png",
+      "sha": "6423af157caedaf1ac5c5322be7b92f585db7bac",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/pareto.png",
+      "sha": "111299f96901fb52d365690101bcb05ec88725b3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/plot_attr.png",
+      "sha": "480d079c7067d164ebcace468d2617dba1caf55b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/plot_cluster.png",
+      "sha": "0e54271b8923099ea2578c9f5e630d9bf290b464",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/plot_did_parallel_trend.png",
+      "sha": "59c8ed461beb572aa9a5a2bcf9c62e393aabfd04",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/plot_did_parallel_trend_test.png",
+      "sha": "8293ce7128bef6bab5928ef2dc0a0029123733f3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/test_output/test_all_l4/plot_pareto.png",
+      "sha": "111299f96901fb52d365690101bcb05ec88725b3",
+      "reason": "Content unavailable"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "skill_id": "dfcdae94d55780d50e4e2cd3",
+  "skill_name": "implementing-anti-phishing-training-program",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/implementing-anti-phishing-training-program/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "43bc7fc8716c705c46aed9ab7013cec3494dfad4",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "f2bd75ded06c1004c202b125241277e34ff55766",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "4ae327e12b24f4e4cf3d89a77b3169881c9cf7ce",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "d50d1c185c7a6f964f16948cc6d8fa5ee837c087",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "ab2d01b35afb0139f8e77f5e1f23cb3bfb56c72d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "a2b1f2c380c3a831241b24c471b051aba9d06fe9",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

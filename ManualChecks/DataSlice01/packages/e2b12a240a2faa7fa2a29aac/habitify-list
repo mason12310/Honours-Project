@@ -1,0 +1,106 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#     "requests",
+# ]
+# ///
+
+import argparse
+import json
+import os
+import sys
+from datetime import date, datetime, timezone
+
+import requests
+
+API_BASE = "https://api.habitify.me"
+
+INCOMPLETE_STATUSES = {"none", "in_progress"}
+COMPLETE_STATUSES = {"completed", "skipped"}
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="List Habitify habits for a date",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    parser.add_argument(
+        "--date",
+        default=date.today().isoformat(),
+        metavar="YYYY-MM-DD",
+        help="Date to query (default: today)",
+    )
+    parser.add_argument(
+        "--status",
+        choices=["incomplete", "complete", "all"],
+        default="incomplete",
+        help="Filter by completion status (default: incomplete)",
+    )
+    args = parser.parse_args()
+
+    api_key = os.environ.get("HABITIFY_API_KEY")
+    if not api_key:
+        print(
+            "Error: HABITIFY_API_KEY environment variable is not set.\n"
+            "Set it with: export HABITIFY_API_KEY=your_api_key",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
+    headers = {"Authorization": api_key}
+    iso_date = datetime.fromisoformat(args.date).replace(tzinfo=timezone.utc).isoformat()
+    params = {"target_date": iso_date, "order_by": "status"}
+
+    try:
+        resp = requests.get(f"{API_BASE}/journal", headers=headers, params=params, timeout=10)
+    except requests.exceptions.ConnectionError as e:
+        print(f"Error: Could not connect to Habitify API: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    if resp.status_code == 401:
+        print("Error: Invalid HABITIFY_API_KEY. Check your API key.", file=sys.stderr)
+        sys.exit(1)
+
+    try:
+        resp.raise_for_status()
+    except requests.exceptions.HTTPError as e:
+        print(f"Error: Habitify API returned {resp.status_code}: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    habits = resp.json().get("data", [])
+
+    if args.status == "incomplete":
+        habits = [h for h in habits if h.get("status") in INCOMPLETE_STATUSES]
+    elif args.status == "complete":
+        habits = [h for h in habits if h.get("status") in COMPLETE_STATUSES]
+    # "all" — no filter
+
+    result = []
+    for h in habits:
+        goal = h.get("goal")
+        goal_str = None
+        progress_str = None
+
+        if goal:
+            goal_str = f"{goal['value']} {goal['unit_type']} daily"
+            progress = h.get("progress")
+            if progress:
+                current = progress.get("current_value", 0)
+                target = progress.get("target_value", goal["value"])
+                unit = progress.get("unit_type", goal["unit_type"])
+                progress_str = f"{current}/{target} {unit}"
+
+        result.append({
+            "id": h.get("id"),
+            "name": h.get("name"),
+            "status": h.get("status"),
+            "goal": goal_str,
+            "progress": progress_str,
+        })
+
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

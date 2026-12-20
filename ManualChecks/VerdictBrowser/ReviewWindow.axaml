@@ -1,0 +1,198 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:data="using:VerdictBrowser.Data"
+        x:Class="VerdictBrowser.ReviewWindow"
+        Title="Skill review" Width="1530" Height="980" MinWidth="1120" MinHeight="740"
+        WindowStartupLocation="CenterOwner">
+  <Grid Margin="24" RowDefinitions="Auto,*,Auto" RowSpacing="18">
+    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="14">
+      <StackPanel Spacing="5">
+        <TextBlock x:Name="NameLabel" FontSize="23" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Foreground="#162339" />
+        <SelectableTextBlock x:Name="IdLabel" Classes="muted" FontSize="12" />
+        <TextBlock x:Name="RepositoryLabel" Classes="muted" />
+      </StackPanel>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+        <TextBlock x:Name="PositionLabel" VerticalAlignment="Center" Classes="muted" />
+        <Button Content="Open SKILL.md" Click="ShowSkillClick" />
+      </StackPanel>
+    </Grid>
+    <Grid Grid.Row="1" ColumnDefinitions="350,12,*">
+      <Border Classes="card" Padding="20">
+        <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Spacing="14">
+            <TextBlock Text="Reference verdict" FontSize="18" FontWeight="SemiBold" />
+            <TextBlock Text="REFERENCE VERDICT" Classes="label" />
+            <SelectableTextBlock x:Name="OriginalVerdictLabel" FontSize="17" FontWeight="SemiBold" Foreground="#4357CB" TextWrapping="Wrap" />
+            <SelectableTextBlock x:Name="OriginalReasonLabel" TextWrapping="Wrap" />
+            <TextBlock x:Name="ManualSourceLabel" Classes="muted" FontSize="11" TextWrapping="Wrap" />
+            <TextBlock x:Name="ThresholdNote" IsVisible="False" Text="No manual verdict is available. The scanner result 'not flagged' does not establish safety. Check the findings and source before answering."
+                       Foreground="#AD6D12" FontSize="12" TextWrapping="Wrap" />
+            <Border Height="1" Background="#E1E6EF" Margin="0,4" />
+            <TextBlock Text="Your review" FontSize="18" FontWeight="SemiBold" />
+            <TextBlock x:Name="NoReviewLabel" IsVisible="False" Foreground="#AD6D12" TextWrapping="Wrap"
+                       Text="This package has no review row yet. Saving your answer will add it to reviewer_check.csv, preserving the original source values." />
+            <StackPanel x:Name="EditorPanel" Spacing="12">
+              <TextBlock Text="Do you agree with the reference verdict?" Classes="label" />
+              <ComboBox x:Name="AgreeBox" HorizontalAlignment="Stretch" SelectionChanged="AnswerChanged">
+                <ComboBoxItem Content="Choose an answer…" /><ComboBoxItem Content="yes — agree" /><ComboBoxItem Content="no — disagree" />
+              </ComboBox>
+              <TextBlock Text="Your verdict (required if no)" Classes="label" />
+              <TextBox x:Name="VerdictBox" Watermark="e.g. false positive, risky, dual-use…" TextChanged="AnswerChanged" />
+              <TextBlock Text="Comment" Classes="label" />
+              <TextBox x:Name="CommentBox" Watermark="Reasoning, references to files and lines…" MinHeight="140" AcceptsReturn="True"
+                       TextWrapping="Wrap" TextChanged="AnswerChanged" />
+              <TextBlock Text="With yes, your_verdict is cleared. A verdict is required when you select no."
+                         Classes="muted" FontSize="11" TextWrapping="Wrap" />
+            </StackPanel>
+          </StackPanel>
+        </ScrollViewer>
+      </Border>
+      <GridSplitter Grid.Column="1" Width="6" HorizontalAlignment="Center" Background="Transparent" />
+      <Border Grid.Column="2" Classes="card" Padding="14">
+        <TabControl x:Name="EvidenceTabs">
+          <TabItem Header="Findings">
+            <Grid Margin="0,12,0,0" RowDefinitions="Auto,Auto,Auto,212,6,*,Auto" RowSpacing="8">
+              <TextBlock x:Name="FindingCountLabel" Classes="muted" TextWrapping="Wrap" FontSize="12" />
+              <TextBlock x:Name="EvidenceWarningLabel" Grid.Row="1" Foreground="#AD6D12" TextWrapping="Wrap" FontSize="12" IsVisible="False" />
+              <Grid Grid.Row="2" ColumnDefinitions="150,145,*" ColumnSpacing="8">
+                <ComboBox x:Name="FindingScannerFilter" HorizontalAlignment="Stretch" SelectedIndex="0" SelectionChanged="FindingFilterChanged">
+                  <ComboBoxItem Content="All scanners" /><ComboBoxItem Content="Cisco" /><ComboBoxItem Content="SkillSieve" /><ComboBoxItem Content="SkillSpector" />
+                </ComboBox>
+                <ComboBox x:Name="FindingSeverityFilter" Grid.Column="1" HorizontalAlignment="Stretch" SelectedIndex="0" SelectionChanged="FindingFilterChanged">
+                  <ComboBoxItem Content="All severities" /><ComboBoxItem Content="CRITICAL" /><ComboBoxItem Content="HIGH" /><ComboBoxItem Content="MEDIUM" />
+                  <ComboBoxItem Content="LOW" /><ComboBoxItem Content="INFO" /><ComboBoxItem Content="Unspecified" />
+                </ComboBox>
+                <TextBox x:Name="FindingSearchBox" Grid.Column="2" Watermark="Search rule, description, file, snippet…" TextChanged="FindingFilterChanged" />
+              </Grid>
+              <Grid Grid.Row="3">
+                <DataGrid x:Name="FindingsGrid" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+                          CanUserSortColumns="True" CanUserResizeColumns="True" RowHeight="35" HeadersVisibility="Column"
+                          GridLinesVisibility="Horizontal" SelectionChanged="FindingSelected">
+                  <DataGrid.Columns>
+                    <DataGridTextColumn Header="SCANNER" Binding="{Binding Scanner}" Width="115" />
+                    <DataGridTemplateColumn Header="SEVERITY" SortMemberPath="SeverityRank" Width="110">
+                      <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                        <TextBlock Text="{Binding SeverityDisplay}" Foreground="{Binding SeverityBrush}" VerticalAlignment="Center" FontWeight="SemiBold" Margin="10,0" />
+                      </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                    <DataGridTextColumn Header="RULE / PATTERN" Binding="{Binding RuleDisplay}" Width="*" MinWidth="170" />
+                    <DataGridTextColumn Header="FILE" Binding="{Binding File}" Width="220" />
+                    <DataGridTextColumn Header="LINE" Binding="{Binding LineDisplay}" SortMemberPath="Line" Width="70" />
+                    <DataGridTextColumn Header="REPEATS" Binding="{Binding Repeats}" SortMemberPath="Occurrences" Width="95" />
+                  </DataGrid.Columns>
+                </DataGrid>
+                <TextBlock x:Name="NoFindingsLabel" IsVisible="False" IsHitTestVisible="False" Text="No findings match these filters." Classes="muted" HorizontalAlignment="Center" VerticalAlignment="Center" />
+              </Grid>
+              <GridSplitter Grid.Row="4" Height="5" HorizontalAlignment="Stretch" Background="#E1E6EF" />
+              <Grid Grid.Row="5" ColumnDefinitions="300,8,*">
+                <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+                  <StackPanel Spacing="9" Margin="0,0,10,0">
+                    <TextBlock x:Name="FindingHeading" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" Text="Select a finding" />
+                    <SelectableTextBlock x:Name="FindingRuleLabel" TextWrapping="Wrap" />
+                    <TextBlock Text="DESCRIPTION" Classes="label" />
+                    <SelectableTextBlock x:Name="FindingDescription" TextWrapping="Wrap" />
+                    <TextBlock Text="MATCHED SNIPPET · SCANNER EXPORT" Classes="label" />
+                    <SelectableTextBlock x:Name="FindingSnippet" TextWrapping="Wrap" FontFamily="Cascadia Mono,Consolas,Menlo,monospace" FontSize="12" />
+                    <TextBlock x:Name="FindingProvenance" Classes="muted" TextWrapping="Wrap" FontSize="11" />
+                  </StackPanel>
+                </ScrollViewer>
+                <GridSplitter Grid.Column="1" Width="5" HorizontalAlignment="Center" Background="#E1E6EF" />
+                <Grid Grid.Column="2" RowDefinitions="Auto,Auto,*" RowSpacing="8">
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <SelectableTextBlock x:Name="FindingLocation" TextWrapping="Wrap" FontWeight="SemiBold" VerticalAlignment="Center" />
+                    <Button x:Name="BrowseFindingButton" Grid.Column="1" Content="Browse file" Padding="10,6" Click="BrowseFindingClick" IsEnabled="False" />
+                  </Grid>
+                  <TextBlock x:Name="FindingLocationNote" Grid.Row="1" Classes="muted" TextWrapping="Wrap" FontSize="11" />
+                  <TextBox x:Name="FindingCode" Grid.Row="2" IsReadOnly="True" AcceptsReturn="True" TextWrapping="NoWrap"
+                           IsInactiveSelectionHighlightEnabled="True" SelectionBrush="#FFD987" SelectionForegroundBrush="#162339"
+                           FontFamily="Cascadia Mono,Consolas,Menlo,monospace" FontSize="12" LineHeight="18"
+                           Background="#FAFBFE" BorderBrush="#E1E6EF"
+                           ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto" />
+                </Grid>
+              </Grid>
+              <TextBlock Grid.Row="6" Text="All severities included. Not flagged does not mean no findings. Snippets are masked and limited to 400 characters; source preview shows the local file."
+                         Classes="muted" FontSize="11" TextWrapping="Wrap" />
+            </Grid>
+          </TabItem>
+          <TabItem Header="Scanner summary">
+            <ScrollViewer HorizontalScrollBarVisibility="Disabled" Margin="0,16,0,0">
+              <StackPanel Spacing="14">
+                <Border Classes="card" Background="#F8FAFF">
+                  <StackPanel Spacing="8">
+                    <TextBlock Text="Our scanner · rq1_verdicts.csv" FontSize="16" FontWeight="SemiBold" />
+                    <SelectableTextBlock x:Name="OurScannerLabel" TextWrapping="Wrap" />
+                  </StackPanel>
+                </Border>
+                <Border Classes="card">
+                  <StackPanel Spacing="8">
+                    <TextBlock Text="Cisco Skill Scanner" FontSize="16" FontWeight="SemiBold" />
+                    <TextBlock x:Name="CiscoStatus" FontWeight="SemiBold" />
+                    <TextBlock Text="HIGH / CRITICAL RULES · rq1_verdicts.csv" Classes="label" />
+                    <SelectableTextBlock x:Name="CiscoRules" TextWrapping="Wrap" />
+                  </StackPanel>
+                </Border>
+                <Border Classes="card">
+                  <StackPanel Spacing="8">
+                    <TextBlock Text="SkillSieve · Layer 1" FontSize="16" FontWeight="SemiBold" />
+                    <TextBlock x:Name="SieveStatus" FontWeight="SemiBold" />
+                    <TextBlock Text="EVIDENCE CATEGORIES · rq1_verdicts.csv" Classes="label" />
+                    <SelectableTextBlock x:Name="SieveRules" TextWrapping="Wrap" />
+                  </StackPanel>
+                </Border>
+                <Border Classes="card">
+                  <StackPanel Spacing="8">
+                    <TextBlock Text="NVIDIA SkillSpector" FontSize="16" FontWeight="SemiBold" />
+                    <TextBlock x:Name="SpectorStatus" FontWeight="SemiBold" />
+                    <TextBlock Text="HIGH / CRITICAL ISSUES · rq1_verdicts.csv" Classes="label" />
+                    <SelectableTextBlock x:Name="SpectorRules" TextWrapping="Wrap" />
+                  </StackPanel>
+                </Border>
+                <Border Classes="card" Background="#F8FAFF">
+                  <StackPanel Spacing="8">
+                    <TextBlock Text="Reference summary and source" FontSize="16" FontWeight="SemiBold" />
+                    <SelectableTextBlock x:Name="ScannerSummary" TextWrapping="Wrap" />
+                  </StackPanel>
+                </Border>
+              </StackPanel>
+            </ScrollViewer>
+          </TabItem>
+          <TabItem Header="Skill files">
+            <Grid Margin="0,14,0,0" RowDefinitions="Auto,*" RowSpacing="10">
+              <TextBlock Text="Text preview · files are never executed · line numbers on the left" Classes="muted" FontSize="11" />
+              <Grid Grid.Row="1" ColumnDefinitions="210,8,*">
+                <TreeView x:Name="FilesTree" SelectionChanged="FileSelected" Background="#F5F7FB">
+                  <TreeView.ItemTemplate>
+                    <TreeDataTemplate DataType="data:FileNode" ItemsSource="{Binding Children}">
+                      <TextBlock Text="{Binding Name}" FontSize="12" />
+                    </TreeDataTemplate>
+                  </TreeView.ItemTemplate>
+                </TreeView>
+                <GridSplitter Grid.Column="1" Width="5" HorizontalAlignment="Center" Background="Transparent" />
+                <Grid Grid.Column="2" RowDefinitions="Auto,Auto,*" RowSpacing="8">
+                  <TextBlock x:Name="FilePathLabel" FontSize="12" FontWeight="SemiBold" TextWrapping="Wrap" />
+                  <Grid Grid.Row="1" ColumnDefinitions="*,Auto" ColumnSpacing="6">
+                    <TextBox x:Name="FindBox" Watermark="Find in file…" KeyDown="FindKeyDown" />
+                    <Button Grid.Column="1" Content="Find next" Click="FindClick" Padding="10,6" />
+                  </Grid>
+                  <TextBox x:Name="FileContent" Grid.Row="2" IsReadOnly="True" AcceptsReturn="True" TextWrapping="NoWrap"
+                           IsInactiveSelectionHighlightEnabled="True" SelectionBrush="#FFD987" SelectionForegroundBrush="#162339"
+                           FontFamily="Cascadia Mono,Consolas,Menlo,monospace" FontSize="12" LineHeight="18"
+                           Background="#FAFBFE" BorderBrush="#E1E6EF"
+                           ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto" />
+                </Grid>
+              </Grid>
+            </Grid>
+          </TabItem>
+        </TabControl>
+      </Border>
+    </Grid>
+    <Grid Grid.Row="2" ColumnDefinitions="*,Auto" ColumnSpacing="16">
+      <TextBlock x:Name="SaveStatusLabel" VerticalAlignment="Center" Classes="muted" TextWrapping="Wrap" />
+      <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+        <Button Content="Back to table" Click="BackClick" />
+        <Button x:Name="SaveButton" Content="Save" Click="SaveClick" />
+        <Button x:Name="NextButton" Content="Save and next →" Click="NextClick" Classes="primary" />
+      </StackPanel>
+    </Grid>
+  </Grid>
+</Window>

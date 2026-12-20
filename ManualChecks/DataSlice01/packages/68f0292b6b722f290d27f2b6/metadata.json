@@ -1,0 +1,25 @@
+{
+  "skill_id": "68f0292b6b722f290d27f2b6",
+  "skill_name": "video-cleaner",
+  "repository": "zztdandan/myvideoorganizer",
+  "repository_url": "https://github.com/zztdandan/myvideoorganizer",
+  "skill_path": "videomanager/.opencode/skills/video-cleaner/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/execute_plan.py",
+      "sha": "dee2d5628747079f8e8c6339a64f3eeb2c7825db",
+      "type": "file"
+    },
+    {
+      "path": "scripts/plan_clean_files.py",
+      "sha": "12c8b6a7a0224e9e6dbc1e754ee7c26f5562799f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/plan_clean_folders.py",
+      "sha": "89a7587446d94510d99f0a1d3771321d3509db42",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,43 @@
+title: "Comunicado NFS-e Simples Nacional"
+filename: "comunicado-nfse-simples"
+
+cover_brand: "Comunicado oficial · Importante"
+cover_h1: 'Simples Nacional:<br><span class="accent">mudança obrigatória</span> na NFS-e'
+cover_sub: 'A partir de <strong>1º de setembro de 2026</strong>, a emissão de Notas Fiscais de Serviço (NFS-e) para optantes do Simples Nacional será exclusiva pelo Portal Nacional da NFS-e.'
+cover_footer_right: "Resolução CGSN nº 189/2026"
+
+footer_right: "Comunicado NFS-e Simples Nacional"
+
+pages:
+  - kicker: "O que muda na prática"
+    section: "O cenário"
+    blocks:
+      - type: lead
+        html: 'Se sua empresa é optante pelo <strong>Simples Nacional</strong>, a partir de <strong>01/09/2026</strong> a emissão de Notas Fiscais de Serviço (NFS-e) deverá ser realizada <strong>exclusivamente pelo Portal Nacional da NFS-e</strong>.'
+      - type: paragraph
+        html: 'O Comitê Gestor do Simples Nacional (CGSN) tornou obrigatória a utilização do <strong>Emissor Nacional da Nota Fiscal de Serviço Eletrônica (NFS-e)</strong> para emissão de notas fiscais de serviço pelas empresas optantes pelo Simples Nacional.'
+      - type: paragraph
+        html: 'A medida entra em vigor em <strong>1º de setembro de 2026</strong>, conforme estabelecido pela <strong>Resolução CGSN nº 189/2026</strong>, publicada no Diário Oficial da União em 28 de abril de 2026.'
+      - type: stat-cards
+        items:
+          - { k: "Início da obrigatoriedade", v: "01/09/2026", desc: "Emissão exclusiva pelo Portal Nacional" }
+          - { k: "Base legal", v: "CGSN nº 189/2026", desc: "Publicada no DOU em 28/04/2026" }
+      - { type: kicker, text: "Como a emissão poderá ser feita" }
+      - { type: h2, text: "Duas vias permitidas", style: "margin-bottom: 4mm;" }
+      - type: points-list
+        items:
+          - "<strong>Portal do Contribuinte</strong> (emissor web)."
+          - "<strong>Sistema ERP próprio</strong>, mediante integração via API — neste caso, recomendamos entrar em contato com o fornecedor do seu sistema emissor de notas para verificar se ele já está apto para atender a essa mudança."
+
+  - kicker: "Aplicabilidade"
+    section: "Quem deve se adequar"
+    blocks:
+      - type: paragraph
+        html: 'A obrigatoriedade também se aplica às empresas cuja opção pelo Simples Nacional esteja <strong>pendente ou em discussão administrativa</strong>, quando houver possibilidade de inclusão retroativa no regime simplificado, bem como às situações previstas na legislação aplicável.'
+      - type: alert
+        label: "Importante"
+        paragraphs:
+          - 'Recomendamos que a <strong>adequação seja realizada antecipadamente</strong> para evitar dificuldades na emissão das notas fiscais quando a obrigatoriedade entrar em vigor.'
+      - type: closing
+        paragraphs:
+          - 'Permanecemos à disposição para esclarecer dúvidas e <strong style="color:#fff;">auxiliar no processo de adequação</strong>.'

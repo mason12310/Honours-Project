@@ -1,0 +1,15 @@
+{
+  "skill_id": "9c9070b132446f6737d1d7d6",
+  "skill_name": "role-overseer",
+  "repository": "wtsteward11/VoiceStudio",
+  "repository_url": "https://github.com/wtsteward11/VoiceStudio",
+  "skill_path": ".cursor/skills/roles/overseer/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/invoke.py",
+      "sha": "b6db86dfd6076660394325af68d6b7e19e79cd8f",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

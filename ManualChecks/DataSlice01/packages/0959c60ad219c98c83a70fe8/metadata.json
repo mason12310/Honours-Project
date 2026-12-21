@@ -1,0 +1,136 @@
+{
+  "skill_id": "0959c60ad219c98c83a70fe8",
+  "skill_name": "ifind",
+  "repository": "zachshelter/OpenClaw-Investment-Claw",
+  "repository_url": "https://github.com/zachshelter/OpenClaw-Investment-Claw",
+  "skill_path": "skills/ifind/SKILL.md",
+  "files": [
+    {
+      "path": "references/error-codes.md",
+      "sha": "e05909564f5fdf1cd08434f01030fcf73f362e10",
+      "type": "file"
+    },
+    {
+      "path": "references/indicators-fund.md",
+      "sha": "84b0020cdb018d1308ecdb12be3a2cf5ef0b1dba",
+      "type": "file"
+    },
+    {
+      "path": "references/indicators-high-frequency.md",
+      "sha": "d996ba6f7964dc0b6cf2d98ce8b72f28775862ff",
+      "type": "file"
+    },
+    {
+      "path": "references/indicators-history.md",
+      "sha": "758d4cf2c28859165cdbf20f5685053e5160838e",
+      "type": "file"
+    },
+    {
+      "path": "references/indicators-realtime.md",
+      "sha": "2edb43fc474f1431d6a6802764370d91d61b4caf",
+      "type": "file"
+    },
+    {
+      "path": "references/indicators-snapshot.md",
+      "sha": "189333236e7cf828c9e680f30b40f7367387e9c2",
+      "type": "file"
+    },
+    {
+      "path": "references/market-codes.md",
+      "sha": "7051e261072ed33ec829af6ff3e31ed6264b480f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/auth.py",
+      "sha": "9ddfc22b6a9baf49f3aeddff74f8e4ec31b4dbb0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/basic_data.py",
+      "sha": "0ff57f00fa59b90f5301a9d060b8603d87baee13",
+      "type": "file"
+    },
+    {
+      "path": "scripts/client.py",
+      "sha": "8f8ecafb51cce70f28d91987d2be82dfc79b414b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/data_pool.py",
+      "sha": "b81074eb1a6205d86730d8518c27b8cf65feba6b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/data_volume.py",
+      "sha": "3289a0cca09b67b3b2a1d3c52a9c8396a53d47a3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/date_sequence.py",
+      "sha": "73e415a1339fcb29fbe4a1a58bf1a7e4b209fd24",
+      "type": "file"
+    },
+    {
+      "path": "scripts/edb.py",
+      "sha": "4e02dbdc353af7f091a66579b754859b402dc61d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/error_query.py",
+      "sha": "b19913c9246f80dec3e937bdb56b94dac4b59b7b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fund_valuation.py",
+      "sha": "020fd6d3754c9233f7e879dbba8eb3f67a4e63fc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/high_frequency.py",
+      "sha": "5db6ce1f9ddcf3cfa7f3caaf30e8dbfe82281d1a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/history.py",
+      "sha": "cc86d90aec366e765ad0860342ab4b1cf6659a12",
+      "type": "file"
+    },
+    {
+      "path": "scripts/realtime.py",
+      "sha": "27a6f3f71936e77eaab0ab8ca82a58010bbbb732",
+      "type": "file"
+    },
+    {
+      "path": "scripts/report_query.py",
+      "sha": "31431a54d91a8690e41f17820a30e5919b9ed56d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/snapshot.py",
+      "sha": "639fa3d1bf5ef39ce58439e0fdfcb9b91bd9e9e3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/stock_picking.py",
+      "sha": "5b05fee183b80066773072cd8ca4add4cafb062f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/thscode.py",
+      "sha": "be5a45a847f9ac5ad7cc58528fb15e1afa8a724a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/trade_dates.py",
+      "sha": "41269a6aa89de6e1ace6c996b09caf0cc5c50527",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "scripts/__pycache__/client.cpython-310.pyc",
+      "sha": "0d338c944041dcef2515fc7ec6f0ec8b8498f4ed",
+      "reason": "Content unavailable"
+    }
+  ]
+}

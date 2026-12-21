@@ -1,0 +1,115 @@
+{
+  "skill_id": "1bb2fc682d88e772c21714d7",
+  "skill_name": null,
+  "repository": "wenxueliu/darkfactory",
+  "repository_url": "https://github.com/wenxueliu/darkfactory",
+  "skill_path": "skills/sw-knowledge-agent/SKILL.md",
+  "files": [
+    {
+      "path": "references/knowledge-index.md",
+      "sha": "2e2b262485a20242e6d5e3320a1dfb5ea935bb32",
+      "type": "file"
+    },
+    {
+      "path": "references/knowledge-query.md",
+      "sha": "920bdd595834a87e9f5c105a33ab6d78def76f98",
+      "type": "file"
+    },
+    {
+      "path": "references/knowledge-update.md",
+      "sha": "94103802c802c31a4e5de404aba7fddc5c7e6cc2",
+      "type": "file"
+    },
+    {
+      "path": "references/service-discovery.md",
+      "sha": "5de798029319d8fef5952aa4c39ec490f4a9066e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha": "a6c6b3d0e6536704f615186b72326f1e4f113b36",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-distill.py",
+      "sha": "40a7ea65fb50f09b783d92435d1f0ba6a12acaba",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-freshness.py",
+      "sha": "71f26baf244366b298dd64b921adf292e9ac6e38",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-health.py",
+      "sha": "574123726411133933cb3cb31dd1d68765355d60",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-index.py",
+      "sha": "3e2a0c3e4ce08f09306e000435620b92375a9d26",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-log.py",
+      "sha": "627aaee1a485ccf503274a1dd3731f00248333cb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-merge.py",
+      "sha": "7a9800d77d6e153b71a580b4d9db652bc1d21518",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-search.py",
+      "sha": "d134db7de78a9dc32ded073f5812c357adba45d5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb-service-discovery.py",
+      "sha": "c3a3f7d2d5db338045348b2d7e74fd5804fbb697",
+      "type": "file"
+    },
+    {
+      "path": "scripts/kb.py",
+      "sha": "6532f2dc21e4dde3a04e6209d47f35905d32b495",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/__init__.py",
+      "sha": "5f9cd7ccf1c0a5b8dc4927d64835a584c18f16f3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha": "5fc0b5575c78d53aefe72f80d6cdc3cc4fcaf330",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/test_kb_index.py",
+      "sha": "80f960442b92c962b264780d06672778330e9308",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/test_kb_log.py",
+      "sha": "0d84f072417041b505f93ec093a6b240f93579f7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/test_kb_merge.py",
+      "sha": "e2fde34e36ade468c4a98680cf0d21f75d2f2c04",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/test_kb_search.py",
+      "sha": "d011b026cf40fc1070138127a0e5245f88080de9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/test_kb_service_discovery.py",
+      "sha": "b73fadad304ee132d117dd9d374d5788e8f3d610",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

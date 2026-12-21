@@ -1,0 +1,285 @@
+{
+  "skill_id": "739cc3d6ce56b50e2e78c5d2",
+  "skill_name": "lqcs-qubit-calib",
+  "repository": "yaqiangsun/QubitClient",
+  "repository_url": "https://github.com/yaqiangsun/QubitClient",
+  "skill_path": "skills/lqcs-qubit-calib/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/PIPELINE.md",
+      "sha": "63f6c1e9fac39a1d4474c63cb3e4afe8f199cbd1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/analysis/format.py",
+      "sha": "9fc62dae886fb4b80da3a47a677ec145666d14b0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/analysis/inception.py",
+      "sha": "7094293186aa8cda2d7bbb0b0ac9fdabccb60716",
+      "type": "file"
+    },
+    {
+      "path": "scripts/analysis/update.py",
+      "sha": "f8fbdfb1cb1100c3cee3f3a6d7584c1e6e99920e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/analysis/visualization.py",
+      "sha": "c24cc37bcd08877b27d74bc8a998a6e21adb83e0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/README.md",
+      "sha": "82f9032dfd6f431cbcbc0ee6b4973bd1eec9ad64",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/__init__.py",
+      "sha": "453c4fe5c5037fe850da096ae50b89bf7b87adbf",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/backend.py",
+      "sha": "f99d7f6fff7df0a588bd426a51391505c8eb3dff",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/baseslope.py",
+      "sha": "a680037c47b913af8a5c7c547d27267a1dbef8a3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/delta.py",
+      "sha": "fd8ed5509318003b5c103f8397c1398c22b6c01e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/drag.py",
+      "sha": "2198e9036be4012d83e717c483c33bf57acd53a9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/optqubitreadfreq.py",
+      "sha": "ac0a17aa13445a957e2b4c9c2504fdfbbd2d13cd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/pipulsef10.py",
+      "sha": "ad7d01b22f1d55347143930c1be4fa6a0db26979",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/powershift.py",
+      "sha": "f13fbfa84a4de689d17ced958da33abaff7079ad",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/pulseshape.py",
+      "sha": "55289033676f59181ac5b386942ecfb68a278231",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/rabi.py",
+      "sha": "76986101e0bbac025e7fb8e751b4089aca6f54c5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/ramsey.py",
+      "sha": "aa938b269984308b89da66041059e4594faa9246",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/ramsey_t2.py",
+      "sha": "cc3eb20a692ff87157dd4c70b7b91a63488a390d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/rb_1q.py",
+      "sha": "1aa55a1a330d562b93a103153b96bd1b3edbc7b0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/s21.py",
+      "sha": "6096024d7b08ddb3eab87b40ece33c943875f9e0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/s21peakmulti.py",
+      "sha": "a051fed8a04a61195afde9393c3897e979093062",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/s21vsflux.py",
+      "sha": "942c6fbe8e46be49b2c121211233ae8e08ec065b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/setpialpha.py",
+      "sha": "21bdd8338c2c11e04026f94d092fb772907e8abf",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/singleshot.py",
+      "sha": "b5dad5356896e0c190e0e066e6acf92433b47e97",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/spectrum.py",
+      "sha": "71794b4c84b8bce425cf99232d3e6cf85ca88e9a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/spectrum_2d.py",
+      "sha": "a0fe6d45cbb90c95bd540a219740acda1657e578",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/spinecho_t2.py",
+      "sha": "c283f0422a6589e2ed19bc424850300764250955",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/t1.py",
+      "sha": "e485ee1ddeb6bf022a20bdb0c8d75e679c6f8f76",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/t1_2d.py",
+      "sha": "4dc25346abc41e294625c480917b1502a45936de",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/timingxyz.py",
+      "sha": "a8a1e65db09d9383fd47888f2d04b6438e9b3ef3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/lqcs_mcp/tools/xeb.py",
+      "sha": "1f4e544e6cc50df8ac492c5cadfc0dc9efb4c9b6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mcp/mcp_tools.py",
+      "sha": "022598a6019f73ac4e42d973de9d7fff12dd33d4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/README.md",
+      "sha": "2e4d4d6d73dd351bc4d9a2a901402d4d9486a770",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/baseslope_pipeline.py",
+      "sha": "96939eb8ece3ce953a6734ff75e34eb942d4fba4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/drag_pipeline.py",
+      "sha": "49931a7b784c918e7b42ccf93a2119f5bbaaa607",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/optqubitreadfreq_pipeline.py",
+      "sha": "65a6f2ac0854cdacab703180a838a8e933fbd9ad",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/pipulsef10_pipeline.py",
+      "sha": "7c2ed7dfe505cc081f9545ca34a68dd85673bd2b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/powershift_pipeline.py",
+      "sha": "7484fe979170f47ed960c35025db9e43d1ad4262",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/pulseshape_pipeline.py",
+      "sha": "1ea8f7d0a97825ae1f8a98e08e5f6e379b6cefba",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/rabi_pipeline.py",
+      "sha": "c5c19bfac23d7caab9b8f621cb67288ca38af188",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/ramsey_pipeline.py",
+      "sha": "3edcc8190676ed031b4eed1c05ad7de7875d8adc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/ramseyt2_pipeline.py",
+      "sha": "b32271e8fb33746807cf82529dab1d83c9ac74d7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/s21peak_pipeline.py",
+      "sha": "ca5f841d1afea7e9f3871f419e7d45844705e931",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/s21peakmulti_init_freq.json",
+      "sha": "f931e682e4985a1675fa3fa5e97f123607e0cdbc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/s21peakmulti_pipeline.py",
+      "sha": "b9ad3de37eb2b887be8523ada7c6363e5afd5686",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/s21vsflux_pipeline.py",
+      "sha": "f8d71c9caee115dc344acdac7443ca9d5ad85866",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/setpialpha_pipeline.py",
+      "sha": "1432102fc032ade1f48851dc812cb8f583d3ee51",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/singleshot_pipeline.py",
+      "sha": "7acc5b48a5d77dbe372596a0258553b4d436de18",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/spectrum2d_pipeline.py",
+      "sha": "f509a9a20a5e329ae01d43fac82aba124ff5ef55",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/spectrum_pipeline.py",
+      "sha": "be6bffa3defcc9ab36661a4d216535c67b8086fe",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/spinecho_t2_pipeline.py",
+      "sha": "99e557d3222839df6d5bd7b6246ae1774d0709cd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/t12d_pipeline.py",
+      "sha": "fd38afd14e828090763857279156742c61c24815",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/t1_pipeline.py",
+      "sha": "2dbd5ee2e813b072a5fe211de2edcf9930abc31d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/timingxyz_pipeline.py",
+      "sha": "d8ff6a3c8380b809352aa1050c1b386e48d227b4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pipeline/xeb_pipeline.py",
+      "sha": "10bb32fa3d337e8c23e9dee73883523153a8d0ee",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

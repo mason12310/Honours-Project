@@ -1,0 +1,51 @@
+{
+  "skill_id": "bd63530a6b6550d2da2ab4a3",
+  "skill_name": "image-gen",
+  "repository": "zweien/image-gen-skill",
+  "repository_url": "https://github.com/zweien/image-gen-skill",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8344d4c9fe40bb7a8398e28155f527f63c1a0f8",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "237a865a9bfe5761991844fbe4b0f98ac2a49086",
+      "type": "file"
+    },
+    {
+      "path": "compress_image.py",
+      "sha": "5183d66c2d9f7bb11ede512d1acb04c2a034588d",
+      "type": "file"
+    },
+    {
+      "path": "image-gen.sh",
+      "sha": "d28b676174574b5dd30774b533c057d50571d6ae",
+      "type": "file"
+    },
+    {
+      "path": "skill.json",
+      "sha": "fab04e0caca73269ee2069d0e809e2179f99d65d",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".env.example",
+      "sha": "67b81b31ad1f7c24cfc73e51f18ef89671ec9ea1",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "33a104fef21fd7f50242c38a0e7433d4e7863e99",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "img/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    }
+  ]
+}

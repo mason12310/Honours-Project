@@ -1,0 +1,56 @@
+title: "Comunicado Lucro Presumido"
+filename: "comunicado-lucro-presumido"
+
+cover_brand: "Comunicado oficial · Importante"
+cover_h1: 'Mudanças no <span class="accent">Lucro Presumido</span>'
+cover_sub: "Possível aumento na carga tributária do IRPJ e da CSLL a partir do segundo trimestre, em razão da alteração na base de cálculo."
+cover_footer_right: "Comunicado oficial · 2026"
+
+footer_right: "Comunicado Lucro Presumido"
+
+pages:
+  # Página 2 (segunda página total, primeira de conteúdo)
+  - kicker: "O que muda"
+    section: "O cenário"
+    blocks:
+      - type: lead
+        html: 'Informamos que, a partir do <strong>segundo trimestre</strong>, poderá haver aumento na carga tributária do <strong>IRPJ</strong> e da <strong>CSLL</strong> para empresas optantes pelo regime de <strong>Lucro Presumido</strong>, em razão da alteração na base de cálculo.'
+      - type: paragraph
+        html: 'Esse impacto poderá ocorrer para empresas com <strong>faturamento trimestral superior a R$ 1.250.000,00</strong>, equivalente a <strong>R$ 5.000.000,00 ao ano</strong>, podendo resultar em aumento da carga tributária total.'
+      - type: stat-cards
+        items:
+          - { k: "Faturamento trimestral", v: "R$ 1.250.000,00", desc: "Limite a partir do qual há impacto" }
+          - { k: "Equivalente anual", v: "R$ 5.000.000,00", desc: "Acumulado no exercício" }
+      - { type: kicker, text: "Importante" }
+      - { type: h2, text: "Pontos de atenção", style: "margin-bottom: 4mm;" }
+      - type: points-list
+        items:
+          - "A majoração está relacionada ao <strong>aumento da alíquota efetiva</strong> dos tributos, conforme o faturamento apurado no período."
+          - "O impacto poderá <strong>variar de acordo com a atividade exercida</strong> e a base de cálculo aplicável."
+          - "Caso, em determinado trimestre, o faturamento ultrapasse esse limite, mas no <strong>acumulado anual não</strong>, poderão ocorrer ajustes ou compensações dos valores pagos a maior."
+
+  # Página 3
+  - kicker: "Exemplo prático"
+    section: "Impacto no IRPJ"
+    blocks:
+      - type: paragraph
+        html: 'Para melhor entendimento, apresentamos uma simulação prática demonstrando o possível impacto dessa alteração na apuração dos tributos.'
+      - type: paragraph
+        html: '<strong>Situação:</strong> faturamento trimestral de <strong>R$ 2.000.000,00</strong>.'
+      - type: compare
+        before:
+          when: "Antes da mudança"
+          label: "IRPJ apurado"
+          value: "R$ 34.000,00"
+          delta: "Base de cálculo atual"
+        after:
+          when: "Após a mudança"
+          label: "IRPJ apurado"
+          value: "R$ 35.500,00"
+          delta: "Variação: + R$ 1.500,00 · 4,41% de acréscimo"
+      - type: paragraph
+        style: "margin-top: 4mm; font-size: 13.5px; color: rgba(0,0,0,0.7);"
+        html: 'Esse exemplo demonstra como a alteração na base de cálculo pode impactar diretamente o valor do imposto devido.'
+      - type: closing
+        paragraphs:
+          - 'Permanecemos à disposição para esclarecer dúvidas e <strong style="color:#fff;">avaliar o cenário específico da sua empresa</strong>.'

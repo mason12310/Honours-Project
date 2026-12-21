@@ -1,0 +1,76 @@
+{
+  "skill_id": "6272fd235c787a08f668bc98",
+  "skill_name": null,
+  "repository": "wwf3045/feishu-pdf-signature",
+  "repository_url": "https://github.com/wwf3045/feishu-pdf-signature",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "132aa6dd71cea4da8da47746227ca837beca79c4",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "dd364daaaf5bcddb316a6900cb44f90d94a09c5e",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "b25230e008d990c1ffec1fa6f0c9c68b49a4b72a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate_link.py",
+      "sha": "4c2a36593aa745e2734d01116af4bea7cd9d7932",
+      "type": "file"
+    },
+    {
+      "path": "scripts/start.sh",
+      "sha": "343df7bc78617523b9b75d60204659e4d0488a6c",
+      "type": "file"
+    },
+    {
+      "path": "server.py",
+      "sha": "7713000acaa9a5bae8342b29e44f89049f71db8e",
+      "type": "file"
+    },
+    {
+      "path": "templates/config.html",
+      "sha": "2a09f3e932c8612360b52385216f89b1456daadd",
+      "type": "file"
+    },
+    {
+      "path": "templates/mobile_sign.html",
+      "sha": "871463f7e76d4bcc4a513593df0cde1d9f0aa8c8",
+      "type": "file"
+    },
+    {
+      "path": "templates/sign.html",
+      "sha": "2fccdba4e00b60e6c0ac501dd1fadbf52250c3d8",
+      "type": "file"
+    },
+    {
+      "path": "\u4f7f\u7528\u6559\u7a0b.md",
+      "sha": "d493372eed939e8768fd56ab90f5f0bd68b23d64",
+      "type": "file"
+    },
+    {
+      "path": "\u4f7f\u7528\u8bf4\u660e.md",
+      "sha": "82b66c9f03327505fb7fa82ba97219d6e949efed",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "d86b77998e071440906e14352aa03ddb3339c5b2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "scripts/feishu-sign.service",
+      "sha": "a365888808611434ebd9fec8a4a8ca3bc1beda02",
+      "reason": "Content unavailable"
+    }
+  ]
+}

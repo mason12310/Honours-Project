@@ -1,0 +1,26 @@
+{
+  "skill_id": "cbc937b03ba85e63ffb4ab7a",
+  "skill_name": "agent-bench",
+  "repository": "unifai-network/skills",
+  "repository_url": "https://github.com/unifai-network/skills",
+  "skill_path": "agent-bench/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/collect_session_costs.py",
+      "sha": "fa5ce83638c5b7215c655cc577765ee8237e6e15",
+      "type": "file"
+    },
+    {
+      "path": "scripts/test_collect_session_costs.py",
+      "sha": "62528e5b7e1acb5beec36e87c131ebc0ff639e38",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "c18dd8d83ceed1806b50b0aaa46beb7e335fff13",
+      "reason": "Content unavailable"
+    }
+  ]
+}

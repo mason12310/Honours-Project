@@ -1,0 +1,45 @@
+{
+  "skill_id": "11ee594520ef2bcb59041822",
+  "skill_name": "performing-dynamic-analysis-of-android-app",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/performing-dynamic-analysis-of-android-app/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "50feecde900e837fde859c4ef3aaaab5ce91c9ae",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "5e0e54fdf61ca2fb7d7ab1ed45e64c09db345177",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "df91da7eadb5353592d27ca43c825c2ecab2f79f",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "87ed60c6d68ca4a6294c086ac42eaa1a14eef4a7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "6fee355a5262f1a2995f73d54d7b7d6d7b456738",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "3006cc036b84b597102e5f50cfa2c1d6160752f9",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,110 @@
+{
+  "skill_id": "d577d3abad07760f9415fcb2",
+  "skill_name": null,
+  "repository": "wanyusheng63-alt/vocab-learn",
+  "repository_url": "https://github.com/wanyusheng63-alt/vocab-learn",
+  "skill_path": ".codebuddy/skills/prototype-implement/SKILL.md",
+  "files": [
+    {
+      "path": "references/animation-patterns.md",
+      "sha": "3122497c3cd5f266eb51823a3ca321144b8f4f3a",
+      "type": "file"
+    },
+    {
+      "path": "references/code-generation-rules.md",
+      "sha": "8d4c206fa833d3b9e7bf301185440d3c4cbec934",
+      "type": "file"
+    },
+    {
+      "path": "references/componentization-patterns.md",
+      "sha": "33585509eb7a71cce5ac49bc26b47fa2cecf0021",
+      "type": "file"
+    },
+    {
+      "path": "references/design_system_extraction.md",
+      "sha": "f974100068903c4085c1d841188a689640760772",
+      "type": "file"
+    },
+    {
+      "path": "references/final-design-spec-template.md",
+      "sha": "6f04c8f177a0a752206ed69feab911da92c026a5",
+      "type": "file"
+    },
+    {
+      "path": "references/frontend-patterns.md",
+      "sha": "c608c895c7eafdfcd3544d5bd429746deae85e2b",
+      "type": "file"
+    },
+    {
+      "path": "references/image_search_guide.md",
+      "sha": "ca3e43b2c917a273b4e41b1f912ed61d896ac3f1",
+      "type": "file"
+    },
+    {
+      "path": "references/interactive-prototype.md",
+      "sha": "4fade2cb4a112bc870299ff34fb93dd57a6bbb03",
+      "type": "file"
+    },
+    {
+      "path": "references/layout_precision_guide.md",
+      "sha": "f612a81c8e8d20db69c884758ff280e5da331a33",
+      "type": "file"
+    },
+    {
+      "path": "references/mode3-design-workflow.md",
+      "sha": "51a32fdde1b8ed89a5308a37949ae6bc8f5a5863",
+      "type": "file"
+    },
+    {
+      "path": "references/quality-checklist.md",
+      "sha": "88426794f98e729fc2d339e44df0d752575d6761",
+      "type": "file"
+    },
+    {
+      "path": "references/react-template-workflow.md",
+      "sha": "b5908eb1e54069a086e40735a5817d464cc8db1b",
+      "type": "file"
+    },
+    {
+      "path": "references/typography_guide.md",
+      "sha": "fb8b46cf340a9c9b18666daecd81ba2dde3b851c",
+      "type": "file"
+    },
+    {
+      "path": "references/uiux-foundation.md",
+      "sha": "624eecc269761194a50b1f9020f5b257e5cd04ce",
+      "type": "file"
+    },
+    {
+      "path": "scripts/css_merger.py",
+      "sha": "226d12be8aae4b8662f373f3955d0ccc21265ab3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/design_analyzer.py",
+      "sha": "7e0d89dbf0e4a46cc20267188d3440bd1f7a42f9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/map_real_images.py",
+      "sha": "18396ad1b1758ca14b7f93b4346e5c067247482e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/search_images.py",
+      "sha": "9eb4d40991c60190a9407dad01d566d4fce56956",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate_clone.py",
+      "sha": "1dc00c7dd4aa53881075af5395fb1c43b834e185",
+      "type": "file"
+    },
+    {
+      "path": "scripts/web_content_fetcher.py",
+      "sha": "4d7846a2c3c0c460b7e5a5492ff2b3fd7ddfaa55",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

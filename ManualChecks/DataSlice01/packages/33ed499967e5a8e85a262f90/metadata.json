@@ -1,0 +1,15 @@
+{
+  "skill_id": "33ed499967e5a8e85a262f90",
+  "skill_name": "skill-highlighter",
+  "repository": "yogyoho/Pisuan-Know",
+  "repository_url": "https://github.com/yogyoho/Pisuan-Know",
+  "skill_path": "src/skills/skill_highlighter/SKILL.md",
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha": "177bb2393690e1a1aac257f9e8a30ed2fa812aaf",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,30 @@
+{
+  "skill_id": "861c1ce5fc2aba4485f16b23",
+  "skill_name": "xlsx",
+  "repository": "weilueluo/agent-dev",
+  "repository_url": "https://github.com/weilueluo/agent-dev",
+  "skill_path": "plugins/utilities/skills/xlsx/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha": "686e4478ac112acb631f761edf0fc3a07e928cef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "type": "file"
+    },
+    {
+      "path": "scripts/office/soffice.py",
+      "sha": "b8727a2f0ff41f38520e5d708ef217f79632d6ef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/recalc.py",
+      "sha": "13ac04d0e60aa5f5bdd7d909fa470f56222dea65",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

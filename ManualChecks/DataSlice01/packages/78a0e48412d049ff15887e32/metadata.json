@@ -1,0 +1,411 @@
+{
+  "skill_id": "78a0e48412d049ff15887e32",
+  "skill_name": "ultimate-scraper",
+  "repository": "yoloshii/ultimate-scraper-skill",
+  "repository_url": "https://github.com/yoloshii/ultimate-scraper-skill",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha": "f717392ecf7c982bc97e167af8b3604963248fee",
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha": "f717392ecf7c982bc97e167af8b3604963248fee",
+      "type": "file"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "6594ba2fb34316bcf22cc1b4391a0553691b4b5f",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "cbdb2756cc76d8c30b428749cc4fe8494208325e",
+      "type": "file"
+    },
+    {
+      "path": "config/default.yaml",
+      "sha": "07bbb9f69024dcad7413424b38fce6f46dafe018",
+      "type": "file"
+    },
+    {
+      "path": "config/site_profiles.yaml",
+      "sha": "a2a856f2265f5db708251a65afaeb1d53ecf9389",
+      "type": "file"
+    },
+    {
+      "path": "references/X_COM_METHODOLOGY.md",
+      "sha": "846ff5fdcd02c9fbab0333160a43ba933fd9b4f9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha": "931322a5e0d5f38d62a741b3dce8506097ae4f68",
+      "type": "file"
+    },
+    {
+      "path": "scripts/behavior/__init__.py",
+      "sha": "23130c3e300aee715dcfd39351a1366c9399c4b3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/behavior/human.py",
+      "sha": "fd3d5bb45faa9ce1115fceb98b7dae1fc88e6668",
+      "type": "file"
+    },
+    {
+      "path": "scripts/cache/__init__.py",
+      "sha": "f06bd6b40950a7b5a04f126907706d638bd94c5d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/cache/manager.py",
+      "sha": "1e45ab723d2435d292f362bf116ddab400e348a8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/captcha/__init__.py",
+      "sha": "f8e7389021d44000b9ca311e4789095fb7a0bceb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/captcha/solver.py",
+      "sha": "1282fea5d02302d9193ce2c007e59cd4becf45f6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/core/__init__.py",
+      "sha": "07ddcd4d852e460de66dd8de6ca2e1ec59409725",
+      "type": "file"
+    },
+    {
+      "path": "scripts/core/config.py",
+      "sha": "9feaf40a92230afcf546fea32b09052e20bfae46",
+      "type": "file"
+    },
+    {
+      "path": "scripts/core/result.py",
+      "sha": "44ec7d0105b453a63678fd8c17a688a0cbb1dd24",
+      "type": "file"
+    },
+    {
+      "path": "scripts/core/scraper.py",
+      "sha": "caacda30399122ac37923dcd7d48a3a3b02de1b0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/detection/__init__.py",
+      "sha": "a6c1d11e2317110f36436719d7cf1d739d7a13f3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/detection/cloudflare.py",
+      "sha": "ed47e0f9e83c566590d834a81b0cb95dc47f99c1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/detection/loop_detector.py",
+      "sha": "53cc35955b96b699c0a9fe7e3fd457d8295c29dc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/detection/mode_detector.py",
+      "sha": "264a6375fa435649f5c06951f698b3b49e4cf2a1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/detection/paywall_detector.py",
+      "sha": "f9f9bed88bd499586f03041b6b46a0293ee47d97",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extraction/__init__.py",
+      "sha": "341b9067d80454c3578884f347cab5a681087c8d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extraction/ai_router.py",
+      "sha": "50551e53be89095e943f5860865d5ac0cfe8c366",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extraction/shadow_dom.py",
+      "sha": "164e92d43ce996261febeb58e4ee8745dded64c7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extraction/static.py",
+      "sha": "b114c563092e33f60ecb492747dcdda4e33c7cdb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extraction/vision_router.py",
+      "sha": "8445a97ca440f5fae4cca798871bc871d5a0499d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extraction/webmcp.py",
+      "sha": "046d114a5d391c3085e4fd86e89d69e4a89c612f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fingerprint/__init__.py",
+      "sha": "fe0025a1a76a4fe49e8a601f52b2759f58cdecb5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fingerprint/manager.py",
+      "sha": "6a81596b6799cfdd43cd7f91bc6ab54045898639",
+      "type": "file"
+    },
+    {
+      "path": "scripts/output/__init__.py",
+      "sha": "713a69394516f7c0d0b8f4b4f9bf3992c0fdaea9",
+      "type": "file"
+    },
+    {
+      "path": "scripts/output/formatter.py",
+      "sha": "e63b70a8479fb6a09182cab1f35d76586105cae7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/proxy/__init__.py",
+      "sha": "6ad44dc759925ad3a5e5d91ff46fa0e814d70060",
+      "type": "file"
+    },
+    {
+      "path": "scripts/proxy/manager.py",
+      "sha": "cf5613076fe689d3de0fbe7aba1693ec7028a7a4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pytest.ini",
+      "sha": "4d0d9c18ab8d6288d58eb6338ef3fe2f89aedef6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/rate_limiting/__init__.py",
+      "sha": "4cb09cc7535d6ecc41d1bef73f9d84aba48c4f8d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/rate_limiting/limiter.py",
+      "sha": "269b32e4aba31da5d8cd7e4619e1c3102020e8a1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/requirements-test.txt",
+      "sha": "07391d53fab2a11021ffc49457657d5928e64992",
+      "type": "file"
+    },
+    {
+      "path": "scripts/scrape.py",
+      "sha": "fbb40f340c46f7b98bac078feaca33537ef1e296",
+      "type": "file"
+    },
+    {
+      "path": "scripts/session/__init__.py",
+      "sha": "0fb022a84faba6571cae8400fd935deed880628a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/session/manager.py",
+      "sha": "1bca8dd05f9ced9df7f8501dd7d27431df86850f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/__init__.py",
+      "sha": "85b6aca9e60dfaffaff8c500677925fbcd00bd70",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/conftest.py",
+      "sha": "fb67af2355eafd937116a6f571a8431df0e28cb6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/e2e/__init__.py",
+      "sha": "082e11c38cb2bb051352f5fb605d1585a1906d36",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/e2e/test_challenge_sites.py",
+      "sha": "911d94da1e15ef9373ddd1e83a58d948ced24f15",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/e2e/test_extraction_modes.py",
+      "sha": "bd53957148a441ceba706a943b703e6a4ff2a0a4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/e2e/test_novel_features.py",
+      "sha": "5aacde3d4ef3cfcd6d14bb63882c13eed8d7b9d8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/integration/__init__.py",
+      "sha": "a2983dd677cf2ee8f067c349a71712a7a399f260",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/integration/test_cache_operations.py",
+      "sha": "57e045820e81bd6ac00639745e721e8a9a735669",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/integration/test_fingerprint_persistence.py",
+      "sha": "d3511a7af420952e02b2f667018694d123ab1f89",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/integration/test_session_lifecycle.py",
+      "sha": "5d09676c1eed818345325388aa5b728674013116",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/integration/test_tier_escalation.py",
+      "sha": "57ccfec0d2cd0ebfb649a1700aede503d865751f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/__init__.py",
+      "sha": "64d505d2d5a7ae16c0d6d98539f1557aa2fc04b7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_behavior_human.py",
+      "sha": "61150dc2427738b2f45d9617002c840535ed5fe3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_captcha_solver.py",
+      "sha": "a6871d437f61067c5ca83879938df93884e27b53",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_cloudflare.py",
+      "sha": "cd9af2db442c95db64e73099dba72e19c86fb7d8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_config.py",
+      "sha": "442bae1bc6c579c53506ddbd60e893db98edd4cd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_fingerprint_manager.py",
+      "sha": "38e38410819df4a56e51bbcd93a086b304a4ab9d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_loop_detector.py",
+      "sha": "d807c0cfd03b52e9d667eed2a9e5c043e9867dbc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_mode_detector.py",
+      "sha": "0a031cad38dfb95d95f91a533046ed81c1d32a39",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_paywall_detector.py",
+      "sha": "c1dd0dd86cac926adfe84ca26ab6ede190d29b63",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_proxy_config.py",
+      "sha": "36515225d3b6903f58a264a80fea214272b06aec",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_rate_limiter.py",
+      "sha": "4237f16cbe4505d815a2c860369d1e31925f5f82",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_result.py",
+      "sha": "f25f99a65b837538821562cc338695ee18cf6471",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_shadow_dom.py",
+      "sha": "1136b5d06b8706a5cf5585ef726ccfb117ba4ac0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_static_extractor.py",
+      "sha": "65fcb4e5a40c922ce99696f195c79f9f31e003dd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_tracker_blocking.py",
+      "sha": "6a82b01f19695d8a29d359a478c56f02595f244d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tests/unit/test_webmcp.py",
+      "sha": "94bc49cde2e2073af3b6f43288aa77976d8d2e52",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/__init__.py",
+      "sha": "6e522edf5d5593044bfebe7b28659fd773a49441",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/base.py",
+      "sha": "56e8b38ad9737ed3afff578da3b337489eedb7d1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier0_static.py",
+      "sha": "d85b5ca296150b37448c197228fe0b0583420ea4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier1_http.py",
+      "sha": "c662d0cabb08a3a8d9953bcfaf933e868461517d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier2_5_agentbrowser.py",
+      "sha": "d4c1894fed7f1eb5da40c8c1f261063e01012aa7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier2_scrapling.py",
+      "sha": "77a6aa2e37bf6bad3d070e99641d23879d54a34e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier3_camoufox.py",
+      "sha": "1dcfe0485b5c53b2ffaea609378fe70d19048228",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier4_ai.py",
+      "sha": "67a1c02c0b97f8c31517786a95f261d810ba0fad",
+      "type": "file"
+    },
+    {
+      "path": "scripts/tiers/tier5_visual.py",
+      "sha": "83483e60e049bd755c04113624576360f28dc404",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".env.example",
+      "sha": "8eddef9cc5c2b1177ac1c48c8df5fc0140189316",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "e53e3a368f2c307b3026962d8300b2328059bfbb",
+      "reason": "Content unavailable"
+    }
+  ]
+}

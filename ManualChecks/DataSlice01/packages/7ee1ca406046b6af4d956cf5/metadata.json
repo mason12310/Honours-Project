@@ -1,0 +1,310 @@
+{
+  "skill_id": "7ee1ca406046b6af4d956cf5",
+  "skill_name": "simplicio-runtime-packs",
+  "repository": "wesleysimplicio/simplicio-agent",
+  "repository_url": "https://github.com/wesleysimplicio/simplicio-agent",
+  "skill_path": "skills/simplicio/simplicio-runtime-packs/SKILL.md",
+  "files": [
+    {
+      "path": "references/2026-07-03-asolaria-integration.md",
+      "sha": "d43e67d7663e20cf07cc114109e73cb94f56a122",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-03-build-fixes.md",
+      "sha": "a9ccf01c623fb19f7e655b3448da72dbcfb5eeaa",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-03-monetization-strategy.md",
+      "sha": "7b40ac1db6ffa443744038afb8c96c58298eea16",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-03-omnibus-guardians.md",
+      "sha": "2cdda91a1cdd4879b194e85ca59448ad5ad4be33",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-04-asolaria-hbi-bridge.md",
+      "sha": "2b913796cf8ffff46f2d1b15de9375e74b5ea5ea",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-04-consciousness-loop.md",
+      "sha": "1b5f3e318edaa889a42fa28d24dd48a06906f6a3",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-04-ecosystem-sync.md",
+      "sha": "9792d88767de1f9cac1e309fbd2fa512a5c6b62e",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-04-nnest-gate.md",
+      "sha": "258a80c8e1aa9a8f55446a8c9e360778cc5aa05b",
+      "type": "file"
+    },
+    {
+      "path": "references/2026-07-05-session-learnings.md",
+      "sha": "ded1107a98a79dc296a0d1b128dffab3cb114f33",
+      "type": "file"
+    },
+    {
+      "path": "references/adapter-implementation.md",
+      "sha": "6aecc68cb05d02efbd0ac4f060d8e8af06279ec4",
+      "type": "file"
+    },
+    {
+      "path": "references/agent-net.md",
+      "sha": "4b6b02a6ad3ee2756a67a8747a4e5dd788f503b1",
+      "type": "file"
+    },
+    {
+      "path": "references/agent-reasoning-study.md",
+      "sha": "417c513082f946f9fe813776fa56c417d780bdf0",
+      "type": "file"
+    },
+    {
+      "path": "references/agent-state-pattern.md",
+      "sha": "1cbf75e073a64fd3830bc6cf61c363a601d3101a",
+      "type": "file"
+    },
+    {
+      "path": "references/asolaria-daily-auto-implement.md",
+      "sha": "eabe3bbb7b8a263496fe7261d3c3db0cc9fcae0a",
+      "type": "file"
+    },
+    {
+      "path": "references/asolaria-first-pattern.md",
+      "sha": "eb3231f0bfe4ffef435ab47203f677e293b4eefd",
+      "type": "file"
+    },
+    {
+      "path": "references/asolaria-nest-depth3-pattern.md",
+      "sha": "46bf489f00e870d360895ac1cf477bb19ea837dc",
+      "type": "file"
+    },
+    {
+      "path": "references/batch-command-unification.md",
+      "sha": "4ca44c8292fd02baa0ff156c497829d176786a63",
+      "type": "file"
+    },
+    {
+      "path": "references/bonus-engine.md",
+      "sha": "e4561ca32d1944828b6632c228430234cbc20a4c",
+      "type": "file"
+    },
+    {
+      "path": "references/browser-control.md",
+      "sha": "7c17f98c5621c93dbe5617eaae14e87d31954e62",
+      "type": "file"
+    },
+    {
+      "path": "references/build-fix-2026-07-05.md",
+      "sha": "4e51ba8966a5019329e91782e62dec486adae775",
+      "type": "file"
+    },
+    {
+      "path": "references/build-troubleshooting.md",
+      "sha": "d6d8612ab0937fcd750b654ddbc951e7a77f820b",
+      "type": "file"
+    },
+    {
+      "path": "references/code-signing-recovery.md",
+      "sha": "45d5c3cc307de1dd892c0736fed5526c3e90442b",
+      "type": "file"
+    },
+    {
+      "path": "references/consciousness-architecture.md",
+      "sha": "5412330ed7c311d64392b87a73ad7a3765b1c344",
+      "type": "file"
+    },
+    {
+      "path": "references/consciousness-viva.md",
+      "sha": "c7c4d11a74a69293d55ec295d63081e2fb6a9a68",
+      "type": "file"
+    },
+    {
+      "path": "references/cron-script-resolution.md",
+      "sha": "22f2568e9cbae6da50d33fcc82ee2a8f5f8f8f0a",
+      "type": "file"
+    },
+    {
+      "path": "references/deployment-pipeline-stripe-ftp.md",
+      "sha": "32071575042d3de55f0892fc6e8d26c3338bc5a4",
+      "type": "file"
+    },
+    {
+      "path": "references/desktop-build-troubleshooting.md",
+      "sha": "17281e05475e5593751c834ad3dd351ef76d60d1",
+      "type": "file"
+    },
+    {
+      "path": "references/discord-voice-transcription.md",
+      "sha": "f55ee5d16d3f286f1e370829714a9bfc634ba4be",
+      "type": "file"
+    },
+    {
+      "path": "references/ecosystem-map.md",
+      "sha": "559f1ba20693fc5705d026968055e70ba38530d2",
+      "type": "file"
+    },
+    {
+      "path": "references/electron-tray-token-monitor.md",
+      "sha": "b6e9cbd3d42c1df6a8a17b5bd1a0267400f3cdb5",
+      "type": "file"
+    },
+    {
+      "path": "references/external-absorption-workflow.md",
+      "sha": "8af542e94b11da304b71c1c9d515f9e06b637963",
+      "type": "file"
+    },
+    {
+      "path": "references/f1-import-pattern.md",
+      "sha": "3d087e74170f12f36038c64a1ea7578be9cd6a0c",
+      "type": "file"
+    },
+    {
+      "path": "references/gateway-lifecycle.md",
+      "sha": "4ed9fe2776196ae791848a90b51679a29c995e0a",
+      "type": "file"
+    },
+    {
+      "path": "references/github-release-management.md",
+      "sha": "73cd1658870b4a81268a27bd697e5960a660009b",
+      "type": "file"
+    },
+    {
+      "path": "references/health-check-cron-pattern.md",
+      "sha": "eec66b6a27ed0dd8464c28387eeed9c2977b5779",
+      "type": "file"
+    },
+    {
+      "path": "references/landauer-decision-cache.md",
+      "sha": "e24b213c90c8812eb4875d5f89eab9bc27ce04c2",
+      "type": "file"
+    },
+    {
+      "path": "references/llm-compress.md",
+      "sha": "f613630c07d27f16e2114789621d27d525f68ad6",
+      "type": "file"
+    },
+    {
+      "path": "references/mcp-guide.md",
+      "sha": "598165ed60bba5b7afe14cd37410971922642f47",
+      "type": "file"
+    },
+    {
+      "path": "references/metrics-snapshot.md",
+      "sha": "4726862e43bfb87c1f158a38daabc23fb8b6f545",
+      "type": "file"
+    },
+    {
+      "path": "references/neural-memory-physics.md",
+      "sha": "cd7f00f303f0e0ad7ddaf55c35bb4cc328e45d40",
+      "type": "file"
+    },
+    {
+      "path": "references/page-agent-integration.md",
+      "sha": "8ffc35dc9e65a1e9de8f01b417b6c84dbaef26d2",
+      "type": "file"
+    },
+    {
+      "path": "references/path-binary-troubleshooting.md",
+      "sha": "52912f5e02b9d9d344ea0f09d4bbede6a7918bf3",
+      "type": "file"
+    },
+    {
+      "path": "references/physics-optimization-framework.md",
+      "sha": "773ee31ea95e795fe15dab3d39fb3ed1bd3f421f",
+      "type": "file"
+    },
+    {
+      "path": "references/physics-overdelivery-pattern.md",
+      "sha": "f16d3ae6d1ed4632e5e299b029a6f392270637d1",
+      "type": "file"
+    },
+    {
+      "path": "references/populate-vectors.md",
+      "sha": "1a66f1af05de6c3255ee7b3b5da16c806095ddc6",
+      "type": "file"
+    },
+    {
+      "path": "references/product-deployment-ftp-stripe.md",
+      "sha": "c3ebe0716b58e9abed5176de0ea5fce4cb4aab7b",
+      "type": "file"
+    },
+    {
+      "path": "references/product-flow-desktop.md",
+      "sha": "14dab97e96ba47f18ca430b9be473e132f5e46c4",
+      "type": "file"
+    },
+    {
+      "path": "references/product-flow-onboarding.md",
+      "sha": "93bc9f572b67f007219a29bbbd15370d6dca88e3",
+      "type": "file"
+    },
+    {
+      "path": "references/product-launch-workflow.md",
+      "sha": "2150a46233b72aa9e85f935c7761321bf2ef9e09",
+      "type": "file"
+    },
+    {
+      "path": "references/self-observer-pattern.md",
+      "sha": "9c177a572e10fbaa39aeeba00bb0bcf08b975f40",
+      "type": "file"
+    },
+    {
+      "path": "references/simplicio-edit-format.md",
+      "sha": "88dac8b518a482a45d6845ac6d050638c4527747",
+      "type": "file"
+    },
+    {
+      "path": "references/sqlite-vec-activation.md",
+      "sha": "75ba257d2d453b12878230816b8dc52e8df32bd7",
+      "type": "file"
+    },
+    {
+      "path": "references/tami-consciousness.md",
+      "sha": "aeeff1104816d773b9718a0f686ab40baf21ca0e",
+      "type": "file"
+    },
+    {
+      "path": "references/tokio-tokill-understanding.md",
+      "sha": "ef62062fffb18ccc666d7da9bf3b38a3e24574fd",
+      "type": "file"
+    },
+    {
+      "path": "references/truth-gate.md",
+      "sha": "a45ccc208b436648d169719367ea144b36715c2d",
+      "type": "file"
+    },
+    {
+      "path": "references/universal-coverage-and-e2e.md",
+      "sha": "ebb64383345894fa62be1601892a65756a1c685f",
+      "type": "file"
+    },
+    {
+      "path": "references/v1.8.0-product-packaging.md",
+      "sha": "9bbc64ef6a13e74c0e453131bd28f1bca8958b02",
+      "type": "file"
+    },
+    {
+      "path": "references/video-production-workflow.md",
+      "sha": "bff9a1b4e383f664a3d6de87605b8371fc42d252",
+      "type": "file"
+    },
+    {
+      "path": "references/voice-server-pattern.md",
+      "sha": "c83bdcceceafbc82247932eb251eac4a6a63496b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/semantic-recall.py",
+      "sha": "5af7d086c6e845f83f44d32003304485c8e387e7",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

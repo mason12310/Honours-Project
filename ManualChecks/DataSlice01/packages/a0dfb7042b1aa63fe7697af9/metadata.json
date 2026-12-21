@@ -1,0 +1,246 @@
+{
+  "skill_id": "a0dfb7042b1aa63fe7697af9",
+  "skill_name": "futures-fundamental-research",
+  "repository": "zynthium/finresearcher",
+  "repository_url": "https://github.com/zynthium/finresearcher",
+  "skill_path": "skills/futures-fundamental-research/SKILL.md",
+  "files": [
+    {
+      "path": "examples/copper-example.md",
+      "sha": "309d17316c977901be0c9c1fc699206934d9c2f8",
+      "type": "file"
+    },
+    {
+      "path": "examples/crude-oil-example.md",
+      "sha": "d8835e0a7bab0081d6c792c6a3579d29dcca3b7e",
+      "type": "file"
+    },
+    {
+      "path": "examples/example-index.md",
+      "sha": "db50e00479ec314dbd0477b19b0d3bb7e93c8eef",
+      "type": "file"
+    },
+    {
+      "path": "examples/rebar-example.md",
+      "sha": "bb410b7ed13a8ed1ce4abdd946b6cc090aa59ca2",
+      "type": "file"
+    },
+    {
+      "path": "examples/soymeal-example.md",
+      "sha": "58ea60c7d4ca5a2272a02030ea4cdf2d9118c865",
+      "type": "file"
+    },
+    {
+      "path": "references/agri-playbook.md",
+      "sha": "0bbe521faa40d6dbb683f2649cf313b4958e37b8",
+      "type": "file"
+    },
+    {
+      "path": "references/black-playbook.md",
+      "sha": "e82bed61d7bc24428a6c0e6f55fa11332c59d78b",
+      "type": "file"
+    },
+    {
+      "path": "references/cross-market-scan.md",
+      "sha": "3f333f909cb72854eaad50d5d23e80d7a5d3aa4c",
+      "type": "file"
+    },
+    {
+      "path": "references/data-acquisition-playbook.md",
+      "sha": "2df18a31ab50a9e036ee9b12d02cd78d85ca8711",
+      "type": "file"
+    },
+    {
+      "path": "references/data-sources.md",
+      "sha": "cac36767222b26ec0508d079f19c0823f8c94f76",
+      "type": "file"
+    },
+    {
+      "path": "references/energy-chem-playbook.md",
+      "sha": "9de7046baf9e6d350653f71e6be525bac8f0e0e3",
+      "type": "file"
+    },
+    {
+      "path": "references/external-anchor-layer.md",
+      "sha": "013197be2fde6b1659d1572e2b8a89e040b0b868",
+      "type": "file"
+    },
+    {
+      "path": "references/market-data-cli.md",
+      "sha": "44d15d0623345dfea69589d9c07dcdc89b41d171",
+      "type": "file"
+    },
+    {
+      "path": "references/metals-playbook.md",
+      "sha": "c2651a47164efba5ceb4a546fb3b2d9ebe8199f8",
+      "type": "file"
+    },
+    {
+      "path": "references/output-templates.md",
+      "sha": "7c1068ea98f96d2f951aad42b382b959e1f161bf",
+      "type": "file"
+    },
+    {
+      "path": "references/public-data-automation-blueprint.md",
+      "sha": "3a1539f85e42174dbc878279818d374286cc57e8",
+      "type": "file"
+    },
+    {
+      "path": "references/research-workflow.md",
+      "sha": "60ba3514a290c37eb0286c782c66fafd7c6b9d14",
+      "type": "file"
+    },
+    {
+      "path": "references/semi-automated-research-template.md",
+      "sha": "ae5eea809d40eb13cf7be0a21dfac3c5a37144a4",
+      "type": "file"
+    },
+    {
+      "path": "references/sentiment-and-alt-data.md",
+      "sha": "16c2df95246be8eab19101cf6f3792459b9cbf38",
+      "type": "file"
+    },
+    {
+      "path": "references/specialty-playbook.md",
+      "sha": "07d82aa74b3b96dfffdb677f33cfb62c47eb5443",
+      "type": "file"
+    },
+    {
+      "path": "references/term-structure-delivery-risk.md",
+      "sha": "65f82e96c5cf8ae7b6b1a1c8270f823ba7b42f56",
+      "type": "file"
+    },
+    {
+      "path": "references/verification-and-anti-disinfo.md",
+      "sha": "707cc29ac5dc9d821fed5a6763e2b7e385687c36",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/README.md",
+      "sha": "44c77744435d8daf4aa2d492db4235305a9fcde8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/__init__.py",
+      "sha": "c9fb9ea0c99553998d15f0f64680b8b61d707796",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/cross_market_snapshot.py",
+      "sha": "8aff4b7d789f196a11bcdbb05a6a0a21208c39f7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/fetch_public_url.py",
+      "sha": "a6a3a2beb5fc5ac39be9e21d4cafca5813d3f0d5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/fetch_registered_source.py",
+      "sha": "3dcde3dfde1fff20008ffb0d153c107e66df92a0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/list_sources.py",
+      "sha": "3b3dc38812b8ed327836bab5f99026c2889b182b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/market_cli.py",
+      "sha": "de3275d99ce4f004805eb4df0aad827ce7b4cf19",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/source_registry.py",
+      "sha": "3718ca6f55d8de33ae71009ea6539fcd62f91c1e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fetch/storage.py",
+      "sha": "9bd1a87f5c7ec734664712c33d1086ef5dd74d03",
+      "type": "file"
+    },
+    {
+      "path": "scripts/futures_history.py",
+      "sha": "caad256d7c0af1d85ab4effb785bada2f1a508cc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/parse/__init__.py",
+      "sha": "9ef65a851d4b911e57665184e883f5df2cf16a2a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/parse/exchange.py",
+      "sha": "dc2e62be9f729af896bf63b6442cafffd7bbb62b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/parse/html_utils.py",
+      "sha": "209800160a267552c3d57566b7059c351987b210",
+      "type": "file"
+    },
+    {
+      "path": "scripts/parse/parse_archived_html.py",
+      "sha": "7b2f1e20af547c787416f154ba702e3e51ca36d7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/parse/reports.py",
+      "sha": "7b555d4e53e4f7ce791ce43282a770f6dc1ba95d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/verify/__init__.py",
+      "sha": "8e8c1b51dfcbc6e533411563070d8b25746a56a5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/verify/datasets.py",
+      "sha": "bbef2576e3d46611fc3060b5e3c2bd3c5377ea85",
+      "type": "file"
+    },
+    {
+      "path": "scripts/verify/validate_json_file.py",
+      "sha": "027daaf46e333381a3bb9a9ec48c1d50d1541e28",
+      "type": "file"
+    },
+    {
+      "path": "templates/cross-market-radar.md",
+      "sha": "37eb40bd3b79782c49850c43abb1893bb2544df0",
+      "type": "file"
+    },
+    {
+      "path": "templates/daily-research-log.md",
+      "sha": "4548b8e96bc665d720b450828dff299439b48b7e",
+      "type": "file"
+    },
+    {
+      "path": "templates/exchange-watchlist.md",
+      "sha": "58705616657374e22fb82d53302c5896053c45cf",
+      "type": "file"
+    },
+    {
+      "path": "templates/news-watchlist.md",
+      "sha": "a6994cf0974fd65047c8bcc36e712c586c78fdcf",
+      "type": "file"
+    },
+    {
+      "path": "templates/rumor-verification-sheet.md",
+      "sha": "643a1d4289a2c3db980fcfbcdc953b8180079eea",
+      "type": "file"
+    },
+    {
+      "path": "templates/social-watchlist.md",
+      "sha": "caad5645d124ee45c15e03585223d08a902d25b9",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "futures-fundamental-research.zip",
+      "sha": "0f21af9cb59c966e73019f5e7011f3b1bb8e722f",
+      "reason": "Content unavailable"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "skill_id": "08488afcb1624f0254a4ab83",
+  "skill_name": "mon",
+  "repository": "xiaotianxt/skills",
+  "repository_url": "https://github.com/xiaotianxt/skills",
+  "skill_path": "skills/mon/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/mon_spend_review.py",
+      "sha": "7df4eb493108ae40d4d3fe9524724d5db467186c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

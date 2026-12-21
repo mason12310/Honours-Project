@@ -1,0 +1,45 @@
+{
+  "skill_id": "ea9ffd335d0d1bf8bd3fc697",
+  "skill_name": "performing-kubernetes-penetration-testing",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/performing-kubernetes-penetration-testing/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "c21013830c412ff646bc0c018c1100bd1a2f9de0",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "200408867fc4624e5332e1ac56eff0a5968fb543",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "b56ccda6510979068665b44eacf7322e6dc9cf27",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "ad5b1d3dd80b8d05867ef394173a87116b75b37e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "d2e896cfbcbf1e9f69e94b8aeceff356e788c132",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "f06d27f3dd92b7b1840be4f622008dc7d6eeb555",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

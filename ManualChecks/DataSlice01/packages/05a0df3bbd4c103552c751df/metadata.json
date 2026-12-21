@@ -1,0 +1,136 @@
+{
+  "skill_id": "05a0df3bbd4c103552c751df",
+  "skill_name": "become-an-ai-engineer-26",
+  "repository": "vinayr1973-sudo/become-an-ai-engineer-26",
+  "repository_url": "https://github.com/vinayr1973-sudo/become-an-ai-engineer-26",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "ae8d867772da133e4ff711d0762bd662b7a74c75",
+      "type": "file"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a011419a04b68492450781c4b8af8fe803fd2828",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "d9f390c0825c9085342f889fb7b8ae87f67be645",
+      "type": "file"
+    },
+    {
+      "path": "community/BUILDS.md",
+      "sha": "f0d72250d9aee8b6cf90fa56c71ec338e2a8ff69",
+      "type": "file"
+    },
+    {
+      "path": "community/DISCUSSIONS.md",
+      "sha": "acf6c3645bc5121e3c6d729f07a2a55f0386c44c",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-0-mental-models/README.md",
+      "sha": "85532a9c00c0188fc234acc53fd6f03ad930715f",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-0-mental-models/project/TEMPLATE.md",
+      "sha": "37b0169399bb62236c63d96129dcdda94a19e19c",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-1-first-agent/README.md",
+      "sha": "516b3e4e7d0e34738540dcb5456a7115ced4d79e",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-1-first-agent/code/raw_loop.py",
+      "sha": "73eaa28fdd85dcd937e67b65345a19036d0ff692",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-2-architecture/README.md",
+      "sha": "00005ca2537ee421e47081943be2e0239284ebe3",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-3-harness/README.md",
+      "sha": "f083d4a56fb7e595b171e4eb7e5caf4632a3f97a",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-4-evals/README.md",
+      "sha": "683f820ef045242443a34d51969014e3795a883d",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-4-evals/code/.github/workflows/eval.yml",
+      "sha": "d1b3962d0c086c863ce5286d716b53082d9e281d",
+      "type": "file"
+    },
+    {
+      "path": "phases/phase-5-production/README.md",
+      "sha": "86c342f88f426a6ee51c5204925118a2910a99a6",
+      "type": "file"
+    },
+    {
+      "path": "projects/1-mobile-app-slm/README.md",
+      "sha": "565df9b035d7fa00fc113c23378ef23ffde54398",
+      "type": "file"
+    },
+    {
+      "path": "projects/2-self-improving-coder/README.md",
+      "sha": "78c1259573da8442e2d54a22f35a0463e6356094",
+      "type": "file"
+    },
+    {
+      "path": "projects/3-video-editor-agent/README.md",
+      "sha": "d6ccef3c4a5f7a72e714f5b6a83dc62b4f25e098",
+      "type": "file"
+    },
+    {
+      "path": "projects/4-personal-life-os/README.md",
+      "sha": "c46bdfa754483a7eb253d0a34570c99a8053786f",
+      "type": "file"
+    },
+    {
+      "path": "projects/5-enterprise-workflow/README.md",
+      "sha": "9ff9cd724fe33a3330e8b8a19aa945197428b18c",
+      "type": "file"
+    },
+    {
+      "path": "references/benchmark-numbers.md",
+      "sha": "daf3e18c20dfe20d506071317afdb1c59e374a5b",
+      "type": "file"
+    },
+    {
+      "path": "references/mhc-stable-training.md",
+      "sha": "afdbd850860edca419ca2957b19669cd9c454e74",
+      "type": "file"
+    },
+    {
+      "path": "references/stack-decisions.md",
+      "sha": "92dc57865bb4809ae3517aaff11cd3aac940afa5",
+      "type": "file"
+    },
+    {
+      "path": "references/yarn-context-extension.md",
+      "sha": "6c1bc8c956bbc578af12d7af786baaba2152b3bc",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "7a783a6e4704e83a9abfa327b81e6b2207ced38d",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "BecomeAnAIEngineer_ORIRO-Labs26.pdf",
+      "sha": "0dd49d9df77a6ed4151b88d9814cd84689fc80f0",
+      "reason": "Content unavailable"
+    }
+  ]
+}

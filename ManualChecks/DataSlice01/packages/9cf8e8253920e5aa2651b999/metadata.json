@@ -1,0 +1,25 @@
+{
+  "skill_id": "9cf8e8253920e5aa2651b999",
+  "skill_name": "configuring-pfsense-firewall-rules",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/configuring-pfsense-firewall-rules/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "efe940cd7cd073fd18a756df682587eb4e78a3bf",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "810a8a2b8358a2498c18fe55e18a5b09ed1afb8a",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

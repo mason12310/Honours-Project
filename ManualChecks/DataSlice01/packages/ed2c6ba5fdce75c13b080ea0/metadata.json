@@ -1,0 +1,15 @@
+{
+  "skill_id": "ed2c6ba5fdce75c13b080ea0",
+  "skill_name": "json-csv-to-table",
+  "repository": "windinwing/mchat",
+  "repository_url": "https://github.com/windinwing/mchat",
+  "skill_path": "data/tenants/0b46551e-1004-4b3a-ad8c-f33e3ae6c248/skills/json-csv-to-table/SKILL.md",
+  "files": [
+    {
+      "path": "main.py",
+      "sha": "425e9a55801e58ef21956c39c5ea871e276c1a6b",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,15 @@
+{
+  "skill_id": "b139ddbc585227b054758e58",
+  "skill_name": null,
+  "repository": "weiaiwayne/commDAAF",
+  "repository_url": "https://github.com/weiaiwayne/commDAAF",
+  "skill_path": "codebook-generator/SKILL.md",
+  "files": [
+    {
+      "path": "codebook_generator.py",
+      "sha": "734a69b71f1167435eca43a4fc6509ef0585162a",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

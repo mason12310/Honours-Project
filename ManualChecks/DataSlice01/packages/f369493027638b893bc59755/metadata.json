@@ -1,0 +1,136 @@
+{
+  "skill_id": "f369493027638b893bc59755",
+  "skill_name": "tikz-constraint-harness",
+  "repository": "zane-gao/NLP_BIG_END",
+  "repository_url": "https://github.com/zane-gao/NLP_BIG_END",
+  "skill_path": "skills/tikz-constraint-harness/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "79208a61a04b3956b44d1dd8961d1c60d4e43f8c",
+      "type": "file"
+    },
+    {
+      "path": "references/agent_roles.md",
+      "sha": "2286e3a3fcf35a3def87345d3639ca67f16179c2",
+      "type": "file"
+    },
+    {
+      "path": "references/error_taxonomy_repair.md",
+      "sha": "fcdacfebee97ceeb4abdf9fc1df4361a64225193",
+      "type": "file"
+    },
+    {
+      "path": "references/template_catalog.md",
+      "sha": "c7cc5dfc2131c8de0f278f1e615e69e7a81ee46f",
+      "type": "file"
+    },
+    {
+      "path": "references/texample_full_catalog.md",
+      "sha": "a68d0fdb57d352925310ac83c8a1be4de082d70a",
+      "type": "file"
+    },
+    {
+      "path": "references/texample_patterns.md",
+      "sha": "e07b41a2ca1cabaf1de3d301a16da3bd86461648",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "2eac5b0a6ce13144f4036b65a06179d4ea9f337a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/build_texample_full_index.py",
+      "sha": "772ffde84d26c046d0bfd530db197b8849e98c90",
+      "type": "file"
+    },
+    {
+      "path": "scripts/query_patterns.py",
+      "sha": "7440716b1a9a4e11260e4218c0bb2c51930fc1ec",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate_skill.py",
+      "sha": "1e0c14eed6c9d503e294a112b3a60b0a810ba816",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "examples/minimal_flowchart.tex",
+      "sha": "d57ea007601bcd3570d71c3b281f912a82e104dc",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/texample_full_index.jsonl",
+      "sha": "1f1e50eb791fe80e79683c22ed6d631b160b413b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "references/texample_pattern_index.jsonl",
+      "sha": "ac68ac113600f2b3049b1977d5f6832e103eb775",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/bayesian_network.tex",
+      "sha": "cd94b25eee183f1193edea70d86addab60752233",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/dense_grid.tex",
+      "sha": "7d425854d382da9af50dc55c40dc174d4b506a4a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/feedback_system.tex",
+      "sha": "63ad43ef0a863a1e51156224fa44982647834dec",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/flowchart_process.tex",
+      "sha": "7c26b8d6eedd9c4a1a46a1c13de57afa9daa7897",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/geometry_angles.tex",
+      "sha": "3609c668e06c73e5d76f2fdb7743709170a39bbf",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/graph_network.tex",
+      "sha": "7a0bf85ed9b0803b69d77d68ac4be52a10c62d2c",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/logic_circuit.tex",
+      "sha": "b45c24fd8a194dd72755da6d4e4f80437ae45b60",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/mindmap_radial.tex",
+      "sha": "c191db5a861db8a8b0e637488106855671faf4f2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/pgfplots_chart.tex",
+      "sha": "3cd558e2f77dda0e1782852ae72d3dd16806bfa6",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/revision_overlay.tex",
+      "sha": "0e618f116a11d87011a0a8f36e98d259542a3b76",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/state_machine.tex",
+      "sha": "a16cc13e1ef8c5171e6b7b4ad17b406a2a0aacab",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "templates/tree_hierarchy.tex",
+      "sha": "9102a176d254395509ac76b716d1280f10b5990b",
+      "reason": "Content unavailable"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "skill_id": "b91118352f311ef995d3f117",
+  "skill_name": null,
+  "repository": "xyg2012/auto_planner",
+  "repository_url": "https://github.com/xyg2012/auto_planner",
+  "skill_path": "skills/band_extract/skill.md",
+  "files": [
+    {
+      "path": "config.yaml",
+      "sha": "f641ba57245acb18399b179ddce6415f54354c37",
+      "type": "file"
+    },
+    {
+      "path": "executor.py",
+      "sha": "5d215fb733fa2917ba1b90578e505c9dca275aa5",
+      "type": "file"
+    },
+    {
+      "path": "output_schema.json",
+      "sha": "ce9eeda0799461cbb19e70c2d94b0a70309d84a6",
+      "type": "file"
+    },
+    {
+      "path": "schema.json",
+      "sha": "77213fa51904363813cff5a204fc86eb1365a724",
+      "type": "file"
+    },
+    {
+      "path": "skill.json",
+      "sha": "9fc1cae2cdfc3ad5317badbb12a37b08b6f1179c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Verdict Browser</title>
+  <desc>A white review document with a green check on an indigo background.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="#4357CB"/>
+  <path d="M72 40H143L184 81V204Q184 212 176 212H72Q64 212 64 204V48Q64 40 72 40Z" fill="#FFFFFF"/>
+  <path d="M144 41V72Q144 80 152 80H183Z" fill="#DCE2FF"/>
+  <path d="M86 107H160M86 129H154M86 151H130" fill="none" stroke="#A0AFDB" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="180" cy="180" r="44" fill="#168574" stroke="#4357CB" stroke-width="6"/>
+  <path d="M160 180L174 194L201 164" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

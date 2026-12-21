@@ -1,0 +1,115 @@
+{
+  "skill_id": "67d20e55c99073ff1d402b84",
+  "skill_name": "initia-appchain-dev",
+  "repository": "viandwi24/kitpot",
+  "repository_url": "https://github.com/viandwi24/kitpot",
+  "skill_path": ".claude/skills/initia-appchain-dev/SKILL.md",
+  "files": [
+    {
+      "path": "references/common-tasks.md",
+      "sha": "24469d031aaf3c1ebdb0f9bec5228f2b41fb087a",
+      "type": "file"
+    },
+    {
+      "path": "references/contracts.md",
+      "sha": "b5b1229b3664ae51b3b1f9ad0bc227a1a08595f3",
+      "type": "file"
+    },
+    {
+      "path": "references/e2e-recipes.md",
+      "sha": "f02318d6f8f490f9e557465b62106ff3f3a60af1",
+      "type": "file"
+    },
+    {
+      "path": "references/frontend-evm-rpc.md",
+      "sha": "c41fd4db90a021744a9b4497d2aadf21d1d14921",
+      "type": "file"
+    },
+    {
+      "path": "references/frontend-interwovenkit.md",
+      "sha": "a913f71655a9b1bc46ad97b3a55469f641a62297",
+      "type": "file"
+    },
+    {
+      "path": "references/runtime-discovery.md",
+      "sha": "6709de5ec77ea6995aa602aa5f72ed6190ab1cc0",
+      "type": "file"
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "sha": "86132739d2eb1e9f0da7065badcf631e245f410f",
+      "type": "file"
+    },
+    {
+      "path": "references/weave-commands.md",
+      "sha": "5e891c51378bc778976fd9ce31b7ab7fc2573ad7",
+      "type": "file"
+    },
+    {
+      "path": "references/weave-config-schema.md",
+      "sha": "a0200a3b4106c6ded02bdc2121f19c5c3dc1a69c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/bech32_utils.py",
+      "sha": "ea8ab32a6895679f7d1b4b988704b1581cec938b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check-provider-setup.sh",
+      "sha": "d31bdd3c24750cb163f4726761bc95708556491d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/convert-address.py",
+      "sha": "5bb31b72e37b9ae38e70540867fc3ea4d1c2a817",
+      "type": "file"
+    },
+    {
+      "path": "scripts/fund-user.sh",
+      "sha": "f00812f31721ab8b3f253c027c585c5f3bb3d934",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate-system-keys.py",
+      "sha": "eb9277c4c50ee27714566c22fea3692118888d68",
+      "type": "file"
+    },
+    {
+      "path": "scripts/install-tools.sh",
+      "sha": "45508598fa2a40b82058ed171c358cae8050f222",
+      "type": "file"
+    },
+    {
+      "path": "scripts/lint-tags.sh",
+      "sha": "3234855b25cc99dce8badf034c6594aa1a23e7d4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "sha": "278359b5e0d100cb7f94fe7709faf00f3e2539d5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/scaffold-contract.sh",
+      "sha": "b109f2e1e2700c8e8e65160ef393f63d349be1f1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/scaffold-frontend.sh",
+      "sha": "93024ae46ef76cc6417aaba96849668582907fb0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/to_hex.py",
+      "sha": "383cf9793b7e3e1cfab2a77b7b5138ee0f42a258",
+      "type": "file"
+    },
+    {
+      "path": "scripts/verify-appchain.sh",
+      "sha": "35868f2b5b874fda836cc73ae96aa861b10bbf63",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

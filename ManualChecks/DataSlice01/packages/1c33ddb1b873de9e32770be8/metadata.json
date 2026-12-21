@@ -1,0 +1,25 @@
+{
+  "skill_id": "1c33ddb1b873de9e32770be8",
+  "skill_name": "configuring-network-segmentation-with-vlans",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/configuring-network-segmentation-with-vlans/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "3717f7fb63993eefbf994bd9b94452674a7d3df6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "b8c514b2552cdf3e48b07d1f3b0147dc81824014",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

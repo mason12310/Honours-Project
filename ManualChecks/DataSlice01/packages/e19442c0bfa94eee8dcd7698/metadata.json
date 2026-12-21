@@ -1,0 +1,25 @@
+{
+  "skill_id": "e19442c0bfa94eee8dcd7698",
+  "skill_name": null,
+  "repository": "zm2231/LEANN-fork",
+  "repository_url": "https://github.com/zm2231/LEANN-fork",
+  "skill_path": "packages/leann-sources/sources/imports/claude-export/SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "435af8d79e307be5b59facaf2614ec375799b554",
+      "type": "file"
+    },
+    {
+      "path": "manifest.yaml",
+      "sha": "694b19e51f10632a64f495c16e341e5282470999",
+      "type": "file"
+    },
+    {
+      "path": "reader.py",
+      "sha": "3332d1a94a8db5025f69bc45a2a9f556f7bf3f9f",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

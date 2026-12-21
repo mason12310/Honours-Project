@@ -1,0 +1,123 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#     "requests",
+# ]
+# ///
+
+import argparse
+import json
+import os
+import sys
+from datetime import date, datetime, timezone
+
+import requests
+
+API_BASE = "https://api.habitify.me"
+
+
+def resolve_habit(api_key: str, name_query: str) -> dict:
+    """Resolve a habit name to a habit object via case-insensitive substring match.
+
+    Exits 2 if no match or multiple matches found.
+    """
+    headers = {"Authorization": api_key}
+    try:
+        resp = requests.get(f"{API_BASE}/habits", headers=headers, timeout=10)
+    except requests.exceptions.ConnectionError as e:
+        print(f"Error: Could not connect to Habitify API: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    if resp.status_code == 401:
+        print("Error: Invalid HABITIFY_API_KEY. Check your API key.", file=sys.stderr)
+        sys.exit(1)
+
+    try:
+        resp.raise_for_status()
+    except requests.exceptions.HTTPError as e:
+        print(f"Error: Habitify API returned {resp.status_code}: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    habits = resp.json().get("data", [])
+    query_lower = name_query.lower()
+    matches = [h for h in habits if h.get("name") and query_lower in h["name"].lower()]
+
+    if len(matches) == 0:
+        print(
+            f"No habit found matching '{name_query}'. Run habitify-list to see habits.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+
+    if len(matches) > 1:
+        names = ", ".join(m["name"] for m in matches)
+        print(
+            f"Multiple habits match '{name_query}': {names}. Be more specific.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+
+    return matches[0]
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Attach a text note to a Habitify habit",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    parser.add_argument("habit_name", help="Habit name or partial name (case-insensitive)")
+    parser.add_argument("text", help="Note text to attach")
+    parser.add_argument(
+        "--date",
+        default=date.today().isoformat(),
+        metavar="YYYY-MM-DD",
+        help="Date to associate note with (default: today)",
+    )
+    args = parser.parse_args()
+
+    api_key = os.environ.get("HABITIFY_API_KEY")
+    if not api_key:
+        print(
+            "Error: HABITIFY_API_KEY environment variable is not set.\n"
+            "Set it with: export HABITIFY_API_KEY=your_api_key",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
+    habit = resolve_habit(api_key, args.habit_name)
+    habit_id = habit["id"]
+    habit_name = habit["name"]
+
+    headers = {"Authorization": api_key}
+    # Use midnight UTC on the target date so backfilling works correctly
+    created_at = datetime.fromisoformat(args.date).replace(tzinfo=timezone.utc).isoformat()
+    payload = {"created": created_at, "content": args.text}
+
+    try:
+        resp = requests.post(
+            f"{API_BASE}/notes/{habit_id}",
+            headers=headers,
+            json=payload,
+            timeout=10,
+        )
+    except requests.exceptions.ConnectionError as e:
+        print(f"Error: Could not connect to Habitify API: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    if resp.status_code == 401:
+        print("Error: Invalid HABITIFY_API_KEY. Check your API key.", file=sys.stderr)
+        sys.exit(1)
+
+    try:
+        resp.raise_for_status()
+    except requests.exceptions.HTTPError as e:
+        print(f"Error: Habitify API returned {resp.status_code}: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    result = {"habit": habit_name, "note": args.text, "date": args.date}
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

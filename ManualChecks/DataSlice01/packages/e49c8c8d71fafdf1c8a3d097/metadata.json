@@ -1,0 +1,20 @@
+{
+  "skill_id": "e49c8c8d71fafdf1c8a3d097",
+  "skill_name": "xhs-direct-render",
+  "repository": "yanghu819/myskills",
+  "repository_url": "https://github.com/yanghu819/myskills",
+  "skill_path": "xhs-atomic-skills/xhs-direct-render/SKILL.md",
+  "files": [
+    {
+      "path": "references/render_defaults.md",
+      "sha": "79b3b55670e1708b50aca5654ce2f68de93434a4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/render_xhs_cards_direct.py",
+      "sha": "03bbabaf0164f2c3960dbb1b14e1c7cfd902b29c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

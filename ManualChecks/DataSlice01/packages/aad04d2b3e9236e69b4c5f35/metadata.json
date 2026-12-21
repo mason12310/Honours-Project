@@ -1,0 +1,45 @@
+{
+  "skill_id": "aad04d2b3e9236e69b4c5f35",
+  "skill_name": "building-feature-wikis",
+  "repository": "zaakirio/feature-wiki",
+  "repository_url": "https://github.com/zaakirio/feature-wiki",
+  "skill_path": "skills/building-feature-wikis/SKILL.md",
+  "files": [
+    {
+      "path": "reference/doc-template.md",
+      "sha": "556ea0917bd298bc53483511c1823d96aa2bb87d",
+      "type": "file"
+    },
+    {
+      "path": "reference/feature-grouping.md",
+      "sha": "1c92c648a20757e81e40241b7786f988e8404485",
+      "type": "file"
+    },
+    {
+      "path": "reference/mcp-setup.md",
+      "sha": "2ea52d89751a638c5b683c7419e9cd6fb8a16ee0",
+      "type": "file"
+    },
+    {
+      "path": "reference/providers.md",
+      "sha": "e749d571c6274c423473a86ac413ab4c9012ed1b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/build_html.py",
+      "sha": "8739b0fee25e754b690de3914a0d164053257eb0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/manifest.py",
+      "sha": "276c538b38d939d316fcbcbf4c47f281bd7a21c3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mine_history.py",
+      "sha": "128c4b212df3af77b4f9c2b1e1f5899004a44e64",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

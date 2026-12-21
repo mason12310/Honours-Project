@@ -1,0 +1,206 @@
+{
+  "skill_id": "4f1bc939cc3c4ec561e17188",
+  "skill_name": "fireworks-skill-memory",
+  "repository": "yizhiyanhua-ai/fireworks-skill-memory",
+  "repository_url": "https://github.com/yizhiyanhua-ai/fireworks-skill-memory",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": ".github/FUNDING.yml",
+      "sha": "d6c16375c3bc83592fd6b4bd84f2c00872c46b9d",
+      "type": "file"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha": "8364256249fe6741c69ae27152d7dc16b1771a00",
+      "type": "file"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "1ec124b97faaada00cf3da9cd733e12609c3c6f6",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "66a9e08fee36b4f8e49403d6c73db78c7a430e76",
+      "type": "file"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha": "40bbe03c8695c0b0fda5686f0826a901c842d2cf",
+      "type": "file"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha": "14b70dfc2db99a9f32be391d7a9c7cf418327ea9",
+      "type": "file"
+    },
+    {
+      "path": "cli/skill_memory.py",
+      "sha": "7a18cff0d7a58333c9c1af41f6ff5b25786c1696",
+      "type": "file"
+    },
+    {
+      "path": "examples/settings-hooks.json",
+      "sha": "7532ba855f620431d0dd8d2666d23fa67a3a1fae",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/browser-use.md",
+      "sha": "65d9a416226b78058f31f1e7bae07d1c2e00ad74",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/find-skills.md",
+      "sha": "9cc4fb88f57adea5f42eb21677a6db0a057bfcec",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/hookify.md",
+      "sha": "7de1c0fa622bc43672cc91d7d271b739d38a6c4a",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/skill-adoption-planner.md",
+      "sha": "09b6391315cfad9c96e387b423839e4d73e77436",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/skill-knowledge-extractor.md",
+      "sha": "ce751ef9e724be306d888a2e441970448e65340c",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/skill-roi-calculator.md",
+      "sha": "771ef4b1d6b139646410508597b8b63ca2c22e7d",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/skills-updater.md",
+      "sha": "f447e038f790ec64c889817da8cbd2dd6eabe8db",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/superpowers.md",
+      "sha": "0991a60abeeb6182a2ee1bf8b3cb258a55c28aeb",
+      "type": "file"
+    },
+    {
+      "path": "examples/skill-knowledge/voice.md",
+      "sha": "2b16b3c1de77583039b27928deadda765fbb4797",
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "sha": "8c90f4b820b850d5e64de1c7de67d2362bf213bb",
+      "type": "file"
+    },
+    {
+      "path": "install-codex.sh",
+      "sha": "7df11d7fa61885e26e416d64abd837d725ebf5c0",
+      "type": "file"
+    },
+    {
+      "path": "install.sh",
+      "sha": "b1f60af4e3dc319718858cd3e403df798cfab0c7",
+      "type": "file"
+    },
+    {
+      "path": "memory_core/__init__.py",
+      "sha": "119f8d6fb9e8b801803b68e4f2065c217b3ee6a0",
+      "type": "file"
+    },
+    {
+      "path": "memory_core/distiller.py",
+      "sha": "03dc667e27c24afc7d0cbc307dd90f38aaba6235",
+      "type": "file"
+    },
+    {
+      "path": "memory_core/store.py",
+      "sha": "71dde838d338613b228f89bcdcc39071863234b7",
+      "type": "file"
+    },
+    {
+      "path": "memory_core/transcript.py",
+      "sha": "0129c79d76c17a473d5bdc1b4687c6784d0ed1ac",
+      "type": "file"
+    },
+    {
+      "path": "robots.txt",
+      "sha": "d1aeefcae3c4491d422f5f4233b8f05bc222f6bd",
+      "type": "file"
+    },
+    {
+      "path": "runtimes/claude_runtime.py",
+      "sha": "93a954ba0fa95c20260c152b7cbc42a99ccd1576",
+      "type": "file"
+    },
+    {
+      "path": "runtimes/codex_runtime.py",
+      "sha": "6eaf5d25e941f48c50edad813c550404b53c5119",
+      "type": "file"
+    },
+    {
+      "path": "scripts/error-seed-capture.py",
+      "sha": "0d4fcbb9c77bc35d9ad701f99ed25cd84ced186e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/inject-skill-knowledge.py",
+      "sha": "92f5a4e5aa1dc1cb459a3a260f8e39e8d078f026",
+      "type": "file"
+    },
+    {
+      "path": "scripts/pre-skill-inject.py",
+      "sha": "bbb5a97af957270fd1874086462b3b6679d48147",
+      "type": "file"
+    },
+    {
+      "path": "scripts/update-skills-knowledge.py",
+      "sha": "ab5a067c02b3c5b50eb786eaf12a5b680e18186c",
+      "type": "file"
+    },
+    {
+      "path": "sitemap.xml",
+      "sha": "f182069e48f9535fafa4afe520b1b5295b5531d0",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "2d1dbc68248df14f5c967823db03a4e509ec6528",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": ".nojekyll",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "docs/architecture-v2.svg",
+      "sha": "2936541b136efa1ac34dc033cac443dd4daf8b99",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "docs/architecture.svg",
+      "sha": "7020863152433782ba5f02706442599b86e565e2",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "docs/harness-pattern.svg",
+      "sha": "22593ff049104dead54163668297534aa1e482d3",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "docs/logo.svg",
+      "sha": "6051243ea232629a95e5e2d72f8037c7b3bb741b",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "site.webmanifest",
+      "sha": "2877cfa16a0d77137a94c5ee3dbbf4b7ceecc793",
+      "reason": "Content unavailable"
+    }
+  ]
+}

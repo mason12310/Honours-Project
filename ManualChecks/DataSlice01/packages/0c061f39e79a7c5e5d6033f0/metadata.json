@@ -1,0 +1,45 @@
+{
+  "skill_id": "0c061f39e79a7c5e5d6033f0",
+  "skill_name": "exploiting-nopac-cve-2021-42278-42287",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/exploiting-nopac-cve-2021-42278-42287/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "assets/template.md",
+      "sha": "3e292d9f4d19bc21fc948fe35ba9ff147a4c3e29",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "c77644bd665326274e2ad660eb6c6a69baa41d23",
+      "type": "file"
+    },
+    {
+      "path": "references/standards.md",
+      "sha": "fd45ecde8daea49047cc839ba866e9d2f646a753",
+      "type": "file"
+    },
+    {
+      "path": "references/workflows.md",
+      "sha": "2a3de6e564933f5869ca7fcdd14d7533432418a4",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "1fe604efdf5e562401d8816d9f3121f4899e54c0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/process.py",
+      "sha": "3f52208f0bc870e86bb14ffcc490475b3b937e9c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

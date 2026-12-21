@@ -1,0 +1,15 @@
+{
+  "skill_id": "80da0aea5d0d24e0656fc4d4",
+  "skill_name": "doc-maintainer",
+  "repository": "wenjie2024/vibe-coding-flow",
+  "repository_url": "https://github.com/wenjie2024/vibe-coding-flow",
+  "skill_path": ".agent/skills/doc-maintainer/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/analyze.py",
+      "sha": "2c1f2c4bc912e96fd728fe91e5bf76977be29c28",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

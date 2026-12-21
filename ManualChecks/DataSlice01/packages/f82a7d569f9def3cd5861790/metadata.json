@@ -1,0 +1,20 @@
+{
+  "skill_id": "f82a7d569f9def3cd5861790",
+  "skill_name": "training-mlps",
+  "repository": "yonesuke/skills",
+  "repository_url": "https://github.com/yonesuke/skills",
+  "skill_path": "training-mlps/SKILL.md",
+  "files": [
+    {
+      "path": "examples.md",
+      "sha": "ea4dbe0cc96cc3f56c04938f51a06a9453195522",
+      "type": "file"
+    },
+    {
+      "path": "scripts/mlp.py",
+      "sha": "2e9a4f488b0c457b94346cc269cbae34e7732a93",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

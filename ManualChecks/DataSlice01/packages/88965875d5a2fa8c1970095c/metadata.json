@@ -1,0 +1,15 @@
+{
+  "skill_id": "88965875d5a2fa8c1970095c",
+  "skill_name": "daily-papers-notes",
+  "repository": "yuanshuai0914/airs-daily-paper",
+  "repository_url": "https://github.com/yuanshuai0914/airs-daily-paper",
+  "skill_path": "skills/daily-papers-notes/SKILL.md",
+  "files": [
+    {
+      "path": "backfill_links.py",
+      "sha": "c41ae04db343dc8f25a656926956d686bee87423",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

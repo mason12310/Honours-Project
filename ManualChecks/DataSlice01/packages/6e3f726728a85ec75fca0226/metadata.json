@@ -1,0 +1,40 @@
+{
+  "skill_id": "6e3f726728a85ec75fca0226",
+  "skill_name": null,
+  "repository": "vuxsoul-ui/catclash",
+  "repository_url": "https://github.com/vuxsoul-ui/catclash",
+  "skill_path": "skills/osint-graph-analyzer/SKILL.md",
+  "files": [
+    {
+      "path": ".clawhub/origin.json",
+      "sha": "a12385d7f9eecaa5c17144533fb6f1af350027a4",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "fbe46ff913bad01c59f31feb48300156c29560ef",
+      "type": "file"
+    },
+    {
+      "path": "_meta.json",
+      "sha": "797d305bd4cf3b9694ff89c9c597beb704ffbe3f",
+      "type": "file"
+    },
+    {
+      "path": "data/edges.csv",
+      "sha": "7fd2d095e30c373d9458350f81ab9a84652bf5cb",
+      "type": "file"
+    },
+    {
+      "path": "data/nodes.csv",
+      "sha": "6c4ae6dc64c1f2e2abda36fd048e8c5314c0ff23",
+      "type": "file"
+    },
+    {
+      "path": "scripts/osint-graph.py",
+      "sha": "b594cdab528484cd2cfb4d64e908eb8eb4458caa",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

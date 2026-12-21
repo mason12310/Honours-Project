@@ -1,0 +1,25 @@
+{
+  "skill_id": "b41408a1555604f532cb9b8e",
+  "skill_name": "implementing-file-integrity-monitoring-with-aide",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/implementing-file-integrity-monitoring-with-aide/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "921bf5202d496bd723966013ed68cb35b768234c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "38a24be9ef3653a2311082190dfa88a537129344",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

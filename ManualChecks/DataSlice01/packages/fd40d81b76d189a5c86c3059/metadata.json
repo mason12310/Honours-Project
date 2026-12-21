@@ -1,0 +1,25 @@
+{
+  "skill_id": "fd40d81b76d189a5c86c3059",
+  "skill_name": "detecting-ransomware-encryption-behavior",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/detecting-ransomware-encryption-behavior/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "9c658c1b91ebf7c77cb0005cc36321fdf46ee947",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "af46ae68ab19bde16e840994c9909824b72638ea",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

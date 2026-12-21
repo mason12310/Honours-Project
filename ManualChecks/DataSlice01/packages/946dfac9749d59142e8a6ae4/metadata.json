@@ -1,0 +1,20 @@
+{
+  "skill_id": "946dfac9749d59142e8a6ae4",
+  "skill_name": "uv-audit",
+  "repository": "vagkaratzas/skills",
+  "repository_url": "https://github.com/vagkaratzas/skills",
+  "skill_path": "skills/uv-audit/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/strip_upper_bounds.py",
+      "sha": "f0b8729f8228190a802d79badfdaa21e809b037d",
+      "type": "file"
+    },
+    {
+      "path": "scripts/test_imports_template.py",
+      "sha": "2267b4f1e9bdf875d7fb5c7ffbf8d9986b04c77c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,20 @@
+{
+  "skill_id": "009560f3888b209481619f8c",
+  "skill_name": "skill-forge",
+  "repository": "us/wend",
+  "repository_url": "https://github.com/us/wend",
+  "skill_path": "plugin/skills/skill-forge/SKILL.md",
+  "files": [
+    {
+      "path": "collect_topic.py",
+      "sha": "316f23c2bbe29e97d7f4133ae327b4bbbff1720d",
+      "type": "file"
+    },
+    {
+      "path": "forge.mjs",
+      "sha": "bcfd7ee5fdded0215f3ee0826d5fecab9d9ec6e5",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

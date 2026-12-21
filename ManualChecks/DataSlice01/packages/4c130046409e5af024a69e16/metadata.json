@@ -1,0 +1,25 @@
+{
+  "skill_id": "4c130046409e5af024a69e16",
+  "skill_name": "implementing-endpoint-detection-with-wazuh",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/implementing-endpoint-detection-with-wazuh/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "9b1bc2a59642b9f5be06fd5cd9c288a3bddefc17",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "1eabc9d60efc561bb6864de1e22bbd647508a0e2",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,40 @@
+{
+  "skill_id": "32dbebdda344b2692aee77ac",
+  "skill_name": "pptgen-drawio",
+  "repository": "xstongxue/best-skills",
+  "repository_url": "https://github.com/xstongxue/best-skills",
+  "skill_path": "skills/pptgen-drawio/SKILL.md",
+  "files": [
+    {
+      "path": "ppt_template/README.md",
+      "sha": "09c241e07da0bfb3fecdfb364a99a674ad0fcfa3",
+      "type": "file"
+    },
+    {
+      "path": "reference/style1-classic-academic.md",
+      "sha": "c6da24af38e0f6e963d5503e2d6a682b081013b9",
+      "type": "file"
+    },
+    {
+      "path": "reference/style2-minimal-bigtype.md",
+      "sha": "886b43e76a41453ca16fe5b451ead03e5951fded",
+      "type": "file"
+    },
+    {
+      "path": "reference/style3-warm-academic.md",
+      "sha": "42733bfaf26b540c7fca62cb2e63839c06a0571d",
+      "type": "file"
+    },
+    {
+      "path": "reference/style4-tech-modern.md",
+      "sha": "cdf0dca8bdeef9b59848bd345311326f7b38eb2e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/analyze_pptx.py",
+      "sha": "4f8851f6070978fe6c3bd63ff8dccb886c55a056",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

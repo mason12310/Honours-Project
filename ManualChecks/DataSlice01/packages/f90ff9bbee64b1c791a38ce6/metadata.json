@@ -1,0 +1,25 @@
+{
+  "skill_id": "f90ff9bbee64b1c791a38ce6",
+  "skill_name": "performing-ics-asset-discovery-with-claroty",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/performing-ics-asset-discovery-with-claroty/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "2b3be783097da1ae9894c6a43d791626eb882d63",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "3ffcdfa73f792722f4a4c7a00edf56a74c90bdd1",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

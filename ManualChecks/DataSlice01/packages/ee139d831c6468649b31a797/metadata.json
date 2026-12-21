@@ -1,0 +1,20 @@
+{
+  "skill_id": "ee139d831c6468649b31a797",
+  "skill_name": "vendored-docs",
+  "repository": "zeapo/docvault",
+  "repository_url": "https://github.com/zeapo/docvault",
+  "skill_path": "plugin/skills/vendored-docs/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/pydoc-to-md.py",
+      "sha": "e9fcf4f7009c162aef68daa6b62ec4993bf55084",
+      "type": "file"
+    },
+    {
+      "path": "scripts/rustdoc-json-to-md.py",
+      "sha": "384459914a4df95799159650babbd902f32e3fd0",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

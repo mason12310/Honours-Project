@@ -1,0 +1,36 @@
+{
+  "skill_id": "1a0ef9752f4a99abe03ec0f2",
+  "skill_name": "chronic-condition-monitor",
+  "repository": "vitaclaw/vitaclaw",
+  "repository_url": "https://github.com/vitaclaw/vitaclaw",
+  "skill_path": "skills/chronic-condition-monitor/SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "af4bb22610236431de75289c029110b00278a2cf",
+      "type": "file"
+    },
+    {
+      "path": "chronic_condition_monitor.py",
+      "sha": "3f55cd40c853027df3372cfcb7305da9c8b414f8",
+      "type": "file"
+    },
+    {
+      "path": "references/ranges.md",
+      "sha": "3ce361b6258bc6084885d3f154486ba68a4f12a4",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "6ccafc3f904ba0d6ffda0fdc2802e0d6a59a3832",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "__pycache__/chronic_condition_monitor.cpython-313.pyc",
+      "sha": "c4911e2850a0a8f6d9f0bea20b03e6c1b485c5a4",
+      "reason": "Content unavailable"
+    }
+  ]
+}

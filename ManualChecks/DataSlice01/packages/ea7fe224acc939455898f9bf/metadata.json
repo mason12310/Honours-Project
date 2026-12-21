@@ -1,0 +1,25 @@
+{
+  "skill_id": "ea7fe224acc939455898f9bf",
+  "skill_name": "testing-for-xml-injection-vulnerabilities",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/testing-for-xml-injection-vulnerabilities/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "1dbdf873f14faef6fa0b785bfd4b1aa74d5a4a84",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "ca72739eae49a4415ed9e681986b1773a901e50c",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

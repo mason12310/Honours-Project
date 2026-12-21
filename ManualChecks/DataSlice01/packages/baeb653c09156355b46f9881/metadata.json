@@ -1,0 +1,235 @@
+{
+  "skill_id": "baeb653c09156355b46f9881",
+  "skill_name": "px-reverse",
+  "repository": "warterbili/PerimeterX_RE",
+  "repository_url": "https://github.com/warterbili/PerimeterX_RE",
+  "skill_path": "skill/AI_re/SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "4d157056cb820ec9890254514c5924b023f7fb50",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/build-generator.md",
+      "sha": "0fa4023742afef8f09fe09f9dd288c3b49d0928c",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/extract-constants.md",
+      "sha": "4fc242903532cd1a34edf79c791ef6112975a0d9",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/identify-sdk-version.md",
+      "sha": "b1d8c85a5569076efebf1de71142d0f7e658a1f5",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/locate-all-constants.md",
+      "sha": "7265cee12eff19472e64e71da3c1ca0c52cfe269",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/locate-field-sources.md",
+      "sha": "6bb67d0bfa50a58b799232ef84dac2e547c5e627",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/locate-functions.md",
+      "sha": "699a67f9dcfb7f51c390b6a5eda24275eb0467f5",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/master-workflow.md",
+      "sha": "01f096721a406cb853d40bea320e0e2be3a02496",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/recover-hmac-formulas.md",
+      "sha": "5f12d232b067ce02547600a3ac4a1a0dfc3fbebf",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/reverse-algorithms.md",
+      "sha": "41769dfd0bb38785027af56b0b9f619b412d50cd",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/reverse-strict-plus.md",
+      "sha": "a4b8429e48a1fd1416c183f59e5825d95d1fc6bf",
+      "type": "file"
+    },
+    {
+      "path": "playbooks/validate-generator.md",
+      "sha": "10e5e5b0db93bfb53f8bac81c7497fced82ef3c6",
+      "type": "file"
+    },
+    {
+      "path": "references/algorithm-chain.md",
+      "sha": "340e09b3572c0ada751e1ccc3409b5bb6ca2ffeb",
+      "type": "file"
+    },
+    {
+      "path": "references/deployment-tiers.md",
+      "sha": "b2f421fd3cfaf0608e10c71d3d7696b6c5a41ac0",
+      "type": "file"
+    },
+    {
+      "path": "references/field-categories.md",
+      "sha": "2445d6b5ff2eef71f3225edc64fbc0f420253004",
+      "type": "file"
+    },
+    {
+      "path": "references/gotchas.md",
+      "sha": "0b5c18d3fa50e196b21df11de60e1464625a2b29",
+      "type": "file"
+    },
+    {
+      "path": "references/handler-table.md",
+      "sha": "02c864ed88e16de5b1a86a5030cff7764ae11420",
+      "type": "file"
+    },
+    {
+      "path": "references/locate-by-pattern.md",
+      "sha": "8feb41e8f5f8ef92eaf565464005c6f5a23600ff",
+      "type": "file"
+    },
+    {
+      "path": "references/validated-sites.md",
+      "sha": "8f01fb070d7d31c558a29d1cb1aa882ca60a95fa",
+      "type": "file"
+    },
+    {
+      "path": "scripts/build_templates.js",
+      "sha": "0e29bbb1b67bff209ef12a0b3f303f3bfdae1686",
+      "type": "file"
+    },
+    {
+      "path": "scripts/compare_ev2_field_by_field.py",
+      "sha": "be36fca92311389464728a49dba1a090011031cf",
+      "type": "file"
+    },
+    {
+      "path": "scripts/cross_event_consistency.py",
+      "sha": "3c9cc98a5bb2ea5e7a21b4baa865112488ca43ef",
+      "type": "file"
+    },
+    {
+      "path": "scripts/decode_payload.js",
+      "sha": "f028981acb6e22bcc4f7457e7f4866ff327a9cd1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/decode_response.js",
+      "sha": "04087f13604bdcb63bf14f33c1b41d2d42a047ed",
+      "type": "file"
+    },
+    {
+      "path": "scripts/diff_ev_field_by_field.py",
+      "sha": "d19e201878e922a3c09c1cc9b48833f49e2aaf90",
+      "type": "file"
+    },
+    {
+      "path": "scripts/diff_ev_ours_vs_real.py",
+      "sha": "ff5bf42e4ce8ff4df3a915d37bca16969cb50932",
+      "type": "file"
+    },
+    {
+      "path": "scripts/diff_http_request.py",
+      "sha": "7120c0564ae3bbc136e1b56e3e1487edfbd87a53",
+      "type": "file"
+    },
+    {
+      "path": "scripts/diff_samples.js",
+      "sha": "4414fd028d8bb9fcc551b1744d9bc9a43fee9469",
+      "type": "file"
+    },
+    {
+      "path": "scripts/diff_samples.py",
+      "sha": "d5a32ec57588c874328c04af4fd7acac4e90123c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/extract_hQ.js",
+      "sha": "6a8c351f80c21bab05e027cc5c0607a583b5aa21",
+      "type": "file"
+    },
+    {
+      "path": "scripts/find_hmac_field_sources.py",
+      "sha": "87496529f34f90644c1436cc74e08c328061e1b7",
+      "type": "file"
+    },
+    {
+      "path": "scripts/find_state_keys_in_ev2.py",
+      "sha": "bd7bec450e586a42f9207245dfeea78edb0b85bb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/identify_dynamic_semantics.py",
+      "sha": "45de3bda6df66b17d16fc4f7a348b67a7c6cac8f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/lookup_keys.js",
+      "sha": "5e431f670e8bd5944caaab22d27b8051b16f3301",
+      "type": "file"
+    },
+    {
+      "path": "scripts/map_keys.js",
+      "sha": "90c2874308d60c315c003036d623160c7e952696",
+      "type": "file"
+    },
+    {
+      "path": "scripts/probe_dynamic.js",
+      "sha": "4b1155c9abc3e7b171f1366bbbdb6065ebd09a66",
+      "type": "file"
+    },
+    {
+      "path": "scripts/replay_apples_to_apples.py",
+      "sha": "d21ddaf8dfbad263da70ec6e5c8838bde4255a01",
+      "type": "file"
+    },
+    {
+      "path": "scripts/session_server.py",
+      "sha": "817cb3178e3450af82341b0de68de7ed6640688a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/trust_matrix.py",
+      "sha": "2d7765bbbe6f3276f850c4f88eaaa65670689a90",
+      "type": "file"
+    },
+    {
+      "path": "scripts/verify_batch.js",
+      "sha": "7e7ff340b92c3c6fbd71eb7d872bdff0b3abef1d",
+      "type": "file"
+    },
+    {
+      "path": "skills/README.md",
+      "sha": "fecb2c2d14f873ffe3fccc66965ec1089a77c30b",
+      "type": "file"
+    },
+    {
+      "path": "skills/px_capture/README.md",
+      "sha": "2f2fe04748e8d743b4bb843df6bd808290eaa82d",
+      "type": "file"
+    },
+    {
+      "path": "skills/px_decode/README.md",
+      "sha": "064edc34ddee0fcfcc0abc789434502dda208787",
+      "type": "file"
+    },
+    {
+      "path": "skills/px_port_to_new_platform/README.md",
+      "sha": "26c5e31fd7c03c364a85dc8bcb2194c55995433f",
+      "type": "file"
+    },
+    {
+      "path": "skills/px_sdk_drift_audit/README.md",
+      "sha": "8c38b1cad8a757a72a8696b0ea6b3dcdb1997cda",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

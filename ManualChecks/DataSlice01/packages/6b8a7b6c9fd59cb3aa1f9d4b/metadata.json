@@ -1,0 +1,51 @@
+{
+  "skill_id": "6b8a7b6c9fd59cb3aa1f9d4b",
+  "skill_name": "social-analytics",
+  "repository": "weisberg/agile_agentic_analytics",
+  "repository_url": "https://github.com/weisberg/agile_agentic_analytics",
+  "skill_path": "plugins/marketing-analytics/skills/social-analytics/SKILL.md",
+  "files": [
+    {
+      "path": "references/authoring-notes.md",
+      "sha": "2d60091f45d565da7b9e61222e050de11edd76bc",
+      "type": "file"
+    },
+    {
+      "path": "references/sentiment_methodology.md",
+      "sha": "5f05c0d6228f128b9f65ff3739758fdf756b2393",
+      "type": "file"
+    },
+    {
+      "path": "references/social_api_mapping.md",
+      "sha": "d278aec6ac6e626e0ed72485aa86a71e97c38376",
+      "type": "file"
+    },
+    {
+      "path": "scripts/normalize_social.py",
+      "sha": "c1269806452fd3c999cf07a1db2e1a53926a4cc8",
+      "type": "file"
+    },
+    {
+      "path": "scripts/sentiment_analysis.py",
+      "sha": "c70c99b33ee256d88e74ce5af8c5d29dad178282",
+      "type": "file"
+    },
+    {
+      "path": "scripts/social_content_analysis.py",
+      "sha": "fa0d9c8a8dff0a9474fdb80feb2756f0ab15d0d0",
+      "type": "file"
+    },
+    {
+      "path": "scripts/social_share_of_voice.py",
+      "sha": "c95b8e1803bdc2983a79e1869a1b95842c62d2ea",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "routing-eval.jsonl",
+      "sha": "b4e44b7c42435f7e968d58af96a9103f9b6d01ef",
+      "reason": "Content unavailable"
+    }
+  ]
+}

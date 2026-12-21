@@ -1,0 +1,86 @@
+{
+  "skill_id": "3afe9ac2a3ce524b523b571e",
+  "skill_name": null,
+  "repository": "zzatpku/AgentFactory",
+  "repository_url": "https://github.com/zzatpku/AgentFactory",
+  "skill_path": "skills/subagents/tencent_docs_final/SKILL.md",
+  "files": [
+    {
+      "path": "debug_after_click.py",
+      "sha": "f86ba7323b9693dba60ee1513be27506fa6a0585",
+      "type": "file"
+    },
+    {
+      "path": "debug_cells.py",
+      "sha": "7ed22206bb4f28811f28e0365edb4cec8a17bb66",
+      "type": "file"
+    },
+    {
+      "path": "debug_create.py",
+      "sha": "618bb12110928a4e5f41eb3c0f29347c7b847558",
+      "type": "file"
+    },
+    {
+      "path": "debug_direct.py",
+      "sha": "3070d22be56e32016e2411a39707cf299cd43afa",
+      "type": "file"
+    },
+    {
+      "path": "debug_iframe.py",
+      "sha": "e0bd7952f502589faf24f9d2cd00a5dc2bc65ede",
+      "type": "file"
+    },
+    {
+      "path": "debug_input.py",
+      "sha": "d8ab0b7f4129adb034596a01fb54ad5a5913ae3d",
+      "type": "file"
+    },
+    {
+      "path": "debug_tencent.py",
+      "sha": "001f8c2a1671ae762ad46808fbc61a8d1d22e0e1",
+      "type": "file"
+    },
+    {
+      "path": "tencent_docs.py",
+      "sha": "078b811a3500b09dfb161386aa1040c3b4d9359b",
+      "type": "file"
+    },
+    {
+      "path": "tencent_docs_final.py",
+      "sha": "610efbcc66b7b7c57b1afb2ace7a6bba2900c911",
+      "type": "file"
+    },
+    {
+      "path": "tencent_docs_v2.py",
+      "sha": "4030422e0faa07e1459d3e19cc53359f2799b9c6",
+      "type": "file"
+    },
+    {
+      "path": "tencent_docs_v3.py",
+      "sha": "ecc558e704e1f15c124c2bff68041779e637e2ea",
+      "type": "file"
+    },
+    {
+      "path": "tencent_docs_v4.py",
+      "sha": "0d66c0bc0ee9d43567a2baa361c5dd8c365f3f77",
+      "type": "file"
+    },
+    {
+      "path": "tencent_docs_v5.py",
+      "sha": "a352390d72fe5b8f66bd65274f9456805cf1de48",
+      "type": "file"
+    },
+    {
+      "path": "verify_url.py",
+      "sha": "fa7fec66f49e69ceb0e50066e4d7a7ec0aa5281a",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "final_spreadsheet.png",
+      "sha": "b17943e5f55ca8af0fa3e6e89da1e37327c25875",
+      "reason": "Content unavailable"
+    }
+  ]
+}

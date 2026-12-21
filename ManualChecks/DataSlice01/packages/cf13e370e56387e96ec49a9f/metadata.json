@@ -1,0 +1,25 @@
+{
+  "skill_id": "cf13e370e56387e96ec49a9f",
+  "skill_name": "compete-cron-builder",
+  "repository": "weiyangzen/b3ehive",
+  "repository_url": "https://github.com/weiyangzen/b3ehive",
+  "skill_path": "plugins/b3ehive/skills/compete-cron-builder/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "0e49c0097ab644ec228ca8d4f010d08fae4d85a8",
+      "type": "file"
+    },
+    {
+      "path": "references/competition-pattern.md",
+      "sha": "a33ec5f904fbca524960dde0c4d30abdf20ee49c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/compete_cron_builder.py",
+      "sha": "edb2928782b3b975638665336b07590c6a6259bf",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

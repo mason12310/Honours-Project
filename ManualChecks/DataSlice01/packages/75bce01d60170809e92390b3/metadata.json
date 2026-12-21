@@ -1,0 +1,25 @@
+{
+  "skill_id": "75bce01d60170809e92390b3",
+  "skill_name": "snotice-agent",
+  "repository": "zouri/snotice",
+  "repository_url": "https://github.com/zouri/snotice",
+  "skill_path": "skills/snotice-agent/SKILL.md",
+  "files": [
+    {
+      "path": "references/api_contract.md",
+      "sha": "c33326f06402cfd15b8f99a76eee22b6abdb0805",
+      "type": "file"
+    },
+    {
+      "path": "references/examples.md",
+      "sha": "1cba94ba470adb3cbcc13cd754b0d33df836d524",
+      "type": "file"
+    },
+    {
+      "path": "scripts/snotice_call.py",
+      "sha": "0bfe8d6817c824377efa05f3c156edb053c69ad6",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

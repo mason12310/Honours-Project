@@ -1,0 +1,90 @@
+{
+  "skill_id": "de92a4ca4b53961a50e90957",
+  "skill_name": "the-y-coding-standard",
+  "repository": "yashs33244/the_y_coding_standard",
+  "repository_url": "https://github.com/yashs33244/the_y_coding_standard",
+  "skill_path": "skills/the-y-coding-standard/SKILL.md",
+  "files": [
+    {
+      "path": "evals/triggers.md",
+      "sha": "e9924916e8194fbda9a0a7a2e96b08291ccd3b0f",
+      "type": "file"
+    },
+    {
+      "path": "references/agentic-stack.md",
+      "sha": "7a0fdf96adea58ae841cef8412bd37387e3189e1",
+      "type": "file"
+    },
+    {
+      "path": "references/cpp.md",
+      "sha": "1a285a3cbe521edd98907f82ce3cc1e0b8160dc0",
+      "type": "file"
+    },
+    {
+      "path": "references/database-postgres.md",
+      "sha": "671338f11fb07ff0b9a4710383249e981ada3cd0",
+      "type": "file"
+    },
+    {
+      "path": "references/governance.md",
+      "sha": "ec6d95f281155a2a0d467723f8069d98e9cf20e8",
+      "type": "file"
+    },
+    {
+      "path": "references/java-spring.md",
+      "sha": "f51115605321d3003dededaa17c9188a4ae98f86",
+      "type": "file"
+    },
+    {
+      "path": "references/javascript-typescript.md",
+      "sha": "853c54ff88b2b0092acc8fa037f1e40bb1ad8c05",
+      "type": "file"
+    },
+    {
+      "path": "references/oop.md",
+      "sha": "755534ca0d68ae9464c7d59e5dc2cdecf055f5fe",
+      "type": "file"
+    },
+    {
+      "path": "references/project-scaffold.md",
+      "sha": "f3c5cec7117eb22530aa46ea5f49eb9ce75e5f4d",
+      "type": "file"
+    },
+    {
+      "path": "references/python.md",
+      "sha": "341b90422cfc8bbdb32dc7cc2d96a893fbf30925",
+      "type": "file"
+    },
+    {
+      "path": "references/react-nextjs.md",
+      "sha": "495238c2219c857ee31073416128d0ccab850c30",
+      "type": "file"
+    },
+    {
+      "path": "scripts/audit_deps.py",
+      "sha": "101b713ed7071753e22033e013e1b046ee9df514",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check_agents_md.py",
+      "sha": "f850359109a416ffaa874b21411150cf11e40881",
+      "type": "file"
+    },
+    {
+      "path": "scripts/scan_secrets.py",
+      "sha": "ce802ecbb4ee12e4cfc16c529e5160e4b6fe2aec",
+      "type": "file"
+    },
+    {
+      "path": "templates/AGENTS.md",
+      "sha": "b74d63343dc2ad243439852a3fd20bc3326f66ea",
+      "type": "file"
+    },
+    {
+      "path": "templates/CLAUDE.md",
+      "sha": "f85a54e05b5d56694d1c6966bf065070389351dc",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

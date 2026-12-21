@@ -1,0 +1,30 @@
+{
+  "skill_id": "fb26f282b12901c166021614",
+  "skill_name": "document-hub",
+  "repository": "wulaosiji/skills",
+  "repository_url": "https://github.com/wulaosiji/skills",
+  "skill_path": "document-hub/SKILL.md",
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha": "3076a2cd1dbf484f5d67b2f6c5b71c20d35f0a50",
+      "type": "file"
+    },
+    {
+      "path": "check_deps.py",
+      "sha": "c73569e7454c53a809929c7553b0377808538107",
+      "type": "file"
+    },
+    {
+      "path": "document_hub.py",
+      "sha": "e64879ff0909ad3417eeefe6c7025fdfddcdd3f1",
+      "type": "file"
+    },
+    {
+      "path": "examples.py",
+      "sha": "9fd445bf0ca612bd51959be513263918548eb530",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

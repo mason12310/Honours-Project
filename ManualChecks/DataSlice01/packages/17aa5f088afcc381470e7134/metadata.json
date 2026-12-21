@@ -1,0 +1,15 @@
+{
+  "skill_id": "17aa5f088afcc381470e7134",
+  "skill_name": "nano-banana-pro",
+  "repository": "zhizhunbao/workbuddy",
+  "repository_url": "https://github.com/zhizhunbao/workbuddy",
+  "skill_path": "skills-marketplace/skills/nano-banana-pro/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/generate_image.py",
+      "sha": "b3dbf30ba7a03a597ad63caf18e7e69350f97284",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

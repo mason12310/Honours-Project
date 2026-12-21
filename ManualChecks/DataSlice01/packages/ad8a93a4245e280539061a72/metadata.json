@@ -1,0 +1,20 @@
+{
+  "skill_id": "ad8a93a4245e280539061a72",
+  "skill_name": "python-version-control",
+  "repository": "vladimiracunadev-create/claude-skills-toolkit",
+  "repository_url": "https://github.com/vladimiracunadev-create/claude-skills-toolkit",
+  "skill_path": "skills/python-version-control/SKILL.md",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "27e4a5112b7ea172259acaad8f713c1158e32f40",
+      "type": "file"
+    },
+    {
+      "path": "scan.py",
+      "sha": "94b455858d894c862545e5995c7ad743680a045e",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

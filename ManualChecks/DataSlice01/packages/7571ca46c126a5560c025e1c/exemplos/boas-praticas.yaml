@@ -1,0 +1,50 @@
+title: "Manual de Boas Práticas Contábeis"
+filename: "manual-boas-praticas"
+
+cover_brand: "Manual · Boas Práticas"
+cover_h1: 'Como trabalhamos para <span class="accent">proteger sua empresa</span>'
+cover_sub: "Transparência, segurança e crescimento sustentável caminham juntos."
+cover_footer_right: "Edição 2026 · Para nossos clientes"
+
+footer_right: "Manual de Boas Práticas"
+
+pages:
+  - kicker: "Nosso compromisso"
+    section: "Nosso compromisso com você"
+    blocks:
+      - type: lead
+        html: 'Sabemos que empreender no Brasil não é simples. A carga tributária, as obrigações e as mudanças constantes geram dúvidas e desafios no dia a dia.'
+      - type: paragraph
+        html: 'Nosso papel vai além de calcular impostos. Trabalhamos para oferecer <strong>segurança, organização e orientação estratégica</strong> para que sua empresa cresça de forma saudável e sustentável.'
+      - type: paragraph
+        html: 'Por isso, seguimos algumas boas práticas que ajudam a proteger sua empresa, seu patrimônio e sua tranquilidade.'
+      - type: alert
+        paragraphs:
+          - "Somos solidários aos desafios enfrentados pelo empresário brasileiro e entendemos a complexidade da carga tributária, das obrigações e da rotina empresarial no país."
+      - type: paragraph
+        html: 'Nossa equipe está sempre à disposição para esclarecer dúvidas, discutir estratégias fiscais e contábeis e buscar alternativas inteligentes e legais para otimizar a operação da sua empresa.'
+
+  - kicker: "Boas práticas"
+    section: "Algumas práticas fazem diferença"
+    blocks:
+      - type: paragraph
+        style: "margin-bottom: 6mm;"
+        html: 'Pequenas atitudes do dia a dia evitam grandes problemas no futuro. Veja o que recomendamos:'
+      - type: practice-cards
+        items:
+          - num: "1"
+            title: "Emitir notas fiscais corretamente"
+            desc: 'Toda entrada financeira da empresa precisa estar alinhada com a documentação fiscal. Omissão de faturamento pode gerar impostos retroativos e multas.'
+          - num: "2"
+            title: "Não misturar conta PF e PJ"
+            desc: 'A conta da empresa deve ser usada para despesas da empresa. Compras pessoais via PJ podem ser interpretadas como distribuição de lucros.'
+          - num: "3"
+            title: "Enviar documentos dentro do prazo"
+            desc: 'A organização mensal evita retrabalhos. Documentos atrasados podem exigir retificação de declarações e gerar custos extras.'
+          - num: "4"
+            title: "Registrar funcionários e pró-labore"
+            desc: 'Regularizar pagamentos e vínculos protege a empresa e os sócios. Retiradas sem pró-labore definido geram questionamentos previdenciários.'
+      - type: closing
+        paragraphs:
+          - 'Nosso compromisso é com o <strong style="color:#3DE072;">longo prazo</strong>.'
+          - 'Trabalhamos com <strong style="color:#fff;">responsabilidade, prevenção e transparência</strong>, buscando alternativas legais e inteligentes para reduzir riscos e otimizar resultados.'

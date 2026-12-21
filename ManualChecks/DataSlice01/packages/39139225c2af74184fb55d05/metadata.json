@@ -1,0 +1,30 @@
+{
+  "skill_id": "39139225c2af74184fb55d05",
+  "skill_name": "zarr-xarray-integration",
+  "repository": "uw-ssec/rse-plugins",
+  "repository_url": "https://github.com/uw-ssec/rse-plugins",
+  "skill_path": "plugins/zarr-data-format/skills/zarr-xarray-integration/SKILL.md",
+  "files": [
+    {
+      "path": "assets/xarray-zarr-roundtrip.py",
+      "sha": "71aa9a1837bffd9292123a249b3d07ad4eb4cba3",
+      "type": "file"
+    },
+    {
+      "path": "references/common-issues.md",
+      "sha": "a9520bfe07554a3118b58509c21c24b754a2be14",
+      "type": "file"
+    },
+    {
+      "path": "references/examples.md",
+      "sha": "ae260ca6523b8e4cc86f725c5a12dc31802ce5b6",
+      "type": "file"
+    },
+    {
+      "path": "references/patterns.md",
+      "sha": "4b8902b2437bd658ef3a93862d9250a0d99b6e99",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

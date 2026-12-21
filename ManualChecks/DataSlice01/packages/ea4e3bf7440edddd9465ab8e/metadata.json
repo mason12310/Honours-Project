@@ -1,0 +1,25 @@
+{
+  "skill_id": "ea4e3bf7440edddd9465ab8e",
+  "skill_name": "friend-link-finder",
+  "repository": "xingwangzhe/FriendLinks",
+  "repository_url": "https://github.com/xingwangzhe/FriendLinks",
+  "skill_path": "skills/friend-link-finder/SKILL.md",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha": "84b5e9b74ae645af6ce6387fc089ad0d9c4e4ad5",
+      "type": "file"
+    },
+    {
+      "path": "references/filtering.md",
+      "sha": "e5edf61770409cef4f00dcbf15cfa6d3141d8339",
+      "type": "file"
+    },
+    {
+      "path": "scripts/find_friends.py",
+      "sha": "e3ba63cda18898963a1d2b6d74cd4150f8c494e6",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

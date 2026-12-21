@@ -1,0 +1,94 @@
+# Canonical manifest for Bill's curated global skill pack.
+# `owned` comes from this repo's `skills/*` tree.
+# `curated` comes from third-party GitHub repos and installs via `npx skills`.
+# Agent targets are supplied by the caller.
+install_flags: "-g -y"
+
+owned:
+  - afk
+  - annotate-ui
+  - writing-style-guide
+  - coding-style
+  - debug
+  - diagram-maker
+  - favorite-skills
+  - git-case-sensitivity-fix
+  - git-code-audit
+  - git-commit
+  - git-draft-pr
+  - git-rebase
+  - git-resolve-pr
+  - git-review-pr
+  - git-worktree
+  - scope-work
+  - inspect-rendered-ui
+  - manage-skills
+  - nielsen-heuristics
+  - qr-code
+  - prototyping-workflow
+  - design-qa
+  - ui-polish
+
+curated:
+  - repo: basecamp/skills
+    url: https://github.com/basecamp/skills.git
+    skills:
+      - basecamp
+  - repo: googleworkspace/cli
+    url: https://github.com/googleworkspace/cli.git
+    skills:
+      - gws-calendar
+      - gws-calendar-agenda
+      - gws-calendar-insert
+      - gws-docs
+      - gws-docs-write
+      - gws-drive
+      - gws-drive-upload
+      - gws-gmail
+      - gws-gmail-forward
+      - gws-gmail-read
+      - gws-gmail-reply
+      - gws-gmail-reply-all
+      - gws-gmail-send
+      - gws-gmail-triage
+  - repo: obra/superpowers
+    url: https://github.com/obra/superpowers.git
+    skills:
+      - executing-plans
+      - finishing-a-development-branch
+      - verification-before-completion
+      - writing-skills
+  - repo: mattpocock/skills
+    url: https://github.com/mattpocock/skills.git
+    skills:
+      - handoff
+      - tdd
+  - repo: modular/skills
+    url: https://github.com/modular/skills.git
+    skills:
+      - mojo-gpu-fundamentals
+      - mojo-python-interop
+      - mojo-syntax
+  - repo: DrCatHicks/learning-opportunities
+    url: https://github.com/DrCatHicks/learning-opportunities.git
+    skills:
+      - learning-opportunities
+      - orient
+  - repo: andrewgleave/skills
+    url: https://github.com/andrewgleave/skills.git
+    skills:
+      - writing-for-interfaces
+  - repo: fayazara/macos-app-skills
+    url: https://github.com/fayazara/macos-app-skills.git
+    skills:
+      - selector: auto-update
+        name: macos-auto-update
+      - selector: build
+        name: macos-build
+      - macos-patterns
+      - selector: notch-ui
+        name: macos-notch-ui
+      - selector: release
+        name: macos-release
+      - selector: settings-ui
+        name: macos-settings-ui

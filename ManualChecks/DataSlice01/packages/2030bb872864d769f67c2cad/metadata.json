@@ -1,0 +1,55 @@
+{
+  "skill_id": "2030bb872864d769f67c2cad",
+  "skill_name": "error-response-system",
+  "repository": "vuthuonghai-steve/KLTN-By_Thuong_Hai-Steve",
+  "repository_url": "https://github.com/vuthuonghai-steve/KLTN-By_Thuong_Hai-Steve",
+  "skill_path": ".claude/skills/error-response-system/SKILL.md",
+  "files": [
+    {
+      "path": "README.txt",
+      "sha": "18e3ad803347f702a5d8570c64b135d77552dc7a",
+      "type": "file"
+    },
+    {
+      "path": "STRUCTURE.txt",
+      "sha": "7827f00660e1487e591de8e0e9a08f789e7c86d1",
+      "type": "file"
+    },
+    {
+      "path": "assets/error-codes-template.json",
+      "sha": "709fd7e8cfcf347548027d7e2f6708a54b3cc021",
+      "type": "file"
+    },
+    {
+      "path": "references/AI-AGENT-GUIDE.md",
+      "sha": "70963b332221b4c260e173d9f6822e9ec6a749bf",
+      "type": "file"
+    },
+    {
+      "path": "references/README.md",
+      "sha": "ac6db2cc4d8fc53a048bb65f845a9123bc531d28",
+      "type": "file"
+    },
+    {
+      "path": "references/implementation-guide.md",
+      "sha": "966f294ce414a3191614c9ae1c1b5ddd59ea4a83",
+      "type": "file"
+    },
+    {
+      "path": "references/migration-guide.md",
+      "sha": "bd080b994e774fbf3a8d43f33b4d48537c00740e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate-types.py",
+      "sha": "81c90be3747fc6bac45b64dc81f27d69afd5e9fd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate-error-codes.py",
+      "sha": "be7590d3a9b1f7174c29b2b30124437518d5300e",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

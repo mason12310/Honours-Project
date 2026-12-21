@@ -1,0 +1,141 @@
+{
+  "skill_id": "3ef5d0481329501f8fdb59b3",
+  "skill_name": "code-review",
+  "repository": "ydyleo/reviewer-persona",
+  "repository_url": "https://github.com/ydyleo/reviewer-persona",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "5546ee28a3b9bbf41b1f75525109a4c920e24669",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "b26ecf43d8feb51ab24068a897bd227c31435df7",
+      "type": "file"
+    },
+    {
+      "path": "personas/reviewer-\u5f20\u793a\u4f8b-z00000001.skill.md",
+      "sha": "843973caff5950b05617122f9c722fb05e6ff465",
+      "type": "file"
+    },
+    {
+      "path": "prompts/distill_persona_prompt.md",
+      "sha": "24667561d1250404009c4266eb45a531970e476a",
+      "type": "file"
+    },
+    {
+      "path": "prompts/review_with_persona_prompt.md",
+      "sha": "c8756363e7bc416b631dfc0c69e3be79c54e743e",
+      "type": "file"
+    },
+    {
+      "path": "references/cpp-baseline.md",
+      "sha": "9dde7b3ea95192ba7ff876e163bd9267b0122bf0",
+      "type": "file"
+    },
+    {
+      "path": "references/review-output-format.md",
+      "sha": "3408b120aa347b876572c84b26311dc1ee7ea1a0",
+      "type": "file"
+    },
+    {
+      "path": "references/rule-taxonomy.md",
+      "sha": "2940362da871edf050e9455f85a00a69719b7d5d",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "41ba8ae99ceb5e8b66f4f9b62e6c9eaf9049065b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/codehub_client.py",
+      "sha": "83b958953cc0d42730c97247b23ba293b6bcd8fb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/config.py",
+      "sha": "1e512073f5f97c6d8b35149b1384e18cd0ff6c7b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/context_builder.py",
+      "sha": "8e477394d42540c510fbb7e94332494c909162ee",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/diff_parser.py",
+      "sha": "9e0d988aec86f9f940d24b0e6dd046648163930a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/excel_io.py",
+      "sha": "ca29abab40f9a8a776524130512fa48088c96874",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/filters.py",
+      "sha": "61592522c8c86a7a3e57f09e78ccf564100e8a41",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/jsonl_io.py",
+      "sha": "6a7ed694c269ee923a58c55a8b6d05f6402d45bd",
+      "type": "file"
+    },
+    {
+      "path": "scripts/common/paths.py",
+      "sha": "88ff6aae8c3d4745ddefb51d796ba0248a919a57",
+      "type": "file"
+    },
+    {
+      "path": "scripts/distill/enrich_reviews.py",
+      "sha": "6ed78925cee9de5877c550aa817fa8cda2d51fb5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/distill/export_archimedes.py",
+      "sha": "f9904a0aa24b4f7320b060652b464014b494eaf5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/distill/prepare_review_data.py",
+      "sha": "7d0117733083dbc4969b4cd4c42d30d79e7df1df",
+      "type": "file"
+    },
+    {
+      "path": "scripts/review/get_commit_diff.py",
+      "sha": "a81fc34ca98230fc2831ccb09e5b3f03cf45cb96",
+      "type": "file"
+    },
+    {
+      "path": "scripts/review/load_persona.py",
+      "sha": "eaa5ea681fb3546e6d28f40919fb9a1b29ec4642",
+      "type": "file"
+    },
+    {
+      "path": "templates/persona_skill_template.md",
+      "sha": "3377335d586ca6ed38c8ea3374936a4d9610b0c0",
+      "type": "file"
+    },
+    {
+      "path": "templates/review_report_template.md",
+      "sha": "e2ac3dfba8cafc82cdee836dc5ee2f916e093dbc",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".env.example",
+      "sha": "d50618ca55346231e03656ea3bc3c4554babbd33",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "195c21abe57ff29a693ef1a34e2aec19f100d98a",
+      "reason": "Content unavailable"
+    }
+  ]
+}

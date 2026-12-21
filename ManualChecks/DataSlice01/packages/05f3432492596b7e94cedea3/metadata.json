@@ -1,0 +1,30 @@
+{
+  "skill_id": "05f3432492596b7e94cedea3",
+  "skill_name": "data-migration",
+  "repository": "uw-ssec/rse-plugins",
+  "repository_url": "https://github.com/uw-ssec/rse-plugins",
+  "skill_path": "plugins/zarr-data-format/skills/data-migration/SKILL.md",
+  "files": [
+    {
+      "path": "assets/hdf5-to-zarr-migration.py",
+      "sha": "5442e26dae4132038d50a28d8292209db616bbe6",
+      "type": "file"
+    },
+    {
+      "path": "references/common-issues.md",
+      "sha": "cf22646575d9eb66d5186498ddc0a7ed1df51833",
+      "type": "file"
+    },
+    {
+      "path": "references/examples.md",
+      "sha": "0e140211da65d76f1972bfc0289bbf4410ca9acd",
+      "type": "file"
+    },
+    {
+      "path": "references/patterns.md",
+      "sha": "be32313145bc0f818449ecc44b03d2522153eff4",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

@@ -1,0 +1,25 @@
+{
+  "skill_id": "f9cf7a50306ff6c30316d6b6",
+  "skill_name": "detecting-oauth-token-theft",
+  "repository": "yanacuti1121/Yana-AI",
+  "repository_url": "https://github.com/yanacuti1121/Yana-AI",
+  "skill_path": ".claude/skills/detecting-oauth-token-theft/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "d8851182d0218e298f8b852802581c545c60b897",
+      "type": "file"
+    },
+    {
+      "path": "references/api-reference.md",
+      "sha": "b7cabfd16293a6ccdddf14443097c6505fbc2cd3",
+      "type": "file"
+    },
+    {
+      "path": "scripts/agent.py",
+      "sha": "ba215de6193ff6b7872c084f9510f9fb78e44be4",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

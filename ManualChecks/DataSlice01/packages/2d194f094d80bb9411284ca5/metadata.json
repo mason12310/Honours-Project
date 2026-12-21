@@ -1,0 +1,41 @@
+{
+  "skill_id": "2d194f094d80bb9411284ca5",
+  "skill_name": "winlab-pptx",
+  "repository": "zyx1121/plugin",
+  "repository_url": "https://github.com/zyx1121/plugin",
+  "skill_path": "skills/winlab-pptx/SKILL.md",
+  "files": [
+    {
+      "path": "assets/example.json",
+      "sha": "3e8c752f19ace3e7178ade6b6445f6712a4f90ab",
+      "type": "file"
+    },
+    {
+      "path": "builder.py",
+      "sha": "cb0fd35b562408619e3bdf06900cbde167a30b0a",
+      "type": "file"
+    },
+    {
+      "path": "colors.py",
+      "sha": "65d068a67ed3d35821fb745b4c53de122b969bf2",
+      "type": "file"
+    },
+    {
+      "path": "inspect_pptx.py",
+      "sha": "24fe3da56c4c741bc87d3131bc72968cdeff53c1",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": "assets/kilo-sense-talk.pptx",
+      "sha": "0f8d985de57c3f7e186084342992afc58d9377dd",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "template.pptx",
+      "sha": "41763f870381f07bd570ea4d4e75feb2be75724d",
+      "reason": "Content unavailable"
+    }
+  ]
+}

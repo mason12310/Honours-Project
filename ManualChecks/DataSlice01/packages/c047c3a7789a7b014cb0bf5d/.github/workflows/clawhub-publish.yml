@@ -1,0 +1,34 @@
+name: Publish to ClawHub
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install ClawHub CLI
+        run: npm install -g clawhub
+
+      - name: Authenticate ClawHub
+        env:
+          CLAWHUB_TOKEN: ${{ secrets.CLAWHUB_TOKEN }}
+        run: |
+          # clawhub CLI reads from ~/Library/Application Support/clawhub/config.json on macOS
+          # and ~/.config/clawhub/config.json on Linux (XDG)
+          CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/clawhub"
+          mkdir -p "$CONFIG_DIR"
+          echo "{\"registry\":\"https://clawhub.ai\",\"token\":\"$CLAWHUB_TOKEN\"}" > "$CONFIG_DIR/config.json"
+
+      - name: Publish skill
+        env:
+          VERSION: ${{ github.event.release.tag_name }}
+        run: clawhub publish . --version "${VERSION#v}"

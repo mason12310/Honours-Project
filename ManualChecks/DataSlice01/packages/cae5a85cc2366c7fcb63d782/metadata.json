@@ -1,0 +1,15 @@
+{
+  "skill_id": "cae5a85cc2366c7fcb63d782",
+  "skill_name": "text-analyzer",
+  "repository": "yoshiwatanabe/agent-patterns",
+  "repository_url": "https://github.com/yoshiwatanabe/agent-patterns",
+  "skill_path": ".claude/skills/text-analyzer/SKILL.md",
+  "files": [
+    {
+      "path": "run.py",
+      "sha": "eef9198abd0e0361147e08642b657dd3c0f68071",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

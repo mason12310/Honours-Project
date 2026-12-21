@@ -1,0 +1,15 @@
+{
+  "skill_id": "6ed333d27388ee5611b5ca7b",
+  "skill_name": "pr-comment-auto",
+  "repository": "zopu/dotfiles",
+  "repository_url": "https://github.com/zopu/dotfiles",
+  "skill_path": "claude/.claude/skills/pr-review-auto/SKILL.md",
+  "files": [
+    {
+      "path": "wait_for_reviews.py",
+      "sha": "f145afefff34b2d014aefb1dddc364a927992bdf",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

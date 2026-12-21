@@ -1,0 +1,8 @@
+interface:
+  display_name: "TikZ Constraint Harness"
+  short_description: "TikZ 模板检索、生成、复刻、修订与约束验证"
+  brand_color: "#1565C0"
+  default_prompt: "Use $tikz-constraint-harness to create or repair a standalone TikZ figure, compile it, and report constraint-level QA."
+
+policy:
+  allow_implicit_invocation: true

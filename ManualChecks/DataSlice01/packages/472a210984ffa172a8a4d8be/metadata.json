@@ -1,0 +1,15 @@
+{
+  "skill_id": "472a210984ffa172a8a4d8be",
+  "skill_name": "security-scanner",
+  "repository": "w020316/Khazix-Skills",
+  "repository_url": "https://github.com/w020316/Khazix-Skills",
+  "skill_path": "security-scanner/SKILL.md",
+  "files": [
+    {
+      "path": "scripts/scan_security.py",
+      "sha": "1fbc09d84f2969dd0dfac51d14651d6a24c92ca5",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

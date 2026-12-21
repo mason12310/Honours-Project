@@ -1,0 +1,50 @@
+{
+  "skill_id": "b185d5eeb2621a4f2b38c882",
+  "skill_name": "rust-packaging",
+  "repository": "wwood/bird_tool_utils-rust",
+  "repository_url": "https://github.com/wwood/bird_tool_utils-rust",
+  "skill_path": ".claude/skills/rust-packaging/SKILL.md",
+  "files": [
+    {
+      "path": "templates/.pre-commit-config.yaml",
+      "sha": "699099dabca3739445147059e649415d57c4f3eb",
+      "type": "file"
+    },
+    {
+      "path": "templates/CHANGELOG.md",
+      "sha": "7ca1c6171eadebfed54dd9bfd1d68947ef31ef13",
+      "type": "file"
+    },
+    {
+      "path": "templates/Cargo.snippet.toml",
+      "sha": "b9f413578b468c50dcb668954d4362b98f83985b",
+      "type": "file"
+    },
+    {
+      "path": "templates/pre-commit",
+      "sha": "ce7e91697ef7479941eaa4c380f98dfc46518ce7",
+      "type": "file"
+    },
+    {
+      "path": "templates/release.py",
+      "sha": "31717c590205a84cf64efd840463f30ee7a501f5",
+      "type": "file"
+    },
+    {
+      "path": "templates/release.toml",
+      "sha": "74d3af1fc18dd860b8143c52d20373555c2822b9",
+      "type": "file"
+    },
+    {
+      "path": "templates/workflows/build-setup.yml",
+      "sha": "ed26f35037e17a4bb511ae50fa0fb93e70ede1f3",
+      "type": "file"
+    },
+    {
+      "path": "templates/workflows/ci.yml",
+      "sha": "4d5044e68d9a5415bf7d72bfc6493aa638b3a35e",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

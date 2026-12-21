@@ -1,0 +1,35 @@
+{
+  "skill_id": "def658fa7c0e81a0e7f2293f",
+  "skill_name": "webapp-testing",
+  "repository": "veerababumanyam/RawDrive102",
+  "repository_url": "https://github.com/veerababumanyam/RawDrive102",
+  "skill_path": ".claude/skills/webapp-testing/SKILL.md",
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "type": "file"
+    },
+    {
+      "path": "examples/console_logging.py",
+      "sha": "9329b5e232ed53d944bfe95e750070117d31b9ab",
+      "type": "file"
+    },
+    {
+      "path": "examples/element_discovery.py",
+      "sha": "917ba72f52421a1b324f93ae8e38af72010a87b9",
+      "type": "file"
+    },
+    {
+      "path": "examples/static_html_automation.py",
+      "sha": "90bbedcc08cdb345c74fb938ebad02c0baf56603",
+      "type": "file"
+    },
+    {
+      "path": "scripts/with_server.py",
+      "sha": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

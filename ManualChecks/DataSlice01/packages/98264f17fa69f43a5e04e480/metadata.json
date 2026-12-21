@@ -1,0 +1,35 @@
+{
+  "skill_id": "98264f17fa69f43a5e04e480",
+  "skill_name": "seedance-ugc-ads",
+  "repository": "williamsforeal/Cyclone-SS",
+  "repository_url": "https://github.com/williamsforeal/Cyclone-SS",
+  "skill_path": "global-skills/seedance-ugc-ads/SKILL.md",
+  "files": [
+    {
+      "path": "references/angles.md",
+      "sha": "d21ee4258d6ab1efcd18699f1beb4f1690d4a73b",
+      "type": "file"
+    },
+    {
+      "path": "references/fal-api.md",
+      "sha": "fdf33a94e30133ac9241ef2b6021aec7147b2348",
+      "type": "file"
+    },
+    {
+      "path": "references/prompting.md",
+      "sha": "d03a8eba9bd902ceafbe27a478ce2d77a3a42422",
+      "type": "file"
+    },
+    {
+      "path": "scripts/generate.py",
+      "sha": "a96a95cfa197389af295a4993c6fc7337623092f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/stitch.sh",
+      "sha": "c0f1ce70780087f854d30c6dbede748a4b50c823",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

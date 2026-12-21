@@ -1,0 +1,356 @@
+{
+  "skill_id": "07eb6a24b6315bc5da103ace",
+  "skill_name": "agentic-weibo-cli",
+  "repository": "wedaren/agentic-weibo-cli",
+  "repository_url": "https://github.com/wedaren/agentic-weibo-cli",
+  "skill_path": "SKILL.md",
+  "files": [
+    {
+      "path": ".agent/decisions.md",
+      "sha": "12ff62886958f4b524eac8db631f97bdbcc01c20",
+      "type": "file"
+    },
+    {
+      "path": ".agent/knowledge/core-tech-stack.md",
+      "sha": "06e2cd8e635e98115481868ee867e336d06e1e43",
+      "type": "file"
+    },
+    {
+      "path": ".agent/knowledge/key-integrations.md",
+      "sha": "0cae82daaa4e7f9847d5e87975912cdfb45bd649",
+      "type": "file"
+    },
+    {
+      "path": ".agent/knowledge/project-structure.md",
+      "sha": "f785d2418c14d55d04135a17a720fb3c9699c49d",
+      "type": "file"
+    },
+    {
+      "path": ".agent/program.md",
+      "sha": "7b632a4bfa3f287da4993bc42384f7a9fa47c305",
+      "type": "file"
+    },
+    {
+      "path": ".agent/state.json",
+      "sha": "da39d7b314d3f0e0491cfaa7e7b2f73e783f42dc",
+      "type": "file"
+    },
+    {
+      "path": ".agent/tasks.json",
+      "sha": "85826fdaf149d76c6475245676e81b11058c97f4",
+      "type": "file"
+    },
+    {
+      "path": ".github/agents/coder.agent.md",
+      "sha": "3f31bee73298ab9838bac4f61ddc19f156fb2a39",
+      "type": "file"
+    },
+    {
+      "path": ".github/agents/evolution.agent.md",
+      "sha": "aa65bef9ca9f8a73b5893727692ab509692b4ef2",
+      "type": "file"
+    },
+    {
+      "path": ".github/agents/pm.agent.md",
+      "sha": "41fad574a99dc216e0438fadcd926170384a5e0e",
+      "type": "file"
+    },
+    {
+      "path": ".github/agents/research.agent.md",
+      "sha": "cd369244b1595caa99b91668401ff69eac4ea9c5",
+      "type": "file"
+    },
+    {
+      "path": ".github/agents/validator.agent.md",
+      "sha": "e8202d2b9b5c915e2fc811746beb003c47ae5f75",
+      "type": "file"
+    },
+    {
+      "path": ".github/instructions/\u4e2d\u6587.instructions.md",
+      "sha": "4ac4485c9b4d83e0c1cfb4d2ae3bc520cd3adb03",
+      "type": "file"
+    },
+    {
+      "path": ".github/prompts/evolve.prompt.md",
+      "sha": "191da662c0c145784650db1336674238e5ba24bf",
+      "type": "file"
+    },
+    {
+      "path": ".github/prompts/init.prompt.md",
+      "sha": "f9ad8731efe15cc070530e70abfadf420f640bdf",
+      "type": "file"
+    },
+    {
+      "path": ".github/prompts/tick.prompt.md",
+      "sha": "4395b7ae8a3b58ea5e6376e0d3de7cbe69dcc937",
+      "type": "file"
+    },
+    {
+      "path": ".github/prompts/weibo-assistant.prompt.md",
+      "sha": "f4ee40ae430f08c4a1614b8d44b42603e6ddaf8c",
+      "type": "file"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "f1cb3b99bfd4780bceb6ce3ca808a7cbda14e6c1",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "sha": "fb7c569c80fbdef6184d9afa4055111d414e5f4c",
+      "type": "file"
+    },
+    {
+      "path": "evals/README.md",
+      "sha": "985eb99f9d2c4f27416d2a0179ce7636640e3acf",
+      "type": "file"
+    },
+    {
+      "path": "evals/RUNBOOK.md",
+      "sha": "fabba8a47df2d4f43d0f9a366860fa61e7f8fee8",
+      "type": "file"
+    },
+    {
+      "path": "evals/evals.json",
+      "sha": "8cbc5ae388e939fa4f20c0a2991100bfea03a14b",
+      "type": "file"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/README.md",
+      "sha": "c4a1c2dbafbca2483a6680da075983c43f691840",
+      "type": "file"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/benchmark.json",
+      "sha": "8eaa90628131edeac897c51cb50c2a3c777b16db",
+      "type": "file"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/feedback.json",
+      "sha": "8b0d72cb15ede35fa54a2df909440bd2258c01c6",
+      "type": "file"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/grading.example.json",
+      "sha": "54cf33aed3963fa88688f57658ab928314b3b189",
+      "type": "file"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/timing.example.json",
+      "sha": "0fbafe44416540fac42c8d047d672acdb8a2d284",
+      "type": "file"
+    },
+    {
+      "path": "evolve.sh",
+      "sha": "502b989c9e4fdf705aae7605d9af5e24c0b6575c",
+      "type": "file"
+    },
+    {
+      "path": "init.sh",
+      "sha": "9575efac4209e7170d7d16e85fd99633229a3de2",
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "sha": "4e1978ba3b6d6fdd3ddf4fa3666fc939b49f45cf",
+      "type": "file"
+    },
+    {
+      "path": "references/architecture.md",
+      "sha": "ffbac38578e1e62843082a80b3b6e3f734ca2094",
+      "type": "file"
+    },
+    {
+      "path": "references/cli-skill-conventions.md",
+      "sha": "ad465943143db00b952e6a970279ed8d5d06618d",
+      "type": "file"
+    },
+    {
+      "path": "references/commands.md",
+      "sha": "d8add87b1abe63c8def5a6812cbae7150ad84b31",
+      "type": "file"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "627179e72465ca8e766b957052d503ca5cb85531",
+      "type": "file"
+    },
+    {
+      "path": "scripts/self-check",
+      "sha": "32edab7493706ac5def5e85ac1081247b6a7096e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/setup-evals",
+      "sha": "59cd905ce17603456a35eecd2642c44f9448adfb",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo-cli",
+      "sha": "fe00fa383fed479731a359dd67b91489fdbc9ddc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/__init__.py",
+      "sha": "51e3029a0eb2852088d0f1bde2434b8fca442d30",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/_svc_feed.py",
+      "sha": "8622ba12cb09d97c4ff87d7a8f514c8cd7a9cf53",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/_svc_profile.py",
+      "sha": "db837c63928f3dcb2c87458e7acdc60e5b1f7181",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/_svc_read.py",
+      "sha": "5ff490fda4bb54376a9ad8fc35af17de57b2629f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/_svc_write.py",
+      "sha": "92928bbb1216421a936c7e9fe6f540e01ad14b5f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/api_client.py",
+      "sha": "84d2280d8b935c6d26c72e1f1413151149ac31f5",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/auth.py",
+      "sha": "2ca67e40fb0adbfc9122b7a068b39b033899d2d6",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/browser_login.py",
+      "sha": "c3cf1a85d7098b92cf069d7b69ae908b3fffbc3b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/cache.py",
+      "sha": "f8a2fe61f00ea95456e5eb86654bb3e82dfd0349",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/cli.py",
+      "sha": "0e26c0f9514efc851c414c340d3ead6c4eba1c8c",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/eval_setup.py",
+      "sha": "04cb1596ffb46344c38e7cf76db018f3ca1c342f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/local_config.py",
+      "sha": "53b83054ff83d59abab71470dc9e8b389ad6155a",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/local_db.py",
+      "sha": "238524b8e42c32725aceddd5f853a56774fbf728",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/logger.py",
+      "sha": "81b870763e96eafb76e3aa371d1c416e6463c44f",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/models.py",
+      "sha": "461ebe571bb07177508d5fc5659d39e3d9f8ed3b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/normalizers.py",
+      "sha": "d258aa8983db8fa8b42e9385b66461523f5aa1ed",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/output.py",
+      "sha": "40587b7aab535f52eb27af54c7bac019c9d94354",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/scheduler.py",
+      "sha": "92a9246d5eff3fb95916b146cce0b5f7cfa89b29",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/service.py",
+      "sha": "b121feb2f464d75312173708056b6554ecf8a93b",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/session.py",
+      "sha": "0e8a16a9c216fea08f459d6eddb9f2ed350f56ab",
+      "type": "file"
+    },
+    {
+      "path": "scripts/weibo_cli/skill_catalog.py",
+      "sha": "58ffc216b657557db24e98a3b62cddaeacc4f00f",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_cli_service_extensions.py",
+      "sha": "3f167cb94c2cd7cc456938975f29c185a2d770dc",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_eval_setup.py",
+      "sha": "8b9531b70859ec4dada626f4c52fe5f735cb554e",
+      "type": "file"
+    },
+    {
+      "path": "tests/test_session_and_auth.py",
+      "sha": "dd831dd5bc7ee7210f461573c8b2120ebd864a2d",
+      "type": "file"
+    },
+    {
+      "path": "tick.sh",
+      "sha": "f243ab9339ce9e39bef179129ddc73a724a83993",
+      "type": "file"
+    }
+  ],
+  "missing_files": [
+    {
+      "path": ".gitignore",
+      "sha": "cc3543d3a7722ef5d7630afab9ad6730b3be7f0a",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/eval-inspect-reposts/with_skill/outputs/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/eval-inspect-reposts/without_skill/outputs/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/eval-list-recent-weibos/with_skill/outputs/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/eval-list-recent-weibos/without_skill/outputs/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/eval-login-guidance/with_skill/outputs/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    },
+    {
+      "path": "evals/workspace-template/iteration-1/eval-login-guidance/without_skill/outputs/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "reason": "Content unavailable"
+    }
+  ]
+}

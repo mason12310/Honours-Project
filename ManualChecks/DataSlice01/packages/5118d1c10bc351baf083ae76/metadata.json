@@ -1,0 +1,45 @@
+{
+  "skill_id": "5118d1c10bc351baf083ae76",
+  "skill_name": "Text2QA",
+  "repository": "yibotongxue/Data-Preparation-Bench-anonymous",
+  "repository_url": "https://github.com/yibotongxue/Data-Preparation-Bench-anonymous",
+  "skill_path": "md_to_qa/SKILL/SKILL.md",
+  "files": [
+    {
+      "path": "reference.md",
+      "sha": "7dfd34a7ceaf0547534ec7074cfc8042fb0cf174",
+      "type": "file"
+    },
+    {
+      "path": "scripts/build_manifest.py",
+      "sha": "62d47a06ed2281e052321afb7b04bdcb0ae3086e",
+      "type": "file"
+    },
+    {
+      "path": "scripts/check_coverage.py",
+      "sha": "a293d9fe8049c0e58fdee1d7ff7040ca2136a8a1",
+      "type": "file"
+    },
+    {
+      "path": "scripts/merge_jsonl.py",
+      "sha": "78e4b0e5495ce86365f7cb06027c8910a024f823",
+      "type": "file"
+    },
+    {
+      "path": "scripts/next_unprocessed_chunks.py",
+      "sha": "7b4ed6d7b31e644eab58615db16d483e00c826e2",
+      "type": "file"
+    },
+    {
+      "path": "scripts/split_markdown_book.py",
+      "sha": "c1424e413062caf945eb40dbeeddcc8efff0fefc",
+      "type": "file"
+    },
+    {
+      "path": "scripts/validate_qa_jsonl.py",
+      "sha": "68f4efa589aea78992410b88e7ac32bebeaba6ea",
+      "type": "file"
+    }
+  ],
+  "missing_files": []
+}

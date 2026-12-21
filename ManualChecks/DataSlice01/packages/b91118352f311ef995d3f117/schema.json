@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "title": "波段提取输入参数",
+  "description": "band_extract atomic skill 的输入参数。用于从多波段 RasterAsset 中提取指定波段，并输出与 raster_calc 对齐的单波段 band_assets。",
+  "properties": {
+    "raster_asset": {
+      "type": "object",
+      "title": "输入栅格资产",
+      "description": "可选的多波段 RasterAsset。若不提供，skill 会尝试从 context 中的 dataset 或 dataset_preprocessed 读取 raster_asset。"
+    },
+    "band_map": {
+      "type": "object",
+      "title": "波段名称到波段号映射",
+      "description": "要提取的语义波段名与源栅格波段号的映射。波段号使用 1-based 编号，与 rasterio 习惯一致。例如 Red=4、NIR=5。",
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "examples": [
+        {
+          "Red": 4,
+          "NIR": 5
+        },
+        {
+          "Green": 2,
+          "NIR": 4
+        }
+      ]
+    },
+    "output_dir": {
+      "type": "string",
+      "title": "提取波段输出目录",
+      "description": "可选的输出目录。若提供，会将每个提取出的单波段结果写出为 GeoTIFF 文件。",
+      "examples": ["outputs/band_extract/landsat_scene"]
+    }
+  },
+  "required": ["band_map"],
+  "additionalProperties": true
+}

@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "title": "波段提取输出结果",
+  "description": "band_extract atomic skill 的输出结构，只描述顶层字段。",
+  "properties": {
+    "source_raster": { "type": "object" },
+    "band_map": { "type": "object" },
+    "extracted_bands": { "type": "array" },
+    "band_assets": { "type": "object" },
+    "status": { "type": "string" }
+  },
+  "required": ["source_raster", "band_map", "extracted_bands", "band_assets", "status"],
+  "additionalProperties": true
+}

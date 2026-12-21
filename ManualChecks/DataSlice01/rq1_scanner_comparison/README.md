@@ -32,15 +32,16 @@ Sampling: `ids = sorted(batch-10 package IDs); random.seed(1); random.sample(ids
 
 ## Manual review
 
-- Every skill flagged by at least one scanner was reviewed by the first author.
-- For each flagged skill, a review sheet listed the scanner findings behind the flag with the rule,
+- All 140 skills were reviewed by the first author, including the 54 that none of the three
+  existing scanners flagged (to measure what the scanners miss).
+- For each skill, a review sheet listed the scanner findings behind the flag with the rule,
   file and line and three lines of code either side, read from the skill without executing it.
   URLs and IP addresses were defanged and credential-like strings masked. Where a scanner reported
   the wrong line, the line containing the flagged text was used.
 - Verdicts follow the definitions used in the paper (RQ3): false positive, risky, dual-use, or a
   malicious verdict (in the wild, research benchmark, test fixture).
-- Skills already reviewed in the main study (RQ3, skills our scanner labelled MALICIOUS) keep that
-  verdict (`verdict_source` = `main study (RQ3)`).
+- Skills also reviewed in the main study (RQ3) were rechecked here; where the recheck changed the
+  verdict, `verdict_source` is `RQ1 manual review (recheck)`.
 
 ## `rq1_verdicts.csv` columns
 
@@ -51,26 +52,26 @@ Sampling: `ids = sorted(batch-10 package IDs); random.seed(1); random.sample(ids
 | `cisco_unsafe`, `cisco_high_critical_rules` | Cisco flag and the HIGH/CRITICAL rules behind it |
 | `skillsieve_l1_suspicious`, `skillsieve_evidence_categories` | SkillSieve layer-1 flag and its evidence categories |
 | `skillspector_recommendation`, `skillspector_score`, `skillspector_high_critical_issues` | SkillSpector verdict, risk score and HIGH/CRITICAL issue types |
-| `verdict` | our manual verdict; `not flagged` if none of the three existing scanners flagged the skill |
-| `verdict_source` | `RQ1 manual review` or `main study (RQ3)` |
+| `verdict` | our manual verdict (false positive / risky / dual-use / malicious) |
+| `verdict_source` | `RQ1 manual review`, `main study (RQ3)`, or `RQ1 manual review (recheck)` |
 | `reason` | short reason for the verdict |
 
 ## Second raters
 
-Reviewers: fill in `reviewer_check.csv` (one row per reviewed skill; record whether you agree with the verdict, your verdict if not, and an optional comment).
+Reviewers: fill in `reviewer_check.csv` (one row per skill, all 140; record whether you agree with the verdict, your verdict if not, and an optional comment). `flagged_by` is `none` for skills no existing scanner flagged.
 
 ## Status
 
-Review complete. All 86 skills flagged by at least one of the three scanners were reviewed:
-77 false positive, 8 risky, 1 dual-use, 0 malicious. 54 skills were flagged by none of them.
+Review complete for all 140 skills: 125 false positive, 7 risky, 8 dual-use, 0 malicious.
 
 | Scanner | Flagged | False positive | Risky | Dual-use | Malicious |
 |---|---|---|---|---|---|
-| Cisco Skill Scanner | 43 | 34 | 8 | 1 | 0 |
-| SkillSieve (layer 1) | 49 | 46 | 3 | 0 | 0 |
-| NVIDIA SkillSpector | 60 | 51 | 8 | 1 | 0 |
+| Cisco Skill Scanner | 43 | 29 | 7 | 7 | 0 |
+| SkillSieve (layer 1) | 49 | 42 | 3 | 4 | 0 |
+| NVIDIA SkillSpector | 60 | 47 | 6 | 7 | 0 |
 
-20 skills were flagged by all three scanners.
+20 skills were flagged by all three scanners (13 false positive, 3 risky, 4 dual-use).
+Of the 54 skills flagged by none of them, 53 are false positive and 1 is dual-use.
 
 ## Not included, and why
 

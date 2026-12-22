@@ -38,17 +38,24 @@
       <Grid>
         <DataGrid x:Name="PackagesGrid" AutoGenerateColumns="False" IsReadOnly="True"
                   CanUserResizeColumns="True" CanUserSortColumns="True" GridLinesVisibility="Horizontal"
-                  HeadersVisibility="Column" RowHeight="49" BorderThickness="0" SelectionMode="Single"
+                  HeadersVisibility="Column" RowHeight="49" BorderThickness="0" SelectionMode="Single" FrozenColumnCount="1"
                   SelectionChanged="RowSelected">
+          <DataGrid.Styles>
+            <Style Selector="DataGridRow.lastViewed">
+              <Setter Property="Background" Value="#E4EAFF" />
+            </Style>
+          </DataGrid.Styles>
           <DataGrid.Columns>
+            <DataGridTextColumn Header="#" Binding="{Binding Number}" Width="52" MinWidth="52" MaxWidth="52" />
             <DataGridTextColumn Header="SKILL" Binding="{Binding Name}" Width="2*" MinWidth="230" />
-            <DataGridTextColumn Header="PACKAGE ID" Binding="{Binding Id}" Width="235" />
-            <DataGridTextColumn Header="REFERENCE VERDICT" Binding="{Binding VerdictDisplay}" Width="175" />
-            <DataGridTextColumn Header="CISCO" Binding="{Binding Cisco}" Width="85" />
-            <DataGridTextColumn Header="SIEVE" Binding="{Binding Sieve}" Width="85" />
+            <DataGridTextColumn Header="PACKAGE ID" Binding="{Binding Id}" Width="215" />
+            <DataGridTextColumn Header="REFERENCE VERDICT" Binding="{Binding VerdictDisplay}" Width="165" />
+            <DataGridTextColumn Header="CISCO" Binding="{Binding Cisco}" Width="82" />
+            <DataGridTextColumn Header="SIEVE" Binding="{Binding Sieve}" Width="82" />
             <DataGridTextColumn Header="SKILLSPECTOR · SCORE" Binding="{Binding Spector}" Width="200" />
             <DataGridTextColumn Header="FINDINGS" Binding="{Binding FindingCountDisplay}" SortMemberPath="FindingCount" Width="105" />
-            <DataGridTextColumn Header="YOUR REVIEW" Binding="{Binding ReviewStatus}" Width="185" />
+            <DataGridTextColumn Header="YOUR REVIEW" Binding="{Binding ReviewStatus}" Width="125" />
+            <DataGridTextColumn Header="YOUR VERDICT" Binding="{Binding YourVerdictDisplay}" Width="135" />
           </DataGrid.Columns>
         </DataGrid>
         <TextBlock x:Name="EmptyLabel" IsHitTestVisible="False" Text="No matches. Try a different search or filter."

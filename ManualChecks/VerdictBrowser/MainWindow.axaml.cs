@@ -1,6 +1,8 @@
+using System.Collections.ObjectModel;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Platform.Storage;
+using Avalonia.VisualTree;
 using VerdictBrowser.Data;
 
 namespace VerdictBrowser;
@@ -8,11 +10,16 @@ namespace VerdictBrowser;
 public partial class MainWindow : Window
 {
     private ReviewStore? _store;
+    private readonly ObservableCollection<PackageReview> _visibleRows = [];
+    private string? _lastOpenedId, _highlightedId;
     private bool _ready, _opening;
 
     public MainWindow()
     {
         InitializeComponent();
+        PackagesGrid.ItemsSource = _visibleRows;
+        PackagesGrid.LoadingRow += (_, e) => HighlightRow(e.Row);
+        PackagesGrid.CollectionView!.CollectionChanged += (_, _) => UpdateHighlight();
         _ready = true;
         Opened += async (_, _) =>
         {
@@ -30,6 +37,7 @@ public partial class MainWindow : Window
     {
         // Do not discard the currently loaded dataset unless the replacement loaded successfully.
         var next = ReviewStore.Load(root);
+        if (_store?.Root != next.Root) _lastOpenedId = null;
         _store = next;
         DatasetLabel.Text = next.Root;
         Refresh();
@@ -56,14 +64,30 @@ public partial class MainWindow : Window
             {
                 1 => p.CiscoFlagged, 2 => p.SieveFlagged, 3 => p.SpectorFlagged, _ => true
             }).ToList();
-        PackagesGrid.ItemsSource = rows;
+        // Keep the collection and its sorted view alive when returning from a review.
+        // Resetting ItemsSource also resets the grid's scroll position.
+        for (int i = _visibleRows.Count - 1; i >= 0; i--)
+            if (!rows.Contains(_visibleRows[i])) _visibleRows.RemoveAt(i);
+        for (int i = 0; i < rows.Count; i++)
+            if (i >= _visibleRows.Count || _visibleRows[i] != rows[i]) _visibleRows.Insert(i, rows[i]);
         EmptyLabel.IsVisible = rows.Count == 0;
+        UpdateHighlight();
         StatusLabel.Text = $"Showing {rows.Count} of {_store.Packages.Count} · " + (_store.HasDetailedResults
             ? "Sources: per_skill_summary.csv + all_findings.csv · Answers: reviewer_check.csv"
             : "Detailed export not loaded · Answers: reviewer_check.csv");
     }
 
     private void FilterChanged(object? sender, RoutedEventArgs e) => Refresh();
+
+    private void UpdateHighlight()
+    {
+        var rows = PackagesGrid.CollectionView?.Cast<PackageReview>().ToList();
+        _highlightedId = (rows?.FirstOrDefault(p => p.Id == _lastOpenedId) ?? rows?.FirstOrDefault())?.Id;
+        foreach (var row in PackagesGrid.GetVisualDescendants().OfType<DataGridRow>()) HighlightRow(row);
+    }
+
+    private void HighlightRow(DataGridRow row) => row.Classes.Set("lastViewed",
+        row.DataContext is PackageReview package && package.Id == _highlightedId);
 
     private async void RowSelected(object? sender, SelectionChangedEventArgs e)
     {
@@ -77,6 +101,8 @@ public partial class MainWindow : Window
             int index = queue.IndexOf(package);
             while (index >= 0 && index < queue.Count)
             {
+                _lastOpenedId = queue[index].Id;
+                UpdateHighlight();
                 var detail = new ReviewWindow(_store, queue[index], index + 1, queue.Count);
                 var action = await detail.ShowDialog<string?>(this);
                 if (action != "next") break;

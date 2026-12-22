@@ -29,7 +29,7 @@ public class FindingTests
         var missing = store.Packages.Single(p => p.Id == "739cc3d6ce56b50e2e78c5d2");
         Assert.That(missing.DataWarning, Does.Contain("SkillSieve"));
         Assert.That(missing.DataWarning, Does.Contain("no finding records"));
-        Assert.That(store.Packages.Where(p => p.OriginalVerdict == "not flagged").Sum(p => p.FindingCount), Is.EqualTo(239));
+        Assert.That(store.Packages.Where(p => p.FullSummary["our_verdict"] == "not flagged").Sum(p => p.FindingCount), Is.EqualTo(239));
     }
 
     [TestCase("0")]

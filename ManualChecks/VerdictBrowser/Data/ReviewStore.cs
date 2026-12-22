@@ -1,10 +1,14 @@
+using System.ComponentModel;
 using System.Security.Cryptography;
 using System.Text.Json;
 
 namespace VerdictBrowser.Data;
 
-public sealed class PackageReview
+public sealed class PackageReview : INotifyPropertyChanged
 {
+    private string _agree = "", _yourVerdict = "";
+    public event PropertyChangedEventHandler? PropertyChanged;
+    public int Number { get; init; }
     public required string Id { get; init; }
     public string Name { get; init; } = "";
     public string Repository { get; init; } = "";
@@ -17,8 +21,26 @@ public sealed class PackageReview
     public string OriginalVerdict { get; init; } = "";
     public string OriginalReason { get; init; } = "";
     public string FlaggedBy { get; init; } = "";
-    public string Agree { get; set; } = "";
-    public string YourVerdict { get; set; } = "";
+    public string Agree
+    {
+        get => _agree;
+        set
+        {
+            if (_agree == value) return;
+            _agree = value;
+            Notify(nameof(Agree), nameof(IsReviewed), nameof(IsPending), nameof(ReviewStatus), nameof(YourVerdictDisplay));
+        }
+    }
+    public string YourVerdict
+    {
+        get => _yourVerdict;
+        set
+        {
+            if (_yourVerdict == value) return;
+            _yourVerdict = value;
+            Notify(nameof(YourVerdict), nameof(YourVerdictDisplay));
+        }
+    }
     public string Comment { get; set; } = "";
     public bool IsReviewed => Agree is "yes" or "no";
     public bool IsPending => !IsReviewed;
@@ -26,6 +48,12 @@ public sealed class PackageReview
     {
         "yes" => "Agree", "no" => "Disagree", _ => "Pending review"
     };
+    public string YourVerdictDisplay => !string.IsNullOrWhiteSpace(YourVerdict) ? YourVerdict
+        : Agree == "yes" ? "Agree" : "—";
+    private void Notify(params string[] names)
+    {
+        foreach (var name in names) PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
+    }
     public string VerdictDisplay => OriginalVerdict.Equals("not flagged", StringComparison.OrdinalIgnoreCase)
         ? "No manual verdict" : string.IsNullOrWhiteSpace(OriginalVerdict) ? "—" : OriginalVerdict;
     public bool CiscoFlagged => SummaryValue("cisco_flagged", "cisco_unsafe") == "yes";
@@ -143,6 +171,7 @@ public sealed class ReviewStore
             }.Where(s => s != null));
             store.Packages.Add(new PackageReview
             {
+                Number = store.Packages.Count + 1,
                 Id = id, Name = name, Repository = repository, PackagePath = path, HasReviewRow = review != null,
                 OriginalVerdict = review != null ? R("our_verdict") : full.GetValueOrDefault("our_verdict", S("verdict")),
                 OriginalReason = review != null ? R("our_reason") : S("reason"),

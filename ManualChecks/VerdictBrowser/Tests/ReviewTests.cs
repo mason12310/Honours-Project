@@ -1,10 +1,15 @@
+using System.ComponentModel;
 using System.Text;
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.Primitives;
 using Avalonia.Headless;
 using Avalonia.Headless.NUnit;
 using Avalonia.Interactivity;
+using Avalonia.Layout;
+using Avalonia.Media;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
 using NUnit.Framework;
 using VerdictBrowser.Data;
 
@@ -38,9 +43,18 @@ public class ReviewTests
         Directory.CreateDirectory(Path.Combine(_data, "full_scanner_results"));
         foreach (var name in new[] { "per_skill_summary.csv", "all_findings.csv" })
             File.Copy(Path.Combine(root, "full_scanner_results", name), Path.Combine(_data, "full_scanner_results", name));
-        // Start each isolated fixture with blank answers, even after real reviews have been saved.
+        // Recreate the original review subset from the summary in the isolated copy.
+        // The working review CSV can grow to all 140 rows and its reference verdicts can change.
         _csv = Path.Combine(_data, "rq1_scanner_comparison", "reviewer_check.csv");
         var clean = CsvDocument.Parse(File.ReadAllBytes(_csv));
+        var summary = CsvDocument.Parse(File.ReadAllBytes(Path.Combine(_data, "full_scanner_results", "per_skill_summary.csv")));
+        var originals = summary.Rows.ToDictionary(r => summary.Get(r, "package_id"), r => summary.Get(r, "our_verdict"));
+        foreach (var row in clean.Rows.ToList())
+        {
+            string verdict = originals[clean.Get(row, "package_id")];
+            if (verdict == "not flagged") clean.Records.Remove(row);
+            else row.Set(clean.Column("our_verdict"), verdict);
+        }
         foreach (var row in clean.Rows)
             foreach (var field in new[] { ReviewStore.AgreeColumn, ReviewStore.VerdictColumn, ReviewStore.CommentColumn })
                 row.Set(clean.Column(field), "");
@@ -64,6 +78,7 @@ public class ReviewTests
         Assert.That(store.Packages.Where(p => !p.HasReviewRow).All(p => p.OriginalVerdict == "not flagged"), Is.True);
         Assert.That(CsvDocument.Parse(_before).ToBytes(), Is.EqualTo(_before));
         Assert.That(store.Packages.Select(p => p.Id).Distinct().Count(), Is.EqualTo(140));
+        Assert.That(store.Packages.Select(p => p.Number), Is.EqualTo(Enumerable.Range(1, 140)));
     }
 
     [TestCase(false, "\n")]
@@ -283,6 +298,149 @@ public class ReviewTests
     }
 
     [AvaloniaTest]
+    public void ReturningFromReviewKeepsScrollSortingAndUpdatesVerdictCells()
+    {
+        var main = new MainWindow();
+        main.Show();
+        main.Load(_data);
+        var grid = main.FindControl<DataGrid>("PackagesGrid")!;
+        grid.Columns.Single(c => c.Header?.ToString() == "SKILL").Sort(ListSortDirection.Descending);
+        RenderGrid();
+        var source = grid.ItemsSource;
+        var view = grid.CollectionView;
+        var order = view!.Cast<PackageReview>().Select(p => p.Id).ToArray();
+        var package = view.Cast<PackageReview>().ElementAt(100);
+        Assert.That(package.YourVerdictDisplay, Is.EqualTo("—"));
+        grid.ScrollIntoView(package, null);
+        RenderGrid();
+        var vertical = grid.GetVisualDescendants().OfType<ScrollBar>().Single(b => b.Orientation == Orientation.Vertical);
+        double y = vertical.Value;
+        Assert.That(y, Is.GreaterThan(1000), "Exercise a row far below the first screen.");
+
+        // Cover closing without edits as well as saving both kinds of answer.
+        foreach (int answer in new[] { 0, 2, 1 })
+        {
+            grid.SelectedItem = package;
+            RenderGrid();
+            var detail = main.OwnedWindows.OfType<ReviewWindow>().Single();
+            if (answer != 0)
+            {
+                detail.FindControl<ComboBox>("AgreeBox")!.SelectedIndex = answer;
+                if (answer == 2) detail.FindControl<TextBox>("VerdictBox")!.Text = "risky";
+                detail.FindControl<Button>("SaveButton")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            }
+            detail.Close();
+            RenderGrid();
+            Assert.That(grid.ItemsSource, Is.SameAs(source));
+            Assert.That(grid.CollectionView, Is.SameAs(view));
+            Assert.That(view.Cast<PackageReview>().Select(p => p.Id), Is.EqualTo(order));
+            Assert.That(vertical.Value, Is.EqualTo(y).Within(0.5));
+            Assert.That(grid.SelectedItem, Is.Null);
+            Assert.That(grid.GetVisualDescendants().OfType<DataGridRow>()
+                .Single(r => r.DataContext == package).Classes.Contains("lastViewed"), Is.True);
+            if (answer != 0)
+            {
+                var reviewCell = (TextBlock)grid.Columns.Single(c => c.Header?.ToString() == "YOUR REVIEW").GetCellContent(package)!;
+                var verdictCell = (TextBlock)grid.Columns.Last().GetCellContent(package)!;
+                Assert.That(reviewCell.Text, Is.EqualTo(answer == 1 ? "Agree" : "Disagree"));
+                Assert.That(verdictCell.Text, Is.EqualTo(answer == 1 ? "Agree" : "risky"));
+            }
+        }
+        Assert.That(ReviewStore.Load(_data).Packages.Single(p => p.Id == package.Id).YourVerdict, Is.Empty);
+        main.Close();
+    }
+
+    [AvaloniaTest]
+    public void LastOpenedHighlightFollowsNavigationFiltersSortingAndRecycledRows()
+    {
+        var main = new MainWindow();
+        main.Show();
+        main.Load(_data);
+        var grid = main.FindControl<DataGrid>("PackagesGrid")!;
+        RenderGrid();
+        var first = grid.CollectionView!.Cast<PackageReview>().First();
+        Assert.That(HighlightedRow().DataContext, Is.SameAs(first));
+        Assert.That(((ISolidColorBrush)HighlightedRow().Background!).Color, Is.EqualTo(Color.Parse("#E4EAFF")));
+        Assert.That(main.OwnedWindows, Is.Empty, "The initial highlight must not open a review.");
+
+        grid.Columns.Single(c => c.Header?.ToString() == "SKILL").Sort(ListSortDirection.Descending);
+        RenderGrid();
+        var sorted = grid.CollectionView.Cast<PackageReview>().ToList();
+        first = sorted[0];
+        var next = sorted[1];
+        Assert.That(HighlightedRow().DataContext, Is.SameAs(first));
+        grid.SelectedItem = first;
+        RenderGrid();
+        var detail = main.OwnedWindows.OfType<ReviewWindow>().Single();
+        detail.FindControl<ComboBox>("AgreeBox")!.SelectedIndex = 1;
+        detail.FindControl<Button>("NextButton")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        RenderGrid();
+        var nextDetail = main.OwnedWindows.OfType<ReviewWindow>().Single();
+        Assert.That(nextDetail.FindControl<SelectableTextBlock>("IdLabel")!.Text, Is.EqualTo(next.Id));
+        nextDetail.Close();
+        RenderGrid();
+        Assert.That(HighlightedRow().DataContext, Is.SameAs(next));
+
+        main.FindControl<TextBox>("SearchBox")!.Text = first.Id;
+        RenderGrid();
+        Assert.That(HighlightedRow().DataContext, Is.SameAs(first));
+        main.FindControl<TextBox>("SearchBox")!.Text = "";
+        RenderGrid();
+        Assert.That(HighlightedRow().DataContext, Is.SameAs(next));
+        Assert.That(main.OwnedWindows, Is.Empty);
+
+        grid.ScrollIntoView(sorted[100], null);
+        RenderGrid();
+        Assert.That(grid.GetVisualDescendants().OfType<DataGridRow>()
+            .Any(r => r.Classes.Contains("lastViewed")), Is.False, "Recycled rows must not keep another package's highlight.");
+        grid.ScrollIntoView(next, null);
+        RenderGrid();
+        Assert.That(HighlightedRow().DataContext, Is.SameAs(next));
+        main.Close();
+
+        DataGridRow HighlightedRow() => grid.GetVisualDescendants().OfType<DataGridRow>()
+            .Single(r => r.Classes.Contains("lastViewed"));
+    }
+
+    [AvaloniaTest]
+    public void SavingPendingReviewRemovesOnlyThatRowWithoutJumpingToTop()
+    {
+        var main = new MainWindow();
+        main.Show();
+        main.Load(_data);
+        main.FindControl<ComboBox>("StatusFilter")!.SelectedIndex = 1;
+        var grid = main.FindControl<DataGrid>("PackagesGrid")!;
+        grid.Columns.Single(c => c.Header?.ToString() == "SKILL").Sort(ListSortDirection.Descending);
+        RenderGrid();
+        var view = grid.CollectionView!;
+        var package = view.Cast<PackageReview>().ElementAt(100);
+        grid.ScrollIntoView(package, null);
+        RenderGrid();
+        var vertical = grid.GetVisualDescendants().OfType<ScrollBar>().Single(b => b.Orientation == Orientation.Vertical);
+        double y = vertical.Value;
+        grid.SelectedItem = package;
+        RenderGrid();
+        var detail = main.OwnedWindows.OfType<ReviewWindow>().Single();
+        detail.FindControl<ComboBox>("AgreeBox")!.SelectedIndex = 1;
+        detail.FindControl<Button>("SaveButton")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        detail.Close();
+        RenderGrid();
+        Assert.That(grid.CollectionView, Is.SameAs(view));
+        Assert.That(view.Cast<PackageReview>().Count(), Is.EqualTo(139));
+        Assert.That(view.Cast<PackageReview>(), Does.Not.Contain(package));
+        Assert.That(vertical.Value, Is.EqualTo(y).Within(0.5));
+        Assert.That(main.FindControl<TextBlock>("PendingLabel")!.Text, Is.EqualTo("139"));
+        main.Close();
+    }
+
+    private static void RenderGrid()
+    {
+        Dispatcher.UIThread.RunJobs();
+        AvaloniaHeadlessPlatform.ForceRenderTimerTick();
+        Dispatcher.UIThread.RunJobs();
+    }
+
+    [AvaloniaTest]
     public void DetailEditsSavesAndReloadsCopiedCsv()
     {
         var store = ReviewStore.Load(_data);
@@ -312,8 +470,9 @@ public class ReviewTests
     [AvaloniaTest]
     public void DetailShowsRealSkillAndEnablesEditorForPackageWithoutReviewRow()
     {
-        var store = ReviewStore.Load(ReviewStore.Discover()!);
+        var store = ReviewStore.Load(_data);
         var package = store.Packages.First(p => !p.HasReviewRow);
+        CopySkillFile(package);
         var window = new ReviewWindow(store, package);
         window.Show();
         Assert.That(window.FindControl<StackPanel>("EditorPanel")!.IsEnabled, Is.True);
@@ -341,7 +500,10 @@ public class ReviewTests
         detail.FindControl<TabControl>("EvidenceTabs")!.SelectedIndex = 2;
         Capture(detail, Path.Combine(folder, "skill.png"));
         detail.Close();
-        var unflagged = new ReviewWindow(store, store.Packages.First(p => !p.HasReviewRow), 1, 140);
+        var unreviewedStore = ReviewStore.Load(_data);
+        var unreviewedPackage = unreviewedStore.Packages.First(p => !p.HasReviewRow);
+        CopySkillFile(unreviewedPackage);
+        var unflagged = new ReviewWindow(unreviewedStore, unreviewedPackage, 1, 140);
         unflagged.Show();
         Capture(unflagged, Path.Combine(folder, "unflagged.png"));
         unflagged.Close();
@@ -355,5 +517,12 @@ public class ReviewTests
             Assert.That(image, Is.Not.Null);
             image!.Save(path);
         }
+    }
+
+    private static void CopySkillFile(PackageReview package)
+    {
+        Directory.CreateDirectory(package.PackagePath);
+        File.Copy(Path.Combine(ReviewStore.Discover()!, "packages", package.Id, "SKILL.md"),
+            Path.Combine(package.PackagePath, "SKILL.md"));
     }
 }

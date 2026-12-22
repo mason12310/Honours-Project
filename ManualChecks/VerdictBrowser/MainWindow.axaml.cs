@@ -86,8 +86,12 @@ public partial class MainWindow : Window
         foreach (var row in PackagesGrid.GetVisualDescendants().OfType<DataGridRow>()) HighlightRow(row);
     }
 
-    private void HighlightRow(DataGridRow row) => row.Classes.Set("lastViewed",
-        row.DataContext is PackageReview package && package.Id == _highlightedId);
+    private void HighlightRow(DataGridRow row)
+    {
+        var package = row.DataContext as PackageReview;
+        row.Classes.Set("lastViewed", package != null && package.Id == _highlightedId);
+        row.Classes.Set("disagreed", package?.Agree == "no");
+    }
 
     private async void RowSelected(object? sender, SelectionChangedEventArgs e)
     {

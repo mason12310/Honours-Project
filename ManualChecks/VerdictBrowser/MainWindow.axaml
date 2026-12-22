@@ -44,9 +44,23 @@
             <Style Selector="DataGridRow.lastViewed">
               <Setter Property="Background" Value="#E4EAFF" />
             </Style>
+            <Style Selector="DataGridRow.disagreed">
+              <Setter Property="Background" Value="#FFF0F0" />
+            </Style>
+            <Style Selector="DataGridRow.lastViewed Border.rowMarker">
+              <Setter Property="BorderBrush" Value="#4357CB" />
+            </Style>
           </DataGrid.Styles>
           <DataGrid.Columns>
-            <DataGridTextColumn Header="#" Binding="{Binding Number}" Width="52" MinWidth="52" MaxWidth="52" />
+            <DataGridTemplateColumn Header="#" SortMemberPath="Number" CanUserSort="True" Width="52" MinWidth="52" MaxWidth="52">
+              <DataGridTemplateColumn.CellTemplate>
+                <DataTemplate>
+                  <Border Classes="rowMarker" BorderThickness="3,0,0,0" Padding="9,0,0,0">
+                    <TextBlock Text="{Binding Number}" VerticalAlignment="Center" />
+                  </Border>
+                </DataTemplate>
+              </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
             <DataGridTextColumn Header="SKILL" Binding="{Binding Name}" Width="2*" MinWidth="230" />
             <DataGridTextColumn Header="PACKAGE ID" Binding="{Binding Id}" Width="215" />
             <DataGridTextColumn Header="REFERENCE VERDICT" Binding="{Binding VerdictDisplay}" Width="165" />

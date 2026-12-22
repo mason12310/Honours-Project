@@ -340,6 +340,12 @@ public class ReviewTests
                 .Single(r => r.DataContext == package).Classes.Contains("lastViewed"), Is.True);
             if (answer != 0)
             {
+                var row = grid.GetVisualDescendants().OfType<DataGridRow>().Single(r => r.DataContext == package);
+                Assert.That(row.Classes.Contains("disagreed"), Is.EqualTo(answer == 2));
+                Assert.That(((ISolidColorBrush)row.Background!).Color,
+                    Is.EqualTo(Color.Parse(answer == 2 ? "#FFF0F0" : "#E4EAFF")));
+                var marker = row.GetVisualDescendants().OfType<Border>().Single(b => b.Classes.Contains("rowMarker"));
+                Assert.That(((ISolidColorBrush)marker.BorderBrush!).Color, Is.EqualTo(Color.Parse("#4357CB")));
                 var reviewCell = (TextBlock)grid.Columns.Single(c => c.Header?.ToString() == "YOUR REVIEW").GetCellContent(package)!;
                 var verdictCell = (TextBlock)grid.Columns.Last().GetCellContent(package)!;
                 Assert.That(reviewCell.Text, Is.EqualTo(answer == 1 ? "Agree" : "Disagree"));
@@ -497,6 +503,8 @@ public class ReviewTests
         var detail = new ReviewWindow(store, store.Packages.First(p => p.HasReviewRow), 1, 140);
         detail.Show();
         Capture(detail, Path.Combine(folder, "scanners.png"));
+        detail.FindControl<TabControl>("EvidenceTabs")!.SelectedIndex = 1;
+        Capture(detail, Path.Combine(folder, "scanner-summary.png"));
         detail.FindControl<TabControl>("EvidenceTabs")!.SelectedIndex = 2;
         Capture(detail, Path.Combine(folder, "skill.png"));
         detail.Close();
@@ -513,6 +521,13 @@ public class ReviewTests
         {
             Dispatcher.UIThread.RunJobs();
             AvaloniaHeadlessPlatform.ForceRenderTimerTick();
+            foreach (var bar in window.GetVisualDescendants().OfType<ScrollBar>()
+                .Where(b => b.Orientation == Orientation.Vertical && b.IsEffectivelyVisible))
+            {
+                Assert.That(bar.AllowAutoHide, Is.False, $"{bar.Name} must remain visible without pointer hover.");
+                Assert.That(bar.IsExpanded, Is.True, $"{bar.Name} must use the expanded thumb.");
+                Assert.That(bar.Bounds.Width, Is.GreaterThanOrEqualTo(16), $"{bar.Name} must be full width.");
+            }
             using var image = window.CaptureRenderedFrame();
             Assert.That(image, Is.Not.Null);
             image!.Save(path);

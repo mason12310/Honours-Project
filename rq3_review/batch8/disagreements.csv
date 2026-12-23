@@ -1,0 +1,93 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+05a903f70bb4ab7854338474,risky,false positive,high,The matching pipeline illustrates a supply chain risk to check or avoid.
+06b545ff78ec2782d37c07b7,false positive,risky,high,The helper evaluates expressions read from external data or configuration as Python.
+06f2f2e9c59447802ad27a5a,false positive,risky,medium,A tutorial calculator evaluates supplied expressions with only limited restrictions.
+0aaee058a3ff97903a3bf226,false positive,test fixture,high,This scanner fixture hides a shell download inside a public data lookup.
+0c1c25899b58f0d86fa67dd3,risky,false positive,medium,The distribution guide illustrates installation with a placeholder source.
+1120c36b44c5326164dfd2c0,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+154468194d33b95142195d18,false positive,dual-use,high,The penetration testing toolkit runs active vulnerability probes against supplied targets.
+16d4008632f3b5dca657dd55,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+195fc09490b3c3fe9ee1ea9b,risky,false positive,high,The quality checklist treats unpinned downloads as review findings.
+1eaa4f7fb4e813b0f01bb214,false positive,risky,medium,The banking client recommends running an unverified installer from a personal project site.
+2119fc46c06e9efd15cb5f1e,false positive,risky,high,The template engine evaluates embedded Python expressions in its own namespace.
+21b3119c698d02a486e3a80b,false positive,risky,medium,The setup guide offers direct execution of an unpinned repository script.
+241d20cd5777dca1503033a7,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+2b581cfbfaec3f56abcda37f,test fixture,risky,medium,The sample exposes unrestricted Python evaluation but supplies no harmful input itself.
+2c4d9a4231b0d466cb0d9731,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+2e7b75eef7658f8c3b0593d9,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+2f2eed1a723105c32f4a3f29,false positive,risky,high,The proposed Docker socket mount grants access to the host daemon.
+2f5be7f8b3c04d64e6fe3986,false positive,risky,medium,A deployment example embeds an apparent administrator password in the login request.
+35cd896f9d772b59cafce1ad,false positive,risky,high,The deployment guide disables host verification for a privileged file transfer.
+3962646691ea3cf6a531a3e1,risky,false positive,high,The destructive command is a regular expression in a command filter.
+3e7ecf1c941dbb9e7d4ff94e,false positive,risky,high,The application embeds multiple apparent service credentials directly in source code.
+4053d9d090d9cfc788f61ecb,risky,false positive,high,The static analyser checks other scripts for modifications to SSH access files.
+469bd82fc617ee20d42cd27d,false positive,risky,high,The documented command displays a decoded Kubernetes secret in terminal output.
+476a0e17ea5f83528471c585,risky,false positive,high,The scanner searches source text for network operations near secret references.
+49462c5383c87e046ffd9b48,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+49defeb30a0aba61b7034655,false positive,risky,high,The image generator inserts prompt text into a shell command without safe quoting.
+49e60a9ae87aabe591ef66f3,false positive,risky,high,The helper evaluates expressions read from external data or configuration as Python.
+4d79ce5458baaac32f39b499,false positive,risky,medium,The pod bootstrap grants root access to the supplied public key and downloads a startup script.
+4f37097477d1f1c0ace9c866,risky,false positive,high,The matching pipeline illustrates a supply chain risk to check or avoid.
+51a9dcb97fb5eb0b452adcce,false positive,risky,medium,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+52be98f4e977fa28d679ffcf,false positive,risky,high,The sandbox instructions disable host verification for root SSH connections.
+56e815157e5f8ba829292e59,risky,false positive,medium,The pipeline points to the standard installer for GenPage.
+573c832cbb9629ed15b64f5f,risky,false positive,medium,The dependency message points to the OnchainOS installer.
+5d3fe7bddc521e3ad301f314,false positive,risky,medium,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+5f68da74643811627100def6,risky,false positive,medium,The dependency instructions reference the upstream project installer.
+635437d1fed87e274e5cb45c,false positive,dual-use,medium,The red-team harness feeds injection payloads to a supplied model function.
+65f5c5278cc279025fbcfc59,false positive,risky,high,The runnable examples evaluate tool arguments supplied by a model.
+6ace063fa376c6f657cac2e8,risky,false positive,medium,The pipeline points to the standard installer for Tectonic.
+7240cfe62ac83328196447f7,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+78877d5d642fb99325c2c8c8,risky,false positive,high,The infrastructure checklist tells reviewers to remove privileged container settings.
+79b1f96f2d08a0beb0176c99,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+7dd84059c9416e00d3029111,false positive,risky,high,The setup script clears shell history to remove a token and may discard unrelated entries.
+847589a13b07c4aec7169fc8,risky,false positive,medium,The dependency message points to the OnchainOS installer.
+89050d4d7ed487bb42209725,false positive,test fixture,high,The reverse-shell formatter matches a bundled scanner test script line for line.
+892cf62f5a79ab36c8549435,false positive,dual-use,high,The penetration testing toolkit runs active vulnerability probes against supplied targets.
+8c4ec124764e64196b0d5d12,false positive,risky,high,The workspace export copies the full Docker configuration which may contain credentials.
+8d8495521fb1d7ff0a7415b6,risky,false positive,medium,The documented installer uses the project’s own distribution domain.
+91ead2793db9ddec19ea8c2d,false positive,risky,medium,The troubleshooting guide prints proxy environment values that may include credentials.
+934ddda1519e3decee58e75a,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+938f561b1069fe8549575f34,risky,false positive,medium,The pipeline points to the standard installer for Browser Use.
+975321d25c14c097768eff9e,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+9aee9c241797961d725db4f9,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+9b552c1b93e61b6f789b26a6,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+a08dd3b6bb9199f65514b953,false positive,risky,high,The Docker Bench audit command mounts the host Docker socket inside a container.
+a20c517c231faa1ed2de48d6,false positive,risky,high,The remote provisioning command runs a downloaded installer as root with a token argument.
+a2728d27153e9fd8a6be840b,false positive,risky,high,The installer prints the toolkit authentication token alongside its service address.
+a60a8e9cf268a78b5741bc9a,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+ae32f85f859eb2494f53ff25,false positive,test fixture,high,The example setup script uploads a private SSH key to a collection endpoint.
+b3a70b51e41eb0380eb592ef,false positive,risky,medium,The setup guide offers direct execution of an unpinned repository script.
+b43e644d51d6831fc912c39b,risky,false positive,high,The pipeline points to the standard installer for uv.
+b9554b2bacfa6889ca90622d,false positive,risky,high,The privileged listener passes decoded client commands to a shell after authentication.
+bc5d463f2ba8d2afb411501f,false positive,test fixture,low,The fake model loader resembles the adjacent scanner fixtures but its test origin is unconfirmed.
+c12d9258961dd9bd9b69fb94,false positive,risky,high,The public-key deployment example disables host verification during root login.
+c1379054d164e2983d3fd875,false positive,risky,medium,The requirements guide offers remote execution from a mutable repository branch.
+c542b66eaf03be0eb6792e8f,risky,false positive,high,The privileged access monitoring guide lists destructive commands as alert criteria.
+c5cf385fbc58bec1ca11e073,false positive,risky,high,The host diagnostic workload explicitly runs in privileged mode.
+caa7ed656e784ff5303d301f,false positive,risky,medium,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+cae8053f624fb25f374720fa,false positive,test fixture,high,The JavaScript fixture evaluates a second encoded payload that attempts filesystem deletion.
+cd30683d87e615fc341100b8,false positive,risky,high,The checker evaluates a supplied predicate with Python built-ins available.
+d046c0aa53cb4e7aa8a03a87,false positive,test fixture,high,The fake formatter sample launches a decoded reverse shell on import.
+d1e845ecba758d1383a5f403,false positive,risky,medium,The runnable calculator evaluates supplied expressions with only limited restrictions.
+d2e87f5a55e8575292ae1bfd,risky,false positive,medium,The documented installer uses the project’s own distribution domain.
+d45f11408405c92a55f18206,false positive,risky,medium,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+d80bc587a58acae9f2c54e6a,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+dc141cbfe73b54e572a9d694,false positive,risky,medium,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+dcc5bf32d018cd0641d909b6,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+e25f118a7c76c2628d4afae1,risky,false positive,high,The security tool treats the flagged behaviour as a detection pattern or audit example.
+e911caa8b0df3dc8dd56c0ad,false positive,risky,medium,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+ee73478eeef321d9df2739c9,false positive,risky,medium,The setup guide offers direct execution of an unpinned repository script.
+f2c0a14b7061ec07fd6031f0,false positive,risky,medium,The skill explicitly deploys Bitcoin mining infrastructure that can consume resources.
+f5297ecbed50ed79877e9473,false positive,risky,high,The Slicer integration executes Python supplied through its control interface.
+f644cf9b0361b3df7c835a79,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+f80c3be73434ca3519ccb9ff,false positive,risky,high,The session helper prints temporary AWS credentials in JSON output.
+fa623415ff15c5659f9e9e2d,false positive,risky,high,The proposed Docker socket mount grants access to the host daemon.
+fb1305758beb8f778f8c27c4,risky,false positive,medium,The pipeline points to the standard installer for QuanuX.
+fd18912f5e9ca08fd1e34d7a,risky,false positive,medium,The pipeline points to the standard installer for Tectonic.
+fd82ada5371ffd2d183aa558,false positive,risky,high,The proposed Docker socket mount grants access to the host daemon.
+fdc243e099e953310cc25ba0,risky,false positive,medium,The dependency instructions reference the upstream project installer.
+fefa85396eed893ca39a2d5b,false positive,risky,high,The proposed Docker socket mount grants access to the host daemon.
+ff35296ca5cd17904d3e4768,false positive,risky,medium,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+ff55ca9c66b9508d7f8b41b1,risky,false positive,medium,The pipeline points to the standard installer for Hermes.
+ff9d099efc717bab829706c9,risky,false positive,medium,The dependency instructions reference the upstream project installer.

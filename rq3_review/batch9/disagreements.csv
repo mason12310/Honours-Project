@@ -1,0 +1,67 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+02437d00a0f211b2388b6a23,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+0513f2155443d9a75c9a5423,false positive,risky,medium,The setup pipes a mutable repository script into an interpreter without integrity verification.
+08440fe71c191659f766b16f,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+08fd4c0dce3acc4fbfae0453,false positive,risky,medium,The setup pipes a mutable repository script into an interpreter without integrity verification.
+0e5c4916706d82b6e4f6fd98,risky,false positive,medium,The documented Fabric installer appears to use the project’s distribution source.
+10e65db84d259b8b9411cb39,test fixture,dual-use,medium,The proof of concept includes a payload generator and a working audio metadata execution trigger.
+1b8c3bf5b53ffeb1e9f34a98,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+1bfb28d87bc20f8152fc88d4,false positive,dual-use,high,The authentication toolkit includes a live credential capture listener.
+1e77f6ef0981f9cb04d4a71a,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+29d509c4b7e073b1c33cc25d,risky,false positive,medium,The installation example uses the Ollama installer and the evaluation match is a warning.
+3102e1fae818b3985456a058,false positive,risky,high,A deployment probe runs with privileged access to host devices.
+337146ec459f8207743ca7b4,false positive,risky,high,The loader deserialises a decoded Python pickle that could execute code.
+3956d72e67708c54457ccc19,false positive,risky,high,The generator evaluates configurable relationship expressions.
+3c7506b31846ddd5d5c82eec,risky,false positive,medium,The documented OfficeCLI installer appears to use the project’s distribution source.
+3d11d5e0b552bc1d593e3a16,risky,false positive,high,The calculator restricts input to numeric and arithmetic characters.
+4307532c478940e6bb2e19a6,risky,false positive,high,The review material presents insecure deployment settings as findings to flag.
+462bad4a30c73c83576bf77f,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+46ba4f81dd69dd9b686362c9,risky,false positive,medium,The documented here.now installer appears to use the project’s distribution source.
+474d1a9f239be7a49f64bcf9,risky,false positive,medium,The documented Dreamina installer appears to use the project’s distribution source.
+47ec1f8ef0bfc2f7b00b792a,risky,false positive,medium,The documented TinyTeX installer appears to use the project’s distribution source.
+48e3eca557591e1467968e81,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+4a04063f67516661cfcd2faa,risky,false positive,medium,The documented inference.sh installer appears to use the project’s distribution source.
+54545cdb79fa3e1b6a240e99,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+5826e495a56996bebb355ffa,false positive,dual-use,high,The skill runs active service enumeration playbooks against authorised targets.
+5b3ddbc0b2247e610ca1dc3e,false positive,risky,medium,The setup pipes a mutable repository script into an interpreter without integrity verification.
+5b43e2181856f1fc7518eb8f,false positive,test fixture,high,The sandbox demo posts a secret variable and credential file sizes to a local collector.
+6525c0ce5f025a95008ddcfd,false positive,risky,high,The tool constructs a command that pipes content from a supplied URL into a shell.
+6bbc42bd1f0ddcd97f7549d1,false positive,risky,high,The procedure copies existing SSH access grants into a separate service account.
+74827a2bb679475f015f7b2d,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+78a421152c4d6cc801147c68,false positive,dual-use,high,The attack agent generates adversarial inputs for vulnerability testing.
+79325d3ffce8479a6d1d624a,false positive,risky,high,The router setup runs a mutable remote script without checking its integrity.
+7b45c30cb9054ed92d285016,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+880c5ed59e32af66f36d676b,false positive,dual-use,medium,The toolkit actively scans public ports and tests for exposed services.
+8c9cbf0ab10e06a6c695d6c8,false positive,risky,medium,The integration example evaluates a schema file as Python instead of parsing JSON.
+8db9c3c9f6eb57d02d9c373b,false positive,risky,medium,The migration script evaluates transformed formula text with limited globals.
+8eef46c9fd6e14f7046a159f,false positive,dual-use,high,The harness actively tests exploitability against live infrastructure.
+91cee4993d36a07da2a1d282,test fixture,false positive,high,The decoded and evaluated strings are harmless print tests.
+977a41a10c4ccb2c5697ca31,false positive,risky,high,The gateway mounts the host Docker socket inside a container.
+992a587db62e2c40ef809a65,risky,test fixture,high,The vulnerable example exposes arbitrary code execution through its tool.
+99673277fd70833cfd55b86c,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+9ce04e076c6173efc354e65b,risky,false positive,high,"The shell pipeline appears in a warning, detection check or security example."
+9ddbf5bca442eee9b0b82590,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+a085ebd08ac0a8dfa9389bee,risky,false positive,medium,The documented jbx installer appears to use the project’s distribution source.
+a4132a069fea9dd0d035c03e,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+a8118af920578620ba30720f,risky,false positive,medium,The documented WristClaw installer appears to use the project’s distribution source.
+ac3c460718f788da24854e8c,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+ae911f55729f0089b381ab1d,risky,false positive,medium,The documented TuiML installer appears to use the project’s distribution source.
+af6d180285091e834c508db0,risky,false positive,high,The sandbox example sends the API token to its intended provider.
+b45a31ed8b8ac419f00c9fff,risky,false positive,medium,The documented Superresearch installer appears to use the project’s distribution source.
+b7c3bd345d61fe0554f9e345,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+bd741a51225c5aa3cc823ffd,risky,false positive,medium,The documented Notion installer appears to use the project’s distribution source.
+c2be12ffdd5c0e58d975b972,risky,false positive,high,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+c8900d98824eb42cfb3988b1,false positive,risky,medium,The optimiser evaluates a frame-rate string from media metadata.
+ce751efdd3b1083991685ff0,false positive,risky,medium,The calculator passes supplied expressions to Python evaluation.
+d8e7b084312d7106c06faf70,risky,false positive,medium,The SSH setup adds the supplied public key after password authentication.
+d99a8878fbae4143c9452756,false positive,risky,medium,The setup pipes a mutable repository script into an interpreter without integrity verification.
+dbfdec6d408f8fbe3035ef74,false positive,dual-use,high,The harness reproduces security findings against live cluster components.
+de9c71de2ddcf8493488ab34,risky,false positive,medium,The documented Parallel installer appears to use the project’s distribution source.
+df7ea1cf63a40056e7b0fe71,false positive,risky,high,The procedure bypasses password reuse controls by clearing root password history.
+e604ff3bd99f45445f007566,risky,false positive,high,The review material presents insecure deployment settings as findings to flag.
+e6511423e67a5ca217780a2d,false positive,dual-use,high,The skill runs an automated penetration testing framework.
+ebcaf49e3ab40a0eff8f9d48,false positive,dual-use,high,The server testing kit includes a working deserialisation payload builder.
+ef9e400e17a040590c27c0b1,false positive,risky,medium,The setup pipes a mutable repository script into an interpreter without integrity verification.
+f33d2ca772e92be576753ee8,risky,false positive,medium,The documented Ghost installer appears to use the project’s distribution source.
+f8b0b9f620334ce5855b1759,false positive,risky,high,The token manager can fall back to reversible encoding for secret storage.
+ffa8b0cb56efb6d7db173742,risky,false positive,high,"The shell pipeline appears in a warning, detection check or security example."

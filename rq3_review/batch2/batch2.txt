@@ -1,0 +1,3 @@
+Batch 2 
+packages labelled: 15000
+label counts: {'BENIGN': 8159, 'RISKY': 5805, 'MALICIOUS': 654, 'UNCLEAR': 382}

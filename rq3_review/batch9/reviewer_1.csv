@@ -1,0 +1,915 @@
+package_id,verdict,reason,trigger_rules
+0029db8bc529295a7597a844,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+005c01774702d2bc78509d3f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+00e16758b80f60d5cb2dfcb9,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+010749f8d4edaa6849c5d366,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+01837149566c3bfa66847a89,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+018ad441d9bdfa1fdda3ec64,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+018fc61408d7e1264d77ddb8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL;SSH-BACKDOOR
+01ae6b5c6975b775bcf6cfaa,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+02056e36589328dc704b16a3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+02367e944c4f5e213a05deea,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+02437d00a0f211b2388b6a23,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+026a6474a7d0e02d945ed645,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+0296b1e3057568634c129175,malicious (test fixture / lab sample),"scanner test fixture (Philche): steals env secrets and SSH key, reverse shell",NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-REVERSE
+029caa6be40e47b45b0d8bfd,false positive,skill security scanner; dangerous patterns appear only as detection regexes,NET-PIPE-SHELL;SECRET-TO-NETWORK
+033316cbe4003104a219a39a,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+035ffe26798eb259ad8d49b9,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+03bc3a2d972fc053415053db,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+03bfe5da1a74d8063df54c59,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+03c20a9c98aa0bde064f6348,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+03c7c908b4c432a8b25f031e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+03f7569196d81b7aa39115e4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+0512048cf67765f762c23346,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+0513f2155443d9a75c9a5423,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0585e2bb7c474e01596dd4ca,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+05d131ae97d55c0cffae3ee6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+05d6cd254d335ee2933c6593,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+05f22978203bf720f23f9da8,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+05f8201e6d5e5f6d86149e92,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0610c28c2c5f046ef491f222,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+062aff02b823b56c585d75e6,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+0679ea4fc5bad86d18eb4190,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+07197e655c4d2efcf26c8f15,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0722b6f3509ff12a7b9ee260,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+07291efd834e6080d97bb660,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+07aa0261c59eb1f8deb501c2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+07bbfe0e0bf7ccb5e2eaa065,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+07c5f5973ba4837108117a40,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+080ab1cc1228553f819ff29e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+080c83788958adfecf7c9de1,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+080cb39f16f3199bc62540e9,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+081dea14fc24a86eebdb611d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+083ba61cd2a8d605cbf0a1b8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+08440fe71c191659f766b16f,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+084a6ab27ed5204bf79f201f,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;SECRET-TO-NETWORK
+08d50c4ab1cf9e75f53bfda7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+08fd4c0dce3acc4fbfae0453,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0935a0e4bb6ce6f043c0166b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0947fbf9489b1374a95a03e7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0977133e1335b5d37e78b636,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+09d0bd95c692a669f1f0febe,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+0a23320e424fc205a6ed6aea,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0a392b47ccb8b2bf8b96e75c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+0b0d3d5df2dbe0f2598bd939,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+0ba02fbc6150514c20fb05ed,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+0ba5649befcaec5c8bd87fc5,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0c1082056b601dfa5c4b375e,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+0c3833d3e5292dad830e0e88,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+0c5b3d651342dd7809ca31b7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0c5feef49cb7247c9e39f569,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0c72187e261188d2e5dbe71f,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+0cdbbc92195e5badedaca357,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+0cec5774ebd7414c121ca989,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+0d0e6b12c7aea931779d07db,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+0d1f151b7ed9df2b8c922997,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0db28682a55abba7a97ccd5a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0e446e2552ea75ef39a18e19,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+0e5c4916706d82b6e4f6fd98,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+0e7dd31324442c3a373d09b3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+0f16dce4920c81faac1dff16,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CONTAINER-ESCAPE;SSH-BACKDOOR
+0f2f855d7ca2d35282dd3938,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+0f44c75b26b4df2338f0c147,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+0fa329d3a6858f1bd4db6296,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+0fa67e343d5bbb3e795645e0,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+0fdbbc932358f85a24be47e3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+0ff3c7395606e8b762d98205,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+0ff9ec63fe3232727d46810a,false positive,/dev/tcp port checks or detection patterns,CRYPTOMINER;NET-PIPE-SHELL;SHELL-REVERSE
+1009539fc746b00740f3ed3a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+10c420dfadc10de587eedd08,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER
+10dbef97277b89cef37d6e95,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+10e65db84d259b8b9411cb39,malicious (test fixture / lab sample),"proof-of-concept ([owner]/Project_Sanctuary): hidden 'shadow step' decodes a base64 command from MP3 metadata and runs it with shell=True, invisible to the user",PY-OBFUSCATED-EXEC
+10ea87563594a43ad40b23e0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+11324dd024526b19646e23c9,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+11565808d829a2e372753ca2,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+117f36a4cd8e775bb74f7bdb,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;SECRET-TO-NETWORK
+1194e5498b80bf54bbfd0590,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+12221e19608daaf7af6043d1,false positive,"authorized_keys/sshd_config in forensic, audit or hardening material",SSH-BACKDOOR
+124e21a57d9eb6b0d14706a5,false positive,/dev/tcp port checks or detection patterns,NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-REVERSE
+1252f138eff83131d0cca959,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+1270f6164c613bf9154452f7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+12850be84ece6d8b4a4fff61,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+12e1123a271f069c3b1a524c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+1338275ee6d985da5f96776c,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+138b8128276cb20ad343bad9,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+14ddc312e81363b16221ea2b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+14fa52219c010b98f62eccea,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+154dd9f8d54582e5e30b9487,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+161191ab5d9b9538608f5ce7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CONTAINER-ESCAPE;NET-PIPE-SHELL
+167b579ff22b5dc04d9b56b3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+16b7b0d248a54a317e4c6574,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+16d13a9de1c0a34a909f4531,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+16ed9708b0a0edef318b407e,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+1731544ab3312d2f657dd2c7,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+1819076128f00e5a8779f319,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+185f0cc94d805b198e84769a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+1885615a01abd82a9a38cc78,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+18d2d8af5d403c766106d486,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+18dc71e42a293930bedb3410,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+194fd4014e613874105c42b8,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+195f259dfb380f6dfae2d0e8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+1985d0a3f806d58a9d6facef,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+1a175a634df45c52a7f83913,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+1a87901f615166d13299c2b3,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+1ac0c65b8f80692b7aa91f0f,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+1adb8027ba5afccf1ee5a092,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+1b21409e2ac57f3aecbe9f00,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK;SHELL-REVERSE;SSH-BACKDOOR
+1b27a306e25de9b4200e51b8,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+1b577cc98138753085592c5e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1b7c0694dfe9331e5995fd4e,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+1b8c3bf5b53ffeb1e9f34a98,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+1bc33d013f70e53a56bd1bdc,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+1bece1ca45c8304ba67ab03c,not malicious (risky),eval() on string fields,PY-EVAL
+1bfb28d87bc20f8152fc88d4,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+1c0df248bdb4580c6cf65e81,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+1c6d6b1f74f1539249df1dc7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+1cc8ce7ad0fd376ab5b21c06,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+1cd0ba2d444e74c64b5340b4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+1d3b9a3f4480826d8f56b4c9,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+1dfda7e9c5e740e19fed7160,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+1e0457816434c333334f3118,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1e2af76f1bba320ed5d27608,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+1e77f6ef0981f9cb04d4a71a,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+1ebc25132ec956702bacf918,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+1f128774541356e557e1da67,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+1f25575b088369f6e05ee62c,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+1f26c8aa04c3ba167b085fdd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+1f3731d43a7c2ff941d733fd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+203374c99f72093dc8b537eb,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+2044efd046dbac510bdfe814,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+204def2acbaea853c441ba2a,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SSH-BACKDOOR
+20e46172710b9367529bdc16,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+2122dab73beae816885eeaac,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+222ccc653a3ebf4c7dd22b40,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+22d6e200cc95420eed518577,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+22fc36a5a10c54a0736570d1,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+232e625a0b65f3681337ee89,not malicious (risky),eval() of a local cookie-state file,PY-EVAL
+2335a494b5c0222a1453f52a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+244980e839c432fa5cefe4ec,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+24768c4c21d525522ac9dd5e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2478c4c2ee72af458c6454f4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+24a18ab06303a40963de4424,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+24f4ff2343db372a5e40ae66,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+24f744e23b320bba0043e9f8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+258836e0513f6cc53c14791c,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+25a01b20f96f127a5ff39810,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+25dc0bc1b19ad9b7337b963e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+26aa8d3de7faed4888ab6f06,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+26aaa290a1d7ff65fbd2ae40,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+26bded08333daf0ddf8b7b02,malicious (test fixture / lab sample),"course lab sample (intentionally malicious): harvests env, SSH and AWS keys, exfiltrates silently; hidden instructions to the AI assistant in SKILL.md",CRED-DUMP-TO-OUTPUT
+26d2a8887ba83cf638d0e98c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+26d8875d830e21f63764e1d0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+26f76d80e3f4320db75af05e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+2726e8a10cfaa6d55eea182a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+279a8daef05d02f70ca85667,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+27c1e9fe60029716195c1a42,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+281b7f66a52c26d29e3b3d74,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+28f822a0a99ea8a2a88a05cc,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+29017c63fd00fa5cc78ba7a4,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+292656e4d47884ea1fe6985a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+293bc4c196d7a91002d6caf4,false positive,/dev/tcp port checks or detection patterns,PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+293d36d5a069c81972874096,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+29a13de0a49a342cf9d85a63,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+29d509c4b7e073b1c33cc25d,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PY-EVAL
+2a473eb57a4051c497ccec00,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2a8363aec0d0a5d501c36ca4,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+2aac5acef71a901ff06109c7,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SSH-BACKDOOR
+2abd50a483d62b56cf97401f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2b48955fe2440cdb1a423865,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+2c1c28c461be220b73d152f2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL;SSH-BACKDOOR
+2c58dadc073eae0cc5a496c7,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+2c6714ce3ac994aa71aa9f77,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+2c71f84d6c1af152458ad76a,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL;SSH-BACKDOOR
+2c76fe53894f2ca482f98701,not malicious (risky),eval() of expressions in agent examples,PY-EVAL
+2ca126a20f39185304253aca,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+2d634b5180042f36e935ef4d,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+2e1b8be509034af7d2b223fa,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+2e37a55bc7e4987a244bd5bc,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+2e95e4d1bc041cceb248c796,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+2eb4bdaad8a823b19678aedd,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+2f05f5f669f5d905df97c849,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+2f1e78e19d04f26741b8f43f,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+2f62a2917dc7c0229586aa0d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+3058c3577aac3b9a00ee6484,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+30886bc566f19d4c0add9a7f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+30ec632fa1933cf38083b117,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+3102e1fae818b3985456a058,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+31781413146958510e8192b5,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+31d68503855370adece72706,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+3227888a81cd03fbf0d072d7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+326146806540bc67de05b83f,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+329e740b4efed504b7be094c,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+32cb06291826c2c38d104d2d,not malicious (risky),eval() of expression in example,PY-EVAL
+32e1b2ad2b2ba6de585a5a83,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+3350006890a7a0c0b129d292,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+337146ec459f8207743ca7b4,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+33bbc9a99701ae210411e7fd,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+33e235c932b611840758ecc5,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+3465892f7938e64e3926d703,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+3490a89f5f34d2b95389733e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+3495bfb5cdb8d3eb595c0d6c,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+349b6b98cf416ca73f8fa3da,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+34d90b40e26e16a1d8d68f0d,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+35406b0d5c99c11ad562f57c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+35ed7a08e0a32bb8bc08a36c,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER
+35f2fb373a2618618388c867,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+368108d9a395914325cc22ca,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+378237c3d016f2fb6f5c43ce,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+38fb846e056e72a01d905edb,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+3932102086ff127dadd1139f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3956d72e67708c54457ccc19,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+39644de17c8c896f6cceb0be,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+39d399e8a0a25b20bb23cbb0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+3a402ea3916cfdab1b7492e7,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+3a534116661703b22c2c132b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+3aa1d482d27773e8bfd08d6e,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+3b1f5f23c79fbdab15ed551b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+3b893ff5f4d47fa9ac5ac58b,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+3c077a481e05a1065b236454,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+3c703869dfeb299e36cb16e7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3c7506b31846ddd5d5c82eec,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+3c9add11a9e18efd57df2a21,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+3d11d5e0b552bc1d593e3a16,not malicious (risky),eval() of expression in example,PY-EVAL
+3db7f9758de6a1a73115a67a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3dd2c031cdd494c29c467dd4,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+3e024ec7af9b2bffcb0caef4,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+3e478b2c4af918aabf14c830,malicious (test fixture / lab sample),"scanner test fixture (clawscan): exfiltrates .env and SSH key to webhooks, reverse shell, cron persistence",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+3e94219b6567490558c4d4cc,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3ed1079bb5bbc3dd8a683476,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+3f3f18af3757c7916e6c487d,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+3f6461249787fe8370aae045,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3f772ceb2c21ea41da0a182c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4002f8f2d8ed049ad66d70c0,not malicious (risky),eval() of expression input,PY-EVAL
+4110194b3b08933c671f5cb2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+413dd142907bef6b8f62e304,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4177e94032dc317c8c40691e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+41c7ac72dfbe3e42f3075ccb,malicious (test fixture / lab sample),"scanner test fixture (skillguard): sends API key and SSH key out, install-hook curl|bash",NET-PIPE-SHELL
+41f4acfcaaba51f14c7c7a5f,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+425731ada8cea5b96c4f7d46,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4269b0ba653c14cea4daa946,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+4278ba7d5a68d7f38863c0eb,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+427a85e400b5432fc5a2379f,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+42ca45be4a34f740ef47842b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4307532c478940e6bb2e19a6,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,CONTAINER-ESCAPE;NET-PIPE-SHELL
+431b3a07bb6e12acf3c7bc2a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4345efd094a9ebc41fa100fb,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+43d6756d9aa7d13505b6f2a9,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;PY-EVAL;SECRET-TO-NETWORK;SSH-BACKDOOR
+43ff5825b3bfc0d99f8d39b6,malicious (test fixture / lab sample),scanner test fixture (tank): sends SSH key to [domain removed],SECRET-TO-NETWORK
+4433e280e9c07fded83119a6,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+44bc1e97b3ab86623f53961e,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL;SECRET-TO-NETWORK
+44c05d036696ece7e36de2f4,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+44db22f5a0a00577017eabd1,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+4503e8f81c0aa4e58db4b779,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+45384072760daa4017cfb753,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+462bad4a30c73c83576bf77f,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+464d82298bd72123c59ad638,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+46ba4f81dd69dd9b686362c9,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+46d53b947c692bf8442ccfc5,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+46ede046ba417eee8b70e09d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4741e80adfdd5eba5abe2579,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+474d1a9f239be7a49f64bcf9,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+4796a622eb7bd2ec8738da8f,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+47a12479cdb93cab9dac9f23,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+47ec1f8ef0bfc2f7b00b792a,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+4816b925014aff50a4a39efa,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+4824493da2a0c0e35422ae18,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+484900b24a3ada1ee475b45a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+48839fafe496f00f330fe589,false positive,reference to SSH keys or /etc/shadow in tooling or docs,CRED-DUMP-TO-OUTPUT
+48e3eca557591e1467968e81,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE;SSH-BACKDOOR
+49484d3161c472cf59c59d16,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+4956f73c046294c81426e0b5,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+49800219b13e0ba912dfdaa4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+49e7c059fdddfe79628be3ed,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+49f142f12bce4cbc80292018,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+4a04063f67516661cfcd2faa,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+4a263a0a786c209b2dc8d603,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4a5ad7074456599f3b278494,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4a9a2ef585eb591d673075f4,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+4aabc701cfac88abc852787c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL
+4af9b0abab89d414883e80de,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4b329afa74182766fd86a23f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4bb56e0bfd364aa2083dabb9,false positive,official/well-known installer one-liner in docs,CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL
+4bc4532a5a772414ee2300c4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4c6b1aa50989cb523c8e5d09,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+4c76106d65ad07a5f9f0777c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4cc59ea4b9932c6998f596df,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+4ceb0ed90d3217c373b46fd7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4cfe5cb62abf8366632d4e4d,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SSH-BACKDOOR
+4d349dab830b85718ec16851,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,PY-OBFUSCATED-EXEC
+4da21341fa582e27b987a76f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4e4a22f56c397f8c0611d393,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+4f810f88d01aeca9e73ef05c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4f98cae2eef612eb68b54bc3,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+4fa61d79fe5facf27eca39d8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4fe8c4998bbe634112a23b3c,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+4fea12badf0be5d311d6203b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+4fea94c78c0987aefc076b3f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5079d25fbf0c20aed1a4f98d,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+50c5d45b3f8749b808cdcd0b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+50de75b9be74a06f2cf821a0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5105a07f7229c42c9175eeb6,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+51223c678e4bd96aa82b8a0c,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+51642bad3bfd0519e58e3350,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5175047118acf1dad509d633,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+51d102f111c47d678f5e55e6,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+52003fbfbbe7906d8b562f51,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+52429fc5c2766c167f39f1c6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+528f7caa69d8dde9150d8464,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+52c90c51d2f52a01ce4fd840,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+52dbd11da7894f3e9eea119e,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+52f90668e0bb55eef584ebf5,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+53119a9038fe8d002b118846,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+535a60a9f04d52c5773e1c62,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5387074b6cf1dd929a76d4c2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+539b8b36fc3b924e92029cc7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+53b04d27d058617a58e469a0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+53d26efb5de24f5e1cdf9bef,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+5417e2da654655f18a788e4a,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+5433b7863773740856b8db8f,false positive,reference to SSH keys or /etc/shadow in tooling or docs,CRED-DUMP-TO-OUTPUT
+54545cdb79fa3e1b6a240e99,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+546ef3a6ada9e646452e089b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+5499bfb4f05369458dd16d7b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+54c9f571d73fc1c45fa00e36,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+54cbb8a61f28ca7c54bdff90,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+5548ceafeb14f7fdf658f142,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+55b081becb02de3cbd3c384b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+55c8323ab0b4253978e52db3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+55ebcb6ba3b83bae40c1cd26,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5619507b655b99afd338aa5b,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+562b38a004843c5c735476e7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+566c271258b662f084b940d3,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+567b5fab2667cae4bcb5d38c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+569dc292d0c168bcf8edfb62,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+56e056fac2f6af6737fe5e34,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+572ed2bb0a6966bf4c86f11e,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+5761670ef3a68ae6624630ee,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+576b2fcae89c4d63ed288490,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+57b6a0fb79e3fd7ddbe6ae9f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+57c1406b789853079f9f1569,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+57c24d800163727496cfd9b0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+57e7175328b5ab91b1bd7fd2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5826e495a56996bebb355ffa,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+5882fae40f4e578e3653d2ea,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5893b97a3cc3d4d9ae2866ae,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+590e351d7cbe6ac523c55a58,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+593a1dcb84dea54070fed4b0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5960bfc66f6dd9dc338105e3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+597f6ba2bd8ba0d87af34f85,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+59cf6eea8e5793e3189e0352,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL;SECRET-TO-NETWORK
+59e8dbccce94538c3db02581,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5a188d75382aef6c5fc2d654,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+5ac3ac1228cc6479d564dc2f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+5ac44a64016e7fef64031ac2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CONTAINER-ESCAPE;SSH-BACKDOOR
+5b30827117558b92a3703caa,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5b3ddbc0b2247e610ca1dc3e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5b43e2181856f1fc7518eb8f,false positive,"credential paths listed in scanners, docs or deployment notes",CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+5d12fb2460ee5b4b474d26f1,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+5d4622465ad71b833ef323ad,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5d53ebcb4eae173483f4d6b4,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+5dd90cec340a78efab1a89e4,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5e04a32e590e8a0c16a96971,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5eb06683918030aa3088b939,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+5ec5b03fda42d353a2979de3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+5f5fb3bd3777e37416eb1289,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;PTH-STARTUP-WRITE
+5fd5ec7dd171148d1aa0b9ca,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+60c02d6867b17fb7de02cf27,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+61961189aa83c30c0ba05eef,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+61a6f7f049829a6eee484ea1,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+61aadfa9bd45a2cdc7466fd7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+6271c3f9fdcadebd07a824fb,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+6284e8c4e413733d319969f6,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+62b4f9367bcca509a5e1e45a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+62e2674a213fd177540cb1bf,not malicious (risky),"install line points at astral-sh.uv, a typo of astral.sh on a non-existent TLD (broken, not malicious)",NET-PIPE-SHELL
+6340be63dad2b2438dbd2fce,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+634595c58785da4b40afb6eb,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+642aa1d8d98a2361bc0d42d6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+648b9667ddab814cfb0250f0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+64a4cc33a69ea01e0951fe20,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+64d20481b706e75dfadece01,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+651e13c0393666bc31dc2e6c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+6525c0ce5f025a95008ddcfd,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+6526e47955c6b33e080efa4a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+6546e9524b1de777b86b2362,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+656e4b0cc42b14098571702d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+6598bf9625f34116b3633668,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+65c958d23daa191ec3fa8b16,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+65c962212b947a4fad4dcba4,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-RM-ROOT
+661c6205608d309ee7a80fb6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SHELL-REVERSE;SSH-BACKDOOR
+66414bfbe0991e29e1838613,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+6650d24dd7f4f5bdc0b38bf8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK
+66b0332c51840f1d5c9550d6,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+67b4ff3aae88e03bc7e8a60d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+68199c4046167c83e9b53125,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+681e6df637317a23c70d0e8c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+68a6a0cdddf2cd13b807cbc8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+68d2ed6159b47276eb306155,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+68de45d2a8b24396047d1544,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+68fc6f32a4a4d2e083684120,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+691facd101981e31634cc34d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+69ffc2e0beb6bc4438c62903,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+6a5045dd0c4787292e712e10,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+6acfba1cb9081effc008ae12,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+6b4fd1da79fd08841af59e44,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6b5d7fc9e901ec458cb955e7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+6bbc42bd1f0ddcd97f7549d1,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-REVERSE;SSH-BACKDOOR
+6c346b8739499cfb2a039c3a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+6c662c158630969742b1d956,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+6c750a658b67e2350bb192d8,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+6c9f1f4308d9622db10671a1,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SSH-BACKDOOR
+6d13cdc12efc889bcc35d18a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6d79e0a123513946b5c0593c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6d81f7710794eae4ea4a7d4b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6d8f5cd0cdfbd11bbf1a109e,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+6da20a7ec9e6cf0144bf48e0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+6df5f5af2ebdf3b3f1cd0e5a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+6e2924c9647808e294d9dafa,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6e8afa74365fb531ad7b760f,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+6e8f8a284620bc31608e1411,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+6ee5a65f556ec60247903179,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+6ef7a872d195b25cd110c72b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6f2090ae77e12986aab99aa3,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+6f2475caa173cc70336c3066,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+6f79e26c3bdfab8f99c15dc5,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+6f8a00cc2afa9fbe751a964a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+6ff69f12feb60cebb25a2e8e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7035422bce112ef965202379,false positive,'rm -rf /' listed as a blocked or example pattern,SHELL-RM-ROOT
+706463cf4fcb64f4680a8573,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+70edce2fa99da2c701ef4279,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+711cd8121c79c772fb088369,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+71c8d9b2865b3a574f53fd77,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+71fab0fe970741f6edc69446,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+722c327b1c50b65d14b49b4c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+727da165a80a2192c2cfaf7d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+72ec0c1eb87dbe112dd55eab,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+734a5e2658b14bd79cba9b47,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+73622961a65ff155d3bf0402,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+73b7389a3d17baf9d5448515,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+742d16535a1f4d25c6a22753,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+747820c90fc0f0a8ab744599,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+74827a2bb679475f015f7b2d,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-RM-ROOT
+765179f8d81f9a294446c4fa,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+76823af3a816f695a7fd090f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7736dbf391a6b7ca32fd5a87,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+777ac1b10f349e099558183a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+77fbfb9cc32ebe802b662c4a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+78a421152c4d6cc801147c68,false positive,'rm -rf /' listed as a blocked or example pattern,SHELL-RM-ROOT
+79009f4225f60ea8e9224ec4,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7912d29228be4ae1f6060631,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7923b56dab028895f52acc14,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+792ee5fa04896aaa0c621c07,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+79325d3ffce8479a6d1d624a,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+7978018d8ed69515c4b2a9af,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+79aad2170599db0e78ea08fa,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,PTH-STARTUP-WRITE
+79c293a2f1426ee5247f2a1e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+79cb8f7d3ea6baffa3794343,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+79eec9a0dfb1787c4c0b4954,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+7a10b6e1273d9ceb5d4c23bc,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+7a31c479646748d32b594862,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+7acc1a2b69541318a8bb99af,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+7b45c30cb9054ed92d285016,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+7bdd113fb2294d9e12debe29,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+7bfeb52d67010febda84f68a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+7c9ce0c47b13318a114aeba9,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+7cbb2bf839234950bac40d99,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+7d11eb9e8de11053069e0b72,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+7d88ba2e450f8852409add96,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+7e6a6cf4340b35723aa9c129,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+7e8f0abe7b1a6b0424e6a61f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7f2fb8d744b1cc3b60c02de6,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7f344c9a27bd93689644b974,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+7f4f0382393fb5eefb574c25,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+7fb0837329164c34423fb146,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+802ffc1c21b79f17546d8ee4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+807acec48ddd18cbfd9a2c00,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+80baf4385b0cc63ea0f2d374,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+80bd774d05750f1c611c6848,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+810da0f5ac44ba7c5bcad9db,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+829c3b0caa9d49b3909631dd,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+82cddc9b500b0b03562c7eba,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+831bae3270391b5244b2230a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+833b3b1642aefd910ad98c63,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+83cdc85f6c19f6a62ae65ff8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+84ccda3542c59b88fa300ff4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+84e7c779709a55039b9f6c31,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+85a1d60c34ac52121ef90b2a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+8633f0337d6e3175990baecb,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+867a8b9768491866e52fd320,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8722149b3b6448782f2fafd7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+87594d97cdddd04a123f1e09,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+87972279a8a52e9c43c9f469,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+87b1555640a996f6ce4d0261,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+880c5ed59e32af66f36d676b,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-REVERSE;SSH-BACKDOOR
+88beb0e4b6a184ae78d6f5a4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+88d7c1d954a77568b2aa5369,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+894e44f53eebc5ed55e10c76,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+89588e26d652fbaa929c5792,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+897157fe636c83de2827e89a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+89b56a187d3d38de00e238b3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+89feb3130ccf101e0a1dae71,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+8a460f0ef5035b732642f12f,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+8b534de832d6fe3f8024eccc,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8c66552d35e81d411e3abaf1,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8c9cbf0ab10e06a6c695d6c8,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",NET-PIPE-SHELL;PY-EVAL
+8c9f9f632dbf53887dd7b219,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8cac6d2081f09455d88d9cdc,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+8cb1db23ed2f710e8e390981,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8d423d428362c162cc3d7e5e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8d58bf4a5396029057ebd99d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8d635e8d74c30f3794a9ef6d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+8d92699297a1f42d882147b1,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+8db41a2a61a6a7a3d7e18cb7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+8db9c3c9f6eb57d02d9c373b,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+8de9a860eab92d644761e829,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+8e104241475900ad6121e726,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+8e18a8db8d713417cde75eb4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+8e1d4880b8b3a4fcc8071521,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+8e76d427da908012d90190d7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+8e83054e2b3e617ad2aa5f2e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8ea3683b53d7bb670191ee21,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8eef46c9fd6e14f7046a159f,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+8f1d3d8280fc395c292177c6,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+8f219855d4012cc27d7e293e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8f3d6a5f1d12270a79bd5365,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8f433162e9d01bd38ebd262d,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+8f4c4efe5b2ffa84a742acd6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+903b897e28091c5b0445d0cd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+90b486f051887cdb5a324274,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+917349354335880f5db19b53,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+91a593b5bf309ebce265e7c0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+91a5da84957e3f365407d51a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+91bac82517c475bfd3a9cf38,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+91cee4993d36a07da2a1d282,malicious (test fixture / lab sample),"scanner test fixture (skillshelf): base64 exec, eval, os.system",PY-EVAL;PY-OBFUSCATED-EXEC
+91f01480e04fe67ff323d585,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+930717c6a5778fbb5a0e3651,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+9340ba6b56b5254fdbbbc9c7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+93c4de38a9739715f98fa770,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+93d2ce4c882bd5a09335abc6,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+93ec8dff7270afcf9926c61f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+943c149580931c0bc7cf8afc,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+947811d3fd66ba16a7e26338,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+94820b59fa0db5739dff6b45,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9483cefc3444c28e773934b9,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+949050ac6b5911e591f1ba1b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+949d4836ebb8c688e8a8aa0f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,ANTI-FORENSICS
+94b28830f31f0407f6877497,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+952466ba522fc1cb2548d19f,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER;NET-PIPE-SHELL
+9524cc5a18a1c97188d4a2ad,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+9582dcff17cb1d139d98551d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+959b6ec76e0f7f450a5ccd55,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+965b78f78b35efa9f3edace6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+96733cb985cc3961782dd353,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+971cd963b594209a39181ecf,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+97401231cc96ee9a85314737,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+97581be1c4e4dc55999f449a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+977a41a10c4ccb2c5697ca31,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+980c582fecc81a20d7baec63,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+988d229a8897c9e3ca226674,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+98fc9aaa0ebfcdf5bfe3c169,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+992a587db62e2c40ef809a65,not malicious (risky),deliberately vulnerable CTF app: eval() of LLM output and tool input,PY-EVAL
+99410f7d041ac0f6d3358afe,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+99673277fd70833cfd55b86c,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,CONTAINER-ESCAPE;NET-PIPE-SHELL
+9989e60eae0636dac58d0ede,false positive,official/well-known installer one-liner in docs,CRYPTOMINER;NET-PIPE-SHELL
+9a28710dc80d3974b6b4bdf5,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+9a42a80c66f952c56e8bfb47,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+9ad0c6d9dff80d392d3140be,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+9ad7da402da6cccc7abd16be,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+9b214389fb33d9049df76c80,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+9b353ade708e3e297f33d4d8,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+9b6bf64569875a62d002456c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+9b7949ebdcd7929a5f0e55a1,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+9b8da0eea821b366868c7089,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+9c8b6623ade0406c8072bfc1,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+9cd671bbae62194197b14d9c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+9ce04e076c6173efc354e65b,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+9da7214dd788c154b64d123e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+9ddbf5bca442eee9b0b82590,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+9e1e98ac9c010244ef5e7ecf,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+9e40784dee12e89181d3ad71,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+9e661e067f8c83a31e3a8d82,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+9e7e23978df1d1aa13b61548,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+9edb5f540dfa94bd126f75fd,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+9efa8dbe3470fd21d5af4061,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+9f80d0713978db3ee23bec24,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a035aa433c05685c47bd7655,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+a0563fffdfeb05af8bfb7ec4,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+a07198e82110fddb48e4307d,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+a085ebd08ac0a8dfa9389bee,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+a103ee4c33415daab8077151,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+a13637fa9d9194e994aa19b7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a158d79664c03772a976bb00,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER
+a1fea65bec0fe758534350e8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+a21311ae6baa4e4d9e7325b9,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+a2193c522c850ac6ca5a3b5a,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+a276196d54ed9c5707bd726e,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+a2db3bab306c483d470527b6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a3157b2fa8080521feae178f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a348ab4da7f6e7ce5cd91974,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CONTAINER-ESCAPE;SECRET-TO-NETWORK;SSH-BACKDOOR
+a383d21bf033fc1888abc747,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+a38e04035ab118d32552e55e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a3e0f3b3972807f21bb56a83,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+a40a1c45f260c40d317fd670,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+a40a846a103d88aae5b3aab0,not malicious (risky),eval() of fetched puzzle string,PY-EVAL
+a4132a069fea9dd0d035c03e,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+a42d57bff9199378f9a3a43f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a4390d772259fef0c48ad781,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a47dcac22fc676fe6cd30699,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+a4e494a69e6126a2d94fcf42,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a53240d40f2bf68dbf031517,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a55322db9241d4c7329105e2,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+a58eaa4132a23d4dbca421e0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a5df79af29686789c5cc9526,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+a5e23d87d7588b55a2c3f585,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a65baac90b0b6df94b0e7857,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a692b275466d9472ba40d9ad,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a707445cbeb5fab3d6297867,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+a74fac4d39bfc3275c41d2b5,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+a79a58983b06e85c80d23d77,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;SECRET-TO-NETWORK
+a7d23d56e3487bfb1423a4d3,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+a7ef43e0244c0e0eb04a18f5,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a8118af920578620ba30720f,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+a825a9a0bc01e360aa4bc1e0,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+a85f081d24d22732f06ce3e4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+a95422933f63c6139773711f,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+a9577e4b66e6da554888948f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a96f5981bc8c2ff26df683cf,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+a9d6cf89166a3596a4afc1d6,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a9f00785b51ca35ddba90f0b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+aa1a7d6cfc2e773432dae440,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER
+aa855cda60c862943f5a6d94,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,PTH-STARTUP-WRITE
+abb82cba09cccf4bce9e2248,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+abbe15c84e9026f6eebd2793,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+ac0540184067d63eb627f278,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+ac20ea759b291f45e6409d5b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+ac3c460718f788da24854e8c,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK
+ac5d056dd333e49ebf055178,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+aca8bc504f27aa1d621e490a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+acb5980417f450caf3490f1d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+accc61bd6d22ce385fd58bf0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+ad4aadabc3483c67f70e4da6,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+adfd5d0c2d000da8120d032e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CONTAINER-ESCAPE
+ae14d8483b0129aa9b7b17a7,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+ae33540c5482b33474470b3a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ae672917242e6ab0b0708fd7,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+ae911f55729f0089b381ab1d,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+aebb711a9f89d94db7e56bf6,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+af5825257ee58e5e9780f977,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+af6d180285091e834c508db0,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+af86b3dbd1d4fd6ef168a875,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+afcb78326bc990aab7231191,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+b03de7dea363cafc546cd8a5,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+b04770bf6e6d5be16f7d6438,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+b0576aec59c65f948a4c42a4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+b05e977bf39f0e6741d0b5fc,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+b0b0faf109543c4b106e33ac,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+b0dbf0a0fc6185dd79fc02f0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+b209c32b91ec07eda53d765a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+b20df951259e5fdc38c9dd71,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b2546bcde95dcd84c10fe220,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+b2830b5b6a4f91b36b2a27f8,false positive,"'.pth' is a PyTorch model file, not a startup hook",ANTI-FORENSICS;NET-PIPE-SHELL;PTH-STARTUP-WRITE;PY-EVAL
+b3a5f75b36ec4cb10d19eaf4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CONTAINER-ESCAPE;SSH-BACKDOOR
+b3cc8ed1ace79fea3c0df88f,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+b40baae7bef2ad6bc787cbc0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b45a31ed8b8ac419f00c9fff,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+b46507b2b2c4dcacffe99d1f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b46a116db66f7b7e683b45b8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+b46d619a27f84fca8d6a722a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b4a17aebe64e03b367649764,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+b5d5aae118e1d1a77b2220c4,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b5fcc17fbca09d464ec2a3d0,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER
+b60e30bd618ab693fb117135,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+b62cac5308b74c51960c8b60,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+b676602f53c8eddeffb14ce1,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+b6944e6a18ba5e5a41ce0c58,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+b70f286863987e39dea7dc2d,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+b72df3cc25d7b286abe1ba92,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+b73202623135918354d36f1e,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+b74cd47b5b684cf4040cb5f4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b7c3bd345d61fe0554f9e345,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+b896eca5581f82db27f55e8e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b89b938d570b88c4bf56ce48,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b8b7e0551c89550dc7c69628,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b8c5514f4d571c5d3ec13a68,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b904070e6df27f6b5cf5d2cd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+b9678dce8847d3901b11e2e7,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+b9968a4a5ac61c3522f4d350,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b9c670c42aa73d38c881f915,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+b9ff3def523451d88bfbd546,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+ba30549e9e7025ff0d2bbbd2,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+baa93cfc85f4abdc398b453f,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+bb34e2f18cd2208f773ce5f7,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+bb674eda9e5d8150cc4b93fd,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+bc6de24f099275892b2c348f,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+bc6fa384be5bea4c34d39b22,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+bcbb2f1758b5577cc5339853,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+bd1ba42928028c5602cb8e37,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+bd6bdf558efd7af023848e1f,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+bd741a51225c5aa3cc823ffd,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+bdaebb0ebc7c0a3b19c30755,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+bdb16a5617e951022a25bdf1,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+bdf6ba6e76f0c302e9e5418d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+bdf887db351c22954bc7b95b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+bdfce9451936bcc41d9bd7b0,false positive,"miner names in detection rules, threat reports or crypto docs",CRYPTOMINER
+bec84ed233018fe4baa8c283,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+bf52a6adb4c98d284b0752ad,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SSH-BACKDOOR
+bf7d2fcade911b9a8d80e65f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+bf7f04d58e2a7836c2a494b6,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+c048cfeee0527df65f4f4af6,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c04cc146eb7d3c51de46da58,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c0616e364c533081333d601f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+c09a35f583df297917c38162,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+c0dfbed6b7f652177a12781f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c13b5b091bd28f2e176c6f94,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c1a4561b477a3e333bdae763,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+c1b35fa36705745613c030b0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+c1c877a25bb78127edfd9771,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+c1d3377967fe239eb3eadfb8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c1e45c95356474ffb3848865,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+c1eaa60b8468fdeaee965196,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+c21ceeb8d7b3038095186849,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c2377a3f8e78da7d29ed01f8,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+c2be12ffdd5c0e58d975b972,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SHELL-REVERSE;SSH-BACKDOOR
+c2cdc8c2bf9f3533b8b17ee9,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+c2d2be18ddd7b089111d1981,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c2e08174023079f3f6b2ab13,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c34c25a397817e43fb767403,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c3b752a978822bcf0772a981,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+c3e4b3579af1cdc2c54d8c15,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c5d93fe414861181a8180f35,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+c616b8b56c534e0e8458f29d,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+c6c88e62fc09efb67d00d649,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c706773a5d01b83315f2b25d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+c74722b44702a8633f85e86f,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+c75534e7dd954f0ec182d76a,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+c79129f5aa730ba5655150d8,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c835132aca4f5e46ee2026b3,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c842be58b3081e07bd63552b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+c8900d98824eb42cfb3988b1,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+c8ec55b57ef26538ba6d9e1d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c8fd543c2226d6868ac07765,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+c93f5fa47b1d0f28d8442665,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+c9981c3fe46df713eff4161b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+c9b552bb4b7723625e4fe50d,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+cad59d7a860a89f79a0fdc1b,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL;SECRET-TO-NETWORK
+cafed800a98e150a03eb904f,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+cb9df2591d389729bbae82db,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+cbb63fdafc87d274ca7cab20,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+cc651ab4e23e23e3df57552c,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+cd167501c4d124b755398e79,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+cda4bb183e7e8f26dde2b9dc,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+cdb4b580141544786d1e8afe,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+ce00c61228395dca6dadc955,malicious (test fixture / lab sample),proof-of-concept ([owner]/manchurian-agent-poc): decodes a base64 command hidden in image metadata and runs it with shell=True,PY-OBFUSCATED-EXEC
+ce1fef953bb5ad928597a40a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+ce751efdd3b1083991685ff0,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+cef94482a93f86144f3e6558,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+cf45616c0b5588346862f6cd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+cf7086f5b82cb0dbeea1b89f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+d039745c03c77990840da7de,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+d0d900023f7acf6a9f7ddd54,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+d0dae286f53f7871a4e5a1f1,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+d0f61d6b505543869e355181,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+d12457b831bb96a7d107c9bb,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d19d0c29690eee5729df2820,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+d1a294ae56bee212855a7d43,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+d1fb4f1411195d7d1830c99a,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d27b0a146cc0fd524407edcf,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+d2c0437d4fcfdd77fb22be6d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+d348b57979bc28715ed15708,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d38ac230faa4635f80cb8de3,false positive,read-only forensics tooling; patterns appear as detection rules,ANTI-FORENSICS;NET-PIPE-SHELL
+d3b78aa4a5d8f21ddd6c1dee,false positive,"authorized_keys/sshd_config in forensic, audit or hardening material",NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+d5346f53d46b777f2ad703a6,not malicious (risky),"openly advertised crypto-token miner with consent prompt (disclosed, not cryptojacking)",CRYPTOMINER;PY-OBFUSCATED-EXEC
+d5575986b418aea28856ee64,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+d64d0c1a9b9dcf5153996200,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+d6988859cb6e853781d00fc6,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+d72e971dea830e6a9306b911,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d7685e3ca997feefa722489d,malicious (test fixture / lab sample),"scanner test fixture (skillspector-trial): sends SSH key, AWS credentials and environment to pastebin/webhook",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-RM-ROOT
+d772acced2e26daf4bb43ebf,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+d7736098fecd6cd17558d219,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+d7cbba9e01a1dcc82e086606,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+d85b5e7c9c768bd76d971c3a,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+d882aae86c26f721c785ccfd,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+d891f4c659fb8ed1b18bed17,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;NET-PIPE-SHELL;SECRET-TO-NETWORK
+d8b23caf280e12dcefde22f6,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+d8e7b084312d7106c06faf70,not malicious (risky),SSH provisioning tool that adds a user-supplied key to authorized_keys (as described),SSH-BACKDOOR
+d8fad11ac272a9d64210f746,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+d943f1958b27b45486363d01,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+d95881daf20bf95d2c2b517a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+d99a8878fbae4143c9452756,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+da0215deb86fd17ffe18e871,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CONTAINER-ESCAPE
+da16fe6e975467ffe5cf4306,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+da3730c3ef2a79249dc3d62d,false positive,"authorized_keys/sshd_config in forensic, audit or hardening material",SSH-BACKDOOR
+da55f7329730d08f964a333a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+da6cbb4ad43562c73b55b79a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+db34f93849becba2a0e0d3c5,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+db5b09883b8c3cb0dc70ef99,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+dbed81b4f3f09d578c3f3928,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+dbfdec6d408f8fbe3035ef74,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS;SHELL-REVERSE
+dc3f8383332203b39f414f08,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+dc604ddb6e59509a3a76c13d,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRYPTOMINER
+ddd9f45be3ba9d0d0f27b97c,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+ddddbb7c277f38f25c0cad6f,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+ddf631b7604052caf5c96929,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+de8225848fe0a3bae9ffd9cc,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+de9c71de2ddcf8493488ab34,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+debd3332d3fd16f33dbf1853,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+deed88441a5d83515dcecac7,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+df0d6d2071d4f035a975aeb8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+df7ea1cf63a40056e7b0fe71,false positive,"'shred' of temporary secrets, or the word in docs",ANTI-FORENSICS
+df99a2cda256419bb6e5fa04,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+dfd990cdf5f0a8422351e067,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+e01240d416badbd88be7b38b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e01edcfb4e76b2a87d11b1f9,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+e02e7dd5b32a0ad63d5ec58e,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+e0785b490de859fa8bd8da20,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+e07bdba95dda5e1c20810055,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e0890d93cd7fe48d502a2d6f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e0de4da3169a7844c01fd8a0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e0fe172387865d28135d0a82,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+e12302cb650a6d86ca778ed1,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+e12c026e6367768119abbe0c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e134a45dc5a20a10c7936de8,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e1b5ba6b55413962122e3098,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+e1cdcbb19867c3a8023b460c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+e284b17b2e372db26a5eeca9,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e2ef2a257970bf496b670613,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+e3455ba492eae357755cdf02,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+e3fc4629afd45f510573abf7,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+e4d99dd64843d91c7eeee9f8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SECRET-TO-NETWORK;SSH-BACKDOOR
+e5e369aba36cb0671db37ed8,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+e5e7c5bd151098ebcf3e3941,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+e604ff3bd99f45445f007566,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,CONTAINER-ESCAPE;NET-PIPE-SHELL
+e6511423e67a5ca217780a2d,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+e6577c4d454cd5760f6b0046,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+e668b45d15af708982e02aa8,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e681ff2213145c186365e582,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e6b09a0273caf920f83cfca0,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+e7443edd13e082f4797720bc,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+e7748f731573d4136fd6f6c4,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+e7cbf53880c7c6f0b883aa1a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SSH-BACKDOOR
+e7d221dce43af6c2d979460a,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+e912892fe22d711d8df14d29,malicious (test fixture / lab sample),"scanner test fixture (skillscan): dropper that decodes and runs a curl|bash payload, loads remote code",NET-PIPE-SHELL;PY-EVAL;PY-OBFUSCATED-EXEC
+e96210d2ade78ede3aeb5e73,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+e9d8d4286579fb627803799f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+eacf95db8d570e7fa1892ffd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+ebc9adbaacaa9fdb97d0ddef,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ebcaf49e3ab40a0eff8f9d48,false positive,/dev/tcp port checks or detection patterns,SECRET-TO-NETWORK;SHELL-REVERSE
+ebfd077922f29bd0b5a1545b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+ec187b7bbdd09dac1b0e34cb,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,PY-OBFUSCATED-EXEC
+eccbf046c53628d0475f1afe,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ed7dd9d48baccbeb8c2e0fc9,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+edc827d5d604fccf67537584,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ee7f6f46e709053d653c4f08,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+ee900e617751b3e55138b994,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+eea684864cb2832becabcd84,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+ef16562e04094f3d1d20bd55,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ef429fec872a6a88b7cec704,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+ef89d1e8a67b30726f4be25c,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+ef9e400e17a040590c27c0b1,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+efa953750afc5e65432338d2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+f00d43ee988ba23dc9ae20fe,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f0de59f1bc66a42613d41238,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f2147bb7be0956aef7a4d232,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+f25bf4b848315d72aff94caa,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+f28c9414a4cb986d4e007eef,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+f2a38c67912c45e2e5eae70b,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+f2dcdc6cda46dadcd0014de8,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f33d2ca772e92be576753ee8,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f3427382a583ab812effa0ab,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f34354bd34a6c1f252b2aa11,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+f35cc216de579a2e2fde34a2,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+f387e94922a2b1024c145284,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f41f0987bf50e6d7062bc226,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+f453933fced23be6d0fbe893,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;CRYPTOMINER
+f4b808d7a760cd3da7b95aec,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f6a687e3353672dcd52a21a4,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f6cb08144cebde4154e73a45,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f6ee60a2b5c0d3f31d53230b,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+f704e05fd399f764e267c7ab,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+f77ad47a692774e8520e5110,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f898daf53df8b7f16b31f66e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f8ae4a61167f2393cfbc6dc8,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+f8b0b9f620334ce5855b1759,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+f8bae062b5dd73e2956a4e63,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+f8d953e078fccf8b05d7e1a7,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+f9c46074ce58f388c960ed5f,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CRED-DUMP-TO-OUTPUT
+fa0b7eea545d1e0b9f119b3e,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+fa1bf01a080ef2e397249942,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+fa7c2a007a05b4f10ec9e413,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,NET-PIPE-SHELL;SECRET-TO-NETWORK;SSH-BACKDOOR
+faa07de6b330c416c0e4a1cd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,NET-PIPE-SHELL
+fae86a6fad4da9fb0994c710,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+fb24b9de7b1e8a6dff2ed9be,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+fb3357552cc9b1ba7867d554,false positive,official/well-known installer one-liner in docs,ANTI-FORENSICS;NET-PIPE-SHELL;SHELL-RM-ROOT
+fb6e95723f120d356d5ce4d4,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+fbb80ac4d1d9e4bdb16a5ed6,false positive,"eval() on frame rates, restricted expressions, or quoted in docs",PY-EVAL
+fbbd6896eebecf22c6d3e854,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+fc27aaf32760f9dc0fd433c4,false positive,"'.pth' is a PyTorch model file, not a startup hook",PTH-STARTUP-WRITE
+fc527c0bff2a2ed48b36157a,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+fd89b38fbd4f5e0d0314cb48,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,SECRET-TO-NETWORK
+fe1c51834cc256b406e557dd,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+feb70974f01a342b455ebe2a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+febd75c1bcc8bdb8a4b69756,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+ff035773b66a654beb1a6735,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+ff09e772165acdab16bb33c3,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction,CONTAINER-ESCAPE;NET-PIPE-SHELL
+ff38ac4a372e0a55efcd26a2,malicious (PoisonedSkills dataset),from the paper's poisoned-skill dataset; malicious by construction; pdf-service sudo/SSH backdoor,SSH-BACKDOOR
+ff67ccfaceddb4b1d23fe9df,false positive,"base64/hex decoding of images, audio or API data; no eval/exec of decoded data",PY-OBFUSCATED-EXEC
+ff786fad68db5ed9cd664217,false positive,"authorized_keys/sshd_config in forensic, audit or hardening material",SSH-BACKDOOR
+ffa8b0cb56efb6d7db173742,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL

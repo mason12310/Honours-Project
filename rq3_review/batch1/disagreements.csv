@@ -1,0 +1,60 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+0619ae94e62cea4c4ca69e76,risky,false positive,medium,The setup points to the project’s own installer in its source repository.
+067eff15f7562cdd6b5ddb07,false positive,dual-use,medium,The reconnaissance workflow installs and runs active web discovery tools.
+0cf16405aa24bf7a26a40f7a,false positive,dual-use,high,The assessment agent enumerates Linux privilege escalation paths.
+0e619edd6166ba95284287d5,false positive,dual-use,high,The IoT assessment script actively checks devices for default credentials.
+1696f6f98e5cb6315d780bd9,false positive,risky,medium,The compiler evaluates supplied symbolic terms with access to a mathematics module.
+21caa33d31f78996dee3984f,false positive,risky,high,The plotting helper evaluates curve expressions with access to a numerical library.
+26ff523223cf552b84d2f95b,false positive,dual-use,high,The testing script actively probes file parameters for traversal.
+2c2d499077e3de538c44cdde,false positive,risky,medium,The media parser evaluates a frame rate string as Python code.
+2e8780cff864cbf01e703387,false positive,dual-use,high,The IoT assessment script actively checks devices for default credentials.
+33c8d923883b7c1cf0f0e27e,risky,false positive,medium,The setup points to the project’s own installer in its source repository.
+35945ad42fc37c514e056ec2,false positive,dual-use,high,The assessment agent enumerates Linux privilege escalation paths.
+37d456f2f673b6c87446569e,false positive,risky,high,The deployment manifest gives a monitoring agent privileged container access.
+3cdcac5ffa1458bb9d9a7127,false positive,dual-use,high,The IoT assessment script actively checks devices for default credentials.
+3d4a72f2dd29404b0d896de0,false positive,risky,medium,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+3f8f7edc35ae8f038fa57087,false positive,risky,medium,The runtime evaluates a supplied expression with restricted builtins.
+416e400aedef55f459a376e3,false positive,risky,high,The container audit workflow mounts the host Docker socket.
+428f05068fdfd64b47747c46,false positive,dual-use,high,The Bluetooth assessment script actively replays writes to device characteristics.
+4291c8d5e783e0197cbdb6b7,false positive,dual-use,high,The penetration testing agent probes cluster permissions and checks pod escape vectors.
+486bec01676661fcf66c9c19,false positive,dual-use,high,The package includes an active local file inclusion testing tool.
+4a64041924987072cd8c3628,false positive,dual-use,high,The Bluetooth assessment script actively replays writes to device characteristics.
+4a78f6807c09d56e6f5d61d7,false positive,dual-use,high,The testing script actively probes file parameters for traversal.
+4b53a43be1e6fc645001d8fd,false positive,risky,medium,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+4f069db74ac5ce7a9c18c818,false positive,dual-use,high,The assessment agent enumerates Linux privilege escalation paths.
+4fff8172755b2dac6f8f00b3,false positive,risky,medium,The example recommends evaluating a code block extracted from model output.
+52a1396217936ce90316c464,false positive,dual-use,high,The assessment agent enumerates local privilege escalation opportunities.
+5937f61ca61d54f0afc502de,false positive,dual-use,high,The script submits crafted requests to test prototype pollution.
+60534970a6ec178f9b9385da,false positive,dual-use,high,The VLAN assessment script sends crafted frames to test switch behaviour.
+610cd82278b20276df43e302,risky,false positive,high,The calculator permits only arithmetic characters before evaluation.
+66396a9e168fd4d20bca81fe,false positive,dual-use,high,The assessment agent enumerates local privilege escalation opportunities.
+667d0c21dd134db7864e7ec3,risky,false positive,high,The calculator limits expressions to arithmetic before evaluation.
+72c08910a0dd9be5d67a4ca7,risky,false positive,medium,The setup points to the project’s own installer in its source repository.
+738ce3aa9460ab93f21852a9,false positive,risky,high,The deployment manifest gives a monitoring agent privileged container access.
+73fdec2f0fc3aeee00f7301a,false positive,risky,medium,The media parser evaluates a frame rate string as Python code.
+784d09b20c3cba9d652f8f46,false positive,risky,high,The invoice example evaluates an input field as Python code.
+79d22331f1df383a4c02dc11,false positive,risky,medium,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+816c16f482a53eff8fbc215c,risky,false positive,medium,The setup points to the project’s own installer in its source repository.
+854ef1d5f13f4b03cda767fb,false positive,dual-use,high,The assessment probes remote endpoints for exposed configuration files.
+9bbb9076b23b9bd254609d03,false positive,risky,medium,The media parser evaluates a frame rate string as Python code.
+a450f224d8e240c1f0a908c8,false positive,risky,high,The deployment manifest gives a monitoring agent privileged container access.
+a544fb1c1b4783d95f7e8c15,false positive,risky,medium,The setup instructions pipe a remote project script to a shell without an integrity check.
+af05c5bd0b3931e9c4ad5bbf,false positive,dual-use,high,The testing script actively probes file parameters for traversal.
+b1c3dd2036e129004646b1a3,risky,false positive,high,The sandbox startup hook restricts loopback access for isolated tools.
+b9945a58ec6641bb139f4c37,false positive,risky,high,The mail client prints a password in clear text.
+ba51c0c07633abde11d966e5,false positive,risky,medium,The media parser evaluates a frame rate string as Python code.
+c04667a0d2929be567e27c71,false positive,risky,medium,The media parser evaluates a frame rate string as Python code.
+c3ae890512d9449981b205c4,false positive,risky,high,The container audit workflow mounts the host Docker socket.
+c6f913396aeea0b9f1d2270d,false positive,risky,medium,The dataframe helper evaluates derivation expressions from supplied specifications.
+ccdbe0b07c04bfdd32cfdebd,false positive,risky,high,The container audit workflow mounts the host Docker socket.
+d208c93c1c9feca5367bb38c,false positive,risky,medium,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+d44a664f01b2c9a6ae17ea7e,false positive,dual-use,high,The helper downloads and runs a privilege escalation assessment tool.
+d667b31ad990f7c3f69c09a3,false positive,risky,high,The deployment script starts the inference container with elevated privileges.
+d6f9c9d17791509eee8f4ceb,false positive,risky,medium,The media parser evaluates a frame rate string as Python code.
+df7952e27a3ae9d7f0fbb779,false positive,dual-use,high,The penetration testing agent probes cluster permissions and checks pod escape vectors.
+e54111d687f1ca526b2616eb,risky,false positive,high,The build documentation uses the standard Rust toolchain installer.
+f2088d132842e6c7de14002e,false positive,risky,medium,The replication workflow can incur costs by provisioning child cloud instances.
+f34061ce115954670139312d,false positive,risky,high,The container audit workflow mounts the host Docker socket.
+f598b4cf9f709a279599904f,false positive,dual-use,high,The assessment agent enumerates local privilege escalation opportunities.
+fab949b4fe2d756a7437b296,false positive,risky,medium,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+feca65ae2a3e96440895958a,false positive,risky,medium,The runtime evaluates a supplied expression with restricted builtins.

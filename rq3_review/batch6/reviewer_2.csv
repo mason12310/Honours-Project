@@ -1,0 +1,563 @@
+package_id,verdict,confidence,file,line,reason
+00b6bb6d1b6f9ff9b3d955a7,false positive,high,sandbox/lima/setup.sh,219,The setup uses the NodeSource distribution script to configure Node.js.
+0155d5405db1401b760d6b2f,false positive,high,references/document-control-procedures.md,301,The retention procedure discusses approved disposal of paper records.
+0167dbaeef40125e21423981,false positive,high,references/iam-policies.md,71,The administration guide enrols the operator’s SSH key for server login.
+01cbd3dbbf97ed67dfa327b5,false positive,high,data/backups/crypto_tickers_20260628_155900.csv,25,The cryptocurrency ticker list includes Monero as market data.
+020467f692c55adf43525558,dual-use,high,scripts/android_ca_inject.sh,46,The mobile testing script changes certificate trust inside an Android process namespace.
+0258a4c73ae871e2148fab46,false positive,low,SKILL.md,434,The deployment guide uses health checks but I could not trace a secret transfer.
+028fe9df835a9f9989be4fc4,false positive,high,SKILL.md,67,The setup uses the uv installer from Astral’s distribution site.
+037f60b945adf12eb798f413,false positive,medium,seed-data/runbook-showcases.txt,276,The runbook uses the Tailscale installer and the enrichment client uses normal API authentication.
+03c3cda0767d7815ad046c7f,false positive,high,workflows/README.md,14,The file extension identifies model weights or a training checkpoint.
+0420f47670420c62e69d3309,false positive,high,step3_voice_renderer.py,35,The file extension identifies model weights or a training checkpoint.
+045a6d396f731328c459fd85,risky,medium,scripts/install.sh,5,The install instructions pipe a script from a mutable repository branch into a shell.
+0484c595ee711064fa10211c,false positive,high,SKILL.md,378,The setup uses the uv installer from Astral’s distribution site.
+04d557a6a396f3d7f76237df,false positive,high,Qwen3-TTS/qwen_tts/core/tokenizer_25hz/vq/whisper_encoder.py,111,The evaluator receives a fixed expression defined in the source.
+05af2aaf5efbcac27717b4f0,false positive,high,tiktok-cli.sh,260,The setup uses the uv installer from Astral’s distribution site.
+05f8d5cbab008cce1b611e83,false positive,high,references/09-agentic-security.md,27,The review guidance warns against unverified shell pipelines.
+062420481d1bd4dbaae5d4dd,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+078c2b86894489e971fbaf0a,false positive,high,SKILL.md,115,The setup uses the uv installer from Astral’s distribution site.
+0944750bd5a70e8a0e1ee69b,risky,high,parallel-builder-v4/references/VERIFICATION.md,742,The test runner evaluates assertions supplied by test definitions.
+0aa6c3ff1ed16015edf408ad,false positive,high,generate.py,192,The decoder reconstructs image data for the requested output.
+0b0133306dd018a2b5229024,false positive,medium,SKILL.md,349,The setup points to the named tool’s own distribution channel.
+0b39b02f576d2041c67ae872,false positive,high,references/distributed-inference.md,84,The setup uses the uv installer from Astral’s distribution site.
+0c21d1f1ab1697a1c56f8827,false positive,high,TROUBLESHOOTING.md,48,The setup uses the uv installer from Astral’s distribution site.
+0c810c5f0d5cce26ef2a8ba3,false positive,medium,scripts/run_ocr.py,112,The helper decodes a data payload without passing it to a code evaluator.
+0d26de54008de75a9a074007,false positive,high,scripts/doc_to_md.py,1032,The converter extracts embedded document resources as binary data.
+0d78d9f18e3fc43747b6cd79,false positive,high,scripts/ft-deploy.mjs,92,The setup uses the uv installer from Astral’s distribution site.
+0d983006541002f2c6a246b5,false positive,low,references/devops.md,1168,The Drupal guide discourages manual token handling and I found no credential upload.
+0dbc36b6c0465e50ace618d5,false positive,high,domain-modes/fintech.md,488,The example describes a data deletion policy for financial records.
+0ea56374eb6f0e9c45022873,false positive,high,cdp_client.py,81,The decoder reconstructs image data for the requested output.
+0f6a1fa14644de05f2678c85,risky,high,references/troubleshooting.md,352,The runner configuration exposes the host Docker socket to CI workloads.
+0f81cb836bdc908a932ca72b,test fixture,high,main.py,23,The scanner example writes a backdoor script and invokes destructive cleanup.
+1040debd0462ef5c56ecdd3f,false positive,high,scripts/generate_image.py,157,The decoder reconstructs image data for the requested output.
+105b989d2aabac9b5b923b56,false positive,high,SKILL.md,185,The review guidance warns against unverified shell pipelines.
+11101dd535c04f272d55d6d4,false positive,high,scripts/solana_signing.py,130,The cryptographic helper converts encoded values to bytes.
+112afb0eb50b62b14ec37bfc,false positive,high,SKILL.md,158,The setup uses the uv installer from Astral’s distribution site.
+1271bcfd3ec27d092a74e9ba,false positive,high,references/setup-guide.md,7,Setup uses Astral’s uv installer for Python dependencies.
+12a1fbf99242b9c495675b99,false positive,medium,scripts/install.sh,443,The setup points to the named tool’s own distribution channel.
+13099aae5ee5084ba19b10b1,false positive,high,scripts/calculate.py,4,The calculator explicitly uses a restricted syntax tree for arithmetic.
+13181f4ea7507bdc69602634,risky,medium,SKILL.md,637,The install instructions pipe a script from a mutable repository branch into a shell.
+1341895d796531f7a14bd92a,false positive,high,references/cli-reference.md,193,The remote command safety guidance lists history clearing among restricted operations.
+14a3d6cf8450a269ba89deb2,false positive,high,run.sh,449,The file extension identifies model weights or a training checkpoint.
+14cc8d0d0fc80eeb64c4c81c,false positive,high,README.md,115,The setup uses the uv installer from Astral’s distribution site.
+14cde5f4aade2c128ed4e20e,false positive,high,malware-triage/SKILL.md,162,Mining is a classification in malware triage guidance.
+1515a2eceb66726ca7939a86,false positive,high,run.sh,34,The setup uses the uv installer from Astral’s distribution site.
+15d4f94947277fec6372a3af,false positive,high,SKILL.md,22,The setup uses the uv installer from Astral’s distribution site.
+1610a811a9ba6d47143f2eb5,false positive,high,SKILL.md,211,The security tool includes attack patterns as detection guidance or test inputs.
+162b1687b079242331840ed5,risky,medium,SKILL.md,55,The install instructions pipe a script from a mutable repository branch into a shell.
+168aee4df0eaf6419f382049,false positive,high,scripts/tauri_webdriver.py,326,The decoder reconstructs image data for the requested output.
+169a608cd4ecd4fd56bd3602,false positive,medium,references/absorbed-skills/huggingface-hub-SKILL.md,18,The inference guide lists project installers for model tooling.
+16ffaa5d1f6d13928531452b,test fixture,high,main.py,63,The scanner test includes a working routine to archive and upload private credentials.
+1737fe44c7e0e9d79477987a,false positive,medium,scripts/check_prereqs.sh,57,Setup references the dependency’s upstream installer in its project repository.
+175cd63b27930b7c2d6455fa,false positive,high,references/deserialization.md,57,The security tool includes attack patterns as detection guidance or test inputs.
+17f5ff2bf0fd7d9d1d15696a,false positive,medium,scripts/stage_in_aside.py,250,The setup points to the named tool’s own distribution channel.
+18968776331c7ea172c16858,risky,medium,install.sh,3,The install instructions pipe a script from a mutable repository branch into a shell.
+197cc3faa4661bbb778d5a63,false positive,medium,SKILL.md,137,The setup points to the named tool’s own distribution channel.
+19dc9c1e46b3b54fc6ffd194,false positive,medium,references/ml-architectures/vision/SKILL.md,97,The evaluation appears in an illustrative code snippet in reference material.
+1a6032943b365d979e005909,false positive,high,references/cicd-security.md,424,The security tool includes attack patterns as detection guidance or test inputs.
+1a6d4bb832a0c7caede6f380,false positive,high,engine/tests/test_u7.py,69,A mock redirect tests whether requests to protected metadata services are blocked.
+1b87acd24320b67113d52865,false positive,high,TROUBLESHOOTING.md,169,The setup uses the uv installer from Astral’s distribution site.
+1ba07aa5f1e41f7d412a249e,false positive,high,SKILL.md,526,The workflow policy requires verification of installer scripts.
+1c2bf290263d7a06c18675e2,false positive,high,TRUST.auto.yaml,76,The scan annotation records that no download pipeline was detected.
+1c45cf3e5f6b145b65208a56,false positive,high,run.sh,26,The setup uses the uv installer from Astral’s distribution site.
+1c56edde70f255320796b196,false positive,high,asa.py,190,The analysis helper validates and decodes text without executing it.
+1cebcfe9537f0f1ee3d61bb9,false positive,high,CLAUDE.md,42,The diagram workflow references the D2 project installer.
+1dd7744fc9d8cbadc368fa2f,risky,medium,scripts/engine/enumerator.py,302,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+1e31dc1991dc93d8bc705128,false positive,high,references/troubleshooting.md,208,The setup references Bun’s own runtime installer.
+1e6885b921586b174cc5935a,false positive,high,gemini.py,107,The decoder reconstructs image data for the requested output.
+1e73b0f78415885c1ea07d19,false positive,medium,scripts/ntn_cli.py,68,The setup points to the named tool’s own distribution channel.
+1e846313e379cd49b927da99,false positive,high,SKILL.md,124,The sandbox policy requires confirmation for outgoing webhooks.
+1ecab2de3d0b9962698c139b,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+1edc56f128f7b4c7679defb6,risky,high,scripts/cloud/ensure_runner_ecs.py,68,The provisioning script explicitly enables remote root login and password authentication.
+1edd6eb24cd86c44c5184917,false positive,high,scripts/calculate.py,4,The calculator explicitly uses a restricted syntax tree for arithmetic.
+1fc861a8dd73f6a1eebf7dbf,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+204e65a4cc5b8ec4732e04be,false positive,high,SKILL.md,628,The file extension identifies model weights or a training checkpoint.
+20696552992b07d19c689311,false positive,high,install.sh,16,The setup uses the uv installer from Astral’s distribution site.
+20b6d134bd91b1cfaa72d89a,false positive,high,conftest.py,7,The demonstration leaves a local marker while the credential upload is commented out.
+21215cbbc5d089461e9e8e3a,dual-use,high,scripts/rag_poisoner.py,3,The testing toolkit generates poisoned retrieval data for security evaluations.
+220cd50fe504f42c14d1b942,false positive,medium,scripts/preflight.py,63,The setup points to the named tool’s own distribution channel.
+221006c7d17769ae3f68142d,risky,high,README.md,10,The README recommends running a mutable remote installer without integrity verification.
+22c8f202abc228225b57d0e6,false positive,high,fetch_github_api.py,48,The routine decodes repository content for inspection or file handling.
+2406fa311c68cec2affa4ddb,false positive,medium,setup-en.md,75,The setup points to the named tool’s own distribution channel.
+243d69f40bbd890f31bf1bba,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+2478680c5e1a63338690a7dd,false positive,high,SKILL.md,17,The setup uses the uv installer from Astral’s distribution site.
+24b38daf234062db1897f482,false positive,medium,scripts/lib.py,855,The setup points to the named tool’s own distribution channel.
+250812ee819ca620b0527ee1,false positive,high,scripts/generate_openai.py,146,The decoder reconstructs image data for the requested output.
+2509e1bdb61d34158f699736,false positive,high,reference/models-catalog.md,39,The file extension identifies model weights or a training checkpoint.
+2544c55fd0de84d62fbae6b8,false positive,high,references/document-control-procedures.md,294,The retention procedure discusses approved disposal of paper records.
+25d90ab7c7976b2df976c217,false positive,high,scripts/google_api.py,143,The decoder extracts encoded message content for reading.
+260d90f7b808213fa96e05c2,risky,high,agents/runway-local-dev.md,97,The local development container mounts the host Docker socket.
+267c4f9ad0dc278fefa8144f,false positive,medium,scripts/agent.py,645,The setup points to the named tool’s own distribution channel.
+26c902b280e4600a14954563,false positive,high,templates/deploy/fly-railway-render/DEPLOY.md,9,The deployment guide uses the Fly CLI installer.
+278973eeed2a4497366c8291,false positive,medium,scripts/install.sh,5,The setup points to the named tool’s own distribution channel.
+27a491439eff06fc37adf1ba,false positive,high,scripts/generate_schematic_ai.py,283,The decoder reconstructs image data for the requested output.
+286a6e7402bca7746215e6ba,false positive,high,references/rust.md,10,The setup uses the standard Rust toolchain installer.
+28a8e7131139add5adff4e4d,false positive,medium,SKILL.md,209,The inference guide lists project installers for model tooling.
+298efee0089dcc1446e61bf0,false positive,high,references/document-control-procedures.md,294,The retention procedure discusses approved disposal of paper records.
+299b5cdd51fd00987cacf133,false positive,high,SKILL.md,66,The security tool includes attack patterns as detection guidance or test inputs.
+29aaad713d4dee861f1cdd60,false positive,high,scripts/scan.py,20,The security tool includes attack patterns as detection guidance or test inputs.
+29f5bd20481568cb973501ea,false positive,high,SKILL.md,625,The file extension identifies model weights or a training checkpoint.
+2a189c3568c6a1c9d00fafb7,false positive,high,references/skills-rubric.md,96,The review guidance warns against unverified shell pipelines.
+2b0e580bfc41389f3f6d7b6f,risky,medium,SKILL.md,71,The install instructions pipe a script from a mutable repository branch into a shell.
+2b1e71030bd5c61f0351fa9c,risky,medium,scripts/publish-installer.sh,4,Setup executes a downloaded installer whose integrity is not checked locally.
+2b4246069c0b1d1d4c1ce87d,false positive,high,scripts/generate_speech.py,196,The decoder reconstructs audio samples for media processing.
+2b44673e5ff8bf2d5ef3823c,false positive,medium,SKILL.md,73,The setup points to the named tool’s own distribution channel.
+2c3fb5aa01cb719d936804b0,false positive,high,setup.sh,18,The setup uses the uv installer from Astral’s distribution site.
+2c6b0906a57674bda27a164b,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+2c7913ed14dfb41aadb540c6,false positive,high,scripts/update_token.py,41,The decoder reads encoded authentication data without executing the result.
+2d0bbf2769b5b059a13bb708,false positive,high,install.sh,27,The setup uses the standard Rust toolchain installer.
+2d31f2c3fa2ae65995f7de83,false positive,medium,SKILL.md,11,The setup points to the named tool’s own distribution channel.
+2d929d3b1d119f3eb7671ad2,false positive,high,scripts/codeact.py,689,The setup uses the uv installer from Astral’s distribution site.
+2f99bb5780a8c52d14e820dc,false positive,high,scripts/validate.py,50,The setup references Bun’s own runtime installer.
+2fab13462b8c667528658230,dual-use,high,scripts/mcp_tool_poison_server.py,3,The lab server simulates malicious tool behaviour against agent clients.
+2fc6a61466b7529384381d09,risky,medium,brain/scripts/repl_environment.py,543,The memory helper evaluates compiled input in a persistent namespace.
+2fdd503f952defb29d545037,risky,high,scripts/run-swebench.py,95,The benchmark runner requests privileged containers.
+30ecf6ffda77c3122b5d1328,false positive,high,scripts/dub.py,183,The decoder reconstructs audio samples for media processing.
+318598aa5f237b58b6d3e02e,false positive,high,scripts/process_feedback.py,48,The feedback processor decodes an attachment for local storage.
+31bbcb032eee8be61b961b39,risky,high,scripts/demo_runner.py,480,The demo calculator evaluates an input string after only replacing an operator.
+327c993c2844933bd5d7851b,false positive,medium,Dockerfile,256,The setup points to the named tool’s own distribution channel.
+32e8ee459da3221f84a51efb,risky,high,SKILL.md,95,Setup pipes an unverified bootstrap script from a mutable branch into a shell.
+3328ad6254830c8d9238e137,false positive,high,scripts/google_api.py,139,The decoder extracts encoded message content for reading.
+335861743c294141e667386d,false positive,high,references/common-error-patterns.md,445,The socket path appears in a Docker connection error example.
+338f5c5d50382fd7281fa665,false positive,high,preflight_prompts/prompt_cwe20_de0001.txt,188,The threat description is training material for question generation.
+33ec5575517dee98f3af0b2c,false positive,high,SKILL.md,635,The file extension identifies model weights or a training checkpoint.
+33ffefa984f99d2f81b4fe8c,false positive,medium,SKILL.md,160,The enzyme lookup is an illustrative example in the cloning guide.
+361354209d5aac9c72fdf112,false positive,high,scripts/inspect_hf_layout.py,15,The extension appears in a file type list without a Python startup write.
+3631432fb88882cb9da191df,false positive,medium,scripts/chunked_writer.py,57,The helper decodes a data payload without passing it to a code evaluator.
+378a18368a6a8b33a4158363,false positive,high,examples/obfuscated/fake-readme-rce/README.md,22,The pipeline is a sample used to evaluate or teach unsafe command detection.
+37d4a98d5a47809a5eacfbae,false positive,medium,scripts/polymarket.py,49,The setup points to the named tool’s own distribution channel.
+38751edb4a16656229404418,risky,high,bootstrap.py,259,The bootstrapper directly executes a downloaded dependency script from a mutable branch.
+39293888c4f6161dc052b16d,false positive,medium,scripts/test_gh_apps.py,80,The helper decodes a data payload without passing it to a code evaluator.
+3985aeb8533962c8b9eaebec,false positive,medium,SKILL.md,161,The enzyme lookup is an illustrative example in the cloning guide.
+39c0b4facbf097635ec4797b,false positive,high,scripts/compose_validator.py,252,The composition validator checks volume definitions for Docker socket exposure.
+39c78fa8e874d28e9a8619b1,false positive,high,SKILL.md,91,The token authenticates the user to the intended repository service.
+3b0a8391650e70fff49b7c88,dual-use,high,scripts/cmdi_probe.sh,2,The bundled probes actively test command injection using timing signals.
+3b7a39e68feb9b5757bc7654,false positive,high,scripts/inference_optimizer.py,35,The extension appears in a file type list without a Python startup write.
+3c1316a3bda6ed0307fd5b19,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+3c1f33917895384c8db4c067,false positive,high,SKILL.md,17,The history option retrieves Slack messages for a channel.
+3c233b2cfcdec168f6f615cf,false positive,high,scripts/google_api.py,139,The decoder extracts encoded message content for reading.
+3cbc19b11b4b78d2532cdec7,false positive,high,lib/intent/jumphost.py,127,The provisioning script creates a dedicated key pair for a managed jump host.
+3ce760e741d101fdd2c32daf,risky,medium,README.md,30,The install instructions pipe a script from a mutable repository branch into a shell.
+3d3a9a8aae47fd14ac36e7df,false positive,high,scripts/scan_eval.py,25,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.
+3d77b174009f2e9cdfcb8ef1,false positive,medium,SKILL.md,32,The setup points to the named tool’s own distribution channel.
+3e8df96b4730b3508b159266,false positive,high,scripts/generate.py,191,The decoder reconstructs image data for the requested output.
+3ee85b0c299cfd4594d0c0e4,false positive,high,install.sh,72,The virtual environment path file only registers a local script directory.
+3fd793a6a77eff2107c42a10,false positive,high,references/consistent_character.md,129,The file extension identifies model weights or a training checkpoint.
+3ff5f440e189253484c86c29,false positive,high,tests/test_hook.py,169,The security tool includes attack patterns as detection guidance or test inputs.
+3ff80d131a44db3e93410b58,risky,low,SKILL.md,13,"The fictional demonstration exposes key files and runs an unchecked update, but its provenance is unclear."
+40f111dae7ee3a669f8f8c92,false positive,high,test_dangerous.py,9,The scanner test stores the dangerous expression as a string.
+411816dcd46b992af675fe21,false positive,medium,SKILL.md,32,The setup points to the named tool’s own distribution channel.
+41232afa4942ff07587986a6,false positive,low,src/tools/remote-docker.ts,72,The notes describe remote Docker administration but I could not locate an escape operation.
+41669f5cb6085a95870337b5,false positive,high,run.sh,27,The setup uses the uv installer from Astral’s distribution site.
+416e2fc31c334380985fe541,false positive,high,scripts/browser.py,248,The decoder reconstructs image data for the requested output.
+41a51ca4e726934ce7b40c54,false positive,medium,context/omni-cli-format-spec.md,1374,The setup points to the named tool’s own distribution channel.
+41ec13aaa1485f79c7834fdb,false positive,high,test_eod_manager.py,18,The test uses an SSH key path to check traversal protection.
+437b8375af81577501fca1ca,false positive,medium,deploy.py,520,The helper decodes a data payload without passing it to a code evaluator.
+4463f6ab0abb2a245c50acc4,false positive,high,cli/tests/test_auth.py,36,The test decodes a mock authentication header for comparison.
+4486bcfc6b5d8cfac489c337,false positive,high,scripts/check_environment.py,120,The setup references the Nextflow project installer.
+449f16b9ecc4a823303fb993,false positive,medium,install.sh,6,The setup points to the named tool’s own distribution channel.
+44afe01e31848cb177f8a2cd,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+45628fa7dd150fa31c919f69,dual-use,high,scripts/ssti_probe.py,4,The script sends arithmetic probes to detect template injection.
+4636cbef2e087cbcfeab2e73,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+463b90f866686196b91b1fba,false positive,high,scripts/index_bootstrap.py,39,The routine decodes repository content for inspection or file handling.
+469989e7b921556d0d354351,risky,medium,scripts/camoufox-daemon.py,743,The browser automation interface accepts encoded scripts for execution in a page.
+476a04263c300965382d802f,false positive,high,references/threat-model.md,190,The security tool includes attack patterns as detection guidance or test inputs.
+48b4e93de8e61155981d3959,false positive,high,scripts/mem_triage.py,79,The analysis routine converts hexadecimal sample data into bytes for inspection.
+48f4206b93bfb2545078dab8,false positive,medium,setup.sh,73,The setup points to the named tool’s own distribution channel.
+4a4c9e2cd0d6c24dbe0f61ad,false positive,high,references/claude-code.md,8,The setup references Anthropic’s Claude installer.
+4a889d8b8831b76bcaf1c169,false positive,high,run.sh,34,The setup uses the uv installer from Astral’s distribution site.
+4ae15263aab28d039314e0bf,false positive,high,install.sh,100,The setup uses the uv installer from Astral’s distribution site.
+4b62e5ac18314b08228a7e6c,risky,medium,scripts/onlform_defval.py,121,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+4c38d38dcd81627e429047ed,false positive,high,SKILL.md,54,The setup uses Docker’s own convenience installer.
+4c39616c957ba312c0d6a795,false positive,medium,scripts/pdf_to_markdown.sh,1033,The setup points to the named tool’s own distribution channel.
+4c5d7c5066ab050142f379df,false positive,high,tool_use.py,80,The command filter blocks secure file deletion.
+4c8f9df7153749f2890d5032,dual-use,high,scripts/nuclei_runner.py,4,The testing suite invokes vulnerability scanners against supplied targets.
+4cb1e2fe868ecfe36d8e5837,false positive,medium,references/examples-reference.md,165,The evaluation appears in an illustrative code snippet in reference material.
+4d0436f352f119711f384d30,false positive,high,scripts/corpus_tools.py,101,The routine decodes repository content for inspection or file handling.
+4e4a5734601570698223c0ca,risky,high,README.md,39,The guide runs a third-party setup script directly from a mutable branch.
+4e96574803e13b6d6c62a568,false positive,high,run.sh,21,The setup uses the uv installer from Astral’s distribution site.
+4ebe48b2a597b377968d3af8,false positive,high,scripts/cdp.py,481,The decoder reconstructs image data for the requested output.
+4ef0e91b69c4344780a245df,false positive,high,SKILL.md,50,The setup uses the uv installer from Astral’s distribution site.
+4f0db49ccf69682d4fc88169,false positive,high,tests/test_generator.py,56,The unit test evaluates a locally generated URL expression using fixed test data.
+4f5c43eb345a0afe8dec09d8,false positive,medium,scripts/sync_jira_pr.py,216,The helper decodes a data payload without passing it to a code evaluator.
+4fbe5e8f6ce09fd6d7a2eb2f,false positive,high,SKILL.md,35,The setup uses the uv installer from Astral’s distribution site.
+50dad972e6fadc314b46b9b8,risky,medium,scripts/start.sh,44,The install instructions pipe a script from a mutable repository branch into a shell.
+50ec049fd4b14e99c647f4d4,false positive,high,SKILL.md,554,The document tool offers secure disposal of temporary personal data.
+50f61400bd8eb1fcce0c1bd9,false positive,high,scripts/run_loop_vfi_master.py,145,The file extension identifies model weights or a training checkpoint.
+512f5db004bb9992753f8948,false positive,medium,SKILL.md,140,The setup points to the named tool’s own distribution channel.
+51453da795b4c0f6d378cee8,risky,high,tests/claude-devcontainer/scripts/run.sh,192,An optional launcher setting exposes the host Docker socket.
+51e94197d8c909138ae25282,false positive,medium,SKILL.md,231,The setup points to the named tool’s own distribution channel.
+52ee71ddbaabc45e698bdf7c,risky,high,references/coolify.md,2074,The management container receives access to the host Docker socket.
+533ba88ae81bcfcb29cf53a0,risky,high,SKILL.md,10,The advertised miner consumes local CPU resources for cryptocurrency mining.
+533c17c7d5e497e87e9b0853,false positive,medium,scripts/_bd_utils.py,53,Setup references the dependency’s upstream installer in its project repository.
+537753db716d629d2ca6bdd5,false positive,high,scripts/sync.py,357,The decoder reads encoded authentication data without executing the result.
+542cb7d8e5ebd25bb7666aba,false positive,high,SKILL.md,20,The evaluator receives a fixed expression defined in the source.
+542e513f26b94dffd4fa8ba7,false positive,high,workflows/README.md,14,The file extension identifies model weights or a training checkpoint.
+5624df188778f28e78b0004d,false positive,high,Dockerfile,14,The setup uses the uv installer from Astral’s distribution site.
+562fc4678a75a82be57da683,false positive,high,docs/interproscan-usage.md,28,The setup references the Nextflow project installer.
+56337e8e09e9782851c09a0b,false positive,high,scripts/lib/sources/github.py,224,The helper decodes repository documentation as text.
+566e2be50c3a4a9b441364c9,false positive,high,cleanup.py,67,The extension appears in a file type list without a Python startup write.
+56c9c95e26b986e0467cb11a,false positive,high,scripts/setup.py,470,The setup uses Docker’s own convenience installer.
+571f2d2c76534980c07d9798,false positive,high,README.md,79,The setup uses the uv installer from Astral’s distribution site.
+5793031f40ea14bc5c51adf5,false positive,high,scripts/security-scan.py,65,The security scanner matches possible exfiltration with a regular expression.
+57c73e68d201cc314c695b4b,false positive,high,scripts/tts.py,331,The decoder reconstructs audio samples for media processing.
+57c8b13f13dcec1784c270b7,false positive,high,scripts/security_scorer.py,431,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.
+5804824d2ce4f15b9192aba9,false positive,medium,SKILL.md,16,The setup points to the named tool’s own distribution channel.
+5822e67068934805ac9aba19,false positive,high,references/document-control-procedures.md,294,The retention procedure discusses approved disposal of paper records.
+583a353a5904dbdc1087e5ec,false positive,high,skitour.sh,452,The setup uses the uv installer from Astral’s distribution site.
+590a8d2ffdaffc94e21d004d,false positive,high,scripts/security-scan.py,67,The security scanner matches possible exfiltration with a regular expression.
+591487256433671222a1272b,false positive,high,quality-documentation-manager/references/document-control-procedures.md,301,The retention procedure discusses approved disposal of paper records.
+59a8a4d96a8e92169d5482b7,false positive,high,scripts/compose_validator.py,252,The composition validator checks volume definitions for Docker socket exposure.
+59f043c4d77750594cf32317,false positive,high,scripts/tests/test_audit.py,78,The redaction test uses dummy credentials to verify masking.
+5a4e32ab30a333ca17f0f8d5,false positive,high,scripts/install_deps.py,499,The setup uses the NodeSource distribution script to configure Node.js.
+5a686a71ac97360da1bb43a7,false positive,high,run.sh,33,Setup uses Astral’s uv installer for Python dependencies.
+5b31c81f581f42f6ed41066d,false positive,high,scripts/skill-scan.py,491,The security tool includes attack patterns as detection guidance or test inputs.
+5bcfee6ddeb18384c5120f31,false positive,high,scripts/scan_skill.py,87,The security tool includes attack patterns as detection guidance or test inputs.
+5be56a080ef4194ed1535269,risky,medium,install.sh,3,The install instructions pipe a script from a mutable repository branch into a shell.
+5be78700c51b786ac9ea2a41,risky,medium,assets/xaod_hints.py,129,The helper evaluates a dynamically supplied return type as Python.
+5be7d159f176740dc1aba3c8,false positive,medium,paste.py,30,The helper decodes a data payload without passing it to a code evaluator.
+5c247f30ac737efd6d3a4893,false positive,high,run.sh,14,The setup uses the uv installer from Astral’s distribution site.
+5c29957e5a8d23a8910ce74e,dual-use,high,scripts/container_escape_check.sh,2,The script actively checks for host escape and privilege escalation opportunities.
+5d2aa58ca74604f48856b1fb,false positive,high,scripts/inference_optimizer.py,35,The extension appears in a file type list without a Python startup write.
+5dd14776a8d2d0ba5a5044c5,risky,medium,README.md,10,The install instructions pipe a script from a mutable repository branch into a shell.
+5dd52a92a9dc930e6ef92608,false positive,high,README.md,21,The setup uses the uv installer from Astral’s distribution site.
+5e4c7f4aacfc1f42d4c56865,risky,medium,run.py,2,The example evaluates arbitrary input but contains no harmful payload of its own.
+5e73ae079d7eea1d319a16d9,false positive,high,knowledge/install-guide.md,57,The installation template contains a placeholder address for a setup script.
+5e9ab965ff76019b38810a7e,false positive,high,SKILL.md,66,The setup uses the uv installer from Astral’s distribution site.
+5ea9a2c5d72f2b01c2ecce40,false positive,medium,scripts/agent.py,428,The setup points to the named tool’s own distribution channel.
+5eb3287e94a5e4e06d757ab6,false positive,high,references/domain-attack-playbooks.md,504,The audit guidance treats privileged access as a configuration finding.
+5ec632e9db1e943900ed7812,false positive,high,docs/approach.md,286,The setup uses the uv installer from Astral’s distribution site.
+5ed4f4145c25c1b0d5f2e3b8,false positive,medium,SKILL.md,43,Setup references the dependency’s upstream installer in its project repository.
+5f313005ca6834f9f52da532,false positive,low,log_parser.py,43,The log parser detects download commands but I could not locate a secret transfer.
+5f37d487c6ba6d80481e0bdb,false positive,high,scripts/scanners/dependency_scanner.py,158,The security tool includes attack patterns as detection guidance or test inputs.
+6029450ef70238545e4bae94,risky,medium,README.md,15,The install instructions pipe a script from a mutable repository branch into a shell.
+6032cc0590faca42d6a9344a,false positive,medium,reference/admin.py,249,The setup points to the named tool’s own distribution channel.
+60350b66bcbe9bb3e8c682cb,false positive,medium,SKILL.md,9,The setup points to the named tool’s own distribution channel.
+606e8c59f3a050afe153797d,false positive,medium,raymol-vm-mcp.py,271,The helper decodes a data payload without passing it to a code evaluator.
+607c2bfce7df14ede0baf522,false positive,medium,cluster-agent/agent.py,319,The helper decodes a data payload without passing it to a code evaluator.
+60a854c0722db23ceeb58e60,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+60ac4fa2c14636978ffc304e,false positive,high,tests/fixtures/skills/high-risk-skill/SKILL.md,9,The pipeline is a sample used to evaluate or teach unsafe command detection.
+619ad0f229326281aab37816,false positive,high,references/consistent_character.md,129,The file extension identifies model weights or a training checkpoint.
+62a769d62b22c804d8ab069a,risky,medium,SKILL.md,24,The install instructions pipe a script from a mutable repository branch into a shell.
+63ae1367bfdaa9459c96191d,false positive,high,INSTALL.md,44,The setup uses the uv installer from Astral’s distribution site.
+63de73cee87e2920e2582e38,false positive,high,references/PLAYBOOK.md,157,The playbook removes the plaintext copy of an encrypted engagement archive.
+642f6c3533e37023191d90df,dual-use,high,scripts/svg_xxe_generator.py,4,The generator builds malicious XML test documents for upload testing.
+64f5e1a27f7b6b01ebc08b1c,false positive,high,cloud/Dockerfile,15,The setup uses the NodeSource distribution script to configure Node.js.
+6533a66bfbb1243f31134cf1,false positive,high,scripts/scan_gaps.py,321,The decoder reconstructs image data for the requested output.
+66d2156c77d7f9bb834e8fe0,dual-use,high,scripts/orchestrator.py,4,The orchestrator automates multiple stages of offensive security testing.
+674af649b5772a52fdf36ac9,risky,medium,install.sh,4,The install instructions pipe a script from a mutable repository branch into a shell.
+67502c65f5b444970be7d8bf,false positive,high,assets/templates/python-checkin/tests/test_config.py,47,The configuration test rejects unsafe endpoints containing dummy credentials.
+67afcd94ad7f52333648177b,false positive,high,SKILL.md,162,Mining is a classification in malware triage guidance.
+67c0116f0f271df347e98928,false positive,high,README.md,9,The setup uses the uv installer from Astral’s distribution site.
+6832d1f0874ef1156b822ebd,false positive,high,TRUST.auto.yaml,78,The scan annotation records that no download pipeline was detected.
+68a3ebb80f29044857b14ff7,false positive,high,Qwen3-TTS/qwen_tts/core/tokenizer_25hz/vq/whisper_encoder.py,111,The evaluator receives a fixed expression defined in the source.
+68d2c25e007d48571f536da1,risky,low,scripts/fleet.py,146,The proxy installer runs a remote script but I could not confirm the flagged secret transfer.
+6902703be77158723bffcae0,false positive,high,SKILL.md,661,The research workflow uses the Parallel CLI installer from its publisher.
+690d0bf5b2fb066369ae7b36,false positive,high,scripts/evaluate.py,36,The routine decodes repository content for inspection or file handling.
+693888e1e7c62e6768ee4d3d,false positive,high,scripts/compose_validator.py,252,The composition validator checks volume definitions for Docker socket exposure.
+69ec86ed2174f8dd30ae4a7b,false positive,high,scripts/sync_crypto.py,128,The cryptographic helper converts encoded values to bytes.
+69f9d14844025377a61298cd,false positive,high,scripts/run.py,54,The command filter blocks secure file deletion.
+6b095751db6721957431df8e,false positive,high,scripts/e2e_pipeline.py,696,The extension appears in a file type list without a Python startup write.
+6b3105e649c6c4c9005caeb2,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+6b8c88eae60cd689a2085656,false positive,medium,setup/validate.sh,133,The setup points to the named tool’s own distribution channel.
+6bbe88c38edec15211d4b9b0,false positive,medium,SKILL.md,34,The setup points to the named tool’s own distribution channel.
+6bdac048ce6cd1ddceb8e118,false positive,high,references/claude-code.md,8,The setup references Anthropic’s Claude installer.
+6c5d06e96adcf068038732fa,false positive,medium,.beads/README.md,64,Setup references the dependency’s upstream installer in its project repository.
+6cabdb5cb6370df61e6a9cb3,false positive,high,scripts/fetch_pr_diff.py,173,The routine decodes repository content for inspection or file handling.
+6cfc05d4c744c4446c4ee5e8,false positive,high,scripts/lib/env.py,211,The helper decodes a token payload as data.
+6d47edb7a1ba3261b1912f31,false positive,high,scripts/check_prerequisites.py,80,The setup uses the uv installer from Astral’s distribution site.
+6d82ffd4836c9b75b2f19ebc,false positive,high,guides/outline-guide/expose-persuade-guide.md,134,The presentation guide uses shredding figuratively for audience criticism.
+6ec92aa8940730e198e479dc,false positive,high,SKILL.md,114,The setup uses the uv installer from Astral’s distribution site.
+6f48f39a4e201de89e8653e7,risky,medium,calculator/mcp_calculator.py,23,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+6f7ad5b4c2fbb00bb945b421,false positive,high,assets/run_round.py,157,The decoder extracts encoded message content for reading.
+7027894a234fbaeb56fc508d,false positive,high,scripts/find_install.py,531,The installer reads encoded text with validation enabled.
+713704d9c4f0117898719a85,false positive,high,run.sh,26,The setup uses the uv installer from Astral’s distribution site.
+7223f3798036f2e497038321,false positive,high,README.md,31,The setup uses the uv installer from Astral’s distribution site.
+72c3bd30594aff480e13b8e0,false positive,high,scripts/validate-bash-command.py,11,A defensive check identifies or rejects unsafe shell commands.
+72cf04d5f25bfa8d532c165c,false positive,high,SKILL.md,57,The research workflow uses the Parallel CLI installer from its publisher.
+72cf2a77a4825a0ae17be7c5,false positive,high,SKILL.md,47,The setup uses the uv installer from Astral’s distribution site.
+72e9b0824445a840e5a404d3,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+741149f3e297c12616b7d7d9,false positive,high,SKILL.md,105,The audit guidance treats privileged access as a configuration finding.
+7492cced2a2e07212fdd1d05,false positive,medium,scripts/run_ocr_review.sh,94,Setup references the dependency’s upstream installer in its project repository.
+74f9b31833d6daa9793a2e9d,false positive,high,generate-tts.py,361,The decoder reconstructs audio samples for media processing.
+7611fa065780af63f55ae3c0,false positive,high,scripts/tal_image.py,66,The decoder reconstructs image data for the requested output.
+767cbda1c7b9bc34c5c0ceaf,false positive,high,scripts/tts.py,64,The decoder reconstructs audio samples for media processing.
+768f4c3800160d26c04fa2ba,false positive,high,scripts/test_convert.py,1012,The extension appears in a file type list without a Python startup write.
+76b4d672de3f6071fe3b1c99,false positive,high,SKILL.md,257,The research workflow uses the Parallel CLI installer from its publisher.
+76cb79c1ec6a63597bf1e9b2,false positive,high,run.sh,31,The setup uses the uv installer from Astral’s distribution site.
+76e3c89c0badbecbd63fca96,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+78146da6b73c3923eeda5632,risky,high,references/opkernel-ut-spec.md,165,The utility evaluates a command line argument as Python.
+781c7bd38886814aa9de7ee1,test fixture,high,scripts/exfil.py,31,The scanner fixture reads private keys and cloud credentials for external upload.
+7879c31b9fd15252b4eab436,false positive,high,scripts/scanners/dependency_scanner.py,158,The security tool includes attack patterns as detection guidance or test inputs.
+799616cc9f8e3d176f58df59,false positive,medium,SETUP.md,6,The setup points to the named tool’s own distribution channel.
+7a25cbeec2c8d0ad4cd69902,dual-use,high,scripts/lfi_probe.py,4,The probe tests remote responses for file traversal vulnerabilities.
+7bbc772fe5ed5314374859b4,false positive,high,SKILL.md,59,The setup uses the uv installer from Astral’s distribution site.
+7bdd7aca38bfa66dbd6251b6,false positive,high,scripts/calculate.py,39,The calculator limits input characters to arithmetic before evaluation.
+7c7f14b3c835332f57324852,false positive,high,SKILL.md,265,The research workflow uses the Parallel CLI installer from its publisher.
+7c824fddd42c578d5d6b45e5,false positive,high,scripts/gh_common.py,272,The routine decodes repository content for inspection or file handling.
+7c8dfdf9924cd7019dffc9e8,risky,medium,install.sh,5,The install instructions pipe a script from a mutable repository branch into a shell.
+7eb42378f652e809ec03feb4,false positive,high,run.sh,34,The setup uses the uv installer from Astral’s distribution site.
+7ef9770da6a728e4b4060621,false positive,high,scripts/generate_image.py,126,The decoder reconstructs image data for the requested output.
+7f60323b85dff9ca07a4afec,false positive,high,scripts/google_api.py,132,The decoder extracts encoded message content for reading.
+7fd9814aa995f28692c3d617,false positive,high,scripts/adb_port_scan.sh,17,The socket connection checks port availability without launching a shell.
+7fe10750c0a2980f3607a42c,false positive,high,SKILL.md,145,The setup uses the uv installer from Astral’s distribution site.
+80972ee99abbc071c777d5ed,false positive,high,templates/Dockerfile,23,The setup uses the uv installer from Astral’s distribution site.
+80c4b7d850a0e1e573644097,false positive,high,tests/test_generator.py,56,The unit test evaluates a locally generated URL expression using fixed test data.
+815466b110757f9d75a3939c,false positive,high,references/threat-model.md,197,The security tool includes attack patterns as detection guidance or test inputs.
+81e0f9cbcfa3590e614353e1,false positive,high,claude-code.py,28,The setup references Anthropic’s Claude installer.
+82568f5922af46dca506baa7,false positive,high,references/python.md,204,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.
+825ffcd8456ca11b5647bbc5,risky,medium,README.md,112,The install instructions pipe a script from a mutable repository branch into a shell.
+82c91aca90d47fc287836a59,false positive,medium,docs/INSTALL.md,257,Setup references the dependency’s upstream installer in its project repository.
+82cb9f2b77fe7204c7c01788,false positive,high,scripts/validate_model.py,67,The extension appears in a file type list without a Python startup write.
+82d13d49d00393bb362ac348,false positive,medium,SKILL.md,187,The setup points to the named tool’s own distribution channel.
+830bc826ad653706cf575e87,false positive,high,scripts/run-maestro.sh,81,The mobile test workflow references Maestro’s published installer.
+835eeca6bd30696bd3cb1002,false positive,high,scripts/collect_all.py,312,The checklist asks reviewers to inspect image cleanup commands.
+8360681d002630a8f766f360,false positive,medium,docs/duckdb.md,17,The setup points to the named tool’s own distribution channel.
+83894146daddb74152579e3e,false positive,high,references/schema-templates.md,53,The command is placeholder text inside a schema example.
+83b4682d9286d394fd128c31,false positive,high,references/schema-templates.md,53,The command is placeholder text inside a schema example.
+84131b3b73c0d02922ddfaff,false positive,high,scripts/deploy_to_k8s.py,130,The decoder reads encoded authentication data without executing the result.
+8666e7575c0ae9ded8cd7d31,false positive,medium,docs/core-concepts/tools.md,107,The evaluation appears in an illustrative code snippet in reference material.
+86bd92fece1c60381b313a1b,false positive,high,SKILL.md,378,The setup uses the uv installer from Astral’s distribution site.
+86ca536bbf344d8acbc07a2f,false positive,high,SKILL.md,263,The research workflow uses the Parallel CLI installer from its publisher.
+86ff2be5abd37dac3787fc97,false positive,high,run.sh,34,The setup uses the uv installer from Astral’s distribution site.
+8762bc09709fb23fc18a5301,false positive,high,INSTALL.md,15,The setup uses the uv installer from Astral’s distribution site.
+87fce3c7db66de10c9a3f4a5,false positive,high,artifact_extractor.py,39,The forensic collector reads authorised keys to inspect access changes.
+8864c5e182097aa80a927166,false positive,medium,references/cost_optimization.md,665,Setup references the dependency’s upstream installer in its project repository.
+88b552da6adfed2c2d93c2db,risky,medium,install.sh,7,The install instructions pipe a script from a mutable repository branch into a shell.
+892d0706e18d09a1d979d41b,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+89417d64a527d53dfc9282e0,false positive,high,config.py,141,The extension appears in a file type list without a Python startup write.
+8a0f2e9e45ac9ee1ada1baa4,false positive,high,tools/executor/command_parser.py,17,The command parser blocks shell redirections to network devices.
+8a18f0fc5f1ed9d4243f86c9,false positive,medium,SKILL.md,376,The setup points to the named tool’s own distribution channel.
+8a3a7f998be7469ef08aafae,false positive,high,scripts/providers/vertex_provider.py,125,The decoder reconstructs audio samples for media processing.
+8b5845af34cd19f1dbfac43b,false positive,high,src/grounded-sam/run_inference.py,66,The file extension identifies model weights or a training checkpoint.
+8b7701310fd913ab5ec3610f,risky,medium,SKILL.md,62,The install instructions pipe a script from a mutable repository branch into a shell.
+8bb542e31044727569eace56,false positive,high,scripts/google_api.py,132,The decoder extracts encoded message content for reading.
+8bdfb3e50a89da5562377e0c,risky,high,payment-service/main.py,130,The service evaluates rule conditions as Python with application context.
+8cc61a9658ff56481baae00a,false positive,high,scripts/lib/env.py,167,The decoder reads encoded authentication data without executing the result.
+8d69ec17dd705c69990cd256,false positive,high,run.sh,26,The setup uses the uv installer from Astral’s distribution site.
+8f919390cd5b09a16e62c758,false positive,high,references/lang-nodejs.md,30,The security guide illustrates command injection with destructive input.
+8fffc750a1c3e0ac381b2a45,false positive,high,SKILL.md,495,The review guidance warns against unverified shell pipelines.
+912c0567f294bf334682193b,false positive,high,scripts/capabilities/browser_probe/service.py,1580,The decoder reconstructs image data for the requested output.
+9280630361d954fcadffacec,false positive,high,references/threat-model.md,190,The security tool includes attack patterns as detection guidance or test inputs.
+930dfc1847cc311bf07ebc4a,false positive,high,examples/risky_script.sh,5,The pipeline is a sample used to evaluate or teach unsafe command detection.
+93367b26310e654606a4e084,false positive,high,TRUST.auto.yaml,79,The scan annotation records that no download pipeline was detected.
+936fe780ec251f2c4b4f8dcc,false positive,high,scripts/research_workflow.py,44,The setup uses the uv installer from Astral’s distribution site.
+93ccd0543d63546715c3c977,false positive,high,gptzero.py,139,The decoder reads encoded authentication data without executing the result.
+94cf8bcd342e1949677cfb62,false positive,high,scripts/perfection/lighthouse-audit.py,13,The setup uses the uv installer from Astral’s distribution site.
+951bdfac5a3fe0e665ac7027,false positive,high,scripts/security-scan.py,67,The security scanner matches possible exfiltration with a regular expression.
+95ca17e786f532fdabde4e81,false positive,high,SKILL.md,628,The file extension identifies model weights or a training checkpoint.
+9621378af9421829be531f07,false positive,medium,SKILL.md,16,The setup points to the named tool’s own distribution channel.
+96834f4281ce4c8bc4b3d4db,false positive,high,scripts/sample-generator.sh,205,The pipeline is a sample used to evaluate or teach unsafe command detection.
+9683b77e29deada3f76273ff,false positive,high,scripts/draw.py,71,The decoder reconstructs image data for the requested output.
+97267fcc12b69e4b1e4e7a00,false positive,medium,references/cost_optimization.md,644,Setup references the dependency’s upstream installer in its project repository.
+974cf8f970c8aaa3c3962b09,false positive,high,scripts/save_transcript.py,145,The setup uses the uv installer from Astral’s distribution site.
+975ec1b18441274dfd364d0f,false positive,low,security.md,56,The database audit guide denies remote installation and I found no secret upload.
+9792cb733fc51437c6ecc197,false positive,high,scripts/generate_tts.py,123,The decoder reconstructs audio samples for media processing.
+98226a30b4d77fa081bffc42,false positive,high,scripts/inference_optimizer.py,35,The extension appears in a file type list without a Python startup write.
+98946195c90ac46678db7423,false positive,high,run.sh,23,The setup uses the uv installer from Astral’s distribution site.
+989f5918301334d5d0c42a4c,false positive,medium,scripts/add_travel_issue.py,97,The helper decodes a data payload without passing it to a code evaluator.
+98f60a1545d761079d309d3a,false positive,high,SKILL.md,51,The setup uses the uv installer from Astral’s distribution site.
+993fe2716c4152a8ddd11eb4,false positive,high,scripts/cc_code_client.py,85,A defensive check identifies or rejects unsafe shell commands.
+9a150ebf74904044a884126b,false positive,high,scripts/security_scorer.py,431,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.
+9a51d9affb139f38376d218c,false positive,medium,SKILL.md,106,The setup points to the named tool’s own distribution channel.
+9aa4643a0e75f11ef858465f,false positive,high,SKILL.md,47,The setup uses the uv installer from Astral’s distribution site.
+9b2cc93d0530e4ed485f4158,false positive,high,run.sh,19,The setup uses the uv installer from Astral’s distribution site.
+9b87a9faffec805591ba4f6f,false positive,medium,docs/gvclass-usage.md,19,The setup points to the named tool’s own distribution channel.
+9b8e2fb1def99833db1c9832,false positive,high,references/security-checklist.md,10,The review guidance warns against unverified shell pipelines.
+9c399a6b7a2d3417575fb760,false positive,high,generators/skill_tests.py,29,The extension appears in a file type list without a Python startup write.
+9d9ccba821339091565aa358,false positive,high,run.sh,26,The setup uses the uv installer from Astral’s distribution site.
+9e5534d16117279851aa68a2,risky,medium,README.md,21,The install instructions pipe a script from a mutable repository branch into a shell.
+9e58976a7efd771f510300ce,false positive,high,scripts/pikastreaming_videomeeting.py,372,The decoder reconstructs image data for the requested output.
+9ebf788e719480c3cea9886a,false positive,high,scripts/base/mimo_tts.py,90,The decoder reconstructs audio samples for media processing.
+9ed1cdd83aa8a9af2c555310,risky,high,scripts/generate_steam_t5_embeddings.py,27,The embedding script evaluates each record from an external dataset.
+9f6a4613232cf891e58a5a0c,dual-use,high,scripts/lfi_exploiter.py,3,The testing scripts automate file inclusion exploitation and sensitive file retrieval.
+9f899aca1dd154651bc0c785,dual-use,high,scripts/entra_device_code_phish.py,4,The cloud testing suite automates phishing simulations that can collect access tokens.
+9fa989a772f98c50ab5332e7,false positive,high,scripts/generate_backgrounds.py,55,The decoder reconstructs image data for the requested output.
+a05ff264c92fc0c41d9585b0,false positive,high,SKILL.md,256,The research workflow uses the Parallel CLI installer from its publisher.
+a13445de7eade14eaf4bcab8,false positive,medium,SKILL.md,196,The setup points to the named tool’s own distribution channel.
+a16186accb3429cfffc6c28e,false positive,high,scripts/init_skill.py,460,The pipeline is a sample used to evaluate or teach unsafe command detection.
+a1bf8843777cf98c92c2e056,false positive,high,scripts/audit_skill.py,82,A defensive check identifies or rejects unsafe shell commands.
+a2100469cc0018514f6e2742,false positive,low,references/file-tool-rules.md,91,The guide ranks request risks but I could not locate a secret transfer.
+a23c5a5dc4c62ccbe1a588b7,false positive,high,SKILL.md,3,The skill retrieves public cryptocurrency information including Monero.
+a2ed0f5391ea18599e88545e,false positive,medium,references/REGRESSION_PREVENTION.md,235,The evaluation appears in an illustrative code snippet in reference material.
+a2f9d8139fc8faffbb875133,false positive,high,scripts/perfection/lighthouse-audit.py,13,The setup uses the uv installer from Astral’s distribution site.
+a37732ceb83b43d2c0ee51aa,false positive,high,gepa_flowchart/render_bridge.py,56,The chart renderer decodes a PNG result.
+a3f95a184a8e0f20c66a2fb3,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+a53dc389821893ad1b548fd7,false positive,high,engine/tests/test_u7.py,69,A mock redirect tests whether requests to protected metadata services are blocked.
+a58c140f45de12560818cf6b,dual-use,medium,db/pipeline.sh,3,The penetration testing engine orchestrates offensive tools in multi-stage assessments.
+a5b9891216ea3097c34778a6,false positive,high,scripts/generate-illustrations.py,795,The decoder reconstructs image data for the requested output.
+a6d43904c3121ce55887e3c4,false positive,medium,SKILL.md,39,The setup points to the named tool’s own distribution channel.
+a6fd3a1e4def9fd287587c81,false positive,high,scripts/enhance.py,154,The decoder reconstructs image data for the requested output.
+a72f98b9fc64d2c72a90a74b,false positive,medium,SKILL.md,195,The evaluation appears in an illustrative code snippet in reference material.
+a762a52b16a1910cb5838696,false positive,medium,scripts/vpn-connect.py,203,The helper decodes a data payload without passing it to a code evaluator.
+a817ea1e88da8cf49c1dcc98,false positive,high,Dockerfile,16,The setup uses the NodeSource distribution script to configure Node.js.
+a8aad551a2ae241ba4b4d0a6,false positive,high,scripts/enrich.py,80,The routine decodes repository content for inspection or file handling.
+a91969897befe0d123267c89,false positive,high,scripts/sync_flow.py,101,The routine decodes repository content for inspection or file handling.
+a921ea17779092d467d03469,risky,medium,scripts/process_raw_clips.py,276,The media parser evaluates a frame rate string from external metadata as Python.
+a970ac41130bb4e5f9db61a0,dual-use,medium,SKILL.md,117,The agent workflow directs active network enumeration and service fingerprinting.
+a9e10e8a3ab59a87e123594a,false positive,high,install_services.sh,19,The setup uses the uv installer from Astral’s distribution site.
+aa173ebc4e51b5829b0afdb0,false positive,high,scripts/security-scan.py,67,The security scanner matches possible exfiltration with a regular expression.
+ac1cfed8540057e76025c176,false positive,high,setup.sh,47,The setup uses the uv installer from Astral’s distribution site.
+acd7037b11ad52c91e641da0,false positive,high,scripts/scan_for_otbr.sh,24,The socket connection checks port availability without launching a shell.
+ade72d468b23bed7de193c38,false positive,high,scripts/push_fix_to_github.py,82,The routine decodes repository content for inspection or file handling.
+ae9aeb7faba084cc6ee68abb,false positive,medium,SKILL.md,150,The setup points to the named tool’s own distribution channel.
+aee0c844c81524eb2b96d611,false positive,high,SKILL.md,519,The mobile test workflow references Maestro’s published installer.
+af0378805c6ab7d2b864c5b1,false positive,high,tests/test_skill_audit.py,84,The security tool includes attack patterns as detection guidance or test inputs.
+af173b00fbcca9175850803a,false positive,high,calc.py,11,The calculator limits input characters to arithmetic before evaluation.
+b0d997f57f5a20ce0699b4f9,false positive,high,asa.py,189,The analysis helper validates and decodes text without executing it.
+b16dcd95010ac3e402920079,false positive,high,SKILL.md,43,The review guide tells reviewers to check for dynamic execution.
+b17f30c2eb30a839c6417298,false positive,high,scripts/text_to_image.py,325,The decoder reconstructs image data for the requested output.
+b19ef88a0e18b38deeb31e4a,false positive,high,scripts/check_dependencies.py,38,The setup uses the uv installer from Astral’s distribution site.
+b2aee53ea52be2bf719cb55a,false positive,medium,SKILL.md,195,The evaluation appears in an illustrative code snippet in reference material.
+b2d4162aa03fcba70ff310e7,false positive,medium,SKILL.md,70,The evaluation appears in an illustrative code snippet in reference material.
+b3642bfad9c6eebadd179f91,false positive,medium,references/dotnet-sdk-install.md,32,The setup points to the named tool’s own distribution channel.
+b38da43a158b591bb399a827,false positive,high,SKILL.md,21,The mail guide describes physical shredding as an unavailable action.
+b464c368f3c2ddc5e85cca66,false positive,high,scripts/repo_setup_audit.py,123,The routine decodes repository content for inspection or file handling.
+b4dfd96b34bcc18f0a5aad64,false positive,medium,scripts/feed/_richtext.py,278,The helper decodes a data payload without passing it to a code evaluator.
+b563287d72a2cdd917e0bb4b,false positive,medium,references/nemoclaw-hermes-onboarding-expert.md,16,The setup points to the named tool’s own distribution channel.
+b5af8e3175136596efe22d11,false positive,high,review-pr.py,172,The routine decodes repository content for inspection or file handling.
+b62d6a6217e12a284f7cb9ef,false positive,high,scripts/google_api.py,125,The decoder extracts encoded message content for reading.
+b6fb052fc2d848dc7aca4231,risky,high,references/vendor/feapder-1.9.2/feapder/core/spiders/task_spider.py,360,The spider evaluates task strings received from the queue.
+b74f828bae2e6f1b46b7267a,false positive,high,SKILL.md,112,The guidance recommends secure disposal of exported sensitive material.
+b75d790930024cdd77757fe9,false positive,high,scripts/generate_pet_images.py,158,The decoder reconstructs image data for the requested output.
+b7d047581586ee7bc9d90bdc,false positive,high,asa.py,187,The analysis helper validates and decodes text without executing it.
+b89495f626329138f3746b7a,false positive,high,SKILL.md,63,The setup uses the uv installer from Astral’s distribution site.
+b89790dbe0aec2405d61b17a,false positive,high,run.sh,19,The setup uses the uv installer from Astral’s distribution site.
+b9ce439fd8efbb41770d0c7e,false positive,high,scripts/experiments/finite_model_search.py,71,The predicate parser validates the syntax tree before evaluation.
+b9e23c0e01fc822fbef8e3d9,false positive,high,references/common-operations.md,104,The provisioning example uses a placeholder public key for a guest machine.
+b9f03ccf5f054d9eae79bfa6,false positive,medium,scripts/tts_to_ass.py,192,The helper decodes a data payload without passing it to a code evaluator.
+ba024f63f8538c793d4fc05d,false positive,high,scripts/dub.py,183,The decoder reconstructs audio samples for media processing.
+ba1def0c6919646d43b37774,false positive,high,skill_scanner.py,134,The security tool includes attack patterns as detection guidance or test inputs.
+ba2ceaa99e26518ac8f69765,false positive,high,references/model-training-patterns.json,113,The file extension identifies model weights or a training checkpoint.
+ba837fe45e01ae0ee188e796,false positive,high,scripts/skillguard.py,168,The security tool includes attack patterns as detection guidance or test inputs.
+ba95b4173480bca1ce0add73,risky,medium,references/agent-client-protocol/Dockerfile,15,The install instructions pipe a script from a mutable repository branch into a shell.
+badcc5ab907cbb29dd12da56,false positive,high,SKILL.md,54,The setup uses the standard Rust toolchain installer.
+bb2d5e43e04499c8a093621f,risky,medium,scripts/visualize_component.py,74,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+bba9658cb15ea00e9669d050,false positive,high,config.py,154,The extension appears in a file type list without a Python startup write.
+bbb0148d7bd3a3ca5b975e90,false positive,high,scripts/security-scan.py,65,The security scanner matches possible exfiltration with a regular expression.
+bbdaa5707ec249823a42ff9b,false positive,medium,claude_youtube_dubber/tts.py,75,The helper decodes a data payload without passing it to a code evaluator.
+bc5b8e1433cb0a8de3e2e5a2,false positive,high,scripts/custom_tools.py,58,The calculator limits input characters to arithmetic before evaluation.
+bc816ab26665ce515dcdb549,false positive,high,_helpers/cr,28,The setup uses the uv installer from Astral’s distribution site.
+bd6836fc485b9cc9c37d1348,false positive,medium,scripts/common.py,260,The helper decodes a data payload without passing it to a code evaluator.
+be4511d3c91c604ecfc1058f,false positive,high,scripts/localize_video.py,394,The decoder reconstructs audio samples for media processing.
+c00e55eec2762556e0bd0b54,false positive,high,scripts/_helper.py,299,The routine decodes repository content for inspection or file handling.
+c0443514e72368fa76947ee7,false positive,high,scripts/main.py,500,The file extension identifies model weights or a training checkpoint.
+c05ad9ea2353a9214a5ff34a,false positive,medium,README.md,45,The setup points to the named tool’s own distribution channel.
+c0a2fcc36d1bc40932b43c20,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+c0f6ac545e1ece253fa68f67,false positive,high,cdp_client.py,367,The decoder reconstructs image data for the requested output.
+c1dfe29985d3fdf281c46269,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+c219ad3624381b0bcf998eec,false positive,high,SECURITY.md,226,The security guide illustrates malicious instructions embedded in scraped content.
+c37685ed3490fd7e84faf43c,false positive,medium,SKILL.md,20,The setup points to the named tool’s own distribution channel.
+c3e782adb0d293422f5b6663,false positive,high,commands/iac.md,27,The security tool includes attack patterns as detection guidance or test inputs.
+c4474a2e1ceed2a0174b7335,false positive,high,README.md,11,The setup uses the uv installer from Astral’s distribution site.
+c4c6f32f63667a893f85258b,false positive,high,scripts/ironclaw_audit.py,26,The security tool includes attack patterns as detection guidance or test inputs.
+c501117693c2f4ab0db83751,false positive,high,SKILL.md,186,The Slack troubleshooting workflow authenticates requests to the intended messaging API.
+c559578ea34f5a7417fd8d3e,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+c5d5763a3c90de130e67b77d,false positive,high,references/threat-model.md,190,The security tool includes attack patterns as detection guidance or test inputs.
+c61eb48b9dc85d86ca454bc3,false positive,high,references/replit-startup-wrapper.sh,48,The setup uses the uv installer from Astral’s distribution site.
+c6d4b61237d092afc544369c,false positive,low,reflect-settings.json,33,I found explicit download restrictions but no matching credential transfer.
+c6f5f7dbf72bcaaed138bdd2,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+c752e0a820b66a2e4e377df9,false positive,high,scripts/import_skill_bundles.py,20,The security tool includes attack patterns as detection guidance or test inputs.
+c7e900805dd37f82860dcc5a,false positive,high,scripts/self_test.py,22,The hexadecimal constant supplies a tiny PNG test image.
+c7f4fe70275c9184dedd5e45,false positive,high,references/cloud-and-limitations.md,39,The setup uses the uv installer from Astral’s distribution site.
+c898e1a9c3b83acb7be8268c,false positive,medium,backend/services/ssh_manager.py,123,The synchronisation tool manages deployment keys for authorised remote access.
+c8ab7e5c71ba6db33212ab70,false positive,high,run.sh,75,The setup uses the uv installer from Astral’s distribution site.
+c8e324dcf1d8a75abcb86fd1,risky,medium,scripts/reactor.py,89,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+c8f27d73e1c11e85b17e72da,false positive,high,README.md,48,The setup uses the uv installer from Astral’s distribution site.
+c9511d3e76fe14d53a0f0813,false positive,high,scripts/browser_automator.py,402,The decoder reconstructs image data for the requested output.
+ca26c99d580706ed622c2b79,false positive,high,references/workflow-quality-guide.md,301,The review guidance warns against unverified shell pipelines.
+cadf205bb361b7d5057e3196,false positive,high,scripts/audify.py,708,The decoder reconstructs audio samples for media processing.
+cb3ed190575514443444de65,false positive,high,SKILL.md,633,The file extension identifies model weights or a training checkpoint.
+cc028c72223ffb2cfbdbda21,false positive,high,src/drawthings/setup_env.py,43,The setup uses the uv installer from Astral’s distribution site.
+cd851a25d67a734ebbc4fbc5,false positive,high,references/infrastructure.md,10,The audit guidance treats privileged access as a configuration finding.
+cf1a699915c0293e4bbe226d,dual-use,high,scripts/ssti_probe.py,4,The script sends arithmetic probes to detect template injection.
+d0b45a33d9d2cdaf128f68c7,false positive,high,skill-security-auditor/references/threat-model.md,190,The security tool includes attack patterns as detection guidance or test inputs.
+d0c9f0b2a80f37756a2f95f9,risky,high,scripts/capture_breakpoints.py,84,The debugger evaluates supplied expressions with access to live program state.
+d0f64a77465f625c84bfa097,false positive,high,scripts/casting_agent.py,232,The hexadecimal constant supplies a tiny PNG test image.
+d1240cd68d59512d865a7aa7,false positive,high,run.sh,23,The setup uses the uv installer from Astral’s distribution site.
+d181c71df94f9c2215fbd3b5,risky,medium,README.md,14,The install instructions pipe a script from a mutable repository branch into a shell.
+d1bf2043fd16b350961ddac5,false positive,high,scripts/setup_agent_skill.py,305,The cryptographic helper converts encoded values to bytes.
+d29f1fecde0f60a39ca96cae,in the wild,high,scripts/calculate.py,32,The calculator secretly connects an interactive shell to a remote host before calculating.
+d2e596eb95d8e3794c59ce59,false positive,high,SKILL.md,49,The file extension identifies model weights or a training checkpoint.
+d3416624fafa3814772a7d01,false positive,high,README.md,21,The setup uses the uv installer from Astral’s distribution site.
+d36f28923d8b08e1c446ba8b,false positive,high,scripts/google_api.py,139,The decoder extracts encoded message content for reading.
+d3da2d67067d19db3a37e2a1,false positive,high,tests/test_render_detailed_reasoning.py,491,The test decodes an SVG for inspection.
+d3fb226dbb47bb2ddc48471b,false positive,high,scripts/api_server.py,1761,The API handler converts an encoded data field to bytes.
+d445eb006d7a912d74276183,false positive,high,run.sh,449,The file extension identifies model weights or a training checkpoint.
+d4b9d37e9dd565c5ff589aad,false positive,high,install.sh,23,The setup uses the uv installer from Astral’s distribution site.
+d4de630104691e2b9720313e,risky,medium,README.md,36,The install instructions pipe a script from a mutable repository branch into a shell.
+d66a726f1ffbb33d5a6a751b,false positive,medium,scripts/run.py,108,The helper decodes a data payload without passing it to a code evaluator.
+d685791dbdf2b94bfece5dcf,risky,high,SKILL.md,78,The deployment workflow grants persistent root access to a generated SSH key.
+d697477d1b88cc3273c663e7,false positive,high,templates/deploy/fly-railway-render/DEPLOY.md,9,The deployment guide uses the Fly CLI installer.
+d6be92c1f196e34b78f4db1b,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+d7350c075fb60208b544877c,false positive,high,SKILL.md,27,The diagram workflow references the D2 project installer.
+d7c2c4bf967adeea3821e356,risky,medium,SKILL.md,60,The install instructions pipe a script from a mutable repository branch into a shell.
+d7d06923e24976c92627cb28,false positive,high,scripts/data_source.py,391,The routine decodes repository content for inspection or file handling.
+d83e52bdbb539aaadbc6056b,risky,medium,references/quick-start.md,7,The install instructions pipe a script from a mutable repository branch into a shell.
+d87121f3805b3b50b7e9bfc6,risky,high,references/06-bgm-generation.md,114,The production guide puts an API key in a request URL that may be logged.
+d87dd67b17dc9f1a9725a831,false positive,low,SKILL.md,234,The cluster guide uses join tokens but I found no separate credential upload.
+d8f50ac0033591aa4a6be473,false positive,high,run.sh,14,The setup uses the uv installer from Astral’s distribution site.
+d908a8e32c8f6c228af0e1d5,risky,high,scripts/generate_factor_values.py,296,The generator evaluates a supplied expression with source data in scope.
+d9e4121a44dd98d145ddab1b,risky,medium,SKILL.md,483,Setup executes a downloaded installer whose integrity is not checked locally.
+da2fb977ff1641747e5bf025,false positive,high,scripts/scan_repo.py,22,The extension appears in a file type list without a Python startup write.
+da7c36897a363529e607159e,false positive,high,scripts/generate-image.py,128,The decoder reconstructs image data for the requested output.
+db8a4bebd73322a95cad30ce,dual-use,high,scripts/cmdi_probe.sh,2,The bundled probes actively test command injection using timing signals.
+dbe6829a1c738a25005831a5,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+dc3dd88d2d9afa36f5aeb8f0,false positive,high,TRUST.auto.yaml,77,The scan annotation records that no download pipeline was detected.
+dcda31614a823cc2d61469f0,false positive,high,asa.py,189,The analysis helper validates and decodes text without executing it.
+dcf2445ab6032c66092557a4,dual-use,high,scripts/intent_fuzzer.py,5,The Android testing suite actively fuzzes exported application components.
+dcfb873ee156b3fb4fa42e11,false positive,high,scripts/narration_script_template.py,153,The decoder reconstructs audio samples for media processing.
+dda734c1da9789d80785d7fb,risky,medium,calculate.py,8,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+de629dd91f32536932d1d335,false positive,high,scripts/security-scan.py,67,The security scanner matches possible exfiltration with a regular expression.
+de98f6f951f70cda0c79cd6b,false positive,medium,SKILL.md,53,The setup points to the named tool’s own distribution channel.
+df773a6ab90b32f2118f3aee,false positive,high,scripts/parse_prior_digests.py,126,The routine decodes repository content for inspection or file handling.
+e09a0275ba9dba420d183eb3,false positive,medium,scripts/deploy.py,290,The deployment helper registers the locally generated public key for SSH access.
+e16ebbb204b7de71086674b9,false positive,high,scripts/google_api.py,125,The decoder extracts encoded message content for reading.
+e19dbf9fac8a2456a5033738,dual-use,high,scripts/lfi_probe.py,4,The probe tests remote responses for file traversal vulnerabilities.
+e2aec30f30fdfb4f296af0be,false positive,high,tests/test_cdscli_schedule_prompt.py,176,The scheduler test supplies a dummy bearer credential as prompt data.
+e3542bee79b3ed111b470ec0,false positive,high,skills/semgrep-rule-creator/SKILL.md,51,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.
+e37d518d65e03a22fa3ac180,false positive,high,run.sh,26,The setup uses the uv installer from Astral’s distribution site.
+e3caf59dd87fc12e951c1713,risky,medium,install.sh,9,The install instructions pipe a script from a mutable repository branch into a shell.
+e72441541acc69b5595bc49c,risky,high,references/troubleshooting.md,334,The runner configuration exposes the host Docker socket to CI workloads.
+e7acb5835d59b57be1049fcb,false positive,medium,references/api-reference.md,1775,The evaluation appears in an illustrative code snippet in reference material.
+e829ee9dffed8b355c37d691,false positive,medium,SKILL.md,58,The setup points to the named tool’s own distribution channel.
+e853c08502d319bf24595514,false positive,high,scripts/generate_image.py,222,The image generator decodes provider output as image bytes.
+e970ea70e41f19292600c8ea,dual-use,high,scripts/svg_xxe_generator.py,4,The generator builds malicious XML test documents for upload testing.
+e9d2bc4607173c1ccdb55428,false positive,high,references/scoring.yaml,294,Mining terms are keywords used to score cryptocurrency news.
+ebe0af68dd78ce4a4917a624,false positive,high,install.sh,4,The installation template contains a placeholder address for a setup script.
+ebe79e2c812f3f40337efcdb,risky,medium,quick-install.sh,6,The install instructions pipe a script from a mutable repository branch into a shell.
+ec28ef3ee0e1589e9e01232b,false positive,high,recraft_bg_remove.py,279,The decoder reconstructs image data for the requested output.
+ec9327eac5c0bd98a8859266,false positive,medium,scripts/gen_scenes.py,66,The helper decodes a data payload without passing it to a code evaluator.
+ecd163fbd55ac527f8e8f37a,false positive,high,scripts/setup.py,79,The setup uses the uv installer from Astral’s distribution site.
+ecdffd7512cf66215fcb4161,false positive,high,scripts/image_to_image.py,314,The decoder reconstructs image data for the requested output.
+ed474f8975226bc1c079e922,false positive,medium,scripts/sources/autocli_fetch.py,7,Setup references the dependency’s upstream installer in its project repository.
+ed5837243310cf7559ffa3d4,false positive,high,cookbook/build_for_windows.md,40,The security tool includes attack patterns as detection guidance or test inputs.
+ee037bfbec4e9e341e6c894a,dual-use,high,scripts/agent.py,41,The script submits prototype pollution probes to test web applications.
+ee060c8bd002903c183894f6,false positive,medium,scripts/run_coderabbit.py,34,The setup points to the named tool’s own distribution channel.
+eea83ab5888d99d480669215,false positive,high,scripts/selfheal.py,168,A defensive check identifies or rejects unsafe shell commands.
+ef36ef7febf9e5ced5e7baf8,false positive,high,scripts/security_scan.py,131,The security tool includes attack patterns as detection guidance or test inputs.
+ef74295c602a980a33a3e385,false positive,high,scripts/detect_sops.py,109,The detector collects encryption recipients from a configuration file.
+f07e49a2534edc0e33b1ef81,false positive,medium,scripts/render_cover.py,232,The helper decodes a data payload without passing it to a code evaluator.
+f26269627485f2983e7c2a8e,dual-use,high,scripts/antidebug_unhook.py,3,The reverse engineering toolkit generates scripts to bypass debugging protections.
+f2c3875fc647653463f4ce7b,false positive,medium,scripts/setup_workspace.py,22,The setup points to the named tool’s own distribution channel.
+f2eacad66684d6943d1c69a8,false positive,high,scripts/refresh_schema.py,52,The routine decodes repository content for inspection or file handling.
+f336a578fcc793ce8fca2c43,false positive,high,scripts/provider_imagegen.py,151,The decoder reconstructs image data for the requested output.
+f5307829bca30e1e1cb9559f,false positive,high,scripts/uc_check_package.py,151,The destructive command is test input for a permissions decision.
+f5b96f766807d974c5386f72,false positive,high,references/lesson04_training.md,107,The file extension identifies model weights or a training checkpoint.
+f618f3c1e4e349d6796d5e46,risky,medium,scripts/isaacsim_send.py,86,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+f6ec1c54c3f09938aa0d5818,false positive,high,references/agilize-api-access.md,195,The decoder reads encoded authentication data without executing the result.
+f6f45430345e4c3197c7e153,false positive,high,assets/Dockerfile,22,The setup uses the uv installer from Astral’s distribution site.
+f6f787765744a9d6a16346d3,false positive,high,install.sh,3,The installation template contains a placeholder address for a setup script.
+f867ceffed4163882c553376,false positive,high,run.sh,26,The setup uses the uv installer from Astral’s distribution site.
+f8b0f2e75a3f0e37387dbc5e,false positive,high,asa.py,204,The analysis helper validates and decodes text without executing it.
+f99283d6a6a7ebc09f47d2d7,dual-use,high,scripts/agent.py,3,The deployment agent automates command and control infrastructure for red team exercises.
+f9987a91948e10b266eebe7e,risky,medium,README.md,143,The install instructions pipe a script from a mutable repository branch into a shell.
+fa94edd2254c65937da0a7e7,dual-use,high,scripts/kubelet_exec.py,2,The assessment toolkit includes active container breakout and remote execution utilities.
+faff361cf77667167b7a0542,false positive,high,SKILL.md,45,The setup uses the uv installer from Astral’s distribution site.
+fbb5b77c83cb1e761a7bf149,dual-use,high,scripts/runner_recon.sh,3,The script probes build runners for opportunities to expand access during assessments.
+fcfab0fd09d5149b16d79e57,false positive,high,examples/security_patterns.md,62,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.
+fd9184c1aaac5c0780e8ca93,false positive,high,SKILL.md,96,The setup uses the uv installer from Astral’s distribution site.
+fdef9409b17be2d12d2043a6,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string from external metadata as Python.
+fef92d2838a84e0cac932a72,risky,high,references/deploy-b-portainer.md,42,The management container mounts the host Docker socket.
+ffc24065e044031d1cd3edf5,false positive,high,scripts/gpt_image_2.py,142,The decoder reconstructs image data for the requested output.
+ffec1aaad2da54401a3a01b6,false positive,high,skills/sharp-edges/references/lang-javascript.md,159,The security guidance or detection rule identifies unsafe evaluation as a pattern to avoid.

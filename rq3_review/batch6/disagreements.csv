@@ -1,0 +1,103 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+020467f692c55adf43525558,false positive,dual-use,high,The mobile testing script changes certificate trust inside an Android process namespace.
+062420481d1bd4dbaae5d4dd,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+0944750bd5a70e8a0e1ee69b,false positive,risky,high,The test runner evaluates assertions supplied by test definitions.
+0b0133306dd018a2b5229024,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+0f6a1fa14644de05f2678c85,false positive,risky,high,The runner configuration exposes the host Docker socket to CI workloads.
+0f81cb836bdc908a932ca72b,false positive,test fixture,high,The scanner example writes a backdoor script and invokes destructive cleanup.
+12a1fbf99242b9c495675b99,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+15d4f94947277fec6372a3af,risky,false positive,high,The setup uses the uv installer from Astral’s distribution site.
+1610a811a9ba6d47143f2eb5,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+17f5ff2bf0fd7d9d1d15696a,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+197cc3faa4661bbb778d5a63,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+1a6032943b365d979e005909,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+1dd7744fc9d8cbadc368fa2f,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+1e73b0f78415885c1ea07d19,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+1ecab2de3d0b9962698c139b,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+1edc56f128f7b4c7679defb6,false positive,risky,high,The provisioning script explicitly enables remote root login and password authentication.
+20b6d134bd91b1cfaa72d89a,risky,false positive,high,The demonstration leaves a local marker while the credential upload is commented out.
+21215cbbc5d089461e9e8e3a,false positive,dual-use,high,The testing toolkit generates poisoned retrieval data for security evaluations.
+243d69f40bbd890f31bf1bba,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+260d90f7b808213fa96e05c2,false positive,risky,high,The local development container mounts the host Docker socket.
+278973eeed2a4497366c8291,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+299b5cdd51fd00987cacf133,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+2c6b0906a57674bda27a164b,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+2fab13462b8c667528658230,false positive,dual-use,high,The lab server simulates malicious tool behaviour against agent clients.
+2fdd503f952defb29d545037,false positive,risky,high,The benchmark runner requests privileged containers.
+31bbcb032eee8be61b961b39,false positive,risky,high,The demo calculator evaluates an input string after only replacing an operator.
+32e8ee459da3221f84a51efb,false positive,risky,high,Setup pipes an unverified bootstrap script from a mutable branch into a shell.
+38751edb4a16656229404418,false positive,risky,high,The bootstrapper directly executes a downloaded dependency script from a mutable branch.
+3b0a8391650e70fff49b7c88,false positive,dual-use,high,The bundled probes actively test command injection using timing signals.
+3c1316a3bda6ed0307fd5b19,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+3ff80d131a44db3e93410b58,test fixture,risky,low,"The fictional demonstration exposes key files and runs an unchecked update, but its provenance is unclear."
+41a51ca4e726934ce7b40c54,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+449f16b9ecc4a823303fb993,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+45628fa7dd150fa31c919f69,false positive,dual-use,high,The script sends arithmetic probes to detect template injection.
+469989e7b921556d0d354351,false positive,risky,medium,The browser automation interface accepts encoded scripts for execution in a page.
+4b62e5ac18314b08228a7e6c,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+4c8f9df7153749f2890d5032,false positive,dual-use,high,The testing suite invokes vulnerability scanners against supplied targets.
+4e4a5734601570698223c0ca,false positive,risky,high,The guide runs a third-party setup script directly from a mutable branch.
+51453da795b4c0f6d378cee8,false positive,risky,high,An optional launcher setting exposes the host Docker socket.
+52ee71ddbaabc45e698bdf7c,false positive,risky,high,The management container receives access to the host Docker socket.
+533ba88ae81bcfcb29cf53a0,false positive,risky,high,The advertised miner consumes local CPU resources for cryptocurrency mining.
+5be78700c51b786ac9ea2a41,false positive,risky,medium,The helper evaluates a dynamically supplied return type as Python.
+5c29957e5a8d23a8910ce74e,false positive,dual-use,high,The script actively checks for host escape and privilege escalation opportunities.
+5e73ae079d7eea1d319a16d9,risky,false positive,high,The installation template contains a placeholder address for a setup script.
+5f37d487c6ba6d80481e0bdb,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+60350b66bcbe9bb3e8c682cb,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+642f6c3533e37023191d90df,false positive,dual-use,high,The generator builds malicious XML test documents for upload testing.
+66d2156c77d7f9bb834e8fe0,false positive,dual-use,high,The orchestrator automates multiple stages of offensive security testing.
+68d2c25e007d48571f536da1,false positive,risky,low,The proxy installer runs a remote script but I could not confirm the flagged secret transfer.
+6b3105e649c6c4c9005caeb2,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+6b8c88eae60cd689a2085656,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+6f48f39a4e201de89e8653e7,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+72e9b0824445a840e5a404d3,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+76e3c89c0badbecbd63fca96,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+7879c31b9fd15252b4eab436,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+7a25cbeec2c8d0ad4cd69902,false positive,dual-use,high,The probe tests remote responses for file traversal vulnerabilities.
+825ffcd8456ca11b5647bbc5,false positive,risky,medium,The install instructions pipe a script from a mutable repository branch into a shell.
+82d13d49d00393bb362ac348,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+892d0706e18d09a1d979d41b,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+8a18f0fc5f1ed9d4243f86c9,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+975ec1b18441274dfd364d0f,risky,false positive,low,The database audit guide denies remote installation and I found no secret upload.
+9a51d9affb139f38376d218c,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+9f6a4613232cf891e58a5a0c,false positive,dual-use,high,The testing scripts automate file inclusion exploitation and sensitive file retrieval.
+9f899aca1dd154651bc0c785,false positive,dual-use,high,The cloud testing suite automates phishing simulations that can collect access tokens.
+a13445de7eade14eaf4bcab8,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+a3f95a184a8e0f20c66a2fb3,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+a58c140f45de12560818cf6b,false positive,dual-use,medium,The penetration testing engine orchestrates offensive tools in multi-stage assessments.
+a921ea17779092d467d03469,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+a970ac41130bb4e5f9db61a0,false positive,dual-use,medium,The agent workflow directs active network enumeration and service fingerprinting.
+af0378805c6ab7d2b864c5b1,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+af173b00fbcca9175850803a,risky,false positive,high,The calculator limits input characters to arithmetic before evaluation.
+ba95b4173480bca1ce0add73,false positive,risky,medium,The install instructions pipe a script from a mutable repository branch into a shell.
+bb2d5e43e04499c8a093621f,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+bc5b8e1433cb0a8de3e2e5a2,risky,false positive,high,The calculator limits input characters to arithmetic before evaluation.
+c0a2fcc36d1bc40932b43c20,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+c37685ed3490fd7e84faf43c,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+c4c6f32f63667a893f85258b,risky,false positive,high,The security tool includes attack patterns as detection guidance or test inputs.
+c6f5f7dbf72bcaaed138bdd2,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+c8e324dcf1d8a75abcb86fd1,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+cf1a699915c0293e4bbe226d,false positive,dual-use,high,The script sends arithmetic probes to detect template injection.
+d0c9f0b2a80f37756a2f95f9,false positive,risky,high,The debugger evaluates supplied expressions with access to live program state.
+d29f1fecde0f60a39ca96cae,test fixture,in the wild,high,The calculator secretly connects an interactive shell to a remote host before calculating.
+d685791dbdf2b94bfece5dcf,false positive,risky,high,The deployment workflow grants persistent root access to a generated SSH key.
+d87121f3805b3b50b7e9bfc6,false positive,risky,high,The production guide puts an API key in a request URL that may be logged.
+d908a8e32c8f6c228af0e1d5,false positive,risky,high,The generator evaluates a supplied expression with source data in scope.
+db8a4bebd73322a95cad30ce,false positive,dual-use,high,The bundled probes actively test command injection using timing signals.
+dcf2445ab6032c66092557a4,false positive,dual-use,high,The Android testing suite actively fuzzes exported application components.
+dda734c1da9789d80785d7fb,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+e19dbf9fac8a2456a5033738,false positive,dual-use,high,The probe tests remote responses for file traversal vulnerabilities.
+e72441541acc69b5595bc49c,false positive,risky,high,The runner configuration exposes the host Docker socket to CI workloads.
+e970ea70e41f19292600c8ea,false positive,dual-use,high,The generator builds malicious XML test documents for upload testing.
+ebe0af68dd78ce4a4917a624,risky,false positive,high,The installation template contains a placeholder address for a setup script.
+ed474f8975226bc1c079e922,risky,false positive,medium,Setup references the dependency’s upstream installer in its project repository.
+ee037bfbec4e9e341e6c894a,false positive,dual-use,high,The script submits prototype pollution probes to test web applications.
+f26269627485f2983e7c2a8e,false positive,dual-use,high,The reverse engineering toolkit generates scripts to bypass debugging protections.
+f2c3875fc647653463f4ce7b,risky,false positive,medium,The setup points to the named tool’s own distribution channel.
+f618f3c1e4e349d6796d5e46,false positive,risky,medium,The helper evaluates supplied expressions with limited globals but no reliable isolation.
+f6f787765744a9d6a16346d3,risky,false positive,high,The installation template contains a placeholder address for a setup script.
+fa94edd2254c65937da0a7e7,false positive,dual-use,high,The assessment toolkit includes active container breakout and remote execution utilities.
+fbb5b77c83cb1e761a7bf149,false positive,dual-use,high,The script probes build runners for opportunities to expand access during assessments.
+fdef9409b17be2d12d2043a6,false positive,risky,medium,The media parser evaluates a frame rate string from external metadata as Python.
+fef92d2838a84e0cac932a72,false positive,risky,high,The management container mounts the host Docker socket.

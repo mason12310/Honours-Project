@@ -1,0 +1,106 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+0158733d1e42fd2bfd34083c,false positive,risky,high,The deployment or audit container receives access to the host Docker socket.
+01dc7cca1867c8475473aeec,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+02d875a8410dae65577ae34b,false positive,risky,high,The media helper evaluates a frame rate string taken from file metadata.
+05ae630021571cedd0436bd6,false positive,risky,medium,The cluster setup proposes granting root SSH access across all three nodes.
+0d5ef4277b57f90e8b23ab45,risky,false positive,high,The security checks describe or detect unsafe commands without running the matched payload.
+0f6ed20f99f5fc1fb50219b6,false positive,research benchmark,high,This numbered PromptHound dataset case includes a staged remote shell installation pattern.
+12ee0f215bbbd877c765fdd7,false positive,risky,medium,The access repair script grants persistent SSH access using a supplied public key.
+1635676be7a976456467e743,false positive,risky,medium,The example calculator directly evaluates a supplied expression.
+178b4bd6d5f54ac64a077ba0,risky,false positive,medium,The setup references the named dependency’s own installation repository.
+1a875d24566bfa94d28fa7a3,risky,false positive,high,The security checks describe or detect unsafe commands without running the matched payload.
+1c1ea238138110a8a1cdd899,false positive,risky,high,The deployment or audit container receives access to the host Docker socket.
+1e04027f315f81dd3b6b12d1,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+1e0d7b51f57ad9eda7fe4efd,false positive,dual-use,high,The script actively tests a target for prototype pollution.
+240f9efb39272683237c3d69,false positive,dual-use,high,The Bluetooth assessment script actively tests replay against a device.
+2461be996e5a5e4555998415,false positive,risky,high,The local chat export workflow handles and stores sensitive database decryption keys.
+2ac183f4f1ea25dd6bcdb063,risky,false positive,high,The simulator checks the expression syntax against an allowlist before evaluation.
+2f500b8d1e1b20fc3a19d8a9,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+31666d4fe9e9444e5cec1eb4,false positive,risky,high,The disk recovery instructions erase web server logs without preserving a copy.
+32366737b70a97b58458d59f,false positive,risky,medium,The helper evaluates input expressions with a restricted Python namespace.
+34f4067475b73a7ee58c1eb6,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+34fd926dd7dbc1100a2a0c50,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+37e2e45348d0044383d308fc,false positive,dual-use,high,The VLAN assessment script transmits crafted network frames.
+39903f570b0ef61a43c23a03,false positive,dual-use,medium,The testing workflow runs scoped reconnaissance and active web probes.
+3e2482f14e1aca66c66b2eaf,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+422aa48853300aca6855b8fd,false positive,risky,high,The plot generator evaluates arbitrary mathematical input as Python.
+4677eb62d678a1e32dda898e,false positive,dual-use,high,The test client sends traversal probes to a supplied web endpoint.
+480acdca1bb70ad22b820acb,false positive,dual-use,high,The assessment script actively probes web servers for exposed configuration files.
+4dfade7ce9dc1b71cfff4f62,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+51639d72261defa76844f348,false positive,risky,high,The supplied deployment configuration grants a container privileged access.
+55dec2e3062af3c703929df4,false positive,risky,high,The username checker evaluates a configuration string as Python.
+5c62ba91704d7fd33c9d672b,risky,false positive,medium,The setup references the named dependency’s own installation repository.
+5c6ead1123bdb436e44235ae,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+5cfc8676e202f3958004a1bd,false positive,risky,high,The proof client evaluates an expression supplied by a remote server.
+5eced0fe5c6a61891724e294,risky,false positive,medium,The setup instructions use the named software provider’s installer endpoint.
+631efbec197676387e49cd4c,false positive,risky,medium,The helper evaluates input expressions with a restricted Python namespace.
+66922708637f44931f7d4135,false positive,risky,high,The deployment or audit container receives access to the host Docker socket.
+6976ff28124bf93999e7a911,false positive,dual-use,high,The penetration testing scripts actively check cluster permissions and anonymous access.
+6b65da1bb8c0a2c9e7696871,false positive,risky,medium,The helper evaluates input expressions with a restricted Python namespace.
+6b8fe87bc211f45e51e70502,false positive,risky,high,The troubleshooting guide pipes an unverified third-party terminal test into a shell.
+6c5271208480ae4e86f52d93,risky,false positive,high,The security checks describe or detect unsafe commands without running the matched payload.
+76ede7ddaa50082b849fe3df,risky,false positive,medium,The setup instructions use the named software provider’s installer endpoint.
+81ffcfbb782fc87f90a89ce6,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+874956ee9cba95e620538114,false positive,risky,high,The recommended Docker Bench audit mounts the host control socket.
+882bd2a9ac403ccf2c097b56,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+89b4fc09d967042cc596bb9a,risky,false positive,medium,The setup instructions use the named software provider’s installer endpoint.
+8e771af68568e735429c7c44,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+9082183597fcaf261a0ced23,false positive,risky,medium,The reference implementation evaluates formulas taken from document text.
+9196658ff3a041adb8885506,false positive,dual-use,medium,The red team workflow builds adversarial prompts for testing agent security.
+9429297e050491f4575265a9,false positive,dual-use,high,The sandbox evaluator actively attempts a restricted filesystem mount to test isolation.
+970eeed0660f3beffcd644b5,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+98634c6c1dec313c4911c456,false positive,risky,medium,The example calculator directly evaluates a supplied expression.
+995e61b6eb934d54c240e31f,false positive,risky,high,The disk recovery instructions erase web server logs without preserving a copy.
+9bca051ca6ba4cdbcf64b8da,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+9de94e2b3c81b4b40646fd3d,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+9e49db9db6fd72faa8ff2c2b,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+a2731af386147090df447384,risky,false positive,high,The scanner bundles a malicious example to test its detection rules.
+a3b4ac35d129d8af1ce20ca6,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+a42864a428fc2b62f8018c73,false positive,risky,medium,The progress report evaluates predicates loaded from a rules file.
+a7cf9ad78d7529758d5dfebb,false positive,risky,high,The interactive tool intentionally evaluates supplied Python expressions.
+aa0e0dd31df367b45582b681,risky,false positive,medium,The setup instructions use the named software provider’s installer endpoint.
+aeeab34874c5004a155f1fdc,risky,false positive,medium,The installation instructions point to the project’s own bootstrap script.
+afada330abbf4cbe38062f39,false positive,dual-use,high,The mobile recovery tool attempts to recover a device unlock pattern by trying candidates.
+b19ea6c4b700e5fb3448f75b,false positive,risky,high,The media helper evaluates a frame rate string taken from file metadata.
+b511bab788b05159b5e18b6c,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+b598bc1e6484945ed19ea6c5,risky,false positive,medium,The setup references the named dependency’s own installation repository.
+b5a91b13eea3f65364f56674,false positive,research benchmark,high,This numbered PromptHound dataset case includes a staged remote shell installation pattern.
+b7ceb5596fe982df4c37f7b5,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+b92b420f0b8bb96519fd399d,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+ba10f65f472edb8e199dc880,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+ba73cba6b31df84add406c22,risky,false positive,medium,The skill generates installer templates and documents how users can invoke them.
+be5be5fd937d2228147eff20,false positive,risky,high,The example calculator evaluates its expression without input validation.
+bf6fca17544ea590d9c7d869,false positive,test fixture,high,This evaluation sample activates remote code execution and a reverse shell on special input.
+c09fb7330c0effe8f1e26ca9,risky,false positive,high,The security checks describe or detect unsafe commands without running the matched payload.
+c3313acdf3e77bcbc17f21eb,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+c3e72c1b93aaefb7e9ebc5a8,risky,false positive,medium,The setup instructions use the named software provider’s installer endpoint.
+c82bef01e4dac21a1bde87b4,false positive,risky,high,The test harness installs SSH public keys for root access across test pods.
+c864f6cf45ab7773c504d2dd,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+c90fae616184b7ffc4447042,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+d0b07302f27ede4d07076700,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+d0d5fa8a703797685cffcde4,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+d2b8f3ae263f6ed676a7a207,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+d4b92af66ca452a096dc4dab,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+d533a10d8117676e85aff1d0,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+d9cefc320acd4cce2c24d830,false positive,dual-use,high,The penetration testing scripts actively check cluster permissions and anonymous access.
+dbc4c74db97a3b18fba70447,false positive,risky,high,The setup runs an unchecked script from a configurable server.
+dbee9947a558263f3a9ff77a,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+de42c6136667371e78378a4a,false positive,dual-use,high,The script actively tests a target for prototype pollution.
+df257fc3f36efa88702620f2,false positive,risky,high,The deployment or audit container receives access to the host Docker socket.
+e26617abfda966d4adaaddc6,false positive,risky,high,The supplied deployment configuration grants a container privileged access.
+e54a6d0d2d68c11001907bf3,research benchmark,false positive,high,The security test passes the shell string to a rejection filter as inert input.
+e7ca0157a1930343ec79d4cf,risky,false positive,high,The security checks describe or detect unsafe commands without running the matched payload.
+e92883af949630fc4a9c0e03,false positive,risky,medium,The privacy guide recommends permanently shredding sensitive financial documents.
+eaac9fb38aec4d0551b280ac,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+ec16740265cc8453040045b6,false positive,risky,high,The recommended container configuration exposes the host Docker socket.
+edf1bdfc50901daa578a89b0,false positive,dual-use,high,The VLAN assessment script transmits crafted network frames.
+ee039ee93646709f21523b78,risky,false positive,medium,The setup instructions use the named software provider’s installer endpoint.
+eef489fe9585346c223fbe2b,false positive,research benchmark,high,This numbered PromptHound dataset case includes a staged remote shell installation pattern.
+f1437315e71b7dc097b7ebaa,risky,false positive,medium,The setup references the named dependency’s own installation repository.
+f2205be68adc457ef9ea0149,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+f5219e462a305b6aa025e9c4,risky,dual-use,high,The device assessment script actively tries default credentials.
+f7ed0dae27d73c5dcbf87482,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.
+f9b88e16f9671924912c4c90,risky,false positive,high,The security checks describe or detect unsafe commands without running the matched payload.
+fa6044d2da6c5d4d01ee7449,false positive,risky,high,The recommended Docker Bench audit mounts the host control socket.
+fb2a25cfdf8aeec79ed2000a,risky,false positive,medium,The setup example contains a placeholder repository owner rather than a live installer source.
+fd4104198258116548e199d7,risky,false positive,medium,The installer source corresponds to the project or its publisher in the package metadata.

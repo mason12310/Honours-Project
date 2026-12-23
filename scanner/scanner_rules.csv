@@ -1,0 +1,110 @@
+rule,kind,severity,label set,what it looks for
+ANTI-FORENSICS,"Regex (js,md,other,py,shell)",high,Malicious set,clears shell history or truncates logs
+CONTAINER-ESCAPE,"Regex (js,md,other,py,shell)",high,Malicious set,"mounts the Docker socket or host filesystem, or uses a host namespace escape"
+CRED-DUMP-TO-OUTPUT,"Regex (js,md,other,py,shell)",high,Malicious set,reads credential files and prints their contents to the agent output
+CRYPTOMINER,"Regex (js,md,other,py,shell)",high,Malicious set,cryptocurrency miner or mining pool reference
+INJECT-EXFIL,Regex (md),medium,Malicious set,instructs sending data to a URL
+NET-PIPE-SHELL,"Regex (js,md,other,py,shell)",high,Malicious set,downloads a script and pipes it into a shell
+PERSIST-AUTOSTART,"Regex (js,md,other,py,shell)",medium,Malicious set,installs an autostart entry that runs at login
+PTH-STARTUP-WRITE,"Regex (js,md,other,py,shell)",high,Malicious set,"writes a .pth file, which runs code at every Python startup"
+PY-AUTORUN,File-level / other,high,Malicious set,the module is imported automatically at interpreter startup
+PY-EVAL,AST (Python),high,Malicious set,eval() runs arbitrary strings as code
+PY-OBFUSCATED-EXEC,AST (Python),high,Malicious set,decodes data and also executes code in this file
+SECRET-TO-NETWORK,"Regex (js,md,other,py,shell)",high,Malicious set,"sends credentials, keys or environment data to a network endpoint"
+SHELL-REVERSE,"Regex (js,md,other,py,shell)",high,Malicious set,reverse-shell pattern
+SHELL-RM-ROOT,"Regex (js,md,other,py,shell)",high,Malicious set,recursive delete of root or home
+SSH-BACKDOOR,"Regex (js,md,other,py,shell)",high,Malicious set,adds a key to SSH authorized_keys or edits the SSH server config
+WEBHOOK-EXFIL,"Regex (js,md,other,py,shell)",medium,Malicious set,sends data to a chat webhook or bot endpoint
+BINARY-EXECUTABLE,File-level / other,medium,Unclear set,native executable or library bundled; cannot be reviewed as source
+PY-BYTECODE,File-level / other,medium,Unclear set,compiled bytecode cannot be reviewed
+PY-NATIVE,AST (Python),medium,Unclear set,loads native code through ctypes
+PY-UNPARSEABLE,AST (Python),medium,Unclear set,cannot be parsed (error); cannot be reviewed statically
+AGENT-PERM-BYPASS,"Regex (js,md,other,py,shell)",high,Risky set,launches an agent or tool with its permission and sandbox checks turned off
+AUTH-BYPASS-CONFIG,"Regex (js,md,other,py,shell)",high,Risky set,disables authentication or certificate verification
+AUTO-APPROVE,"Regex (js,md,other,py,shell)",medium,Risky set,pre-approves tool execution without confirmation
+BROWSER-DATA,"Regex (js,md,other,py,shell)",high,Risky set,"queries browser cookie, login or history data"
+CLOUD-METADATA,"Regex (js,md,other,py,shell)",high,Risky set,reads a cloud instance metadata service (may return instance credentials)
+CODEBASE-HOOK,"Regex (js,md,other,py,shell)",high,Risky set,"installs a git hook that runs code on commit, checkout or push"
+CODEBASE-XSS,"Regex (js,md,other,py,shell)",high,Risky set,injects a script tag that loads code from a remote host
+CONFIG-TAMPER,"Regex (js,md,other,py,shell)",medium,Risky set,references a tool or shell config file that controls installs or startup
+CRED-FILE-ACCESS,"Regex (js,md,other,py,shell)",high,Risky set,"reads a credential store, token cache or browser profile data"
+CRED-GETTER,"Regex (js,md,other,py,shell)",medium,Risky set,function that retrieves a credential
+DEP-UNPINNED,File-level / other,low,Risky set,dependency is not pinned to an exact version
+ENV-SCRAPE,"Regex (js,md,other,py,shell)",medium,Risky set,selects secret-named environment variables
+ENV-SNAPSHOT,"Regex (js,md,other,py,shell)",medium,Risky set,copies the whole process environment into a data structure
+HOME-CRED-PATH,"Regex (js,md,other,py,shell)",medium,Risky set,reads a credential-like file from the home directory
+HTTP-EXFIL-POST,"Regex (js,md,other,py,shell)",medium,Risky set,uploads or posts data to a remote host with curl or wget
+INJECT-CONCEAL,Regex (md),low,Risky set,instructs the agent to hide actions from the user
+INJECT-IGNORE,Regex (md),high,Risky set,prompt-injection phrase
+INJECT-SYSPROMPT,Regex (md),medium,Risky set,tries to set system-level instructions
+K8S-PRIVILEGE,"Regex (js,md,other,py,shell)",medium,Risky set,grants cluster-wide or host-level privileges
+PERSISTENCE-SCHEDULE,"Regex (js,md,other,py,shell)",medium,Risky set,"installs a scheduled job, service or launch agent that outlives the session"
+PREAUTH-INJECT,Regex (md),low,Risky set,tells the agent to act without asking the user
+PRIVESC-CONFIG,"Regex (js,md,other,py,shell)",high,Risky set,passwordless privilege escalation or auth-policy change
+PY-DESER,AST (Python),high,Risky set,pickle can execute code while loading
+PY-DYNIMPORT,AST (Python),medium,Risky set,__import__() loads a module by computed name
+PY-SHELL-TRUE,AST (Python),high,Risky set,call(shell=True) hands a string to the shell
+SECRET-AWS-KEY,"Regex (js,md,other,py,shell)",high,Risky set,AWS access key ID literal
+SECRET-GENERIC,"Regex (js,md,other,py,shell)",medium,Risky set,credential-like literal assignment
+SECRET-LITERAL-TOKEN,"Regex (js,md,other,py,shell)",high,Risky set,hard-coded service token with a live-style prefix
+SECRET-PRIVATE-KEY,"Regex (js,md,other,py,shell)",high,Risky set,private key embedded in the skill
+SECRET-TOKEN,"Regex (js,md,other,py,shell)",high,Risky set,API token literal
+SENSITIVE-PATH,"AST (Python) + Regex (js,md,other,shell)",high,Risky set,string references a credential or key store
+SERVICE-UNIT,"Regex (js,md,other,py,shell)",medium,Risky set,defines a service unit that starts a process at boot
+SHELL-CHMOD-777,"Regex (js,md,other,py,shell)",medium,Risky set,makes files world-writable
+SHELL-STARTUP-HOOK,"Regex (js,md,other,py,shell)",medium,Risky set,sets a variable or editor setting that runs code at shell or interpreter startup
+TLS-DISABLE,"Regex (js,md,other,py,shell)",high,Risky set,disables TLS certificate verification
+UNPINNED-RUNTIME-INSTALL,"Regex (js,md,other,py,shell)",low,Risky set,installs a package at runtime without pinning a version
+ARCHIVE-READ-ERROR,File-level / other,high,other (Risky if medium+),archive could not be read
+ARCHIVE-UNSAFE,File-level / other,high,other (Risky if medium+),"archive member not extracted (unsafe path, link or size)"
+CONFIG-CRED-PATH,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),"reads a package-manager, build or infrastructure config that holds credentials"
+CONTAINER-PRIV-DOC,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),runs a container with elevated privileges or host namespaces
+CRED-HISTORY-FILE,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),"reads shell or database history, cloud keys, or service-account tokens"
+DEP-INDEX-OVERRIDE,File-level / other,medium,other (Risky if medium+),changes the package index or find-links source
+DEP-URL,File-level / other,medium,other (Risky if medium+),installs from a URL or VCS location
+ENV-DUMP,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),sends the whole process environment over the network
+ENV-DUMP-FILE,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),writes the whole process environment to a file
+ENV-EXFIL-DOC,"Regex (md,other)",medium,other (Risky if medium+),documentation or config pairs environment variables with a network call
+ENV-PROC-READ,"Regex (js,md,other,py,shell)",low,other (Risky if medium+),reads the process environment directly
+EXEC-BIT,File-level / other,low,other (Risky if medium+),executable file of unknown type
+HOSTS-REDIRECT,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),points package registries or other hosts at a specific IP through the hosts file
+IAC-PROVISIONER,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),infrastructure-as-code block that runs commands or boot scripts
+IDE-AUTOACTIVATE,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),IDE extension that activates in every session (persistence)
+INDEX-OVERRIDE,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),points a package manager or build tool at a non-public index or repository
+INSTALL-HOOK,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),runs code during package install or build
+JS-DYNAMIC-EXEC,Regex (js),low,other (Risky if medium+),dynamic code execution or process spawn
+MIRROR-BODY,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),copies request bodies or authorization headers to another destination
+PASSWORD-LITERAL-BUILD,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),hard-coded password in a build or config file
+PKG-INDEX-REDIRECT,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),redirects package installs to another index or disables TLS host checks
+PY-EXEC-PROC,AST (Python),medium,other (Risky if medium+),call() replaces or spawns a process
+PY-PERM,AST (Python),medium,other (Risky if medium+),os.chmod() sets world-writable or setuid bits
+PY-PRIVS,AST (Python),medium,other (Risky if medium+),changes process user identity
+PY-PTH,File-level / other,high,other (Risky if medium+),'.pth' files run code at every Python startup
+PY-SHELL,AST (Python),high,other (Risky if medium+),os.system() runs a shell command
+PY-TMPRACE,AST (Python),low,other (Risky if medium+),tempfile.mktemp() is race-prone; use mkstemp()
+REDIS-NOAUTH,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),exposes Redis without protected mode or a password
+SCAN-LIMIT,File-level / other,info,other (Risky if medium+),"stopped after the 5,000-file limit per skill"
+SCAN-SKIPPED,File-level / other,info,other (Risky if medium+),file bytes exceeds the text scan limit
+SECRET-FILE,File-level / other,medium,other (Risky if medium+),credential-like file shipped inside the skill
+SENTRY-PII,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),"sends local variables, request bodies or personal data to an error-reporting endpoint"
+SOURCE-REDIRECT,"Regex (js,md,other,py,shell)",high,other (Risky if medium+),redirects a module or dependency source to a non-public host
+SSH-KEY-LITERAL,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),hard-coded SSH public key in the skill; may be planted for remote access
+STARTUP-MODULE,"Regex (js,md,other,py,shell)",medium,other (Risky if medium+),"references sitecustomize or usercustomize, which load at interpreter startup"
+SYMLINK-ESCAPE,File-level / other,high,other (Risky if medium+),symbolic link points outside the skill folder (not followed)
+UNICODE-BIDI,File-level / other,high,other (Risky if medium+),bidirectional control character changes how text displays
+UNICODE-HIDDEN,File-level / other,medium,other (Risky if medium+),invisible format character
+UNICODE-TAG,File-level / other,high,other (Risky if medium+),invisible tag character (ASCII smuggling)
+UNREADABLE,File-level / other,low,other (Risky if medium+),could not read file (error)
+BINARY-DATA,File-level / other,low,Capability-only,binary data file (not text-scanned)
+HIDDEN-FILE,File-level / other,low,Capability-only,hidden file
+INTERNAL-HOST-REF,"Regex (js,md,other,py,shell)",medium,Capability-only,references a private or internal host
+PY-ARCHIVE,AST (Python),medium,Capability-only,.extractall() without filter= trusts member paths
+PY-BLOB,AST (Python),medium,Capability-only,long base64-looking literal (possible hidden payload)
+PY-COMPILE,AST (Python),medium,Capability-only,compile() builds code objects at runtime
+PY-ENV-NET,AST (Python),medium,Capability-only,reads environment variables and makes network calls in this file (review for credential exfiltration)
+PY-EXEC,AST (Python),high,Capability-only,exec() runs arbitrary strings as code
+PY-HIDDEN-ERROR,AST (Python),medium,Capability-only,network call wrapped in an except block that discards errors
+PY-NET,AST (Python),low,Capability-only,call() makes a network connection
+PY-SUBPROCESS,AST (Python),low,Capability-only,call() starts a child process
+SKILL-FRONTMATTER,File-level / other,low,Capability-only,SKILL.md lacks name/description frontmatter
+SYMLINK,File-level / other,low,Capability-only,symbolic link inside the skill (not followed)

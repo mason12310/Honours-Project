@@ -1,0 +1,84 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="VerdictBrowser.MainWindow"
+        Title="Verdict Browser · SkillsCheck" Width="1440" Height="900"
+        MinWidth="1050" MinHeight="650" WindowStartupLocation="CenterScreen">
+  <Grid Margin="28" RowDefinitions="Auto,Auto,Auto,*,Auto" RowSpacing="20">
+    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="16">
+      <StackPanel Spacing="4">
+        <TextBlock Text="SKILLSCHECK / RQ1" FontSize="11" FontWeight="Bold" Foreground="#4357CB" LetterSpacing="2" />
+        <TextBlock Text="Verdict Browser" FontSize="30" FontWeight="SemiBold" Foreground="#162339" />
+        <TextBlock x:Name="DatasetLabel" Classes="muted" Text="Choose the DataSlice01 folder to start reviewing." TextTrimming="CharacterEllipsis" />
+      </StackPanel>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+        <Button x:Name="ReloadButton" Content="Reload" Click="ReloadClick" />
+        <Button Content="Open dataset…" Click="OpenFolderClick" Classes="primary" />
+      </StackPanel>
+    </Grid>
+    <Grid Grid.Row="1" ColumnDefinitions="*,*,*,*" ColumnSpacing="14">
+      <Border Classes="card"><StackPanel Spacing="4"><TextBlock Text="PACKAGES" Classes="label" /><TextBlock x:Name="TotalLabel" Text="—" FontSize="27" FontWeight="SemiBold" /></StackPanel></Border>
+      <Border Grid.Column="1" Classes="card"><StackPanel Spacing="4"><TextBlock Text="SCANNER FINDINGS" Classes="label" /><TextBlock x:Name="FindingsLabel" Text="—" FontSize="27" FontWeight="SemiBold" /></StackPanel></Border>
+      <Border Grid.Column="2" Classes="card"><StackPanel Spacing="4"><TextBlock Text="PENDING REVIEW" Classes="label" /><TextBlock x:Name="PendingLabel" Text="—" FontSize="27" FontWeight="SemiBold" Foreground="#AD6D12" /></StackPanel></Border>
+      <Border Grid.Column="3" Classes="card"><StackPanel Spacing="4"><TextBlock Text="REVIEWED" Classes="label" /><TextBlock x:Name="ReviewedLabel" Text="—" FontSize="27" FontWeight="SemiBold" Foreground="#218062" /></StackPanel></Border>
+    </Grid>
+    <Grid Grid.Row="2" ColumnDefinitions="*,220,170,170" ColumnSpacing="10">
+      <TextBox x:Name="SearchBox" Watermark="Search: skill, package_id, rule, reason, comment…" TextChanged="FilterChanged" />
+      <ComboBox x:Name="StatusFilter" Grid.Column="1" HorizontalAlignment="Stretch" SelectionChanged="FilterChanged" SelectedIndex="0">
+        <ComboBoxItem Content="All packages" /><ComboBoxItem Content="Pending review" /><ComboBoxItem Content="Reviewed" />
+        <ComboBoxItem Content="Agree (yes)" /><ComboBoxItem Content="Disagree (no)" /><ComboBoxItem Content="Flagged by scanners" /><ComboBoxItem Content="Not flagged" />
+      </ComboBox>
+      <ComboBox x:Name="VerdictFilter" Grid.Column="2" HorizontalAlignment="Stretch" SelectionChanged="FilterChanged" SelectedIndex="0">
+        <ComboBoxItem Content="All verdicts" /><ComboBoxItem Content="false positive" /><ComboBoxItem Content="risky" /><ComboBoxItem Content="dual-use" /><ComboBoxItem Content="No manual verdict" />
+      </ComboBox>
+      <ComboBox x:Name="ScannerFilter" Grid.Column="3" HorizontalAlignment="Stretch" SelectionChanged="FilterChanged" SelectedIndex="0">
+        <ComboBoxItem Content="All scanners" /><ComboBoxItem Content="Cisco flagged" /><ComboBoxItem Content="SkillSieve flagged" /><ComboBoxItem Content="SkillSpector flagged" />
+      </ComboBox>
+    </Grid>
+    <Border Grid.Row="3" Background="White" CornerRadius="8" BorderBrush="#E1E6EF" BorderThickness="1" ClipToBounds="True">
+      <Grid>
+        <DataGrid x:Name="PackagesGrid" AutoGenerateColumns="False" IsReadOnly="True"
+                  CanUserResizeColumns="True" CanUserSortColumns="True" GridLinesVisibility="Horizontal"
+                  HeadersVisibility="Column" RowHeight="49" BorderThickness="0" SelectionMode="Single" FrozenColumnCount="1"
+                  SelectionChanged="RowSelected">
+          <DataGrid.Styles>
+            <Style Selector="DataGridRow.lastViewed">
+              <Setter Property="Background" Value="#E4EAFF" />
+            </Style>
+            <Style Selector="DataGridRow.disagreed">
+              <Setter Property="Background" Value="#FFF0F0" />
+            </Style>
+            <Style Selector="DataGridRow.lastViewed Border.rowMarker">
+              <Setter Property="BorderBrush" Value="#4357CB" />
+            </Style>
+          </DataGrid.Styles>
+          <DataGrid.Columns>
+            <DataGridTemplateColumn Header="#" SortMemberPath="Number" CanUserSort="True" Width="52" MinWidth="52" MaxWidth="52">
+              <DataGridTemplateColumn.CellTemplate>
+                <DataTemplate>
+                  <Border Classes="rowMarker" BorderThickness="3,0,0,0" Padding="9,0,0,0">
+                    <TextBlock Text="{Binding Number}" VerticalAlignment="Center" />
+                  </Border>
+                </DataTemplate>
+              </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+            <DataGridTextColumn Header="SKILL" Binding="{Binding Name}" Width="2*" MinWidth="230" />
+            <DataGridTextColumn Header="PACKAGE ID" Binding="{Binding Id}" Width="215" />
+            <DataGridTextColumn Header="REFERENCE VERDICT" Binding="{Binding VerdictDisplay}" Width="165" />
+            <DataGridTextColumn Header="CISCO" Binding="{Binding Cisco}" Width="82" />
+            <DataGridTextColumn Header="SIEVE" Binding="{Binding Sieve}" Width="82" />
+            <DataGridTextColumn Header="SKILLSPECTOR · SCORE" Binding="{Binding Spector}" Width="200" />
+            <DataGridTextColumn Header="FINDINGS" Binding="{Binding FindingCountDisplay}" SortMemberPath="FindingCount" Width="105" />
+            <DataGridTextColumn Header="YOUR REVIEW" Binding="{Binding ReviewStatus}" Width="125" />
+            <DataGridTextColumn Header="YOUR VERDICT" Binding="{Binding YourVerdictDisplay}" Width="135" />
+          </DataGrid.Columns>
+        </DataGrid>
+        <TextBlock x:Name="EmptyLabel" IsHitTestVisible="False" Text="No matches. Try a different search or filter."
+                   Classes="muted" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="False" />
+      </Grid>
+    </Border>
+    <Grid Grid.Row="4" ColumnDefinitions="*,Auto" ColumnSpacing="16">
+      <TextBlock x:Name="StatusLabel" Classes="muted" Text="No dataset loaded." TextWrapping="Wrap" />
+      <TextBlock Grid.Column="1" Text="Click a row to review the package" Classes="muted" />
+    </Grid>
+  </Grid>
+</Window>

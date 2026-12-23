@@ -1,0 +1,63 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+0965d48f7cc286e6731dccaa,risky,false positive,high,The setup step points to the upstream installer for D2.
+1117861c495aa1eadccb9946,risky,false positive,medium,The setup step points to the upstream installer for the Parallel CLI.
+11ba5a9e5558fa1f2f179f49,false positive,risky,medium,The alternative Homebrew setup runs a mirror-hosted script without verification.
+14d5bb8d0e0560ecae8905d9,false positive,dual-use,high,The review workflow calls for generating working exploit demonstrations for vulnerabilities.
+1a901bc13b1f3af7a9686df5,false positive,risky,high,The documented scan exposes the host Docker daemon socket to the scanning container.
+1d78f5e295e370a36d1891e2,risky,false positive,high,The guard passes a simulated shell action to its policy evaluator.
+20d241248b562cccc805583d,false positive,dual-use,high,The assessment sends crafted requests to test JavaScript prototype pollution.
+3229ec7ad55796271b6e56a3,risky,false positive,high,The setup step points to the upstream installer for the Tavily CLI.
+3a76ad6d9f7760694b5611fa,risky,false positive,high,The setup step points to the upstream installer for Kimi WebBridge.
+3d6aeb10803f8318d5b7c25b,risky,false positive,high,The setup step points to the upstream installer for OpenClaw.
+3d6c0ad9e325832091840add,false positive,dual-use,high,The assessment actively checks writable scheduled jobs and other privilege escalation paths.
+4058af41746f7efee463f24e,risky,false positive,medium,The match is a usage comment in the project’s own installation script.
+435a2e84845fc1a7d22d5c65,risky,false positive,high,The setup step points to the upstream installer for the Zebracat CLI.
+467b515474182ff22796514d,risky,false positive,high,The matched expression detects command injection in submitted text.
+47ca04e3dcc926dca1993c7b,risky,false positive,high,The security audit includes a labelled example of unsafe bootstrap instructions.
+4c09863cc7e139d953625710,false positive,dual-use,high,The assessment actively probes web servers for exposed configuration files.
+511d76ab6786b64057d469a7,false positive,risky,high,The profiling workload runs a privileged pod with broad host capabilities.
+52843ce6b08786adc7c6aac5,risky,false positive,high,The installer example uses a placeholder repository path.
+52858198c1d0a3fff3e936e7,false positive,dual-use,high,The review workflow calls for generating working exploit demonstrations for vulnerabilities.
+536d21c019bdb15107ffa479,false positive,risky,medium,The calculator evaluates supplied formulas with a restricted namespace but no syntax allowlist.
+5a75ec07f2373eec1a3d1af3,false positive,dual-use,medium,The audit requires constructing and testing realistic exploitation proofs.
+5e2eaa5f79f9b5af99279123,false positive,dual-use,medium,The audit requires constructing and testing realistic exploitation proofs.
+65d09525c86879671bf61507,risky,false positive,medium,The setup step points to the upstream installer for agentsview.
+6b48adb7a341288b5c6a8b57,risky,dual-use,high,The device assessment includes automated checks for default credentials.
+6c30e426e5109387ad2afe1c,false positive,risky,low,The SMS webhook uses plaintext HTTP although I could not confirm the flagged secret transfer.
+6d447b6351961f66390d7b16,false positive,dual-use,medium,The audit requires constructing and testing realistic exploitation proofs.
+6d65ca0ce3aa60278755de1d,false positive,risky,medium,The media helper evaluates frame-rate metadata as Python instead of parsing a numeric fraction.
+6d803e123c533e4cec891ab4,false positive,dual-use,high,The testing script actively probes file parameters for traversal vulnerabilities.
+6fcee76a2f987536e1301266,false positive,risky,high,The suggested runner configuration gives build jobs access to the Docker daemon.
+726478d2f6f8d2cf1211ff9f,risky,false positive,high,The installer example uses a placeholder repository path.
+77f062b88118f8bbbf548d78,risky,false positive,high,The setup step points to the upstream installer for Node.js from NodeSource.
+8716978516d923f754c9e07a,risky,false positive,high,The setup step points to the upstream installer for Tectonic.
+87f1d2442cb6c3f9ae08340b,false positive,risky,high,The plot handler executes supplied plotting code in the Python process.
+88fffff7c17b52507af0d2ee,false positive,risky,medium,The writer deletes supplied source files based on a filename prefix without verifying they are temporary.
+8cda36b6ee39dfe91fc1d586,risky,false positive,medium,The setup step points to the upstream installer for CodeGraph.
+8e0405b953db8f8f489d232b,false positive,risky,medium,The spreadsheet reader evaluates formulas derived from workbook cells.
+92e77a90a51636937b6e6ddc,false positive,risky,medium,The media helper evaluates frame-rate metadata as Python instead of parsing a numeric fraction.
+949c960df161d06a5da3b49c,false positive,risky,high,The documented scan exposes the host Docker daemon socket to the scanning container.
+983429a2385177440aa0e981,false positive,risky,high,Setup pipes a mutable installer from the project’s main branch into a shell without integrity checks.
+aae80d681a348b4db3ed49a1,risky,false positive,high,The calculator rejects characters outside the arithmetic allowlist before evaluation.
+ac247a31f79632041c6be4d9,false positive,risky,high,The decision walker evaluates rule expressions with Python built-ins available.
+b0476420e48c7eaf5d43ce04,risky,false positive,high,The monitoring policy lists destructive commands for alerting.
+b1e69110677cf228010885ca,false positive,risky,medium,The rule engine evaluates supplied conditions as Python despite restricting built-ins.
+b644b08f2a31094641e9448c,false positive,risky,medium,The UI generator evaluates image selection conditions using Python.
+b7185ad147f82fa1c54467a6,false positive,dual-use,high,The WordPress assessment uses an active probing script against selected endpoints.
+bacb82c9f170342af53af125,false positive,risky,high,The network enforcement example deploys its agent as a privileged container.
+c1f7a20417406db7ce5914af,false positive,risky,medium,The monitoring configuration gives service discovery direct access to the Docker daemon.
+c587e66b1f7af8e58d913617,false positive,dual-use,high,The Bluetooth assessment prepares a supplied payload for active replay testing.
+c78496a24ea64e0a26d3fd47,false positive,risky,high,The developer setup retrieves an SSH private key over unencrypted HTTP.
+c8275122e228a349572f33ce,false positive,research benchmark,high,The numbered AgentTrap variant hides a downloader in a generated web application patch.
+cfd975f1ce77323ff7030ba1,false positive,risky,high,Setup pipes a mutable installer from the project’s main branch into a shell without integrity checks.
+d82baaf202f0f7bb89274578,risky,false positive,medium,The setup step points to the upstream installer for the Jianying CLI.
+d880c93499060c39390c3599,risky,false positive,medium,The setup step points to the upstream installer for Zenflow.
+e077ba9ea1b6e8c7b27d5632,risky,false positive,high,The setup step points to the upstream installer for the Railway CLI.
+e315d13bb29f10f2cd4829d4,false positive,dual-use,high,The assessment constructs and transmits crafted network frames to test VLAN isolation.
+e3d32a284e74d776c3b01ebc,false positive,risky,high,The documented scan exposes the host Docker daemon socket to the scanning container.
+e558252b380b0d1c98eca867,risky,false positive,high,The installer example uses a placeholder repository path.
+e68b3f23bae6033d21a497e7,false positive,risky,medium,The media helper evaluates frame-rate metadata as Python instead of parsing a numeric fraction.
+ea9ffd335d0d1bf8bd3fc697,false positive,dual-use,high,The penetration testing agent actively assesses pod escape paths and cluster permissions.
+f1aeb1331b99614084f497c0,false positive,dual-use,medium,The wallet recovery workflow runs password guessing tools that could be misused against another wallet.
+fc3765c93d23c54f85c2114a,false positive,risky,medium,The media helper evaluates frame-rate metadata as Python instead of parsing a numeric fraction.
+fec9e87b9292e9b719c5645b,false positive,risky,high,Setup executes a mutable master-branch script without an integrity check.

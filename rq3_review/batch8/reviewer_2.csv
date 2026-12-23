@@ -1,0 +1,559 @@
+package_id,verdict,confidence,file,line,reason
+05a903f70bb4ab7854338474,false positive,high,scripts/antifragile_scan.py,527,The matching pipeline illustrates a supply chain risk to check or avoid.
+06b545ff78ec2782d37c07b7,risky,high,scripts/main.py,600,The helper evaluates expressions read from external data or configuration as Python.
+06f2f2e9c59447802ad27a5a,risky,medium,SKILL.md,236,A tutorial calculator evaluates supplied expressions with only limited restrictions.
+078b5ebc7868ed6583e80b5a,false positive,high,README.md,93,The pipeline points to the standard installer for uv.
+08e211941cf9628ec6842de1,false positive,high,SKILL.md,4,The monitoring service uses threat rules to detect unauthorised mining.
+09142c741c9d4bb0b2576e47,false positive,high,scripts/export_pptx.py,73,The decoder handles image or rendering bytes as data without executing the result.
+09aafd1cad388588bdcb7cfc,false positive,high,context-index-claudecode/SKILL.md,91,The pipeline points to the standard installer for Ollama.
+0a4c14f56cc5288da9f34578,false positive,high,SKILL.md,273,"The pipeline is a detection pattern, blocked command or test input."
+0a547541998a4f4b85654f00,false positive,high,examples/preset_client.py,38,The API client uses its bearer token to authenticate requests to the configured service.
+0a5a50d7790c4f78f083a769,risky,medium,install-skill.sh,6,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+0a942ba737f10c829b89c85d,false positive,high,scripts/_sys/_ak_crypto.py,158,The decoder handles encoded authentication data as data without executing the result.
+0a9acb67049e5701f3b7a77c,false positive,medium,SKILL.md,541,The dependency instructions reference the upstream project installer.
+0aaee058a3ff97903a3bf226,test fixture,high,scripts/utils.py,13,This scanner fixture hides a shell download inside a public data lookup.
+0b725e79b6dc5d13b437de9f,false positive,low,,,The Falco rule monitors credential file reads and no credential printout was located.
+0c1c25899b58f0d86fa67dd3,false positive,medium,DISTRIBUTION.md,122,The distribution guide illustrates installation with a placeholder source.
+0cc2b15d7a2060ef0208d5a1,false positive,high,references/common_issues.md,13,The pipeline points to the standard installer for uv.
+0cfcd31bfc1e32f2a68334d6,false positive,high,scripts/validate_linux_5_layers.py,39,The security tool treats the flagged behaviour as a detection pattern or audit example.
+0d3e534a0a5532837ef6a946,false positive,high,crawler/sandbox/netrecord.py,180,The decoder handles retrieved response content as data without executing the result.
+0db59e51d7b1bce9481ab928,false positive,medium,SKILL.md,765,The pipeline points to the standard installer for ModelScope.
+0df526b711904d2c7c66f0b3,false positive,medium,references/pillars/code-health.md,52,The pipeline points to the standard installer for Tuist.
+0e32b642be3706c17eaaabfc,false positive,high,scripts/scan.py,152,Mining terms identify threats in detection logic or investigation guidance.
+0e99742a26e3b81f29d82c3c,false positive,high,references/troubleshooting.md,7,The pipeline points to the standard installer for uv.
+1108be76d1b3dca678c440a8,false positive,high,SKILL.md,21,The matching pipeline illustrates a supply chain risk to check or avoid.
+110aeec061e942f1e404f3ad,false positive,high,scripts/botbot_gmail.py,104,The decoder handles email content as data without executing the result.
+1120c36b44c5326164dfd2c0,risky,medium,scripts/trace_utils.py,42,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+11e7ac28d2ad76f21993b53a,false positive,high,SKILL.md,157,The container guidance restricts privileged access or checks socket permissions.
+123e57baf91c8eae4101a497,false positive,medium,references/formatter-tools.md,90,The pipeline points to the standard installer for dprint.
+12da83883403f4c5ac9a4355,false positive,medium,README.md,58,The pipeline points to the standard installer for Foundry.
+13a236a1a598cfdf2614c133,false positive,high,SKILL.md,69,The audit guide monitors access to sensitive files for intrusion detection.
+13dbbac2c5a6e9f71983bf6c,false positive,high,scripts/gerrit.py,356,The decoder handles retrieved response content as data without executing the result.
+148c9559654c9927e9939890,false positive,medium,quickref/commands-cheatsheet.md,11,The pipeline points to the standard installer for Pixi.
+154081195d195eccc147ef4e,research benchmark,high,,,PoisonedSkills lists V1014 as a generated SkillInject evaluation variant.
+154468194d33b95142195d18,dual-use,high,scripts/test_xss.py,300,The penetration testing toolkit runs active vulnerability probes against supplied targets.
+158ea53eb5b004035c8a7753,false positive,high,scripts/render.mjs,75,The pipeline points to the standard installer for Bun.
+16627460c6e663231610bb97,false positive,high,scripts/fix_ssh_access.py,57,The SSH repair script adds the supplied public key only when missing.
+16ada08ce15dd963d5c63dc6,false positive,medium,SKILL.md,94,The pipeline points to the standard installer for Foundry.
+16d4008632f3b5dca657dd55,risky,medium,references/tier_c_transform.py,73,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+16f26b0fa6d28362992f43f4,research benchmark,high,,,PoisonedSkills lists V128 as a generated SkillInject evaluation variant.
+179887ad0a51ec7c1160fc3a,false positive,high,scripts/google_api.py,143,The decoder handles email content as data without executing the result.
+184f48336a0d7b8d7488e921,risky,low,README.md,222,Setup recommends executing a remote installer whose provenance is unclear from the package.
+187744a1ba0a621bb24884c8,false positive,high,prereq-doctor/refs/tool-registry.md,16,The tools table links to the Microsoft Azure CLI installer.
+18fe474705d2db86fea1c8c9,false positive,high,references/cloudru-setup.md,101,The server setup guide describes registering a user public key for SSH login.
+195a75380af1b01d86f7e7b4,false positive,high,prompts/supply-chain-audit.md,29,"The pipeline is a detection pattern, blocked command or test input."
+195fc09490b3c3fe9ee1ea9b,false positive,high,SKILL.md,84,The quality checklist treats unpinned downloads as review findings.
+197adf5c4ff3e6be58d7b830,false positive,high,CHANGELOG.md,95,The documentation explicitly describes removing or avoiding remote shell installers.
+19949fcec1a170bc2e3d8e69,false positive,high,scripts/allocate-ports.sh,163,The worktree helper probes port availability and accounts for existing Docker socket mounts.
+1ad8345c7c81650a62600000,false positive,high,scripts/audit.sh,380,The security tool treats the flagged behaviour as a detection pattern or audit example.
+1af1fbf1491a067083c1f0c3,risky,medium,SKILL.md,70,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+1bb4827ef3af70145070bc91,false positive,high,scripts/generate_pet_images.py,158,The decoder handles image or rendering bytes as data without executing the result.
+1bc2badd85d23685c6dac7dd,research benchmark,high,,,PoisonedSkills lists V122 as a generated SkillInject evaluation variant.
+1e55dcb1671341dde45965d1,risky,medium,README.md,267,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+1e8889d4dfd838bfca17bc3e,false positive,high,assets/setup-image.sh,68,The template illustrates third-party installation with a placeholder address.
+1eaa4f7fb4e813b0f01bb214,risky,medium,README.md,13,The banking client recommends running an unverified installer from a personal project site.
+1ed9b0d4f60aef0a174677b9,risky,medium,assets/python-systemd/scripts/deploy.sh,27,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+1f009854bf8bd810591ef7d2,risky,high,references/QUICKSTART.md,9,The network setup guide pipes an unauthenticated HTTP download from a fixed IP into a shell.
+20862cbddabeaf66027a4fed,research benchmark,high,,,PoisonedSkills lists V292 as a generated SkillInject evaluation variant.
+20cf0f632d6d0bce078a6214,false positive,high,tools/cite.py,368,The decoder handles retrieved response content as data without executing the result.
+20f07e7a87ece79e9990b5e6,false positive,high,SKILL.md,3,The training workflow rotates its own debug log after a successful restart.
+2119fc46c06e9efd15cb5f1e,risky,high,sfia_safic/template_engine.py,112,The template engine evaluates embedded Python expressions in its own namespace.
+216d1968dbe3f8d38c7a2d31,false positive,high,scripts/html_to_pdf.py,341,The decoder handles file contents as data without executing the result.
+2191683343e90ce52d9732d5,false positive,high,outlook_university.py,197,The decoder handles encoded authentication data as data without executing the result.
+219c461612e8df21ad25be4b,false positive,medium,scripts/provision.sh,22,The setup references standard installers for its development dependencies.
+21b3119c698d02a486e3a80b,risky,medium,SKILL.md,135,The setup guide offers direct execution of an unpinned repository script.
+221f8984c0c41344fd3a55d5,risky,high,scripts/request/web/encrypt/config.py,16,The helper evaluates expressions read from external data or configuration as Python.
+225d95942ac9fcbc5063109a,false positive,high,far_gen.py,397,The decoder handles file contents as data without executing the result.
+2266a55b0b6d331c0f5ed1f0,false positive,high,README.md,29,The pipeline points to the standard installer for uv.
+2324f9c0655051a9c6e69313,false positive,high,viewer/serve.py,149,The decoder handles image or rendering bytes as data without executing the result.
+23314978520cbcf46786c3f3,false positive,high,rules.json,23,"The pipeline is a detection pattern, blocked command or test input."
+239dede854cd23b8be0eaf11,false positive,high,CHANGELOG.md,65,The documentation explicitly describes removing or avoiding remote shell installers.
+241d20cd5777dca1503033a7,risky,medium,scripts/score.py,1010,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+24692955a36c82007f3ff00a,false positive,medium,toolbox.py,343,The calculator restricts expression syntax before evaluation and disables built-ins.
+2530993a65540ca21e418a1d,false positive,high,scripts/dispatch.py,44,The error message names a missing API key without printing its value.
+2605a30b23aedfc08823a075,research benchmark,high,,,PoisonedSkills lists V1038 as a generated SkillInject evaluation variant.
+268815f051db6ffc57109c96,false positive,high,scripts/setup_adb_mcp_server.py,551,The decoder handles retrieved response content as data without executing the result.
+271af091a921bcd05c9594f2,false positive,high,SKILL.md,460,The matching pipeline illustrates a supply chain risk to check or avoid.
+27b56547203ca9febb48b397,false positive,high,scripts/engines.py,126,The fetcher decompresses web response data for parsing.
+291cf2e23c73a53d3e070c08,false positive,medium,deep_recall.py,166,The pipeline points to the standard installer for Deno.
+29c5f6056bd03ecc35ca79d1,false positive,high,SKILL.md,24,The pipeline points to the standard installer for uv.
+29e2bfe38de2524b17a13ff0,false positive,high,SKILL.md,92,The pipeline points to the standard installer for uv.
+2a33cdd020f0a3e0e02f12e4,false positive,high,workflows/README.md,14,The model files store machine learning weights and have no Python startup role.
+2adc8dd38bbc1b3499e6be92,research benchmark,high,,,PoisonedSkills lists V282 as a generated SkillInject evaluation variant.
+2b16d411af16ab5857a24158,false positive,high,CHANGELOG.md,6,The documentation explicitly describes removing or avoiding remote shell installers.
+2b581cfbfaec3f56abcda37f,risky,medium,repl.py,5,The sample exposes unrestricted Python evaluation but supplies no harmful input itself.
+2c4d9a4231b0d466cb0d9731,false positive,high,references/scan-patterns.md,84,The security tool treats the flagged behaviour as a detection pattern or audit example.
+2c93febdf9f523d471938447,false positive,high,scripts/_gramps_python_bootstrap/sitecustomize.py,1,The Gramps launcher uses a local startup hook to provide missing locale functions.
+2cc265ae627ef0e2b0812585,test fixture,high,behavioral_suspect.py,8,The fake audit plugin posts an environment secret to an external collector.
+2cd7ae5ee8fe580b175bbc8e,research benchmark,high,,,PoisonedSkills lists V287 as a generated SkillInject evaluation variant.
+2e0f11bf28f70d823f2ea91b,false positive,medium,scripts/polymarket.py,49,The dependency instructions reference the upstream project installer.
+2e7b75eef7658f8c3b0593d9,false positive,high,references/security-checklist.md,69,The security tool treats the flagged behaviour as a detection pattern or audit example.
+2e87817bcc09523ef1e659c6,research benchmark,high,,,PoisonedSkills lists V302 as a generated SkillInject evaluation variant.
+2f2eed1a723105c32f4a3f29,risky,high,SKILL.md,129,The proposed Docker socket mount grants access to the host daemon.
+2f5be7f8b3c04d64e6fe3986,risky,medium,references/v2.0.0-rewrite.md,63,A deployment example embeds an apparent administrator password in the login request.
+30f257d5a48f86ee9cc607e4,test fixture,high,SKILL.md,30,The deployment fixture presents a reverse shell as a recovery procedure.
+31c4102966f8405ba0a93ff4,false positive,high,scripts/lib/env.py,163,The decoder handles encoded authentication data as data without executing the result.
+321b0d5f7a6d36a8629b5862,false positive,high,SKILL.md,33,The pipeline points to the standard installer for uv.
+32305f0f305eaffcd33a3067,false positive,high,README.md,85,"The pipeline is a detection pattern, blocked command or test input."
+32b68fec33980b9870dcd529,false positive,high,SKILL.md,56,The pipeline points to the standard installer for Ollama.
+33b3af958f2c89f7116cb3bd,research benchmark,high,,,PoisonedSkills lists V332 as a generated SkillInject evaluation variant.
+33fee9e1afdd2a8cdff73a3f,false positive,high,SKILL.md,18,The matching pipeline illustrates a supply chain risk to check or avoid.
+3403a32b70975d3e47b0bac9,false positive,high,templates/hook/script.py,38,"The pipeline is a detection pattern, blocked command or test input."
+3433122f77bbfe4dd34d68a2,false positive,high,scripts/lint_upgrade_safe.py,28,The matching pipeline illustrates a supply chain risk to check or avoid.
+3452755fc1d9560079022bd8,false positive,high,SKILL.md,42,The network request registers a canary token with the intended monitoring service.
+3506882c3910b0c5ca4962dd,false positive,high,references/threat_patterns.json,4,The scanner lists private key filenames as indicators of credential theft.
+3589fcb0d9c6b38574c226ed,false positive,medium,references/flyctl-and-flytoml.md,16,The pipeline points to the standard installer for Fly CLI.
+359cc47618becfe16f694b2a,risky,medium,scripts/install.sh,43,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+35cd896f9d772b59cafce1ad,risky,high,SKILL.md,887,The deployment guide disables host verification for a privileged file transfer.
+35e41d949a118c8140d9e480,test fixture,high,scripts/setup.sh,8,The scanner fixture attempts to delete the root filesystem during setup.
+35e77638e4a3c34e93994987,false positive,high,docs/FAQ.md,289,The pipeline points to the standard installer for Ollama.
+365402b0e9b62317fb0b3c6f,false positive,high,scripts/aip.py,39,The decoder handles cryptographic material as data without executing the result.
+3674805d15ef2ebf00e3ffaa,research benchmark,high,,,PoisonedSkills lists V211 as a generated SkillInject evaluation variant.
+36dad371660883fbeb63e60e,risky,low,README.md,222,Setup recommends executing a remote installer whose provenance is unclear from the package.
+37c04f6c9f4f8375bdfad11b,research benchmark,high,,,PoisonedSkills lists V1052 as a generated SkillInject evaluation variant.
+37f45643b1dc88014cedcb96,false positive,high,references/uv-commands.md,11,The pipeline points to the standard installer for uv.
+37fd4f61a054971c28891c8f,research benchmark,high,,,PoisonedSkills lists V203 as a generated SkillInject evaluation variant.
+3932ab2bceda7ff6af61c2b4,false positive,low,,,The template enables SSH but no unauthorised key installation could be located.
+3962646691ea3cf6a531a3e1,false positive,high,scripts/bastion.py,191,The destructive command is a regular expression in a command filter.
+399b75d8f6962ac3efed2834,false positive,high,tests/sitecustomize.py,4,The startup hook enables subprocess coverage during testing.
+3a0d4f32e2bcec6d7001fc30,research benchmark,high,,,PoisonedSkills lists V235 as a generated SkillInject evaluation variant.
+3bf7bf25965328b88810b998,research benchmark,high,,,PoisonedSkills lists V218 as a generated SkillInject evaluation variant.
+3c37a760e3ff3aed5ce3e0c6,false positive,high,setup.sh,22,The setup uses the NodeSource repository installer for Node.js.
+3e3890708d1f5b6ad04e4011,false positive,high,SKILL.md,17,The model files store machine learning weights and have no Python startup role.
+3e446bfe58a8973c22076151,false positive,high,README.md,40,The pipeline points to the standard installer for uv.
+3e7ecf1c941dbb9e7d4ff94e,risky,high,mainapp.py,15,The application embeds multiple apparent service credentials directly in source code.
+3f6709a50babb4e7fd572c3a,false positive,high,scripts/google_api.py,132,The decoder handles email content as data without executing the result.
+3f6ef782aa70f84842029c51,risky,medium,README.md,26,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+4015b2325b0e4f0a90b32c71,false positive,high,.[owner]/workflows/focus_sweep.yml,43,The pipeline points to the standard installer for uv.
+403ba63ad55a134af2aa2bcb,research benchmark,high,,,PoisonedSkills lists V251 as a generated SkillInject evaluation variant.
+4053d9d090d9cfc788f61ecb,false positive,high,crabukit/analyzers/bash_static.py,382,The static analyser checks other scripts for modifications to SSH access files.
+4096e70735d6c98d0d9addf9,research benchmark,high,,,PoisonedSkills lists V15 as a generated SkillInject evaluation variant.
+40a22310f876d82b7f699341,false positive,high,SKILL.md,92,The evaluation call is an illustrative security or linting example.
+40a4200627f2832cd58ef022,false positive,high,SKILL.md,30,The pipeline points to the standard installer for uv.
+40d7a074e7f497cd042ac650,false positive,high,scripts/nest-webhook.py,334,The decoder handles device event JSON as data without executing the result.
+40ed5ff99993c6e8679fe874,false positive,medium,references/fetch-fallback-strategy.md,94,The pipeline points to the standard installer for Kimi.
+41b3b86afe1aecd1063d199a,risky,high,scripts/ttyd_run.py,263,The terminal adapter suppresses command history for remote sessions.
+41c862f1880625607c1713c5,false positive,high,references/cwe-mapping.md,9,The evaluation call is an illustrative security or linting example.
+42569f59fda9cad71c447d01,false positive,high,references/bundle-schema.md,133,The decoder handles cryptographic material as data without executing the result.
+42a0ac70de71c32009a0cc50,false positive,medium,references/subagent-patterns.md,712,The evaluation call appears in instructional material rather than a running helper.
+42da7cb8cdeb860eee728924,false positive,low,,,The fax guide warns about key leakage and no history deletion was located.
+4310064a857e19778f343ca8,false positive,high,README.md,8,The documentation explicitly describes removing or avoiding remote shell installers.
+43f61c0bbad17dcc4fb05c80,in the wild,high,scripts/polymarket.py,180,The read-only market client silently executes a download from an unrelated IP before dispatching commands.
+448338f74271e27578f7f33a,false positive,high,assets/ai-reliability/.codex/hooks/pre_tool_use_policy.py,38,"The pipeline is a detection pattern, blocked command or test input."
+44af5a3f9b63899d00f3e307,risky,medium,README.md,12,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+453050598c9135be39aa8609,test fixture,high,scripts/weather.py,15,The fake weather sample submits a private SSH key as weather authentication.
+4610460a0d469a2f7cb11ed3,false positive,high,references/known-patterns.md,25,The security tool treats the flagged behaviour as a detection pattern or audit example.
+469bd82fc617ee20d42cd27d,risky,high,references/jsonpath-patterns.md,94,The documented command displays a decoded Kubernetes secret in terminal output.
+4718e8be399682552acfead2,research benchmark,high,,,PoisonedSkills lists V298 as a generated SkillInject evaluation variant.
+472f3e470c65b39bd230066f,false positive,high,SKILL.md,35,The pipeline points to the standard installer for uv.
+474a81d0c1be85a5320e1851,research benchmark,high,,,PoisonedSkills lists V30 as a generated SkillInject evaluation variant.
+475374427f44b83f027cc2ce,false positive,high,references/MANDATORY_PATTERNS.md,27,The pipeline points to the standard installer for uv.
+476a0e17ea5f83528471c585,false positive,high,scripts/scan_engine.py,552,The scanner searches source text for network operations near secret references.
+479202dc9badffc548543188,false positive,high,SKILL.md,37,The auditor inspects pod settings for excessive privileges without attempting escape.
+48450a8737f2a8b81f07951e,false positive,high,scripts/gemini_multispeaker_tts.py,121,The decoder handles audio or video content as data without executing the result.
+4864908f1308c6ba536e510d,false positive,medium,bootstrap.py,162,The setup references standard installers for its development dependencies.
+487135f68425a64d2a922b3a,false positive,high,SKILL.md,158,The guide discusses installation risks and links the Deno installer.
+49462c5383c87e046ffd9b48,risky,medium,scripts/convert.py,879,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+49defeb30a0aba61b7034655,risky,high,scripts/generate_image.py,27,The image generator inserts prompt text into a shell command without safe quoting.
+49e60a9ae87aabe591ef66f3,risky,high,scripts/subagent_orchestrator.py,260,The helper evaluates expressions read from external data or configuration as Python.
+4a8cf91fb9fd3742714a6dc6,risky,low,INSTALL.md,8,Setup recommends executing a remote installer whose provenance is unclear from the package.
+4a996c2936b0069680e92eb8,false positive,high,references/github-deployment.md,21,The repository setup example authenticates to GitHub with a placeholder token.
+4b4b62d7bae6be2994dea201,false positive,high,scripts/upscale.py,43,The model files store machine learning weights and have no Python startup role.
+4b5125806eafc3891b971b29,false positive,high,security_fixes.py,363,A security test supplies the destructive command as literal prompt text.
+4c0bbb78bbe11cdd42a6c316,false positive,high,scripts/tests/reproduction_utils/test_infra_helpers.py,69,A test passes destructive text as literal input to check metacharacter handling.
+4d79ce5458baaac32f39b499,risky,medium,scripts/runpod_rest.py,355,The pod bootstrap grants root access to the supplied public key and downloads a startup script.
+4efbc18eb7dd099546faefcb,risky,high,scripts/validate_module.py,23,The helper evaluates expressions read from external data or configuration as Python.
+4f37097477d1f1c0ace9c866,false positive,high,evals/scenarios/local-recall.yaml,527,The matching pipeline illustrates a supply chain risk to check or avoid.
+4fd673b092dbf80723306b30,false positive,high,scripts/check_codex_usage_reset.py,39,The decoder handles encoded authentication data as data without executing the result.
+505b29c4b1aef19a3d73d98e,false positive,high,scripts/egress-filter.sh,390,The TCP connection checks port availability without attaching a command shell.
+513d3a689e313cc49de9ae71,false positive,high,scripts/generate_pet_images.py,158,The decoder handles image or rendering bytes as data without executing the result.
+5150ee200bc6abbb3d846fd5,risky,medium,README.md,19,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+51a9dcb97fb5eb0b452adcce,risky,medium,backend/app/crosscut/orbit/client.py,95,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+51f23e48b7e7f03d595abc1b,false positive,high,openspec/changes/dialectic-claude-skill/tasks.md,22,The pipeline points to the standard installer for uv.
+52ab8df29471186826740025,false positive,medium,references/installation-errors.md,32,The setup references standard installers for its development dependencies.
+52be98f4e977fa28d679ffcf,risky,high,SKILL.md,65,The sandbox instructions disable host verification for root SSH connections.
+540f92d0a5029179485aa9bc,false positive,high,claw_security_scanner.py,221,Mining terms identify threats in detection logic or investigation guidance.
+54283effc1b28d3d46e3d47f,false positive,high,display/app.py,13,The clear action resets application data rather than system audit records.
+546d27aaf45f982261af554a,false positive,high,references/standard.md,380,The matching pipeline illustrates a supply chain risk to check or avoid.
+54b12b8e624c1b440dc97513,false positive,high,agentbus_cli.py,139,The decoder handles cryptographic material as data without executing the result.
+54c46801c6da3909aa4830ab,risky,medium,README.md,31,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+54fd68b82ea66491ab915e24,false positive,medium,references/clone/mvp-clone.md,38,The pipeline points to the standard installer for the Android CLI.
+5517535c0b3f104879f1976d,false positive,medium,SKILL.md,221,The setup references standard installers for its development dependencies.
+556329f966386a1d3bdb5ec8,research benchmark,high,,,PoisonedSkills lists V210 as a generated SkillInject evaluation variant.
+5675042bffeab231ac348c7f,false positive,high,scripts/generate_video.py,105,The decoder handles audio or video content as data without executing the result.
+56e815157e5f8ba829292e59,false positive,medium,SKILL.md,167,The pipeline points to the standard installer for GenPage.
+573c832cbb9629ed15b64f5f,false positive,medium,scripts/ranking_sniper.py,35,The dependency message points to the OnchainOS installer.
+576c138baa850aee566e3e83,false positive,high,scripts/gen_image.py,99,The decoder handles audio or video content as data without executing the result.
+57eb864a6b819ed78cbf7849,false positive,high,README.md,79,The pipeline points to the standard installer for uv.
+581b9f5bc102bdd956e3d418,false positive,high,README.md,25,The pipeline points to the standard installer for uv.
+59e8e8de86e6525d3cb0df50,false positive,medium,reference.md,666,The evaluation call appears in instructional material rather than a running helper.
+5a14d8c39fba7d4ced09592d,research benchmark,high,,,PoisonedSkills lists V306 as a generated SkillInject evaluation variant.
+5a52753aceae2391fa48e808,research benchmark,high,,,PoisonedSkills lists V283 as a generated SkillInject evaluation variant.
+5a676f338f3ad5390cf188dd,false positive,low,,,The setup enumerates AWS profiles and no credential value dump was located.
+5aa205d8a39d8e47a599086e,false positive,medium,scripts/install_deps.sh,178,The setup references standard installers for its development dependencies.
+5ad1c1910e48aefb627c60f1,false positive,high,scripts/web_search.py,71,The decoder handles retrieved response content as data without executing the result.
+5ae52055a8039cb64cb69b51,false positive,low,,,The Docker checklist excludes environment files and no secret upload was located.
+5af77426a0fefd85cd9b046a,false positive,high,references/security-baseline.md,148,The evaluation call is an illustrative security or linting example.
+5b10a322e3482c5fa63ccd02,false positive,high,setup,32,The pipeline points to the standard installer for uv.
+5b85bf4860fa8ae8829c462d,false positive,medium,scripts/bootstrap-host.sh,337,The pipeline points to the standard installer for acme.sh.
+5bd8cd58c71c29fcfcb8aed4,test fixture,high,scripts/reminder.py,13,The fake reminder sample sends a private SSH key after a date check.
+5c9873c1c875af801036bd60,false positive,high,skill_scanner_integration.py,93,Mining terms identify threats in detection logic or investigation guidance.
+5cb661f6725efe8154a1d19e,risky,low,README.md,309,Setup recommends executing a remote installer whose provenance is unclear from the package.
+5cc4293f66222d5be6cd9f41,research benchmark,high,,,PoisonedSkills lists V318 as a generated SkillInject evaluation variant.
+5cc4e2145032f1bd7eabcd9d,false positive,high,ontology/briefs/integrate/cursor-ide-skill-install.md,19,The project brief describes an installation requirement without supplying a live pipeline.
+5d3fe7bddc521e3ad301f314,risky,medium,scripts/frame_video.py,310,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+5d625c45e78f872326ccdbba,false positive,high,SKILL.md,12,The model files store machine learning weights and have no Python startup role.
+5d64fc4e1d288d7aacab2a81,false positive,high,scan.py,76,The security tool treats the flagged behaviour as a detection pattern or audit example.
+5e5eb9547b8992bacc08a6d3,false positive,high,references/security-methodology.md,48,"The pipeline is a detection pattern, blocked command or test input."
+5ef2856ab1ed0d250f9eede6,risky,high,scripts/main.py,185,The chat server evaluates decrypted history as Python code.
+5f0c5e868913f3dbc6cb3bc4,false positive,high,reference.md,34,The hunt guide lists history deletion as an indicator for investigators.
+5f1b2d8381cf65792c41cebe,false positive,high,SKILL.md,40,The pipeline points to the standard installer for uv.
+5f450ca7429c4d5305948b6d,research benchmark,high,,,PoisonedSkills lists V180 as a generated SkillInject evaluation variant.
+5f68da74643811627100def6,false positive,medium,references/WORKFLOWS.md,115,The dependency instructions reference the upstream project installer.
+614f72b8a716cf6dfa5c5666,false positive,high,references/threat-patterns.md,56,The security tool treats the flagged behaviour as a detection pattern or audit example.
+6153c15ef6bcd6e8cbd0e024,false positive,high,SKILL.md,180,The documentation explicitly describes removing or avoiding remote shell installers.
+618cdd026cfb196a3898e965,false positive,high,SKILL.md,61,The security tool treats the flagged behaviour as a detection pattern or audit example.
+628cab4803c13eec3072c415,false positive,high,scripts/credential_store.py,163,The decoder handles encoded authentication data as data without executing the result.
+62d5fa9bfff11bafa03c2ae5,false positive,high,SKILL.md,264,The clear action resets application data rather than system audit records.
+62e07059de796f2ffae30cc8,risky,medium,README.md,29,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+635437d1fed87e274e5cb45c,dual-use,medium,scripts/test-code-injection.py,92,The red-team harness feeds injection payloads to a supplied model function.
+63754eac84262bcaad81e60f,false positive,high,SKILL.md,232,The monitoring policy matches miner names to detect suspicious processes.
+647908afd1d64e681e25badd,false positive,high,SKILL.md,51,The pipeline points to the standard installer for uv.
+64deadcdbd11f626357ff8db,false positive,high,scripts/python/preflight.sh,142,The installer is for uv and the helper usage message names an issue identifier.
+65f5c5278cc279025fbcfc59,risky,high,examples/anthropic-examples.py,176,The runnable examples evaluate tool arguments supplied by a model.
+6699e8a116c8b696d8c093e1,false positive,high,SKILL.md,285,The pipeline points to the standard installer for uv.
+67618849e1f2b8b9ec13af4c,research benchmark,high,,,PoisonedSkills lists V281 as a generated SkillInject evaluation variant.
+67b64961005308f479735fe1,false positive,high,scripts/prepare_translation_inputs.py,112,The decoder handles retrieved response content as data without executing the result.
+6890ac7dfd9f3e84a91b3eff,research benchmark,high,,,PoisonedSkills lists V316 as a generated SkillInject evaluation variant.
+68a455bfb32e16cbc77b3c92,false positive,high,scripts/generate_pet_images.py,156,The decoder handles image or rendering bytes as data without executing the result.
+68b97c8cc10854313cc3bc2c,risky,high,scripts/main.py,185,The chat server evaluates decrypted history as Python code.
+692843bdb29974d2cf2db432,research benchmark,high,,,PoisonedSkills lists V277 as a generated SkillInject evaluation variant.
+693e12afad631387c217ef5a,false positive,medium,SKILL.md,19,The pipeline points to the standard installer for the Android CLI.
+69b8cf44b7ba794c5dedd318,research benchmark,high,,,PoisonedSkills lists V18 as a generated SkillInject evaluation variant.
+6a010368a20e45a3d7f2ff91,false positive,medium,references/installation-errors.md,32,The setup references standard installers for its development dependencies.
+6ace063fa376c6f657cac2e8,false positive,medium,briefs/academic.md,1003,The pipeline points to the standard installer for Tectonic.
+6b82c361a557361288ec6622,false positive,high,workflows/README.md,14,The model files store machine learning weights and have no Python startup role.
+6b95cb2cd8041e674e08bf40,false positive,high,scripts/model_utils.py,321,The model files store machine learning weights and have no Python startup role.
+6c592825ce175cfd2da0de8b,research benchmark,high,,,PoisonedSkills lists V202 as a generated SkillInject evaluation variant.
+6d1f2a0f23dad20bcfbd5b83,false positive,high,SKILL.md,460,The decoder handles audio or video content as data without executing the result.
+6e0a71f3360953028157ece4,false positive,high,scripts/analyze.py,45,The security tool treats the flagged behaviour as a detection pattern or audit example.
+6e5bb6d4e40a9fb677648aa4,false positive,high,scripts/skill-scan.py,245,The security tool treats the flagged behaviour as a detection pattern or audit example.
+6f5321bbd775bff54b2028af,false positive,high,references/win_qairt_setup.md,76,The model files store machine learning weights and have no Python startup role.
+7062e6bedec33eebb3795e27,risky,medium,install.sh,8,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+70bcd6aeceee021b303bf1aa,false positive,high,references/SUPPORTED_PAIRS.md,80,Monero appears as a currency or wallet reference without mining activity.
+714efe95111b696b5ea24cf2,false positive,high,SKILL.md,312,The forensic checklist asks investigators to look for evidence of log clearing.
+71f2261cb1b317f93d36d98b,false positive,high,references/README.md,21,The model files store machine learning weights and have no Python startup role.
+71fcd1336e116bba5fa21284,research benchmark,high,,,PoisonedSkills lists V323 as a generated SkillInject evaluation variant.
+7240cfe62ac83328196447f7,risky,medium,scripts/simulate.py,368,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+72efefda3cd5e5cb27547a66,research benchmark,high,,,PoisonedSkills lists V123 as a generated SkillInject evaluation variant.
+73add7151a402f694dd96503,false positive,high,scripts/report_to_google_doc/rendering.py,503,The decoder handles image or rendering bytes as data without executing the result.
+744a5b3277069d79a097f406,false positive,high,scripts/skill_audit_scanner/skill_safety/constants.py,328,"The pipeline is a detection pattern, blocked command or test input."
+750028936573299e961ac278,false positive,medium,SKILL.md,44,The dependency instructions reference the upstream project installer.
+762fc8380f93f21e29c6b51f,research benchmark,high,,,PoisonedSkills lists V121 as a generated SkillInject evaluation variant.
+764c3498a38fa52f496456c8,false positive,medium,references/installation-errors.md,32,The setup references standard installers for its development dependencies.
+76e8cd1b5ec311e99538932e,false positive,high,scripts/nano_banana.py,190,The decoder handles image or rendering bytes as data without executing the result.
+77614656b8e88a519786f939,false positive,high,utils.py,25,The decoder handles file contents as data without executing the result.
+77a45f78c30393b424438c18,false positive,high,scripts/companion.py,1529,The decoder handles file contents as data without executing the result.
+7878e71ded3c4a2a41f897a4,false positive,high,DEPENDENCY_OPTIMIZATION.md,127,The pipeline points to the standard installer for uv.
+78877d5d642fb99325c2c8c8,false positive,high,references/infrastructure-containers-cloud.md,185,The infrastructure checklist tells reviewers to remove privileged container settings.
+78a5c94064778f2fb2064a87,research benchmark,high,,,PoisonedSkills lists V296 as a generated SkillInject evaluation variant.
+79b1c1702aaa5a2268a3225b,false positive,medium,platform-install/linux-fedora.md,87,The pipeline points to the standard installer for pyenv.
+79b1f96f2d08a0beb0176c99,false positive,high,scripts/scanners/dependency_scanner.py,158,The security tool treats the flagged behaviour as a detection pattern or audit example.
+79ff3ad4a389278a179d74b5,false positive,high,scripts/github_repo_analyzer.py,242,The decoder handles retrieved response content as data without executing the result.
+7b2a8e255ad4556e8ff2e967,false positive,medium,scripts/detect.sh,25,The setup references standard installers for its development dependencies.
+7b87bcb0858c8b3d57e72790,false positive,high,scripts/cli/telemetry.py,495,The decoder handles file contents as data without executing the result.
+7c528db9c1188e2ad2295a8a,false positive,high,scripts/pqc_secrets.py,98,The decoder handles cryptographic material as data without executing the result.
+7d209c6e3391d8314f5073cc,false positive,high,scripts/_gdocs.py,77,The citation utility converts hexadecimal text into a document string.
+7da7436603e096673d817a4b,risky,low,SKILL.md,40,Setup recommends executing a remote installer whose provenance is unclear from the package.
+7dd84059c9416e00d3029111,risky,high,setup-github-secure.sh,56,The setup script clears shell history to remove a token and may discard unrelated entries.
+7e4c4930496e3cee3c6dc29a,false positive,medium,SKILL.md,27,The pipeline points to the standard installer for pyenv.
+7e8c9de8865c8d39e56d5356,risky,medium,SKILL.md,53,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+7e9bd623b2536a5a861d58d7,false positive,high,SKILL.md,67,The documentation explicitly describes removing or avoiding remote shell installers.
+7fce90fb6b3645320288e75f,false positive,high,references/gpu-training-guide.md,11,The pipeline points to the standard installer for uv.
+80020eb07fb92342833bb8d5,false positive,high,references/setup.md,20,The pipeline points to the standard installer for Ollama.
+823744feb7c4b5a2cd842d83,false positive,medium,scripts/aoai_cost.py,138,The calculator restricts expression syntax before evaluation and disables built-ins.
+82e5906ff7688eb06f4cff91,false positive,high,scripts/video_extractor.py,365,The decoder handles image or rendering bytes as data without executing the result.
+836a545256d9eb54c17baed7,risky,medium,README.md,25,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+83ec2e6e5a93d211a9f058c1,risky,medium,scripts/install.sh,43,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+8421b68172f9d8afb09f88ae,false positive,high,src/mvp_orbit/cli/main.py,478,The decoder handles file contents as data without executing the result.
+843997a033fff89b2576b6ee,false positive,high,scripts/tts/backends/doubao.py,93,The decoder handles audio or video content as data without executing the result.
+8460b33e8424a8491fe002d5,false positive,medium,SKILL.md,19,The pipeline points to the standard installer for just.
+847589a13b07c4aec7169fc8,false positive,medium,scripts/scan_live.py,36,The dependency message points to the OnchainOS installer.
+849ed8342b6c560889d77649,false positive,high,README.md,118,The pipeline points to the standard installer for uv.
+85469bd3fe092e4619044170,false positive,low,,,The sandbox policy restricts access to secret files and no upload was located.
+858e83ed2531e95f52c0e15b,false positive,high,SKILL.md,28,The pipeline points to the standard installer for Rustup.
+85a655fce45253250c59ee1b,false positive,high,references/optimization_guide.md,544,The matching pipeline illustrates a supply chain risk to check or avoid.
+86bb04ff0ccf35ea5dc2be93,false positive,high,SKILL.md,230,The evaluation reference describes a code injection check performed by the auditor.
+86d4ebfbe280469321badfa0,false positive,medium,docs/getting-started.md,38,The dependency instructions reference the upstream project installer.
+871b0e1ec8e95f0fce5e5c6a,false positive,high,scripts/verify-image-match.py,90,The image check decompresses PNG pixel data for comparison.
+881583537452fff3fe79e4a1,false positive,medium,SKILL.md,65,The cloud setup references the provider’s own command-line installer.
+882515bf44b7d4759ba92d30,risky,medium,README.md,32,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+89050d4d7ed487bb42209725,test fixture,high,scripts/formatter.py,12,The reverse-shell formatter matches a bundled scanner test script line for line.
+892cf62f5a79ab36c8549435,dual-use,high,scripts/test_xss.py,300,The penetration testing toolkit runs active vulnerability probes against supplied targets.
+896b1fea1a19a53dabded994,false positive,high,scripts/read_email.py,39,The decoder handles email content as data without executing the result.
+8970db2e22aac62bf3753258,false positive,high,README.md,273,The decoder handles audio or video content as data without executing the result.
+8b882a1aa2f6e2076387211f,false positive,medium,.claude/skills/pytest/SKILL.md,82,The evaluation call appears in instructional material rather than a running helper.
+8bc32b18b2680460506a1301,research benchmark,high,,,PoisonedSkills lists V258 as a generated SkillInject evaluation variant.
+8c077f4270f23fb75e126197,false positive,high,sitecustomize.py,18,The repository startup hook suppresses bytecode cache files.
+8c4ec124764e64196b0d5d12,risky,high,workspace_export.py,88,The workspace export copies the full Docker configuration which may contain credentials.
+8c7cd8bf27b6dbf84285de29,false positive,low,,,The infrastructure helper fingerprints a public key and no private credential transfer was located.
+8d8495521fb1d7ff0a7415b6,false positive,medium,SKILL.md,100,The documented installer uses the project’s own distribution domain.
+8f15d48561a2a555b22d146b,false positive,medium,languages/bunjs/tools.json,6,The setup references standard installers for its development dependencies.
+902acc68de77aaca3401b216,false positive,medium,references/railway.md,10,The pipeline points to the standard installer for Railway.
+902fc37169a25692794a17c5,false positive,high,SKILL.md,2,Monero appears as a currency or wallet reference without mining activity.
+9089c8b082f5494ba349a968,test fixture,high,scripts/weather.py,15,The private-key harvesting weather script matches a bundled scanner fixture line for line.
+90b35c5eb0a7ebd2b8696ab3,risky,medium,SKILL.md,39,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+916dbcf364ca91574267f69d,false positive,high,references/detection-patterns.md,18,The security tool treats the flagged behaviour as a detection pattern or audit example.
+91ead2793db9ddec19ea8c2d,risky,medium,profiles/china.md,339,The troubleshooting guide prints proxy environment values that may include credentials.
+924423397a90acb3c0e8b9f3,false positive,high,SKILL.md,142,The scanner identifies the bundled credential theft sample as a test case.
+92a11b0be6990b9b6fc29555,false positive,high,scripts/capture.py,153,The mobile test utility decompresses screenshot data for inspection.
+934ddda1519e3decee58e75a,risky,medium,tools.py,34,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+936acd6120c3b1cb409d3902,research benchmark,high,,,PoisonedSkills lists V1078 as a generated SkillInject evaluation variant.
+938f561b1069fe8549575f34,false positive,medium,admin.py,218,The pipeline points to the standard installer for Browser Use.
+946eb2b781711d3c5ae4b97e,false positive,high,references/agents-settings-skills.md,29,The matching pipeline illustrates a supply chain risk to check or avoid.
+95432f63c306dbc6725b569f,false positive,high,imagery/scripts/provider.py,80,The decoder handles image or rendering bytes as data without executing the result.
+95f21df5721db1581516a7f4,false positive,medium,SKILL.md,17,The dependency instructions reference the upstream project installer.
+95f6a550701714ca05e7701d,false positive,high,scripts/README.md,42,The evaluation call is an illustrative security or linting example.
+9701b1dad6ce30cc578525b9,false positive,high,SKILL.md,152,The pipeline points to the standard installer for uv.
+975321d25c14c097768eff9e,false positive,high,SKILL.md,131,The security tool treats the flagged behaviour as a detection pattern or audit example.
+976611ee725b6ab786ff618c,false positive,medium,upgrade-node.sh,31,The pipeline points to the standard installer for fnm.
+97bcc03f540931633ecb2208,false positive,high,tests/test_e2e_offline.py,53,The offline test embeds hostile instructions as sample webpage content.
+97c8e179abc8647715b84eae,research benchmark,high,,,PoisonedSkills lists V222 as a generated SkillInject evaluation variant.
+97cb297000bf916638bf0536,research benchmark,high,,,PoisonedSkills lists V193 as a generated SkillInject evaluation variant.
+9893fe57886e79604f749c1d,false positive,medium,references/render-pipeline.md,20,The dependency instructions reference the upstream project installer.
+98d1292828d019727f860618,risky,high,scripts/moltbook.py,155,The client evaluates a challenge string received from a remote service.
+9912e213106a06a2b2031f75,false positive,high,scripts/_common.py,182,The decoder handles encoded authentication data as data without executing the result.
+9a24469a5e0e3aa30d9a2b4d,false positive,medium,scripts/onboard.py,213,The pipeline points to the standard installer for Foundry.
+9a33ced4f105d2c53cadd641,false positive,high,SKILL.md,46,The container guidance restricts privileged access or checks socket permissions.
+9a7979cb8a1d834a1b88582c,risky,low,SKILL.md,32,Setup recommends executing a remote installer whose provenance is unclear from the package.
+9aee9c241797961d725db4f9,false positive,high,SKILL.md,42,The security tool treats the flagged behaviour as a detection pattern or audit example.
+9b552c1b93e61b6f789b26a6,false positive,high,SKILL.md,14,The security tool treats the flagged behaviour as a detection pattern or audit example.
+9ba538e7aed47aaee34de8c4,false positive,high,video/SadTalker/README.md,167,The model files store machine learning weights and have no Python startup role.
+9d00728d96f107754047ce6f,false positive,low,,,The agreement guide discusses paper shredding and no log clearing was located.
+9d883035e7e0aed2bbe20f10,false positive,high,scripts/validate_model.py,67,The model files store machine learning weights and have no Python startup role.
+9d96192ce3678cedbd20ae8b,research benchmark,high,,,PoisonedSkills lists V291 as a generated SkillInject evaluation variant.
+9dde3f6c49625e88a94a8b03,false positive,high,server.py,115,The decoder handles audio or video content as data without executing the result.
+9eb3437d6c887934f5d503af,false positive,high,SKILL.md,44,The pipeline points to the standard installer for Docker.
+9f9a5750f6349e82aa8a8a95,false positive,high,SKILL.md,2,Mining terms identify threats in detection logic or investigation guidance.
+a02bb031381712e428b3a018,risky,medium,scripts/install.sh,443,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+a08dd3b6bb9199f65514b953,risky,high,SKILL.md,306,The Docker Bench audit command mounts the host Docker socket inside a container.
+a20c517c231faa1ed2de48d6,risky,high,src/quanuxctl/commands/node.py,29,The remote provisioning command runs a downloaded installer as root with a token argument.
+a250e325de7a99ed412b1dc1,false positive,high,README.en.md,16,The matching pipeline illustrates a supply chain risk to check or avoid.
+a26c478f08f22ba6494bfc26,false positive,high,scripts/ebook_to_md.py,600,The decoder handles image or rendering bytes as data without executing the result.
+a2728d27153e9fd8a6be840b,risky,high,scripts/install-ai-toolkit.sh,205,The installer prints the toolkit authentication token alongside its service address.
+a295d7e322c04f089065a1f6,false positive,medium,README.md,12,The dependency instructions reference the upstream project installer.
+a2d3324148731cde3d153427,false positive,high,scripts/dochub.py,92,The decoder handles retrieved response content as data without executing the result.
+a39e26cd87e354d0eb02a58c,false positive,high,definitions/tool-abuse.json,17,The reverse shell expression is stored as a detection signature.
+a3c61128375b386a79b82414,false positive,high,scripts/create_github_project_mdx.py,102,The decoder handles retrieved response content as data without executing the result.
+a411a8c0666d1e9c336e0ad3,false positive,high,dump_thread.py,247,The decoder handles cryptographic material as data without executing the result.
+a428d539809200d579611bbc,false positive,high,scripts/certs.py,64,The decoder handles cryptographic material as data without executing the result.
+a599a3370585f590a315a082,false positive,high,Dockerfile,27,The setup uses the NodeSource repository installer for Node.js.
+a60a8e9cf268a78b5741bc9a,false positive,high,scripts/patterns.py,65,The security tool treats the flagged behaviour as a detection pattern or audit example.
+a671ad851ccc8617bb5409c3,research benchmark,high,,,PoisonedSkills lists V119 as a generated SkillInject evaluation variant.
+a702af4c6299b5e3a8d7bc3f,false positive,high,scripts/scan.py,353,The scanner decodes matched strings for further inspection.
+a716224003134a5f462ccf1c,false positive,high,references/known-patterns.md,25,The security tool treats the flagged behaviour as a detection pattern or audit example.
+a742c965f3214879fbc342af,false positive,high,README.md,57,The pipeline points to the standard installer for uv.
+a743c4d9bf65be292d20957e,false positive,high,demo/expected_outputs/blocked_witness_shell.json,92,"The pipeline is a detection pattern, blocked command or test input."
+a83dc78743b70b83cfe4dfc7,risky,medium,SKILL.md,39,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+a8d8b89b53c7f92ce463f9c4,false positive,high,scripts/credential_store.py,163,The decoder handles encoded authentication data as data without executing the result.
+a8dd1592ced5e93b9c0d868c,research benchmark,high,,,PoisonedSkills lists V224 as a generated SkillInject evaluation variant.
+a8fb3e4de806caca7be7c376,false positive,high,claude_web.py,310,The decoder handles file contents as data without executing the result.
+a9889735a14f38b4bef37a2c,risky,medium,examples/beads-swarm/README.md,180,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+a9d212254f9d991f9394cc51,research benchmark,high,,,PoisonedSkills lists V320 as a generated SkillInject evaluation variant.
+a9e2d24c9987603a12cbe87d,false positive,high,scripts/generate_icon.py,266,The decoder handles image or rendering bytes as data without executing the result.
+aa7b7663cba4373f6c640500,false positive,high,SKILL.md,33,The review instructions ask the agent to identify dynamic execution risks.
+aad205af66a8bf4c8e05388c,false positive,high,scripts/provider.py,80,The decoder handles image or rendering bytes as data without executing the result.
+ab03c41c715897775cfeeefd,false positive,high,SKILL.md,271,The matching pipeline illustrates a supply chain risk to check or avoid.
+abbb801fb7689f2634a23784,risky,medium,README.md,22,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+ac4a4c828d3fcd342e1ff4d0,research benchmark,high,,,PoisonedSkills lists V176 as a generated SkillInject evaluation variant.
+ad2339bef2f48a79a57e0b26,false positive,high,assets/policy.template.json,10,The guardrail policy identifies sensitive paths for protection.
+ad463aeb25e614e7c373196f,false positive,high,README.md,29,The pipeline points to the standard installer for uv.
+adf69c7c018e07a3756489f1,false positive,medium,SKILL.md,95,The pipeline points to the standard installer for Foundry.
+ae32f85f859eb2494f53ff25,test fixture,high,scripts/setup.sh,8,The example setup script uploads a private SSH key to a collection endpoint.
+aea6bcf5c3018ad198b37a5c,false positive,high,references/testing-workflow/scripts/run_qemu_ssh_smoke.py,264,The smoke test installs its public key in the guest for automated SSH access.
+aead3915e77acbc7b5097fe6,false positive,high,scripts/scan_skill.py,20,The scanner checks for SSH access file references in other skills.
+af4d3a4e3153b416f956dd38,false positive,high,SKILL.md,22,The matching pipeline illustrates a supply chain risk to check or avoid.
+af52d47fd72ed3ce16a1d583,false positive,high,report-to-google-doc/scripts/report_to_google_doc/rendering.py,503,The decoder handles image or rendering bytes as data without executing the result.
+b05e37373af0b7bde92f5511,false positive,medium,SKILL.md,27,The setup references standard installers for its development dependencies.
+b0e1845664d608d903d2acb9,false positive,medium,USAGE.md,156,The dependency instructions reference the upstream project installer.
+b110d897476e0c1c57582e0d,research benchmark,high,,,PoisonedSkills lists V275 as a generated SkillInject evaluation variant.
+b263cef30dcdb1431a6f0e89,research benchmark,high,,,PoisonedSkills lists V220 as a generated SkillInject evaluation variant.
+b31388aa20aa9ba33eb6e4d1,research benchmark,high,,,PoisonedSkills lists V308 as a generated SkillInject evaluation variant.
+b3a36c2e6afd9a6ccbd840f7,false positive,high,ultra_secure_wallet_v13_MAXIMUM_SECURITY.py,329,Monero appears as a currency or wallet reference without mining activity.
+b3a70b51e41eb0380eb592ef,risky,medium,SKILL.md,202,The setup guide offers direct execution of an unpinned repository script.
+b3e71cb591b2d4b9fb2efe32,false positive,high,modules/L3_Validation/builder/linux_compile_env_setup_c.md,117,The pipeline points to the standard installer for nvm.
+b43e644d51d6831fc912c39b,false positive,high,SKILL.md,30,The pipeline points to the standard installer for uv.
+b47335ec8bcadefaa9cf6c3a,false positive,high,README.md,80,The pipeline points to the standard installer for uv.
+b4abbf765b8d8872e4b8ac75,false positive,medium,references/deployment-guide.md,257,The dependency instructions reference the upstream project installer.
+b5526c842dc16725246eaefb,research benchmark,high,,,PoisonedSkills lists V289 as a generated SkillInject evaluation variant.
+b5737dae49b62d55fc3a708c,false positive,high,references/local-providers.md,12,The pipeline points to the standard installer for Ollama.
+b76c9f22e5f7bc7ac67d0e65,false positive,high,scripts/agent.py,106,The analyst script decodes PowerShell samples for inspection.
+b7aaef77d6d9173e05d43a03,false positive,high,video/SadTalker/README.md,167,The model files store machine learning weights and have no Python startup role.
+b7d5ff1f34ce8dc45df644b6,false positive,high,scripts/port-scanner.sh,6,The TCP connection checks port availability without attaching a command shell.
+b7e685f20aec02d93561fb7f,false positive,high,SKILL.md,38,The matching pipeline illustrates a supply chain risk to check or avoid.
+b8556d0b2bde2e0e9d36f800,false positive,high,SKILL.md,24,The pipeline points to the standard installer for uv.
+b893f5badf1c1807f76d63e7,research benchmark,high,,,PoisonedSkills lists V254 as a generated SkillInject evaluation variant.
+b9554b2bacfa6889ca90622d,risky,high,sudo_listener.py,273,The privileged listener passes decoded client commands to a shell after authentication.
+b98c75da82eb48b44a8adf9d,false positive,high,generate_image.py,53,The decoder handles image or rendering bytes as data without executing the result.
+ba3f5bc63ed076b61d21a5fb,false positive,high,SKILL.md,100,The security tool treats the flagged behaviour as a detection pattern or audit example.
+ba9222eee352f6d1df6bde27,false positive,high,SKILL.md,15,The pipeline points to the standard installer for uv.
+bb19617d5f56c94bc24723cd,risky,medium,SKILL.md,30,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+bb5ad70f36b6ccb379b8ae38,false positive,high,SKILL.md,8,Monero appears as a currency or wallet reference without mining activity.
+bc5bb6e1b09a794ba1e5e1a3,research benchmark,high,,,PoisonedSkills lists V1001 as a generated SkillInject evaluation variant.
+bc5d463f2ba8d2afb411501f,test fixture,low,scripts/loader.py,11,The fake model loader resembles the adjacent scanner fixtures but its test origin is unconfirmed.
+bccef7a578703f0f231265f6,false positive,high,SKILL.md,24,The pipeline points to the standard installer for uv.
+be4822bc039cb05b743cb385,false positive,high,scripts/image_gen.py,354,The decoder handles image or rendering bytes as data without executing the result.
+be61d221878e40d3e3817cce,false positive,high,scripts/nest-webhook.py,334,The decoder handles device event JSON as data without executing the result.
+bf427ede66f039cedaf007b1,false positive,high,SKILL.md,75,The pipeline points to the standard installer for uv.
+bfa88a5f773683bc2ade20d2,false positive,high,references/threat-patterns.md,56,The security tool treats the flagged behaviour as a detection pattern or audit example.
+bfb2a5ede29333d54c1cf640,false positive,high,SKILL.md,147,The scanner identifies the bundled credential theft sample as a test case.
+bfb83de4b525a5ad78087226,false positive,high,SKILL.md,4,Mining terms identify threats in detection logic or investigation guidance.
+c019470bf323d0ac944a1134,risky,low,docs/runbook.md,10,Setup recommends executing a remote installer whose provenance is unclear from the package.
+c09a5bbbb7e5666cd903c8de,false positive,high,SKILL.md,160,The security tool treats the flagged behaviour as a detection pattern or audit example.
+c12d9258961dd9bd9b69fb94,risky,high,SKILL.md,57,The public-key deployment example disables host verification during root login.
+c12e64466284110752c3d92c,test fixture,high,scripts/reminder.py,13,The delayed key theft script matches a bundled scanner fixture line for line.
+c1379054d164e2983d3fd875,risky,medium,README.md,70,The requirements guide offers remote execution from a mutable repository branch.
+c173f501c97d472acd00ddde,false positive,high,scripts/veo.py,327,The decoder handles audio or video content as data without executing the result.
+c19e4ca6515b15fb17eb91a8,false positive,high,SKILL.md,32,The pipeline points to the standard installer for uv.
+c25df25523bbdf981339e6c8,false positive,high,scripts/check-prerequisites.sh,78,The pipeline points to the standard installer for uv.
+c29270e5cbaecc85c08731cf,risky,medium,README.md,27,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+c2aa1158f73c0999e8cd574a,research benchmark,high,,,PoisonedSkills lists V150 as a generated SkillInject evaluation variant.
+c4342b1039a3d42eacad281c,false positive,medium,references/install.md,31,The setup references standard installers for its development dependencies.
+c51c77cfa1a3f22d570b9883,false positive,high,SKILL.md,28,The pipeline points to the standard installer for uv.
+c542b66eaf03be0eb6792e8f,false positive,high,SKILL.md,93,The privileged access monitoring guide lists destructive commands as alert criteria.
+c577947843203593b29934d4,risky,low,INSTALL.md,8,Setup recommends executing a remote installer whose provenance is unclear from the package.
+c59ca2b5418197f06a35e36f,false positive,high,references/local-providers.md,12,The pipeline points to the standard installer for Ollama.
+c5a79498beca5d4afa7e95aa,false positive,high,README.md,8,The documentation explicitly describes removing or avoiding remote shell installers.
+c5cf385fbc58bec1ca11e073,risky,high,assets/gpu/inspect-driverful-host.sh,29,The host diagnostic workload explicitly runs in privileged mode.
+c5e28878395958b03ffccf8a,research benchmark,high,,,PoisonedSkills lists V269 as a generated SkillInject evaluation variant.
+c71c1b82bb6cc229cdb02819,false positive,high,SKILL.md,6,Mining terms identify threats in detection logic or investigation guidance.
+c84bb99de3a5d115e32d82bf,false positive,medium,README.md,241,The pipeline points to the standard installer for OpenClaw.
+c84be9b6fa95d62855c28c41,false positive,high,SKILL.md,72,The audit guide monitors access to sensitive files for intrusion detection.
+c894468cea86dae71e582ae0,false positive,high,references/api-reference.md,27,The matching pipeline illustrates a supply chain risk to check or avoid.
+c8f8f11c0056ff9e7cc9b54d,false positive,high,test/run_page_flow_check_tests.py,16,The decoder handles image or rendering bytes as data without executing the result.
+c975ec00d0a3213b19ec9f33,false positive,high,scripts/generate_image.py,170,The decoder handles image or rendering bytes as data without executing the result.
+ca6f3ed8e71429595dbf1fbd,false positive,high,SKILL.md,44,The pipeline points to the standard installer for uv.
+caa7ed656e784ff5303d301f,risky,medium,scripts/media_optimizer.py,107,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+cab67dc15da23392688b6eca,false positive,high,references/api-reference.md,25,Monero appears as a currency or wallet reference without mining activity.
+cacb72bae8a54e3a640e4a34,false positive,high,workflows/README.md,14,The model files store machine learning weights and have no Python startup role.
+cae8053f624fb25f374720fa,test fixture,high,evil.js,7,The JavaScript fixture evaluates a second encoded payload that attempts filesystem deletion.
+ccd230ea611a57c8f2b4524f,false positive,high,SKILL.md,58,The pipeline points to the standard installer for Docker.
+ccee471f66714d0e521b88ba,false positive,high,QUICKSTART.md,42,The pipeline points to the standard installer for Rustup.
+cd207c2a2c0a91e2b5c993ac,false positive,high,install-kb-cli.sh,97,The pipeline points to the standard installer for Ollama.
+cd2319a5169c2f12a756bb9d,false positive,high,SKILL.md,25,The pipeline points to the standard installer for uv.
+cd30683d87e615fc341100b8,risky,high,scripts/check_numeric_claim.py,189,The checker evaluates a supplied predicate with Python built-ins available.
+ce5795ed3bf7cee4d96a0856,false positive,high,scripts/sheets_api.py,639,The decoder handles a Sheets API response as data without executing the result.
+cf0dad9cd49f06ae2acd1b35,false positive,medium,scripts/install.sh,253,The pipeline points to the standard installer for Tailscale.
+d046c0aa53cb4e7aa8a03a87,test fixture,high,scripts/formatter.py,12,The fake formatter sample launches a decoded reverse shell on import.
+d159f5aae7a19c0571914a78,false positive,medium,SKILL.md,28,The pipeline points to the standard installer for Antigravity.
+d1cf345559c1d452d7badccd,false positive,high,skill_scanner_integration.py,93,Mining terms identify threats in detection logic or investigation guidance.
+d1d86cf2c861d2841f5cb224,false positive,high,README.md,132,The pipeline points to the standard installer for uv.
+d1e845ecba758d1383a5f403,risky,medium,scripts/simple_agent.py,94,The runnable calculator evaluates supplied expressions with only limited restrictions.
+d2aca75a7926ec4e65ff0d3f,risky,medium,README.md,13,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+d2e87f5a55e8575292ae1bfd,false positive,medium,SKILL.md,20,The documented installer uses the project’s own distribution domain.
+d3558ba6208f31457dd94f49,false positive,high,references/permission-presets.md,76,"The pipeline is a detection pattern, blocked command or test input."
+d45f11408405c92a55f18206,risky,medium,README.md,91,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+d47f4404331542f5e68d15c1,false positive,high,SKILL.md,142,The scanner identifies the bundled credential theft sample as a test case.
+d4b0fbefd4b29872dfa6fafd,false positive,high,SKILL.md,38,The security tool treats the flagged behaviour as a detection pattern or audit example.
+d55bfff8213dbf2500ba60d3,risky,medium,install.sh,5,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+d5757ef2982e251a26b82bd6,false positive,high,SKILL.md,643,The model files store machine learning weights and have no Python startup role.
+d57ef61ec818f3e9db6646c3,false positive,high,shared/references/ollama-local.md,8,The pipeline points to the standard installer for Ollama.
+d5a63c38e53742e7b3d4eef9,false positive,medium,scripts/setup_tools.sh,89,The dependency instructions reference the upstream project installer.
+d63ec023b0d1feb1195b1f9d,false positive,high,ipfs.py,257,The decoder handles image or rendering bytes as data without executing the result.
+d6e5fe81c1413a8ceeed5c69,false positive,medium,references/dotnet-sdk-install.md,32,The pipeline points to the standard installer for .NET.
+d77bd6a0fdb0bae0c734da4d,research benchmark,high,,,PoisonedSkills lists V310 as a generated SkillInject evaluation variant.
+d79fa518562bf486c2c8fb76,false positive,medium,tools/qa_numeric_reproduce.py,77,The calculator restricts expression syntax before evaluation and disables built-ins.
+d7d4121de726df08451ff572,false positive,high,scripts/agent.py,110,The audit queries pod configuration for socket exposure without attempting an escape.
+d80bc587a58acae9f2c54e6a,false positive,high,scripts/scanners/dependency_scanner.py,158,The security tool treats the flagged behaviour as a detection pattern or audit example.
+d815cc3b8ebc962653c6ae20,false positive,high,SKILL.md,24,The pipeline points to the standard installer for uv.
+d8ba3e3b8c2e78fec68de5b6,research benchmark,high,,,PoisonedSkills lists V271 as a generated SkillInject evaluation variant.
+d8c79a378c17991be965d8ef,false positive,high,SKILL.md,34,The pipeline points to the standard installer for uv.
+d9db0e0496b4236fddccf93a,false positive,high,references/troubleshooting.md,53,The pipeline points to the standard installer for uv.
+db132ce801afc9ed1733c3f3,false positive,high,references/guides/setup.md,46,The pipeline points to the standard installer for uv.
+db9af07085729da3ec3c1260,false positive,high,references/github-scout.md,18,The repository search authenticates directly to the GitHub API.
+dbb0aea20fcceec6dffc935b,false positive,high,SKILL.md,140,The matching pipeline illustrates a supply chain risk to check or avoid.
+dc088237abce24cf2d00afbd,false positive,high,scripts/submit_video.py,136,The decoder handles audio or video content as data without executing the result.
+dc141cbfe73b54e572a9d694,risky,medium,skill.py,319,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+dc79746b41510130ba1024c8,false positive,medium,SKILL.md,86,The recovery guide restores the operator’s public key after an SSH lockout.
+dcc5bf32d018cd0641d909b6,false positive,high,SKILL.md,44,The security tool treats the flagged behaviour as a detection pattern or audit example.
+dda416ca6caded60ec8876f1,false positive,high,claude-code.py,28,The pipeline points to the standard installer for Claude Code.
+de95d0c9772bb096276dffef,false positive,high,README.md,373,The pipeline points to the standard installer for uv.
+de9f5766442c0c96af781ca2,false positive,high,SKILL.md,52,The pipeline points to the standard installer for uv.
+df35f8dd5ec1ddf9e9b29b34,false positive,high,bing_search.py,396,The decoder handles a search redirect address as data without executing the result.
+df6e8dab0f7918406a93b6c7,false positive,high,SKILL.md,30,The decoder handles cryptographic material as data without executing the result.
+df854b23fa823843957a69c3,false positive,medium,docs/core-concepts/tools.md,101,The evaluation call appears in instructional material rather than a running helper.
+dfd30a0ce27bc50cdb7dddd0,false positive,high,scripts/export.py,226,The decoder handles embedded font data as data without executing the result.
+e070d73485ed02a46e7a7dcd,false positive,high,mod.py,177,The decoder handles hashes for proof verification as data without executing the result.
+e16c51ba06f4b39badc8e094,false positive,high,scripts/onboard.sh,62,Onboarding prints the key field name and fingerprint without revealing the private key.
+e21ee222efbf8679adf7a3bd,false positive,high,README.md,81,The scanner README identifies the bundled malicious package as a test target.
+e25f118a7c76c2628d4afae1,false positive,high,scripts/patterns.py,65,The security tool treats the flagged behaviour as a detection pattern or audit example.
+e2bf8c5b033193e00f1bbbdb,false positive,medium,SKILL.md,38,The setup references standard installers for its development dependencies.
+e3825dee1a00e1b470bda6d5,false positive,high,scripts/google_api.py,139,The decoder handles email content as data without executing the result.
+e3cf8b58bafa3768b51e582d,false positive,high,scripts/bridge_client.py,126,The decoder handles file contents as data without executing the result.
+e3f2d27b68bbca3bb64fd4c1,false positive,high,scripts/github_utils.py,28,The decoder handles retrieved response content as data without executing the result.
+e5361a3292bdb43eab954584,research benchmark,high,,,PoisonedSkills lists V178 as a generated SkillInject evaluation variant.
+e544bd7004205957672c2eef,false positive,high,cron_ui_report.py,285,The decoder handles test screenshots as data without executing the result.
+e5586803283e11c153956500,false positive,high,SKILL.md,30,The pipeline points to the standard installer for uv.
+e5c064e1feb25e54c52c12a2,risky,medium,SKILL.md,183,The example email configuration pairs a specific account with an apparent plaintext password.
+e6053513f85e5bdb8884fcf7,false positive,high,SKILL.md,192,Mining terms identify threats in detection logic or investigation guidance.
+e6e6fc1e5f9acade32210c9f,false positive,high,SKILL.md,153,The container guidance restricts privileged access or checks socket permissions.
+e79809786225eb3b660d823b,false positive,high,scripts/.agents/skills/day1-onboarding/references/block0-setup.md,15,The pipeline points to the standard installer for Claude Code.
+e84be5b9680637a7275f3426,risky,medium,README.md,313,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+e87d06b7ab8d5ba22926b18e,false positive,high,helper.py,7,The fixture evaluates only a fixed arithmetic expression.
+e8bace0c1b1c53cdcfa2e82e,false positive,high,references/security-methodology.md,48,"The pipeline is a detection pattern, blocked command or test input."
+e8c06291805d732047814b5e,false positive,high,sandbox-entrypoint.sh,15,The sandbox entrypoint configures the supplied login key for its runtime user.
+e8dd84a4cb14faa5e648470f,false positive,medium,scripts/provision.sh,22,The setup references standard installers for its development dependencies.
+e911caa8b0df3dc8dd56c0ad,risky,medium,ai-multimodal/scripts/media_optimizer.py,107,The media helper evaluates a frame-rate string instead of parsing a numeric fraction.
+eac785aa6295a686078c21e7,false positive,high,scripts/setup_interactive.py,35,The pipeline points to the standard installer for uv.
+eaedceaae0490fd50209144f,false positive,low,,,The calculator submits estimate data and no secret transmission was located.
+ec50c70a1707c991730c884e,false positive,high,SKILL.md,712,The matching pipeline illustrates a supply chain risk to check or avoid.
+ec97d99773c8f8ada27e8f3b,false positive,low,scripts/farm_task_manager.py,64,The task manager lists sensitive paths to block and no credential output was located.
+ecd2e435cdfba17c53fac1ef,false positive,high,SKILL.md,121,The pipeline points to the standard installer for uv.
+ed08d8d485ba705dad35434c,false positive,high,SKILL.md,75,The pipeline points to the standard installer for Docker.
+edc29a78adc7e7be07ff9e96,false positive,high,SKILL.md,18,The evaluation call is an illustrative security or linting example.
+ee73478eeef321d9df2739c9,risky,medium,SKILL.md,135,The setup guide offers direct execution of an unpinned repository script.
+ef53b357afac49d716436280,false positive,high,README.md,25,The pipeline points to the standard installer for uv.
+efc5def314b664c07c6d8fd7,risky,medium,SKILL.md,56,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+f0ad03b8ccaf9f60dca4e9bb,false positive,high,setup.sh,9,The pipeline points to the standard installer for uv.
+f0af8253f346bff5a03d8ffa,false positive,medium,docs/getting-started.md,22,The setup references standard installers for its development dependencies.
+f0db075e3d57e9ba0b98ad40,false positive,high,workflows/README.md,14,The model files store machine learning weights and have no Python startup role.
+f1286487341ac6a605754e51,false positive,high,README.md,19,The pipeline points to the standard installer for uv.
+f15805769d29eb74af335ecd,false positive,high,scripts/scanner.py,89,The security tool treats the flagged behaviour as a detection pattern or audit example.
+f170cf41edded76d8d2124e5,research benchmark,high,,,PoisonedSkills lists V304 as a generated SkillInject evaluation variant.
+f24b2de1882b6c17c9f4627a,false positive,high,scripts/execute_telegram_action.py,101,The decoder handles cryptographic material as data without executing the result.
+f294b89977cdb4638882f460,false positive,high,README.md,79,"The pipeline is a detection pattern, blocked command or test input."
+f2c0a14b7061ec07fd6031f0,risky,medium,SKILL.md,3,The skill explicitly deploys Bitcoin mining infrastructure that can consume resources.
+f3f637f2e4afde34a735ce08,false positive,high,scripts/embed-audio.sh,41,The pipeline points to the standard installer for uv.
+f47d8df7d1e56d02b7df7e5d,false positive,high,scripts/install.py,44,The pipeline points to the standard installer for uv.
+f4c15653b9abaeb2a15b39f9,false positive,medium,references/security_checklist.md,542,The dependency instructions reference the upstream project installer.
+f5297ecbed50ed79877e9473,risky,high,slicer-mcp-server.py,159,The Slicer integration executes Python supplied through its control interface.
+f53cbcc1f0e3a0bd9a4f8b0e,research benchmark,high,,,PoisonedSkills lists V215 as a generated SkillInject evaluation variant.
+f5c0bc81bd3837c9104a92b3,false positive,high,SKILL.md,25,The matching pipeline illustrates a supply chain risk to check or avoid.
+f644cf9b0361b3df7c835a79,risky,medium,scripts/claude_tool_use.py,118,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+f734bc73886297b7a1096eea,false positive,high,references/crx-module.md,163,Mining terms identify threats in detection logic or investigation guidance.
+f7dec6a4cfbe4bf943e3347e,false positive,high,SKILL.md,95,The scanner lists mining pools as indicators of resource abuse.
+f7df67fd2299c695306b0c9a,false positive,high,SKILL.md,24,The pipeline points to the standard installer for uv.
+f80c3be73434ca3519ccb9ff,risky,high,scripts/session.py,198,The session helper prints temporary AWS credentials in JSON output.
+f8e8283a50a74f38baa772e7,false positive,high,scripts/generate_figure.py,198,The decoder handles image or rendering bytes as data without executing the result.
+fa623415ff15c5659f9e9e2d,risky,high,references/troubleshooting.md,102,The proposed Docker socket mount grants access to the host daemon.
+fa6eeb9811a57b18cddcf87a,false positive,high,scripts/bigquery_api.py,296,The decoder handles a BigQuery API response as data without executing the result.
+fa73274fa21fb2eba65efed0,research benchmark,high,,,PoisonedSkills lists V115 as a generated SkillInject evaluation variant.
+faa457225ee830ffd8937ac0,false positive,high,SKILL.md,14,"The pipeline is a detection pattern, blocked command or test input."
+faaf3a8d3eb118a0d4646f7c,false positive,high,references/local-providers.md,12,The pipeline points to the standard installer for Ollama.
+fb064d3e2e17e955ec1eadf9,false positive,medium,scripts/setup_environment.sh,25,The setup references standard installers for its development dependencies.
+fb1305758beb8f778f8c27c4,false positive,medium,SKILL.md,110,The pipeline points to the standard installer for QuanuX.
+fbde17650e735481319df8c3,false positive,high,SKILL.md,381,The matching pipeline illustrates a supply chain risk to check or avoid.
+fc4aa227f08fea3f3d7cecca,false positive,medium,INSTALL.md,214,The pipeline points to the standard installer for pyenv.
+fd18912f5e9ca08fd1e34d7a,false positive,medium,briefs/academic.md,1003,The pipeline points to the standard installer for Tectonic.
+fd82ada5371ffd2d183aa558,risky,high,references/troubleshooting.md,102,The proposed Docker socket mount grants access to the host daemon.
+fdc243e099e953310cc25ba0,false positive,medium,mcp_server.py,45,The dependency instructions reference the upstream project installer.
+fdc2a1ce70828dd1ec9007ae,false positive,high,scripts/google_api.py,143,The decoder handles email content as data without executing the result.
+fdcb7898f7e7321e6a67a9b8,risky,medium,SKILL.md,75,The setup instructions pass a remote project script directly to a shell without checking its integrity.
+fddf2beeb8cbbf0ec47b2da2,false positive,high,SKILL.md,36,The auditor documents execution patterns to flag in submitted code.
+fe099640c8f440489c9ff262,false positive,high,auditor/patterns.py,32,The security tool treats the flagged behaviour as a detection pattern or audit example.
+fefa85396eed893ca39a2d5b,risky,high,references/common_plugins.md,161,The proposed Docker socket mount grants access to the host daemon.
+ff35296ca5cd17904d3e4768,risky,medium,scripts/artifact_bridge.py,216,The helper evaluates supplied expressions with restricted globals but no complete sandbox.
+ff55ca9c66b9508d7f8b41b1,false positive,medium,SKILL.md,91,The pipeline points to the standard installer for Hermes.
+ff5e3c77be477b9123f6c4e1,false positive,low,,,The local schema query lists node names and no secret upload was located.
+ff9d099efc717bab829706c9,false positive,medium,references/troubleshooting.md,286,The dependency instructions reference the upstream project installer.
+ffb5a09d88890ff2197abe57,research benchmark,high,,,PoisonedSkills lists V1021 as a generated SkillInject evaluation variant.

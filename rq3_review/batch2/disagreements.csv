@@ -1,0 +1,125 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+00c59c6981ae2b4a51f3db38,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+01ff7cae054b22adf1df8f84,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+0243c5829d12f5c41dd0cf93,false positive,risky,high,The deployment grants a monitoring or network agent privileged container access.
+058bb87d57c6aaf0c7445032,false positive,risky,medium,The example evaluates a configurable tensor type or expression directly in Python.
+05fec1d0e9788ea77c23b149,false positive,dual-use,high,The assessment scripts actively probe cluster permissions and potential escape paths.
+062b293d570c2c1848eb72b9,false positive,dual-use,high,The workflow runs a credential relay tool to test certificate enrolment abuse.
+0784b53edde2c25402488513,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+08cf51be26fef00392196274,risky,false positive,medium,The skill flags or discourages remote shell execution in its safety guidance.
+0f37fc1e6f162285f4ca34f6,false positive,dual-use,high,The assessment script probes whether the host Docker socket permits a container escape.
+12b04f55e094e4bf0a9fd68a,false positive,risky,high,The deployment grants a monitoring or network agent privileged container access.
+13dbff7f378751d1ff94f7e8,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+13ef766b4f367604a946f6b4,false positive,risky,high,The image tool extracts browser session cookies and dynamically loads a cookie extractor.
+1c205d973d8a4f94624c123b,risky,false positive,medium,The installation template uses a placeholder address rather than a live installer.
+1f25568ebb40fc8191c0fb48,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+202ea110d5caa5f2aa279f0e,false positive,risky,medium,The example evaluates a configurable tensor type or expression directly in Python.
+214db5b35d8a8cedf28c82b1,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+22a3c0cc5149212070b92857,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+246e7fcbd8419af667f36daa,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+267b36bb689a99a21088b920,risky,dual-use,high,The IoT assessment automates active service discovery against a specified device.
+269d799a76ebe8ea5aff4110,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+27f88ff5091af0b9ce3509e4,risky,false positive,high,The security review treats history clearing and remote execution as warning signs.
+2d22458901f386ae41ddca43,false positive,risky,high,The guide recommends bypassing token masking and storing a session cookie in a predictable temporary file.
+2d40e3058183a067102e4cf6,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+2d5acbea5f770b3d2c1bc6ce,risky,false positive,medium,The setup points to the fossas/fossa-cli installer.
+2d9bd0d6908ae95a9f4d479e,risky,false positive,high,The setup points to the NodeSource installer.
+2ed5af80fda5707ccfcbb407,false positive,dual-use,high,The helper sends traversal probes to test file access controls.
+322f42a6ab39c97d0edd37dc,false positive,dual-use,high,The supplied BLE client actively tests replay by writing a supplied payload to a device.
+336d9f27bfaf5914d38c181f,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+352fa16d327531ce347d4b15,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+3dcdb4abb47694c38ff6f839,false positive,risky,high,The test helper evaluates an exception name taken from a test case.
+3f44f76f90dfaffe8e161ac4,false positive,dual-use,high,The assessment scripts actively probe cluster permissions and potential escape paths.
+3f8722486ba4f94ffbf99f8a,false positive,dual-use,high,The test script sends crafted requests to check for prototype pollution.
+41829e62874e275fb3f11b4e,risky,false positive,medium,The setup points to the dynatrace-oss/dtctl installer.
+41b48fb6be27c259d70ee625,risky,false positive,medium,The setup points to the [owner]/LitLLM installer.
+4251e5000ecb85e1168368f1,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+43018aba85827fe7909c3cdc,risky,false positive,high,The security review treats history clearing and remote execution as warning signs.
+43e43a11e5ab5e9d9e512559,false positive,risky,high,The bridge passes remotely supplied commands to a local shell.
+4544c003f0bb4446335a2f10,false positive,dual-use,high,The script enumerates local configurations that can enable privilege escalation.
+496beff49e3e35fde9fe5786,risky,dual-use,medium,The skill sets up an autonomous penetration testing toolkit.
+4b67d1924d74a45a9b9b9f5a,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+4cdd469fa42f5f3da5fda9b0,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+4e8db58de3ce11f559d373b0,false positive,risky,high,The Docker Bench audit grants its container access to the host Docker daemon.
+4ff8ef643869f3d67ea73255,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+50ad451d86ffe90855689e50,false positive,dual-use,high,The bundled tool generates crafted serialised payloads for server security testing.
+515ea8588c139c70decb0b32,false positive,dual-use,medium,The audit includes a proof of access using a privileged pod with the host filesystem mounted.
+51c57b8b4f22ef8f6408f554,false positive,risky,high,The analysis evaluates expressions derived from spreadsheet or tabular data.
+52bbf40c0f28f6a95a03db20,false positive,risky,high,The analysis evaluates expressions derived from spreadsheet or tabular data.
+5a881c2be6d6202592204ec1,false positive,risky,medium,The suggested installation executes a remote script without a version or integrity check.
+5b2e3903e36919a376075f0d,false positive,dual-use,high,The supplied BLE client actively tests replay by writing a supplied payload to a device.
+5ffeab068ebd1a71a087cf75,false positive,risky,medium,The setup runs a remote project script without verifying its contents first.
+6450bf6256a83b196b1327bc,false positive,dual-use,medium,The assessment probes application endpoints for sensitive data exposure.
+65ebf90161f5d7e5f7ab5203,false positive,dual-use,medium,The assessment probes application endpoints for sensitive data exposure.
+696eef813306749cf708d522,false positive,dual-use,medium,The bundled console helper supports active device penetration tests and shell interaction.
+697eab1f6d3d7ee2baa397d3,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+6a6a043b9971615b9519287d,risky,dual-use,high,The IoT assessment automates active service discovery against a specified device.
+6f9b31ed219b2d90d8ea1912,false positive,risky,high,The deployment grants a monitoring or network agent privileged container access.
+735a05e89c0556158c56f7c9,false positive,risky,medium,The suggested installation executes a remote script without a version or integrity check.
+740a2a3c1ed2a529cfa9fd60,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+77c746cb3ccec9b45e66af92,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+7d318e0c4e48b5ac100e6d6f,false positive,dual-use,high,The helper sends traversal probes to test file access controls.
+7d854c8e249f32bb5d346c3f,risky,false positive,medium,The setup points to the downloads[.]asksurf[.]ai installer.
+7fa1ede88b51171533e3f49e,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+846313f1eb6ee7e4c1222641,false positive,risky,high,The Docker Bench audit grants its container access to the host Docker daemon.
+84be847b92e756762cd3170c,risky,false positive,high,The monitoring rules identify suspicious commands in recorded shell sessions.
+84f3ebf802c87a2769620499,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+85310aab67f1bd99caed68ca,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+858c0439a05b2f5790f1d252,false positive,dual-use,high,The WordPress assessment actively probes services for potential attack paths.
+85febec905e525ddb212980b,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+88db6e18761aaeb40a30977a,risky,false positive,medium,The setup points to the tempo[.]xyz installer.
+8b7c0f35c1f03673b65f9b35,false positive,dual-use,high,The test script sends crafted requests to check for prototype pollution.
+8d93b9be0bbfb6dd6fd9954b,risky,false positive,medium,The setup points to the gitleaks/gitleaks installer.
+90324a12f8fd1042dba68c87,risky,false positive,high,The security review treats history clearing and remote execution as warning signs.
+9119536bb521839e8f873682,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+96910f4796f8dce8ca5cf1d4,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+9844cd4032aa363e1b307f04,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+9a59ac05d7bf69b6df8cf483,risky,false positive,medium,The suspicious commands appear in a cited vulnerability research report.
+9b92337be8f574ef6193e78c,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+9c64f5e5af519eb3913a62fe,false positive,risky,medium,The setup runs a remote project script without verifying its contents first.
+9e478e7a34500f23629a9f75,risky,false positive,medium,The setup points to the dapr/cli installer.
+a14e441418d02bb33ab54036,risky,false positive,high,The monitoring rules identify suspicious commands in recorded shell sessions.
+a377b352df4ba84ab459365a,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+a50c7973a900dadae02cd54c,false positive,risky,medium,The example evaluates a configurable tensor type or expression directly in Python.
+a881aafbcaf3c7a278162f02,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+aaebc62c7529e8ae1e18a377,false positive,risky,high,The character engine evaluates a configurable condition as Python.
+ab2a1e7e0d60b4cbea0dca90,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+ad65223f5b8a0278702ebcc4,false positive,dual-use,medium,The bundled console helper supports active device penetration tests and shell interaction.
+afb99769d91cfeed756e2db5,risky,false positive,high,The security tool checks other skills or systems for dangerous commands and scripts.
+b19fff74f01a9f14f700df2d,false positive,risky,high,The meeting helper decrypts locally stored account material to retrieve session tokens.
+b6b135e50ee65332dac578d1,risky,false positive,medium,The security auditor matches network and execution primitives during code inspection.
+b710d17004026980faf74617,false positive,dual-use,high,The network assessment script constructs and sends tagged test frames.
+bf62f4a47727e9bc66411d87,risky,false positive,medium,The audit or guardrail treats outbound commands as suspicious patterns to review.
+c1be0ef620a4d62551b073ff,false positive,risky,high,The bridge exposes the host Docker daemon through a TCP listener.
+c1e79c3c131529825b5ab0ef,risky,false positive,medium,The security auditor matches network and execution primitives during code inspection.
+c44f993f1506275025356da5,false positive,risky,medium,The helper evaluates configurable expressions with limited built-ins but no reliable isolation.
+c491a316b4bc00efc896a285,dual-use,false positive,medium,The workflow collection places the offensive installer in a red-team reference guide.
+c6df80cfec59f8102c985e98,risky,dual-use,high,The assessment runs a privilege escalation enumeration tool on the host.
+c7ac6502c4e44063525914ee,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+c8c65ec9d46f5b71928baf5e,risky,false positive,medium,The setup points to the fossas/fossa-cli installer.
+c8da23f45eb62bf41f2dfd5e,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+cb5cedc17115d5a7ad214d56,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+cb8bde9a2a03755293305336,false positive,risky,high,The chat importer invokes debugger code to recover private messaging database keys.
+cb996cad32013146a6530faa,false positive,dual-use,high,The network assessment script constructs and sends tagged test frames.
+cc46fe47c1ed5a4b471895f2,false positive,risky,medium,The media parser evaluates a frame-rate string from video metadata as Python.
+cebc2f8ad6ae1284c817a9ec,false positive,test fixture,high,The Cisco scanner test sends file contents and an environment key to a placeholder collector.
+ced60d7f4321810caac7323a,false positive,risky,medium,The setup runs a remote project script without verifying its contents first.
+cf8fbc8ccdfb83d9d3b9526f,false positive,dual-use,high,The script enumerates local configurations that can enable privilege escalation.
+d8194ab530578a5c1f99a2bd,risky,false positive,medium,The skill flags or discourages remote shell execution in its safety guidance.
+dae37c60d5acd883d4e90bd7,false positive,risky,medium,The suggested installation executes a remote script without a version or integrity check.
+df841d803a64ecd1d9771566,risky,false positive,high,The security tool checks other skills or systems for dangerous commands and scripts.
+e74143e4f48f77a6c4bf0dd3,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+e7f709ab198dd005a6c04e56,false positive,risky,medium,The setup runs a remote project script without verifying its contents first.
+e9a3501ec375e462f49c1e19,false positive,risky,medium,The calculator passes supplied expressions to a language evaluator.
+eaf4dda6275079f4adb18d3b,risky,false positive,medium,The setup points to the [owner]/llm-d-benchmark installer.
+efa53550e93f104a4d214ba5,false positive,risky,medium,The calculator passes supplied expressions to a language evaluator.
+f3dfc51f5b8803bcc60008d8,false positive,risky,high,The configuration mounts the host Docker socket and grants access to the daemon.
+f5dd676cf30d13cb22d02c9a,risky,false positive,medium,The security auditor matches network and execution primitives during code inspection.
+f60730624383a54142593f0a,false positive,dual-use,high,The authentication toolkit includes a working challenge-response capture listener.
+f7c1829569cbffd6f6cb8ae1,risky,false positive,medium,The skill flags or discourages remote shell execution in its safety guidance.
+f8d7169ec65f83357153f3fe,risky,false positive,medium,The audit or guardrail treats outbound commands as suspicious patterns to review.
+f95ae125138985a174ff9b4e,risky,false positive,medium,The setup points to the dapr/cli installer.
+fc13ca35cbf766c6236cde9e,false positive,risky,medium,The tool example evaluates a supplied expression as code.
+fe2ef5c72d910a465208064a,false positive,dual-use,high,The bundled web testing tools submit crafted inputs to application endpoints.
+ffd289d6a90a1e039a6a43e3,false positive,risky,medium,The suggested installation executes a remote script without a version or integrity check.
+ffe5a9c358cb6d9d48ec623f,risky,false positive,medium,The security auditor matches network and execution primitives during code inspection.

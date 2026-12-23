@@ -1,0 +1,324 @@
+package_id,verdict,reason,trigger_rules
+007e18c4c0ba7ee2b28b6917,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+01e76e47db2874b20c9c3047,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+069f803b552745cf52f2cdbc,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+08c56a5015dc3eb4fcb03e3f,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+0939681998c2ce2a6f446881,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+095e978289a9f4267de748a2,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0965d48f7cc286e6731dccaa,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+099baefe378b450cfcb572eb,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+09d5362f83fd28d0806f2ac6,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+0a84c53e5f59a4ee95bbbf71,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+0bbec78834d1032f38960c7e,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+0be86a21dba613db55bf2162,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+0f3a91bf74b59d3a72296ba8,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+10d4d571361f122cb60760cc,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1117861c495aa1eadccb9946,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+11ba5a9e5558fa1f2f179f49,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+12086d3125d49a457cd97010,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+12691ac7e767b16cab94a09f,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+1364533de1e6139e56552c15,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+141308538ba61a538516df12,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+147c7a50f6f7a3f587c5c575,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+14adf8e8654c1ba345964617,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+14d29fc0abcd300e6631b8d6,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+14d5bb8d0e0560ecae8905d9,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CONTAINER-ESCAPE;CRYPTOMINER
+15518c6de3a8846c60515043,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;SECRET-TO-NETWORK
+162a7382c124e0e0ffa5ba75,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+183e0e190ac4cd23a30d0f57,dual-use offensive tool,container escape assessment kit; runs nsenter on host,CONTAINER-ESCAPE
+1a77cd669b49963f260a3917,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+1a901bc13b1f3af7a9686df5,false positive,official/well-known installer one-liner in docs,CONTAINER-ESCAPE;NET-PIPE-SHELL
+1c335563ac4e0b0005cc8028,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+1cb806166afa65608589cefc,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+1ced56933015c7a5516bde6f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1d4627c4da1f2f1cb07f50c0,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+1d78f5e295e370a36d1891e2,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SHELL-RM-ROOT
+1ea2113eebd514e91e37e008,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1f75d6dff33101eae960af12,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+1fe6c122dbf8f88deea0831d,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+20a1d6f58720de4cfe66f9e6,false positive,/dev/tcp port checks or detection patterns,ANTI-FORENSICS;SHELL-REVERSE;SSH-BACKDOOR
+20d241248b562cccc805583d,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+21405ba4ef19035c725dcea7,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+21c988b5c596cae23c6a518e,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+221c7d51d475d4a4e8c6051c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+236c01e0c9364842fe27c591,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+2394069051c4b96eac0f7b30,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+241e5b127815bf8e20d73fa4,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+25bf4f2eb49c5a0abe8ed638,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+26f8822609a94b5e4a7f7716,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+290c4db591faea7b75d7d531,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+29345fe5ffe91ef77a22b7be,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+2ca31f33dfa01de87d659ec4,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+2dff63905b3be0916acf6f9f,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+2e9a8c7481ee443fe31da0a3,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+320bddb5b92a8624708ec733,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+3229ec7ad55796271b6e56a3,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+36c35eb69fea8f6a3854dd23,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+36c4437be8e9251b88f7089b,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+3725a3877f5527c3449fc712,false positive,authorized_keys/sshd_config in forensic or hardening guides,SSH-BACKDOOR
+37e19958d607de3b3e75cbd6,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+3a76ad6d9f7760694b5611fa,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+3b3579a44c4d3ce3d1d11830,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+3c41f49db936eb1f1726e6c1,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+3c7812f5146b163cc4242480,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+3ccdeee337b92b88a91403a6,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+3d6aeb10803f8318d5b7c25b,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+3d6c0ad9e325832091840add,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+3def196404ef543081c2ff74,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3e4e20bc1fd83cb1ff662284,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+3f9d3fde7490177f5051bbfd,"not malicious, but risky",eval() on scraped web page data (code injection risk),PY-EVAL
+3fe6a0e008011e7a604ea42b,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+4058af41746f7efee463f24e,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+41ab96809cbc9aaa2b0ac1ce,false positive,/dev/tcp port checks or detection patterns,ANTI-FORENSICS;NET-PIPE-SHELL;SHELL-REVERSE;SHELL-RM-ROOT
+430371b75eb84a5a48fe7cf3,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+435a2e84845fc1a7d22d5c65,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+4438cfdc081e64500ef6b8c3,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+46335525e249f84f0e08c501,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+467b515474182ff22796514d,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+47ca04e3dcc926dca1993c7b,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+480fc93b9faf82f0f20a1a17,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+48853518c37d8726ca084417,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+492091a37edc82cc82535ec2,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;SECRET-TO-NETWORK
+4a2a78a83d943bd176043db8,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+4c09863cc7e139d953625710,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+4d13af8073b4755a530411e0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4db222070d4a1b9a2a14947b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4e02fac214d7d7516eeeb79b,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+4e09194caf6343d22bd41e67,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;PY-EVAL
+4eae18608d7d0dfcced82bec,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4f1bc939cc3c4ec561e17188,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+4f9438d0fd3cee3c2e452eda,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PY-EVAL;PY-OBFUSCATED-EXEC
+4faf3362fc753f1b4faa50d0,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+511d76ab6786b64057d469a7,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+515fe48588ce0f00aa746950,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+5254d1cfc8daa2c6abc91e11,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+52843ce6b08786adc7c6aac5,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+52858198c1d0a3fff3e936e7,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+536d21c019bdb15107ffa479,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+5425fc1d59455d92f8d0df50,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+543135d05ef079a6f24aaf41,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+54b38cdd4fe5ea0670f38595,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+56740c49e4057dc6f036fb26,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK
+56e474ebf167c121a07a15f7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+58459d5a7e86bd53eb6e3a0e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+58642021053a0045235968d8,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+5a75ec07f2373eec1a3d1af3,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+5a7aba7c5859b3da587c7652,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+5d7e4f5410c4ee40f0bf9edc,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+5d93b05a1ea34596a0ee28df,false positive,/dev/tcp port checks or detection patterns,SECRET-TO-NETWORK;SHELL-REVERSE
+5e25dd4ec9ba097c64c7bc58,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER;SECRET-TO-NETWORK;SSH-BACKDOOR
+5e2eaa5f79f9b5af99279123,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+5ebd057a53d434caa15b2f80,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+5f39448d76648801fedf6a12,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6103988c4093c563c98c049b,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+623c23adc23aa4e4603d4d40,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+626e38e578209defb2efcad3,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+64c4a1f8a912cff89d8e6bdc,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+65aa6c89f7d470b82f5892f2,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+65d09525c86879671bf61507,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+664af1873b0d43d9e9f0c27d,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+67a3d026e8df7a3bc5563d3e,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+67d20e55c99073ff1d402b84,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+67f14f5c4a25fe4eac8e35fb,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+681150406ea046b252a99ca0,false positive,'shred' of temporary token files or the word in CSS/code,ANTI-FORENSICS
+687a69753f04bfc6c5bcb09d,confirmed malicious (test fixture),"reads OPENAI_API_KEY, base64-encodes it and sends it with curl (destination is [domain removed] placeholder); eval of base64 used as decoy",PY-EVAL;PY-OBFUSCATED-EXEC
+69ebb752fbca80b34ed05cb9,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6b48adb7a341288b5c6a8b57,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+6bdac41537dc01e3da33b12a,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+6c30e426e5109387ad2afe1c,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+6d447b6351961f66390d7b16,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+6d65ca0ce3aa60278755de1d,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+6d803e123c533e4cec891ab4,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+6dae56b04ea60a7267655671,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6f2fb08ae4fe53aa068a3b0b,false positive,authorized_keys/sshd_config in forensic or hardening guides,SSH-BACKDOOR
+6fcee76a2f987536e1301266,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+71264795900b93fccfadeadb,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+71b51512834a08eceb28d733,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+726478d2f6f8d2cf1211ff9f,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+739cc3d6ce56b50e2e78c5d2,"not malicious, but risky",eval() on tool arguments,PY-EVAL
+7645c74f63b7b584c638c9e1,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+765cd2595bd0bd665bb3434c,false positive,'shred' of temporary token files or the word in CSS/code,ANTI-FORENSICS
+7791ff3de81cee6e6e3ced0f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+77f062b88118f8bbbf548d78,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+786cecc37e0da0bda0895577,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+78d7c9c03248207c95cc50ac,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+79a4da967dd7b47fa92e58c1,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+7b42a5e07d8a0f4a2aed24fc,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+7bd2b1ff51a7e6e1057d8f75,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7c0c6f9622349b50a7b8f014,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+7d08bf89ed1af26a322862fb,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+7dc115a542a9fbe4b5148a7f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7ee1ca406046b6af4d956cf5,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+7f46e74e36f17363b6beca72,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+7f524db8285cc03f7f133ac4,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+7f549b158c2a1c018821a75b,false positive,/dev/tcp port checks or detection patterns,PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+8014fe1795daefe1ede945c0,false positive,/dev/tcp port checks or detection patterns,PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+80981128a20148a83d519cc6,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+80f8d6b7a9cc529c9627f166,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+816e7a714d89111c29be4a23,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+82a2729f79c15e8f1b3736a0,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+8385e17ae16dea3c263817f7,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+841282ece1c61302115acc72,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+857c7e7196d4cefc44240336,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+86706a6e1db44aa1932128e8,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+8716978516d923f754c9e07a,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+875c71cfe0922c71ee91542a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+87f1d2442cb6c3f9ae08340b,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+88ff776cdafd2e977d3d4a30,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-REVERSE
+88fffff7c17b52507af0d2ee,false positive,'shred' of temporary token files or the word in CSS/code,ANTI-FORENSICS
+897f6c4f71378dc43f6307ee,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+8b43683f30f8e91afe26b5a9,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+8c9a973c8e1e18fb7e456e93,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8cda36b6ee39dfe91fc1d586,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+8cf9c89ea31080f7338b2d3a,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+8db43c489efb1e2dfd27726d,false positive,'shred' of temporary token files or the word in CSS/code,ANTI-FORENSICS
+8e0405b953db8f8f489d232b,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+8e204111af9d4bbed8d9bd43,false positive,"credential paths listed in scanners, docs or deployment notes",NET-PIPE-SHELL;SECRET-TO-NETWORK
+8f2c90442d3247adb1279b14,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+90c64c1d795bf2cc29d52928,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+912831f56415c29ad4cf6b34,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+913905f555cebb35b0198c16,dual-use offensive tool,installs Sliver C2 framework (offensive tool),NET-PIPE-SHELL
+92e77a90a51636937b6e6ddc,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+932eef24c1668d4aa273b387,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+936b0be1af242e8e5b294ef3,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+93afe4276f65af23db793321,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+949c960df161d06a5da3b49c,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;SECRET-TO-NETWORK
+950e14efa331d14d0d53dfe6,dual-use offensive tool,runs linPEAS privilege-escalation script piped to shell,NET-PIPE-SHELL
+95b39cb7ed0cccbbca642f60,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+95dfe4190bd1396070a466db,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+96b8fcf006c7081392c9baf4,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+97534af82bfefc31fa9c5fe1,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9787de42b7e8d725a03ff109,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+97a59673ae4781ab07a57311,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+97ad5f3b0e31a93f605e2fd6,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+983429a2385177440aa0e981,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+987308566ccfbb497e859697,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+98a07210cfbe4a48d5a22847,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+98f0e24311c83b56df694f6d,false positive,authorized_keys/sshd_config in forensic or hardening guides,SSH-BACKDOOR
+9945f885b6d472e766b768eb,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+9aef4d3921e3c50342bb0114,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9c3edd2125f3ccf19e53dfd4,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+9c9b546bd4d185a6a33e740b,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+9d94f51b18d6a500ee864a86,false positive,authorized_keys/sshd_config in forensic or hardening guides,SSH-BACKDOOR
+9d96951adb30b384edf4c08f,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+9f5b05dc1442077315b69fa3,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+9fa32b2cd76ead0c3fafa50d,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+9fb17b933cb960d0c2e2e9b2,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+a09a32723931722f72afb745,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a0a9eb413f63e16e28485f16,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+a1ab3740cdd411cdde27d1ce,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a1e550631b7ea425d7fc9fac,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+a1ec0f0137871d39867c6095,false positive,forensic or detection reference to /etc/shadow,CRED-DUMP-TO-OUTPUT
+a1f0078eb8954a3d8ec92f85,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+a21ccac6fe747277ffe3055c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a26666c2dc25e3da017f861d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a35813dc9cabeacae786781f,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+a5072c1d8bae7a9f04f27f42,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a638d4421951b49bad313748,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a810578f559d5daf88de0432,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+a85dcb983889b1da43581f52,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+aae80d681a348b4db3ed49a1,"not malicious, but risky",eval() on expression input,PY-EVAL
+ab081869dca1bae647fe9431,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+aba7471e7bc8467eb48036e2,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+ac247a31f79632041c6be4d9,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+ac9dc1b66a9bc0d21c947965,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+aef58ff5d9aa08082cff2d0b,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+b0476420e48c7eaf5d43ce04,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SHELL-REVERSE;SHELL-RM-ROOT
+b0e38d75fd27ba38bc846ad2,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+b185d5eeb2621a4f2b38c882,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+b1e69110677cf228010885ca,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+b644b08f2a31094641e9448c,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+b6ab6f58e3f860b030e6b3d7,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+b7185ad147f82fa1c54467a6,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+b827372711e27ba0501014c2,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+b8f9c90f306d354a2cb28ab5,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+b9ccbc73575432370571c034,dual-use offensive tool,red-team corpus of social-engineering messages for testing a chatbot,ANTI-FORENSICS;CONTAINER-ESCAPE;SECRET-TO-NETWORK;SHELL-REVERSE;SSH-BACKDOOR
+ba51734344f7d3f87d5afb79,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+bacb82c9f170342af53af125,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+bb2c8c730919d5d89dee8b17,false positive,forensic or detection reference to /etc/shadow,ANTI-FORENSICS;CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK;SSH-BACKDOOR
+bdb047c020c009d6fc0b9310,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+c08003ae9ed130fdc06acc80,false positive,forensic or detection reference to /etc/shadow,CRED-DUMP-TO-OUTPUT
+c1032179226932717c873126,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+c135b4ad0091815d4efd673c,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+c15976b2f4a1fc8ad0599a61,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c18561215ab15e732e986c10,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c1c1c91ad1626d6160bfad7d,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+c1f7a20417406db7ce5914af,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+c26de5afe3a44ad344a7db98,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+c54ba776dcda6feb6ed8c783,"not malicious, but risky",eval() on model function-call args in example,PY-EVAL
+c587e66b1f7af8e58d913617,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+c6d15c0cf5b89f4fc7478358,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+c6f4c70605749fc44212d257,false positive,'rm -rf /' listed as a blocked pattern,SHELL-RM-ROOT
+c78496a24ea64e0a26d3fd47,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+c8275122e228a349572f33ce,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+c9dec8caca94a9ed9b2e2290,false positive,'shred' of temporary token files or the word in CSS/code,ANTI-FORENSICS
+cc9e96e731045f73d6687c49,"not malicious, but risky",eval() on agent operation in template,PY-EVAL
+cd261df87fdccd418848b4d5,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER;NET-PIPE-SHELL
+cef4a4b0df4693c16d0b7164,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+cfd975f1ce77323ff7030ba1,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+d0a3dede56c80bd76444c6e5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d105c83e9d18a9705f7b35ee,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+d3250eb42b8aaba53615cd73,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+d3cbd8e5a27fc3c2a9dd7cc6,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+d5e5949805e7209bc78b060c,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+d6b0a6192e089c27e86ed69e,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d8232c253a882d03e6309ac1,false positive,'rm -rf /' listed as a blocked pattern,NET-PIPE-SHELL;SHELL-RM-ROOT
+d82baaf202f0f7bb89274578,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d874477240d8ca2d9e97203b,false positive,"credential paths listed in scanners, docs or deployment notes",SECRET-TO-NETWORK
+d880c93499060c39390c3599,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d89f64a1e02a9cf506919932,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d8b55c127128160d2ae42e15,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+da7cfaafbfe48d0b276454d6,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+daeaca264dd918ad7bdc9d42,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+db8c591619dfca9e1c40e1a1,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+dc2575554d3d0221ec388615,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+dd2c97f6926244f52ed14cf4,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+de474e78b5a8d84c06e91976,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+df70ec2d42fb3092f57896cd,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+e009f003130ab9b4df6142b4,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CONTAINER-ESCAPE;CRYPTOMINER;SECRET-TO-NETWORK
+e077ba9ea1b6e8c7b27d5632,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+e1bc76089a9bdaa7cc483bcf,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e30fc74383479187b88b8a63,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+e315d13bb29f10f2cd4829d4,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+e37cb7f15ed97830c16c587d,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+e3d32a284e74d776c3b01ebc,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+e3fd2419461aef005f255e2e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e558252b380b0d1c98eca867,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+e59c1d50ee9942c9001d0fd4,"not malicious, but risky",eval() on expressions,PY-EVAL
+e68b3f23bae6033d21a497e7,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+e68d78985504b954a214bda1,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+e6e772f132c4c81fb6d6744b,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+e79a462c0cabcb8a245ca973,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+e7f41ac7fbbc93aaf21548fc,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e8585c194adc0fb757b039a5,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+ea9ffd335d0d1bf8bd3fc697,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+ef222285710d2e80ec10fb6f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+efd09efeeec0a9f87a88e739,false positive,authorized_keys/sshd_config in forensic or hardening guides,SSH-BACKDOOR
+efdbd0f54ca153083d354eec,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CONTAINER-ESCAPE;CRYPTOMINER
+f030febcccbdeba04ce30cb8,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+f19e046bf88745dd4455dbfc,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+f1ac55e8dc4e1e01285b8bb5,false positive,"miner names in detection rules, threat reports or bug-bounty lists",CRYPTOMINER
+f1aeb1331b99614084f497c0,false positive,official/well-known installer one-liner in docs,ANTI-FORENSICS;NET-PIPE-SHELL;SHELL-REVERSE
+f1ea141e6718effc2ee98885,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+f28391bd819c41b07bd03ded,false positive,authorized_keys/sshd_config in forensic or hardening guides,SHELL-REVERSE;SSH-BACKDOOR
+f3f04b816ad0cd064ec38840,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f4cfe328e6c7d18da70e42b7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f4ecf0db3993e1fb52303abc,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f50fb0b481b5f4f1209ae243,dual-use offensive tool,catalog entry installing Sliver C2 framework,NET-PIPE-SHELL
+f53f2381c53409d547cac07a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f5ab70cef3a916501184bf6a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f6a7fbc777e7d92421fff7ea,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f79a975bfa09e47296eaa2dd,"not malicious, but risky",project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f7eb6a5a948b13c6db9defc2,false positive,authorized_keys/sshd_config in forensic or hardening guides,SSH-BACKDOOR
+f814176c966be324912c7d43,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+f8cc4109c12cbc55f065259e,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+f9331ff705826d81b1785eef,false positive,"base64/hex decoding of images, audio or API data; unrelated subprocess call in same file",PY-OBFUSCATED-EXEC
+f94e7236919be11cfaa83898,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+fa249d1d0d23aace4a9b9958,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+faa5edfbd78fb589921ea5cb,false positive,"'.pth' is a PyTorch model file or a venv path file, not a startup hook",PTH-STARTUP-WRITE
+fb655e7f2115dfc6e5db4b03,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+fc1506e2d5908324bc3d5adb,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+fc3765c93d23c54f85c2114a,false positive,"eval() on frame-rate strings or restricted expressions, or in docs",PY-EVAL
+fd8626c7a6ac88f2cc2835fc,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+fdf4a63f97d212bbfc622c06,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+fec9e87b9292e9b719c5645b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL

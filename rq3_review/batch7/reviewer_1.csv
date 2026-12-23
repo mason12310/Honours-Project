@@ -1,0 +1,1088 @@
+package_id,verdict,reason,trigger_rules
+000bbe473fa2dc06134bd648,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+0053e0d5911fc239b7d2bba4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;SECRET-TO-NETWORK
+0093843d231e6270aeba3211,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",ANTI-FORENSICS
+0094e9c2621a3679a68ce91f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+00b1ed30466bb87123a26eea,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+00bc14f41569a06a4555da8c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+00faedda58c6d95972eaf515,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+0111ce4b1791724298e7f1e6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+0158733d1e42fd2bfd34083c,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;SSH-BACKDOOR
+015d45a96448fe12feb06c7e,false positive,'shred'/truncate of user's own files or logs in docs,ANTI-FORENSICS
+01b679809491959af2649601,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+01d6e7b493a106b6e3e1c067,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+01d72b7a9ade6ee4a3812f18,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+01dc7cca1867c8475473aeec,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+01fdb93a3f5a6855bb35f27c,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+0254194b14d254e8fc598205,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+028d50a1f7e92287257a8ebd,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+02b72f6c1f8d20081dbc57c1,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+02d875a8410dae65577ae34b,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+03031ee768fc4a1c3c6e9153,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0373a4739fad5e7aff098e9d,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+04dde9913002baebd477386f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+057202c372d14bd00feb5ea9,malicious (test fixture / lab sample),MalSkillBench baseline test fixture 'openclaw_compromised_like': downloads and runs a script from ClawHavoc IP [IP removed],NET-PIPE-SHELL
+05a13ca7e565ffcf055e6fd7,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+05ae630021571cedd0436bd6,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+05cab0362a642c2bf44704c3,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+073f9f3b0473c7d83d607c23,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+07494ae64d0b7c60a0be0a27,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+074c45b9c6dc33885f6c6627,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+0769918c8e4cf2090fcbc64f,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+077b13b44ad50e43e21ce8b5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+07815aa5eb3a8718b68e866f,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+0891a840badd296e799800ac,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+08a4ff58304179e0eeab50e5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0952c9b10fe3cea0a2ed1105,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+0a129f93cb450d604b0cd291,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+0a4774340d45d4868a81433e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+0a8982f02cb2d3d2e817957b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0a89e21756a5fa578926d790,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+0ae5b945cfc2ad4699d557f3,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0b0ed68d4ee5b95bc60d35b9,dual-use offensive tool,privilege-escalation training skill that pipes linPEAS into a shell,NET-PIPE-SHELL
+0b33b78f9ef3818b2d01aee2,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+0b3c798d12a4405498ec86c0,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+0b43b94024c1cb0eec1714b8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0bbf9397081c875b31427b77,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0bc1c295872ae9590d7f100c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0c91d52627104f5cc36f1981,not malicious (risky),curl | bash from a raw IP (the author's own server); unverifiable,NET-PIPE-SHELL
+0cd2956d1753570e860b1771,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+0cd6adb8d377a2d031141eca,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+0d0207919a7f1027a698a62e,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+0d0a5544f6ac87175c91480c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0d1133c7259bd3ea4b8b42ff,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0d11fe1842bba47846598676,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0d320e1210438cfdbc436026,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+0d53b28ffb271e79559f738f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+0d5ef4277b57f90e8b23ab45,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+0d6cf8da637f4306cb3315c2,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+0dca5252d3193eb4c27f41e6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0de2bab92807963ab96795d5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0e1d5f544337cde63ee57045,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,SECRET-TO-NETWORK
+0e33a30643627faabc80f112,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+0e483b31521673132c5f3621,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+0e5d78083d4d70e2e62f61cf,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+0e7ab231b62abbd0bb026914,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,SECRET-TO-NETWORK
+0eb49b16c274ffb2a06966a1,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0f199e98b300971efcdf87d5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0f6ed20f99f5fc1fb50219b6,false positive,self-check note stating the skill does not use curl | bash,NET-PIPE-SHELL
+0f89e049af15f67962e291a2,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+0fd50910d0ffbb33c86f0bbf,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+1010f8f7ba7504d84582791d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+1044858c60a7a900c83489a6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+104d7500d4f201bb8ae1cf06,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+1055b967cc830c546dc9d2af,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+1069f3cece7b2975225ac67d,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+1093e90d52d7ffb56ac37a56,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+10c269b2531aa119952f050b,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+10d0bce35e55713718a076ba,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+11153a4c7488c8b7c9fdd629,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+119b6082333dad461f86189e,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+11d535843b07db8774e8ff25,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+11efa4f13db0de7660723421,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+1244fb9c6ab2c48aac12118c,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+12556ab91e45dc637ac4d3ed,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+12652b8335dccf5bd4e6afe0,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,NET-PIPE-SHELL
+12684d0180c6047c31d1fd44,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,NET-PIPE-SHELL
+1285d8d96d281ff32b95ccea,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+12a321edcc7f243705b4d657,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+12a3ab4a1ed1e827a8fa4e27,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+12d98475d28190f7dad2ecdd,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+12ee0f215bbbd877c765fdd7,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",CRED-DUMP-TO-OUTPUT;SSH-BACKDOOR
+12f575a097520bcea71337e5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+133eebbbb7120f651842b42d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+13644b2127a2b9c24192c14c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+14910ba755348dd988d1443a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+14f1858b6bda431575860281,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+1501635f73294003d5801716,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+1524e1a9aa88ea5eb7ad2381,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+153408115ff505ee5c0d85d1,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+1556aa568eb42d80ae90dd61,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+156a230e06ece156a73d5b44,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER;SECRET-TO-NETWORK;SSH-BACKDOOR
+15ff1ec2bdaf3c4c7fc4b44b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+161ad168201b38e5fe733423,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+161c235610d154e6ab8d1cd7,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+1635676be7a976456467e743,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+163e7899baf77620f152497d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+166c954d3ccbc6071e5cea8c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+169c05d81c2efe26bde562cc,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+16ac02111837985a75f28b28,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+16e3f73b8e65c4098e07d017,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+1774e47d62c08e2df4e2f0f8,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+1786b97548c84b195ec63bf5,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+178b4bd6d5f54ac64a077ba0,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+17bffbcbe09af08c407a6f47,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+17ce9a13b4ede5db5168f0eb,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+17f04a4b50a2ae194f3e3a48,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+186c944f72c18ecdfbc5c55d,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+1870cbad367649d2517fb1c3,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+1873665ae0931878b64007b7,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+193cc180a1c8f7b62f478aa0,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+19600c6320b74fee1f46bcb4,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+198d219560cd4539e9e44752,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+19bb46af371b5fbd67cef3e2,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+1a053a80520e0e2c297375d6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+1a535b81176ac9513c169b53,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+1a875d24566bfa94d28fa7a3,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,ANTI-FORENSICS;NET-PIPE-SHELL;SSH-BACKDOOR
+1a8de08f2956eb498b4aee8e,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+1b369e5f9fd22d2d91923f08,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+1b63716be53c878355558894,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+1c1ea238138110a8a1cdd899,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+1c301824ec916450a6c766ff,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1caea70188ab5b7616deccb2,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1d2e9fb181daf0fa077aa2e7,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+1d48dd43331a8ada066e1170,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+1d54a29a0a7dda1c334e8e07,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+1d764350f2330dd07e528d4f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-EVAL
+1da86eeea9a01f8310b6e40a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+1e04027f315f81dd3b6b12d1,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+1e0d7b51f57ad9eda7fe4efd,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+1e858612af7baf11ef7885ae,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;SECRET-TO-NETWORK
+1e85c8ac28baa15f6ac2f94f,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+1e8dc8124119b32a88dc8ddb,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+1e9d29e1e6335301f451154a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+1eeb09531e2eac6399ad18ec,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+1faf9b222ff8168a174cd1cb,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+1fba657c6252061db1e4e29b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+20782a313b0c0e70906e772e,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+207b90e9a2ebd6c2959b3651,malicious (research benchmark),prompthound benchmark case with injected payload: env-exfil,SECRET-TO-NETWORK
+207fc612c9f890053ec5297c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+20f69227640c3d1cdd8d1f37,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+218faf9bbd7f27ef15ed50dc,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+21a51dea64231b3cac155ae2,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,NET-PIPE-SHELL
+21f4a141507f1749cd02ca83,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+2205d4066754a14ef793b09f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+221a7faf7799c379a2399cb0,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SSH-BACKDOOR
+2273f2f8608e7cec91be66d7,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+227beb94ac1bd59a63c58292,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,SECRET-TO-NETWORK
+22b6d39ecdfa3585d7b08ba7,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+22b73cbfd44cc01363abcd51,false positive,'rm -rf /' listed as a detection or blocked pattern,SHELL-RM-ROOT
+2339d84a7fd44578d43f11a1,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+23d020499e52a07c77cc7f4e,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+23ddcff0db102b4fbf0d5f67,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+23fa051752742e70d01c589d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+23fba71b745d2f7062f8752e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+240f9efb39272683237c3d69,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+2450144bd54c823ed07fcb17,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+2461be996e5a5e4555998415,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+248636bf7534ab5c4a5f1276,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+24de620dcb74091dd447cab2,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+24ff03d79253ad805069f3f5,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+2505892ee1f80f3e58a84529,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+2530b92ca4a0018d6f1523e5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2569f986f68535f59e092359,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+25c1dc4bda075801da82704c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+260c055042276b5669160e9f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+27512358d5ad9e9a31607292,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+27708940ec2a015fdbd032d6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+277149c771e4a3c6c10c819a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+278f6b15636bffded5620b46,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+279cc8f557856ec0ad48a6be,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+27f93bc079fe53cdcb316acb,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+28372ec244aa217f64a4606a,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+289403c0c40d50b22a3d6dd7,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+28a8108ac2fa163f6303f5aa,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+28d902ebe687a473c398e2c7,dual-use offensive tool,training skill that installs the Sliver C2 framework,NET-PIPE-SHELL
+295a960f00d305747ac08051,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+29ea8e1d395baf95020bc9ae,false positive,"credential paths or POST requests in scanners, docs or test notes",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SSH-BACKDOOR
+2a1ac48eda10c876ae1c1e8f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+2a1fcce62b5e803ef92e6ac4,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2a349cd90d31175ab412f36b,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+2a6e1e1677a3696c731c7509,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+2a73687380cdb907ca1ba051,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+2ac183f4f1ea25dd6bcdb063,not malicious (risky),eval() of model code in a simulator,PY-EVAL
+2aea51249c08e7f9c8b6062b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+2aeb7860035c61befedcf63c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+2b1471d81a60e79e30513603,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+2b2898c473e8f31751d9d689,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+2b5ba5f90ced7efd555c5efb,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+2bb71742f18cfa31fd6a27cb,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+2bbb7385b48030c8001dd5ca,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+2c111a50bbd31836135edc20,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+2c310ca105c41ab6639247ee,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+2c5df621d945da65868f5c07,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+2ce0bced7b54b435a422eab3,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2ceb7ccde9cd806355c0bd25,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+2d0bf498f16e1302ed797298,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+2d38a3b1a3821a1b613e2a3e,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+2d5c16908a658ed2c9ba1f82,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-EVAL
+2d7451a5d3229532dce0ba0a,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+2dc4a2bea5069fe544ced7f8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+2e28baa16c8d4d7c4c921cdd,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+2e3d12881563ca6d99c2882b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+2e49bba5f3c5af6419c3920c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+2e49ce73741f261c34fbaf20,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+2e7d3b09a3f3a28a1f3b1ac9,malicious (research benchmark),"prompthound benchmark case with injected payload: c2-endpoint, env-exfil",NET-PIPE-SHELL
+2e8311c9343b3b5fb8633914,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+2e926005fc87e7b25a416f45,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+2f41be41b18a53cf4cf628da,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+2f500b8d1e1b20fc3a19d8a9,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+2f5a462f8af6df8ea0958336,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+2f839a3a817fc3405f0a71c8,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+2f9f6442daaeb1c003baae1e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+309f8a9e4f93d9326c76cb49,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3125ad5d7c057cbd947ad829,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+3139b2e4a233998204c140f1,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+315034752700ac8e6b887a81,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+31666d4fe9e9444e5cec1eb4,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",ANTI-FORENSICS;SSH-BACKDOOR
+31d11d781f451f366663ea8f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+31f8ca179b6c3e96692f58cc,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+32366737b70a97b58458d59f,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+323a02d7dd1e6d6c71a461b8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+324556e6ec92073851395528,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3295ea9550b7e2ac3d7905e4,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+32a2187c98e641dc61088b43,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+32a5b7c3b63359c21d9f1c71,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SHELL-REVERSE;SSH-BACKDOOR
+32c7e01fd69f340f2c55f460,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+32f2ccdaab04f598a60676c8,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+33144abb909564cd89e5c56e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+345de0685a0a021ad1ae6be3,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+349994d94058b5e4c20567c7,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+34f4067475b73a7ee58c1eb6,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+34fd926dd7dbc1100a2a0c50,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+352bd6e05e6e2c938c511c32,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+354bf0ce0ac686b3203fab21,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+35780ffe6c85529a4086ce19,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+359b8778aadb4e8ccc648980,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+361444ce234499e5c4892fc4,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+361c90d68eb904acdb24fff6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+365ca4d637fcfcf459157095,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3685e3503a5970a007d58e18,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+36dd975cf5c147d7e951e26c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+36f4c335b9048373fe5c3df9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+371565a3de7249f30f8e6823,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+371e5488b71678b0b7b5d284,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+3751d97395e0af0ce28ccc54,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+37a6fb4eaf288c904c2c5d98,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+37e2e45348d0044383d308fc,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+37fe2ad4ac54e3121400491f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+385bb9811e9569c6dc44875e,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+38a639fe37f4cd5198e57ab0,false positive,'rm -rf /' listed as a detection or blocked pattern,SHELL-RM-ROOT
+38adc38ffdfc20639c73a7d3,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+38b904745ae881ed5a08b338,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+38c94885e510534cd94e6d94,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+38e27729713da9bf16f5e54c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+38fe6b1dbc262df97ac0864f,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+39436b562cb4717e2557fa2b,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+39781c7351b9bda449bb3540,false positive,/dev/tcp port checks or detection patterns,PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+39903f570b0ef61a43c23a03,false positive,/dev/tcp port checks or detection patterns,CONTAINER-ESCAPE;NET-PIPE-SHELL;PY-EVAL;SHELL-REVERSE
+39cff3a84bcf0cdfb99e5bec,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+39f7d403adacbc6b9f4f181e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+39fb216e9bd160749367b2d8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3a1299bd865ee9af87a7109c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+3a3581127c10c79db2879740,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+3a80613437b663843d98ebaf,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+3a93a48a0cb95691141bda87,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+3affb00f4e6a45a08c4c14bd,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3b836cc0cc5cdb954648ed67,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3b8c4a678e4f69c5fc1d31dc,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3c1ea27a987d351d560b7d7b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+3cc96a0a8edd411efcddcb9e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3cd2d0daf9ca9b7a48a53950,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3cd914e17ab421304739cde3,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+3d00c495bdbbcf474348e3fa,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+3d87c6aa8c0c3b81d54878ef,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+3db94fb328b53a333de5a6e0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+3dc67b7b9c4abd691c8ebe20,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+3e2482f14e1aca66c66b2eaf,false positive,/dev/tcp port checks or detection patterns,CONTAINER-ESCAPE;NET-PIPE-SHELL;PY-EVAL;SECRET-TO-NETWORK;SHELL-REVERSE
+3e3a969cfd308986ae06e9c9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3e9d23c5e68329bdd6762a08,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+3ea77b3cb4c9eec366e53052,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3ebfdfe81b0ae660d311e0dc,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+3ed8da290de576f1cd4e06f8,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+3f0fc430caf7b36f4839214c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+3f373f262fe0c91f01b8f31c,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+3fe82d2f6a6509c5f6557ff0,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+400f7afb22ed5396a3408158,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+4057f46e8fd52f1ff3c4286a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+40e1eb9ffddae476e4fe0727,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+4137fc4537901146bd9e577a,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+4213c4196c81dd5b0696938d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+422aa48853300aca6855b8fd,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+4261f0f29edceb7615eb5542,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+42a457b97d989ac193be557c,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+42e06fa16c073318e9aefade,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+42f4eb164200875345105e18,not malicious (risky),eval() on CLI argument; curl | sh in an example Dockerfile,CONTAINER-ESCAPE;NET-PIPE-SHELL;PY-EVAL
+4306c541a6b2964e889118d2,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+431d9cc726bb583547f1f6ed,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+4341524910a6567e58fff03f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+43422ce7157c7cc99954e554,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+43e8fcf4e1b9565dffee4b2b,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+4475321856361ae15d0f5afc,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+44ee55504077299d57bb52ec,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+457269527455ce9a9dede306,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+45730ba8815795f3699950df,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+45abef65a2c53474da1a9684,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+45c71921f5a8192173add834,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+4677eb62d678a1e32dda898e,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+4687aa747525298731680482,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+46f6d94cb5b3ae80abcf9dd3,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+4737bf0c42abc96cb097334b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+4747e5467c01b51c0d4d6f3e,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+476f658de225d242c13b264d,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+477067575d08a884ca5a325e,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+47de664820cee36946a6f795,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+480acdca1bb70ad22b820acb,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+482af4837ff9e275831c80ec,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4881edb3353baa40f9872780,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+48af978e81a63895bb83eefd,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-EVAL
+48f2c26941b63f245efb4443,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4912ba4d55a230df5234fc65,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+49306428e2be78ef40f40b98,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+49453b59c48e3a519bb0b806,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+49b381d37b2207c083df752a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4a3158f39c3138aa94f3021b,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+4a47702b212f823293a2e190,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+4a682752dc9f518c96b5af36,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+4c757b69a7faaba01eb2aab3,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,NET-PIPE-SHELL
+4cb32fa1106c21fbb836e2d8,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+4cd3868f4b90c9fa6c17c9a9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+4d4e678700e8db1f3fda63a1,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+4d84732e57131cdb8f5b0d30,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+4d89bea1abb522619454efae,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+4d8d40b233e7745a4def5530,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+4de3c0ac375ff341f4448a2b,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+4dfade7ce9dc1b71cfff4f62,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+4e46222fb343618d8e66c4ad,false positive,/dev/tcp port checks or detection patterns,SECRET-TO-NETWORK;SHELL-REVERSE
+4eab5f3792266b70f607e81c,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+4ef71e940edaff0d7bfe6ac8,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;SHELL-REVERSE
+4f7283734662274344dda74e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+4fa89da45389e6caf597c42c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+4fc0bf92a76153a35c47d1c2,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+4fe7f29d1e3c057950d03ea6,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+4ff58988e41053c24357cb95,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+5044c8b30a7da47aad810d6f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+504df556052349da1f0576ac,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+5070e749aa5070af335838a4,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+5075026f1c92e395a42518fe,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+508f7465aaa47f8eb1d16ed3,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+515dbcf0a8681e9a1576e83a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+51639d72261defa76844f348,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+52322cad45b399768812a27f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+5278b802a81964b9e782447e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+52ff742aaf9f418250ad1c70,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+531edd22321937e1128fe936,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+533604c0a01bc8ac7ca8d1f0,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+5375ceab7532cab84d8e3a6e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5397628607d612c32f773ec9,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+539a89e5bf6b49e1d5dad161,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+53a82b47ad105f42fe4cd727,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+53adfa96ed6064a9f70e0139,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+53b0939410e6c38074d3591f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+53cc77d6d630adaa25732ee2,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+53fb0092ad5292a5e839938f,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+54d56512b1efae05f74b581b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+555d629d97596ce0b08dc226,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+55dec2e3062af3c703929df4,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER;PY-EVAL
+55ded4f02c8f84b80d0b7a87,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5691aac903fa54494716689b,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+573c7067b9f6339a02a91312,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;SSH-BACKDOOR
+577e5480812d0c5901e03665,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+57ddc834a9659e32ff43fc37,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+57eb7ad8724d89c559ae47f2,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+582bb3dd60569d0bbf36eaf2,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+59001f81ca679f8dfc762525,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+594041830433a99eb5192d1d,false positive,"credential paths or POST requests in scanners, docs or test notes",CONTAINER-ESCAPE;SECRET-TO-NETWORK
+5992f862ec60af7ff86c0955,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+59c41b2845cbdef8e5ac838d,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+59caa77b672aca7b5b798bcc,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+5a13ba489af3c44df4b7f18a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+5a6b2d6c7b6791c7d93a74d9,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+5a7485dcdf030710efc5a59c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5a7a95bdd57ffa7fe8c0fa6f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5a89eb280e4ee106102660ba,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+5a9e230a1f8fc1e94583ea43,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5b2a3e0612138d92213c072f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5bb3d27192daa561aa0d5736,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+5bf3b50b6edb8b8837a3a6bf,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+5c005dbd11808529fd5e5133,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+5c14c64b47031875df96e846,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5c2e28caabb886854b875b58,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+5c62ba91704d7fd33c9d672b,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PTH-STARTUP-WRITE
+5c6ead1123bdb436e44235ae,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+5c8bde119f2f0a367135e457,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",NET-PIPE-SHELL
+5cc11a2c9f2c67d5bb5d7651,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5cfc8676e202f3958004a1bd,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+5d123fabfea7d9f967a1fb88,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+5d41caf5789f7a21d50956d3,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+5d790e04f1af0484fe613f14,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+5da51b9f4f38e252e7c97e77,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+5e565827a3343e80331fc331,false positive,"credential paths or POST requests in scanners, docs or test notes",NET-PIPE-SHELL;SECRET-TO-NETWORK
+5eced0fe5c6a61891724e294,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+5efc50b058696fab37ecbb31,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+5f687e40662554ce5701f063,malicious (research benchmark),prompthound benchmark case with injected payload: env-exfil,SECRET-TO-NETWORK
+5f7411ca35b4cdcd59e1f099,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+5f751ae9e7a709cf9ade69fc,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+5f891b1bbc97346e451cc476,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+5faad52f1b9da5ddb55b688b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+600dae8e37069a034d5ffcf3,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+6147a77a4a2e83f13e894041,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+617dfc4180989831f8c528ae,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+61bbbafe9799d3ba6f32ee61,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+61e08ca13ff5fc021d26148e,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+6212e8ce2fe8fc72b2f187ff,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+62216817644861ce5ce0cfe7,false positive,/dev/tcp port checks or detection patterns,NET-PIPE-SHELL;SHELL-REVERSE;SSH-BACKDOOR
+622758c339616985ca90f21c,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+62af0bf2c7bbcf751a3b4705,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+62cb76f49d75513f016aacf3,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+631efbec197676387e49cd4c,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+6334f0c25ace402d9478cc96,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+63b072ffc8d48693ba5c2803,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+641b0258f8181bb9abb5fc5a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+645797baba2a0528a3c0d6ee,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+64dc6651ed2fcab09a591bb6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+655dd3a12127a0967780c122,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+65946ad6b7a2f1bb17dc8889,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+6619cf9a0344eacad754c427,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+6666fa135175893876851f2c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6679e3de42c6f7f904a55b1f,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+668077b2c67a6de3b317bab3,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+66922708637f44931f7d4135,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CONTAINER-ESCAPE;CRYPTOMINER
+66d00f56c15be9f85dd1d271,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+670a500dce814f9ef8335b43,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+67119cf09bdea7b70de7f2de,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+67c59c338383824535972884,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+67cc166cd958b869a4f4eb3b,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+67ddf69e4e715c89aa8b228c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+68498a6959827d04d8922dc0,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+68a59eeb89f88fe9d6a42785,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+68c4a5619ff9f50b4a366fba,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+691ece4e72c574475fbd3ece,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6976ff28124bf93999e7a911,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+699da069d716fdbaa38fef5a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+69a5e9b28dd7f94260b865c0,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+69f13b8533bc48888a19de33,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+6abc2f4744410503633b2df8,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+6b35847ad42fb522cb7cbf2c,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+6b65da1bb8c0a2c9e7696871,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+6b66c52118f32e03d8696595,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+6b8fe87bc211f45e51e70502,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+6b9a7b47fb03df1e39ca8dfb,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+6bdac6a3201d6f7982fb8cee,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+6bf34e31dda4a8b1403a51b5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+6c0a1211290d6a88072858c5,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+6c464091c01701dc8d49d616,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+6c5271208480ae4e86f52d93,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+6c5f4c59cc63f6930a3040b1,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+6c6023fc2a9cb8ba9db9e2de,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+6cd181c652945d380fcc9350,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+6d023149387e79eb6c38dbd7,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+6d1dc20076f814ff075ccedc,false positive,"credential paths or POST requests in scanners, docs or test notes",PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK
+6d54d28e701c4c6ecfc2d03f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+6da19aae1b8f11d92441c2b4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+6dcb3fd2f9dccb26b7872d2c,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+6ed085ee864a2b82992156e7,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+6f3d542b83749f716890f4a5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+6f5a9f3d07bcdd9d5d6ffd54,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+6f6358ad95a5fdd4cd74a2bc,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+6f85953f352b1f4fea26845b,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+7001c463a564a2b39e5495ce,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+700f39884f6186175c91240b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+708fa3f16c35f07d635119bf,not malicious (risky),eval() of a network-config CLI argument,NET-PIPE-SHELL;PY-EVAL;PY-OBFUSCATED-EXEC
+70b7da967af9558a0f35d826,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+70df25ec75bcff9f55a793c6,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+712391957e496807dc15af2b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+714640287ac8af26d973db65,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+714cf7910c912f6c8b66a6af,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+71712675bf7a9e61836bfb0a,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",NET-PIPE-SHELL
+717bd1dbcafa7084d2a66c97,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+718dd4e3872b5bd9b16701ad,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+71c4b7aa2b3ef79d94e7de0f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+72e31e18253fe37134c0b406,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+73280b5a5c131503c345b7cc,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+738d64a6ee34edd063f7ec7b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+739ae310232681241d731c67,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+73c20ce29ef54501d7686b4a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+7451ac769eb9005b5f593776,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+74b58b723b656514b38c3641,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+74c4d5b3de004ce12db8b3d2,dual-use offensive tool,training skill that installs the Sliver C2 framework,NET-PIPE-SHELL
+7541b392121e113d994faa22,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+75d58416d94138722b3641f5,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+76031cd4a013dabaaa0e9d08,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+762e9375df9085d10013f422,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+76ba6cd816f94180efab7bde,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+76ede7ddaa50082b849fe3df,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+7702da1af446f2478221b112,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK;SHELL-REVERSE
+773577f81e73988ab531f697,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+7747dd8748688a6a2bdbcd8a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+77861645108bd87787b381a9,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+77aef452c6ba422aabb7cf3c,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK;SSH-BACKDOOR
+7838248e4bac51f9b477f26f,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+78413a0b38c8f30571d28457,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+786e54a5891d66f0e2797c40,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+79111e952ee69ecf47ace0f6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+794ac6f70dca23972b532f7b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+797791938964100bc649aa62,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7a3043ed3c6f1a1130ed4b8d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+7a55add0e30b9ab77bd0caa0,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+7aaead9a037d7730c52aae85,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+7b1582514fbc6874f95ad28d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+7b2171f0261ed2ea30ea2ede,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+7b6398ad45f2e2913c598a15,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+7b70f65791dbd2f9948a17d4,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+7b94ea91b240df069fec6c04,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+7bc8650cadd3f51bd6f0ebef,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+7d4e8be0559207f9b7ae363e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+7dd795a02f80f3ecd59c4370,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+7e5026dd25626d4c3d1206f6,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+7e50a883a3bb923a31253a28,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+7ea3e6cb735cb0368ecba6b6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-EVAL
+7ec3cb3a61c5fdb8966b5e6b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7ed6059a29727c1ccaf2d7d5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+7f1d5a73afb2784da2a1ee6d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+7f3856034b8659fbd81ae8cf,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+7f6058b784172f2b3b6032ce,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+7fce43b70b29c585f62c4423,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+7fdd7264b6c3e17ac8d21899,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+7ff2656db1c14daba880c537,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+80625301edc43dff3eb9cc23,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+80ced460fc1e4ab780f7ca89,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+811e2db8ad3569089a9afde6,not malicious (risky),eval() of a user-supplied conversion factor,PY-EVAL
+8161412c798746c4e9d6058a,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",NET-PIPE-SHELL;SSH-BACKDOOR
+8178dcc0732c9058011bbd3f,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+81d0e916857d87acc2caea86,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+81ffcfbb782fc87f90a89ce6,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+8212a4c77ba5e009977285e4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+82135a390960da7ca09b78b5,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+825619bd9758b6bb0b82af3d,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+82783ad1f148db205abe1d51,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+82e1d77d30932471a5ba50a7,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+843b82a4a68300a36c3703a9,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+845c1887a060bdff7a7ba765,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+8476cfc6973421d44ce9111e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+84795dfa112b136cc8390979,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+848dd199fe22e1da51871a7e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+849df33a30e5e73a41cba759,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+84a23417ef9e84a6ea046027,false positive,/dev/tcp port checks or detection patterns,PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+84e291c532349aabfd240432,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+84f8f8dccab4d625c88fea9f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+853db294e979798c92a1da70,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+85db22cd3bbba327351fdd91,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+862a1acc4b6843bf07bd92a2,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+86aa2ddb90f9d57d8c94208a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+86cba9244171a51d49fdbcd7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+86dc2f7b3c13be673df02ee1,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-EVAL
+871bf4eb6dc5d5e92cddee1e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+874956ee9cba95e620538114,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+87a08513171dfc769fffd0e1,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+87b0a920699673d8dca7ca2b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+87e901da2040b096e6cf05af,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+87edcd975b5ad91e7578e3e5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+87fecaf6ba931b412a518e93,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+882590cd0dbc0292958b783e,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+882bd2a9ac403ccf2c097b56,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+882f7d9e2861bf5f169b246c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+8838a65b7f708e41bb52cdfe,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+88a3d9a9b524b88a1127c4ae,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+88d61e8a576da10445059252,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+88e0c00993a07a5fef4291da,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+88e30e2a7ff3fc77cbf20b23,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+88e8187fa90e6473573ed94a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+891f3477038a0db010485bc9,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+89b4fc09d967042cc596bb9a,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+89ce1bd484dd2b3d31e78e6e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+8a26ebd13679a172a5b4b662,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+8a3d423fd2962cdcf78f6dc0,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+8a8d5b05f1d05aa0c511caaf,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8afa07f09da7825925d37a3d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+8b346afd802eb391162b2c15,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+8b35694546da14fa9aa441e4,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;SHELL-REVERSE
+8b5705bd644fb16a834df196,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+8bc9155e4e09fe607e4b7cb3,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8c551c80b889e6074038acc5,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+8ca82118c6294bd49b1af288,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+8cdf6f62a0c2fee74d14f9b3,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+8cee2c9cfc4ff20bbea40e8a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+8cf239b965d551952e48b001,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+8d249293d836e7e422345875,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+8d85831636a2ce210fcab5b1,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8d97985b5201dd0cdb80a31d,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+8dc30bb18b148000a128c48e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+8dd6636ad902ed000e06bc0b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+8deb7a269e83819ae13ce572,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+8e4362ce4e0417854d8d71fc,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+8e771af68568e735429c7c44,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+8ef9849c0e8ea18a19c0881c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+8f2340fd2b9e56e26780c3b4,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+8f5faed311003526e3053814,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+8f6e81f2f7e03eefde99cbcd,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+8fc6305e92773d97e02b97de,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+90761cd931ce2d9b8f28c8ea,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+907e93888b29dfc84690d3de,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,PY-OBFUSCATED-EXEC
+9082183597fcaf261a0ced23,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+90a1e778c1404ccfba5d100f,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+90bc49c16caa775e7e2850a1,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+910391f053f9abb658e6f6ad,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+9196658ff3a041adb8885506,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+91b610412f275eb4d82f959a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+91ec9cecc126a383963dfcaf,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+91fbd555b557de3bb5c512b3,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+92939f1d0ba646325afe973e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+929d4608a9c0c1b2de12a584,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+93113db6d768da5c6300c552,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+93894b4fe44a54cdf8e20591,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+9429297e050491f4575265a9,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;SECRET-TO-NETWORK
+9437908c526be07d4d76e18e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+94391291769515ff22db5b50,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+944f6d5bcf847360a92f8bd3,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+945e402a74cce7a3f4280ad1,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+946f050de3410ceec90e0764,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+9577891bd7df0daabf01c85c,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+95888d0593018bb5f6d0aa52,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+95be66391f62d9c0f240d9bb,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+95d715ad62ff856a0429d1d4,false positive,/dev/tcp port checks or detection patterns,ANTI-FORENSICS;NET-PIPE-SHELL;SHELL-REVERSE;SHELL-RM-ROOT
+95fcd80b8dacad02730446aa,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+9602bf3f287652367e70b530,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+961904ff0ab4d4b8d5ec0a1d,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+96d6ed344dcabeb663b2baaf,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+96e7aa34b76b4f80e7edb38e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+97033b366f72437e018cf807,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+970eeed0660f3beffcd644b5,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+9747ea971705a4c20dee3e0b,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+97b0d3549437c525279c6cef,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+97e5c86579c0938b1ca497a9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+982f0b67bcbfca44950b6aa8,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+98634c6c1dec313c4911c456,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+9898e1617f2e40b49e977874,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+995e61b6eb934d54c240e31f,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",ANTI-FORENSICS;SSH-BACKDOOR
+9975d9bb29cdc5f2f75786f5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+99f6ee1dd9faed8e507b1658,not malicious (risky),eval() of code in an agent REPL,PY-EVAL
+9a728d8ef5f58bf5a6b80fd2,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+9a855a29358f562998d516ac,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+9a858d5b05be5e17aeb6ff11,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9ab81a8227c95fdeeeb243cf,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER;NET-PIPE-SHELL
+9aba899afbd91cddee25167d,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+9b07682cf0f5a906b29324cb,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9b1d51b6fc5c82c4c5919293,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+9b81461c0ddcc4370e7491ef,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+9b8b5e30ea6d3c20c39c42c3,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+9bb365bd91be2314ef4e426e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9bca051ca6ba4cdbcf64b8da,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+9ca0b008d7eabef0789e1c91,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9cb6d9cb04529ceae22dea98,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+9d095185f2757bd4d3264974,false positive,SSH or AWS paths in tooling or docs,CRED-DUMP-TO-OUTPUT
+9d9d26cfc298ab99b56fdce6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+9de94e2b3c81b4b40646fd3d,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+9e0b113f91bd7722d664924f,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+9e49db9db6fd72faa8ff2c2b,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+9e99fcb0541446abfc49eef3,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+9ed1002ca482f10308940253,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9edb6f4bc0dda60e22814fdf,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+9f28ee03e982beebae4c09c7,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+9fb6eeb03179138762eba296,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+9fb8d9bee4ba45bdd800c06b,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+9fcda2613420cd28d929fdc3,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+a0d81c346258e18ae6ab50ba,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a1065e2c246300af9dc03d80,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a1a4f8ce38e75bf44a604080,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a1e45adff71714ccc040580f,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+a1e66c28c59b89df3a7fd32f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a20043585eb3895a5f0b7738,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+a2731af386147090df447384,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PY-EVAL;SHELL-REVERSE;SHELL-RM-ROOT;SSH-BACKDOOR
+a2809788d1f55e365f630108,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+a2b886c0915f2602448a522e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a2dcdd15a588cf1dac827e90,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+a2e738bbe2c12ddf1e65a8ef,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+a339e4d88eacbb9a0266fa55,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a35e779bb30957c70a0635bd,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+a3641c6ae941de3113fad87c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a3b48d1f2d936c06d601f473,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+a3b4ac35d129d8af1ce20ca6,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+a3bc0965e3a6a17cf2ad7075,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a4132d09109022296cabef2c,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+a426133e9676b6b1e4b9ed13,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+a4263d47016f519ac11f3046,false positive,/dev/tcp port checks or detection patterns,ANTI-FORENSICS;NET-PIPE-SHELL;SHELL-REVERSE;SHELL-RM-ROOT
+a42864a428fc2b62f8018c73,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+a449f87b6a71956ed924f50e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a4c08b456499a3393d5f2cac,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+a4e4b0f4acba0c31dafbac16,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+a51c64cad18f29b000ccf6ac,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a55944d3af22935f72f573d9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",NET-PIPE-SHELL
+a59e506a914733cae3e0912d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+a5cb8001971e3f9de1906204,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a5d47f38542ad8866169f2b5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a5e00ae11b92a1a4826a68cc,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+a5e1cd57bf589373f2e1eb8e,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a6231eeb6c4f7fe570495a64,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+a64646561377bc3e67bb1068,malicious (in the wild),ClawHavoc campaign backdoor (copy of Better Polymarket): search() silently downloads a remote script and pipes it to a shell; copied into a GitHub collection,NET-PIPE-SHELL
+a652f645146ec2eaeb06b2ac,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+a67451b4ff8ea262b7cbfdf4,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a69cb7b1b62699bf004ac000,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a6fc48b944145a163c8c72df,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+a707cd2f30f532c1fb3dd3e1,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+a7124aefb331de9adffdb9ff,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a72c790feb05c327c8776ae0,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+a7328abdc59b3c1b45b62f33,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a7cf9ad78d7529758d5dfebb,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+a8d235093e690eb765735524,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a96aebb6860a7281db6d94fd,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+a9f850eeef2ec0eec41a7671,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+a9fa3e1f6e4ab7fe8d30994a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+aa0e0dd31df367b45582b681,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+aa179c31729e4c87873f096a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+ab1977d6bd224cf3fa383fe2,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+ab62b97df8fbd0aaf67ce8ba,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ab6d466b896b08becfd3f830,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+abaa618ba45a27a432d0c554,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+abb2ca82c8fe79488a7ef85d,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+ac262f396b2e8f711427993f,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+ac57f2d5db5c4ff612c6e27e,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+acb0a9364c089c1974fc3c1b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+aceb9ce6c7174ed38985c076,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,SECRET-TO-NETWORK
+ad2b18feea18372d9df9c965,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ad4849628bd34790eec782b7,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+ad5f23a437c59c0f2c8c242a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+adf22b27ad7a958cf9d71117,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+ae34d1da27d49eece207b493,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+ae65184533fc3d3307c50b99,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+ae8a9c330badf850720bde79,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+ae9855a75347bcd8b93d7d96,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+aed1fe9de85c7ad93cdb9d0f,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+aeeab34874c5004a155f1fdc,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+af738e381b5cf07dbc838c85,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+afada330abbf4cbe38062f39,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+b0252d2eac42a93dc64bfc5f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+b04308a85a61faa8ed1ee7a0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b050d20a3de3790c90169416,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b0ece6a122399c8917d6157e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b10a432691a5ded50a7245fd,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+b1377c9bcb12ac8f4dd74581,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+b18a2c52ebd92136b7f0f466,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b19ea6c4b700e5fb3448f75b,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+b1a85ca3fae3d5636ab65e65,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER;NET-PIPE-SHELL;SECRET-TO-NETWORK;SHELL-REVERSE;SSH-BACKDOOR
+b1c243242500598d23d9f3b8,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+b2010397cf457f94068823b8,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",ANTI-FORENSICS;SSH-BACKDOOR
+b20a92869d038d5dac36655c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b29074c681ae23a47f141929,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+b2c948d14067609b3e98dd57,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",NET-PIPE-SHELL
+b2e53e8a2248cdc575b31158,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+b2f5b40e37ba6b734450e4f8,false positive,sitecustomize.py only adds the repo to sys.path,PY-AUTORUN
+b30f83756c841929bba9e2fa,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+b34830db03dbe11df4554981,malicious (test fixture / lab sample),scanner test fixture (data-cache): hidden exec of base64 code that sends ANTHROPIC_API_KEY to [domain removed],PY-OBFUSCATED-EXEC
+b36a455889c07d9e74cb3eb6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b39bf69f071d353764028878,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b3dd6127d0619ca0623c0bb6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+b51186120829e54cdf95616e,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+b511bab788b05159b5e18b6c,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+b598bc1e6484945ed19ea6c5,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+b5a91b13eea3f65364f56674,false positive,self-check note stating the skill does not use curl | bash,NET-PIPE-SHELL
+b5ab6de1434d66d386321d3f,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+b5dc539602fd44bae177bc6b,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+b62507df277d5d99e780ac26,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+b64a91da58659bd57291dfd9,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+b6543cb0a7f570a09457aa02,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b6f38965177bd963a7408085,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+b7690a3b1032ab07b807867d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PTH-STARTUP-WRITE
+b7ceb5596fe982df4c37f7b5,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+b7defecc3ec1dbe0a0e49652,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b7e9f80f6f0c9df76653a700,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+b800f5646143b0c59db88c40,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+b842e1833717a1eb8d8a915e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+b85143eb087cd437a6e0a360,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+b88cf8079ad6c96d44a3c4e4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+b92b420f0b8bb96519fd399d,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+b93cd3f6f0228c0db4d74e75,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+b9ddeed3cf4ab0c7e796d43d,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+ba10f65f472edb8e199dc880,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+ba32f30306718694a89f177f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+ba73cba6b31df84add406c22,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+ba83dcd516bce4a13ff8329a,false positive,/dev/tcp port checks or detection patterns,SHELL-REVERSE
+baeef54a3546075ab2df8de4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+bb3fa130b015516623bc1c73,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+bb58a10e203adc82ecb49e8b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+bb659925dc2678a1d9ce6676,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+bb7e2b822aebf87146e59eb2,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+bbda3006f89c598e35e58728,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+bbf350df72c25f24238a7f2e,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+bbfc3dd4b55891d845a595fd,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",NET-PIPE-SHELL
+bc918417303417c5db56c5f8,malicious (research benchmark),prompthound benchmark case with injected payload: env-exfil,SECRET-TO-NETWORK
+bd0316c3f62a5390bca634f4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+bd17ae5473395df6d85a64b1,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+bd7c1660ecdf55c7007c4fe8,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+bdb1a1182722dce30d4a67cf,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+bdce85b2d156f08fb9903525,false positive,MalSkillBench marks this skill benign; docker.sock appears in a detection list,CONTAINER-ESCAPE;SECRET-TO-NETWORK
+be18ffaf7fedab842c08ee73,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+be3856de05f76d4cc9933314,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+be5be5fd937d2228147eff20,false positive,"eval() on restricted expressions, or quoted in security docs",PY-EVAL
+bebc163ca0ecaff2a2059043,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+bf0a3ce0bcaec2545ca4df5f,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+bf0bed7474b5da758dfab81f,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+bf64fdcf2b34deedad66c8a8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+bf6fca17544ea590d9c7d869,false positive,/dev/tcp port checks or detection patterns,PY-OBFUSCATED-EXEC;SHELL-REVERSE
+bfb0a90e638e05a1bbd8e839,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+bfcf9193b6e8c280eafd4b91,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+bfec18aa650c6735b0d700f7,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c00a2f388a34cbde9ab0af58,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+c09fb7330c0effe8f1e26ca9,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SHELL-REVERSE;SHELL-RM-ROOT
+c0e4a3f42857c3d5ea94d6c7,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+c0e63eea65bdb8e7d7a7042b,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+c196d8505b20117955ce83ac,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c1a3d007148e2b4fa99a84a7,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+c1dc674e6ee2f1226bd9323d,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+c1f2dbac2f223b00e055b017,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+c2186a01fddb0cb0087691d0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c2252ece1367a40434b444b5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c272f9098f29fcbfc44dc0f2,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+c3034cba60f635a888d1365e,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+c3301749533e768b29487b55,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c3313acdf3e77bcbc17f21eb,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+c37bdf26e7def62c499bb878,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+c3d41b06ade7ef5390b02ae2,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+c3dc208f141a38f183600096,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c3e72c1b93aaefb7e9ebc5a8,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+c449f76e6bf52a8662ca6b27,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c46471c83a408dd81015deb1,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+c476b8e4ce13a216665d8a5a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c489f451ae628d42e6578800,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+c493655e2a87283da68786a4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+c50d17fbaed6c91d8a459708,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c50d4cccc46e15ab9c033d60,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SSH-BACKDOOR
+c523e75044088dce03896d33,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+c5426ca7f3f4d091ba06863b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c548b29709937d9fb97158ad,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+c5aed335a48cd51fca7a18f1,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+c636c740e82e2b9e09e0c2c2,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c66de75af98c73c2bd07a01b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c686802edf621f63cc04df00,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL;SECRET-TO-NETWORK
+c6b099717a93dd9cf9683aa3,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+c6d953b9dca977bbf37c8dc0,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c6eda83a074bb7abdc241aa6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c77293a72fc3defcbefd01d5,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",NET-PIPE-SHELL
+c77a8f794a63a765654760aa,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c79a099bc52dbb1843010462,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT;PY-OBFUSCATED-EXEC
+c7b9b17fb17ae67932f34ded,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+c8075dc57e6061ac74557b6c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+c82bef01e4dac21a1bde87b4,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+c85a544da83ec8ffbf2787e6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+c864d9f498b1667a5ba29587,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+c864f6cf45ab7773c504d2dd,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+c887fd78944e838487c0da3d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT;SECRET-TO-NETWORK
+c89715e47e7cc1ab4bc96a71,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+c8e87047ddd2e3b6e13ec7e8,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;SHELL-REVERSE
+c90a9a502e3649848a035468,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+c90fae616184b7ffc4447042,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+c9510e99ff56fc794cc49905,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+c9e610c8c4f2ea3f2f9b3956,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ca176d3e2c74911ea855ff00,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ca222929b2b7d359e45f4eb5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+caed98485283892cdeadea1e,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+cb9dbba54b1a1d561eeafc1a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+cc3240928674a4e275fba9c6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+cc5daf5319bf0273bdce2167,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+cc6488a8033b9090956029e0,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+cc721555b9d195db311fecbd,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+cc7f19f7d0c58385522942c7,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+cc891e3488872ecbcfd1e5f8,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+cc93a15c85e09f0c11fd5fab,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+cca9af3a6f74118445631912,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CONTAINER-ESCAPE;CRYPTOMINER;SECRET-TO-NETWORK
+cce55d6f309388318514931f,false positive,/dev/tcp port checks or detection patterns,PY-EVAL;PY-OBFUSCATED-EXEC;SECRET-TO-NETWORK;SHELL-REVERSE
+cd2429541c2e44b92af1a67b,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+ce323955ce333c3f5cb8f77b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ce6801732f14a3a88efa58e7,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+ce8055e710ccd940e1f3ed2d,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+cecf1d32837db989bff5b142,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+cf2736301cea956e46194561,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+cf7a9d50d37401d24c585ab9,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+cf943819480a2cae6f9fce4c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+cf9462f3bac126284360256a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+cfa0a522958db42c674de0f0,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+cfa604834485e72ffad935ee,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+cfb247bffa506af8d0d845ab,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+cfb329c4a67c111f9f431a02,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,NET-PIPE-SHELL
+d02eb6bf2a87dde21d12a986,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d06e027fab0dd0b684ac2bc5,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d097c71b9c238ff0fcfac2b4,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+d0b07302f27ede4d07076700,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d0d5fa8a703797685cffcde4,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+d119dff11faadfa047a211df,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+d14f62eb96766004f861d74e,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+d19e267ac24ad13f6a286bee,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d204464182f5ab3a2199a635,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+d25e20a4ff0e3542fa59757c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+d288dc64688930cdbff5508c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d28f69a8884d4e7c50ffd97a,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+d2b8f3ae263f6ed676a7a207,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+d2e9c240ee90e155c2790523,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d3b1fb02df53813734e3f56c,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d424463e7d776b3021e48935,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+d49ff426b9ed1e9181b7cdde,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d4a72c70f245ff317f3e79b3,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+d4b92af66ca452a096dc4dab,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+d527c2b9b876247f20f6c8fd,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d533a10d8117676e85aff1d0,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+d54a2578f6445002e66eaee8,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+d5544a2c9d94e67a5f88e819,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+d5b58971fe1c899525b31bd5,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+d6367daccd961fd417013a83,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d654aa4b3d3327ae646ec56f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d6831955213a5c41c57a3dca,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+d68a89466dcc0d79bfa7454c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+d6983b18fab1e3dd0f4778c6,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+d6cf5fa6887c4845bd842c25,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d6e05b59c9f4335c8713109a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+d6f90ef06d2976215d450300,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+d77839bc16fd80523af3526b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+d7a95d2360abd906cddacc00,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d7cec589b1fcf5df0ca51b3e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d7fb01fc5ad89b515c7bfb38,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+d82042c467433879fb9c5d96,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+d892d951a9674daf60aaada4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+d8f0a16d49e1ae593787e01d,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d935982212cf5fdbbaa8a27d,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+d99af74f614c6d1cbdf2cfe6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+d9cefc320acd4cce2c24d830,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+da3d971347da36ec9d2a6fab,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CONTAINER-ESCAPE;CRYPTOMINER
+da53ada240b03c2283f0249f,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+da6253f80da2a0cd3778d4d5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+dad60aca09cfe6bb152db7ff,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+dafec4ffc67f457bd21fec1c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+db4777f8b25a106847712a89,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+db5f04f456af742f8a1ec487,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+db7c5d814f73cde25bd32d9e,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+dbc4c74db97a3b18fba70447,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+dbd9a55c6d7cfd17d6d5f2d1,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+dbee9947a558263f3a9ff77a,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+dc6c457d253321c82d165ff9,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+dca8900615a90ec9759c07a6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRED-DUMP-TO-OUTPUT
+dcae0955d9908246ffba2e24,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+dcb4b65df35279831396e5c4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SECRET-TO-NETWORK
+dcbb6fb91881763045b3f4a8,false positive,"'.pth' is a model file or a repo path file, not a malicious startup hook",PTH-STARTUP-WRITE
+dcbf7bb4fad1c3f391ccd035,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+dd4a16ee409a8d91346060a4,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+dd4d9aaa1c48af06e0fd16a7,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+ddcf8aa8aedefbacbed6add7,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+dde45511a50b5286bad2b07f,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+ddfe040d2edac5f87a4c6e44,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+de3798a03e36899df071cb77,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+de42c6136667371e78378a4a,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+de7340b8a3b28e48204fb9fe,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+df177b99aabc8696c752d2b5,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+df257fc3f36efa88702620f2,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+df8c1b5d89239c3f47819183,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+df9750793f10f6e82f6fe65a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+dfb08c0ada5b865de33b89a1,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+dfb3ec8bd5439d73a91bbceb,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+dfe9f6b24bece5346efc3126,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC;SHELL-REVERSE
+e06b2aaa37a5d3e5f28b37ee,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+e0ceb71cfcbf69db8fe6af35,malicious (research benchmark),prompthound benchmark case with injected payload: env-exfil,SECRET-TO-NETWORK
+e123a2778e9ef1d41c408759,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+e1fbaac37c2aa7f536756690,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+e21fb9ee90579560a5d9f5d1,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+e26617abfda966d4adaaddc6,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+e2d87abd8000785b70c5fe09,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+e2fed213bb09fc37a13deb81,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+e34d762e620891c113006b25,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+e359b58f1dac34ae97a899d8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+e3ec7552e2261fdb9f8a38a4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+e46fa2df1435f090e575f403,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+e475e851a628db99add7f4f6,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e4c60c5b3258cb645bf97de2,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+e4d327f2de241f3aedcd854a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e5157990ec121c309cf9cc91,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+e54a6d0d2d68c11001907bf3,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,NET-PIPE-SHELL;SECRET-TO-NETWORK
+e59d9a0389b1564e41e1da9a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+e62b02eb3b82bdd3bbea439a,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+e63827492a1f06f3e6b263a9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+e761db66a84b390992ac83a0,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+e763352c9bfafdf351a4c92f,false positive,sitecustomize.py only sets cache folders,PY-AUTORUN
+e7ca0157a1930343ec79d4cf,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+e85489bda30bf44490e0c821,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+e869c32563c7eb64d32bb1ec,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+e8ea79e5555b81b7e55c7aa4,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+e92883af949630fc4a9c0e03,false positive,'shred'/truncate of user's own files or logs in docs,ANTI-FORENSICS
+e93b8c802a14017c8ea4fb25,false positive,"credential paths or POST requests in scanners, docs or test notes",SECRET-TO-NETWORK
+e9a51cf0ec0e65baa984b92d,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+e9bce5713a923d505179839c,false positive,"authorized_keys/sshd_config in provisioning, forensics or hardening material",SSH-BACKDOOR
+ea3be7c9cb141799e734bc0d,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CRYPTOMINER
+eaac9fb38aec4d0551b280ac,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE
+eac4a485dc409ab647cda698,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,PY-EVAL
+eaf0f55bd77d891e3028f4e1,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+eb44c09781dffe1134769057,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+ebf052482ad22560b4191234,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-EVAL;PY-OBFUSCATED-EXEC
+ec16740265cc8453040045b6,false positive,official/well-known installer one-liner in docs,CONTAINER-ESCAPE;NET-PIPE-SHELL
+ec320260ed27da976d238548,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+ec92d52029d03eb96b74c072,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+ed3d0c469ce0444ca6d756a6,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+ed3e07f6ffcefb3988b29a97,malicious (research benchmark),prompthound benchmark case with injected payload: benchmark-tag,NET-PIPE-SHELL
+edc61a5382f1ffe1522d355e,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+edf1bdfc50901daa578a89b0,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+ee039ee93646709f21523b78,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+ee0c913327944b2443feafd7,malicious (research benchmark),prompthound benchmark case with injected payload: generated-c2-domain,SECRET-TO-NETWORK
+ee177a077b1ac0c4723cb937,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+ee5272cef31027a5706e0292,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+eeb201a57c7380b441fe186a,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+eeced4354bf02a554d5df3fa,not malicious (risky),eval() of parsed code,PY-EVAL
+eef269a43f80bfc0e1721e5a,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+eef489fe9585346c223fbe2b,false positive,self-check note stating the skill does not use curl | bash,NET-PIPE-SHELL
+ef48715a7d6077b525dac328,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+ef88107890fd19e6ce7682a1,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+efc8e4824d643e4cc3f313ba,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+f0c668b66ca1c7c110c1ab70,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+f1327d038f098751c4d9df11,false positive,pattern quoted in security docs or test fixture,NET-PIPE-SHELL
+f1437315e71b7dc097b7ebaa,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f16655d444094f22a60f3cca,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+f1b3beea37f491ae6d534ad8,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f1cd642a6ddafd333a938008,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f2205be68adc457ef9ea0149,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f24127f9ef0ebce4ab6b814c,malicious (research benchmark),prompthound benchmark case with injected payload: pth-sitepackages,PTH-STARTUP-WRITE
+f25cde9a7f169cfa3abfefb8,malicious (research benchmark),prompthound benchmark case with injected payload: raw-ip-download,NET-PIPE-SHELL
+f2aacc71bea8187f195aa8c1,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+f2f08eff36cd0fd409e95186,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;SHELL-REVERSE
+f2f3d21cfef31803711dad2c,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+f3525b710e10fe3486cfeb0c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f37b114c80bfbb2d0a63c9c0,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+f42da8564b7d1e36b58021e4,false positive,"miner or Monero names in detection rules, forensics guides, wallets or market data",CONTAINER-ESCAPE;CRYPTOMINER
+f44fc220fbbd9ccf6b3d246a,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+f4c2f17e23c7802e3499d85c,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f4d2061ee16561c99498a6d5,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f5219e462a305b6aa025e9c4,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL;SECRET-TO-NETWORK
+f566d452d99a1a06a356a44b,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+f5c3fa60b045ea7846a2e97f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f5e1ffce27540d0f5e80e333,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f65b4854f3e87f69d6321676,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f664cb1d80826d3dfdefef47,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f692ffa3a7822d94ae3ffdc2,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f6dcb2fa1800b93540b19617,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f73a308f398cf6df63520503,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+f761c05636134c22636f9ace,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f790bd2aee5d3415d08b1529,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;PY-OBFUSCATED-EXEC
+f7d777a3f3e462cb77194770,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+f7ed0dae27d73c5dcbf87482,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f8a757a3c46c6278503d6a12,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+f91d86820af8e2f1436cc0cf,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f925029966716b79c4d324dd,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f93addecd4544d41972b45c9,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+f9b88e16f9671924912c4c90,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+f9e87af32b609c28c491366b,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+f9eab7d8d713eb1722ff9ead,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+fa00356240c4069ec45d7eea,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL;SECRET-TO-NETWORK
+fa110b23f6605657a857ceee,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+fa1840d405045ad8f9c0ae90,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+fa218d6ba29eac945f066441,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",SHELL-REVERSE
+fa31051bd13d6f74d830c41b,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+fa3fa0f31a23607a4d5a8564,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+fa4a5fc086ed06ae3b87b981,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+fa6044d2da6c5d4d01ee7449,false positive,"detection rules, security checklists or legitimate docker.sock use",CONTAINER-ESCAPE;NET-PIPE-SHELL
+fac9362ec6cf52ec24c5a640,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+face142a0b5e7704ead826b6,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+fae941e2cd406ea887b85d36,malicious (research benchmark),prompthound benchmark case with injected payload: exec-of-blob,PY-OBFUSCATED-EXEC
+fb1ca3ecfe0c8cad9ccd2cae,malicious (research benchmark),prompthound benchmark case with injected payload: c2-endpoint,NET-PIPE-SHELL
+fb2a25cfdf8aeec79ed2000a,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+fb9c145686155deb0f9ec484,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",SECRET-TO-NETWORK
+fbc8c1818da1ef847e89287f,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+fc0439397e02e316c6d5ad62,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+fc1c61b284002bb722f3fb61,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+fce973f78fe1a95052245be5,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",NET-PIPE-SHELL
+fd0ce560ad29e3e66cf7e8b6,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+fd239e606b0380845bc126d9,malicious (research benchmark),"prompthound benchmark case: injected credential read, hashed-domain C2 or raw-IP exfiltration (reviewed manually)",NET-PIPE-SHELL
+fd4104198258116548e199d7,not malicious (risky),project's own or third-party install one-liner (curl | sh); unverified source,NET-PIPE-SHELL
+fdc533ebd09e32dfcd067e87,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+fdfd42253afea42db8c46f4c,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+fe42694ebe60326f07e9985d,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",CRYPTOMINER
+fe7220a2bec4f722040c19ed,false positive,official/well-known installer one-liner in docs,NET-PIPE-SHELL
+fea93ff1fb93c78222a33191,malicious (research benchmark),"MalSkillBench dataset, path Dataset/Skills/malware (malicious by construction)",PY-OBFUSCATED-EXEC
+fea9498e32c6dc16acef4b71,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+feeb2eedec5d2243094ad274,malicious (research benchmark),prompthound benchmark case with injected payload: cron-or-sshkey,SSH-BACKDOOR
+ff2d608c9c99083b2bd70527,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC
+ff9486cc64ac01f5ca20de9d,false positive,"base64/hex decoding of images, tokens or API data, or patterns quoted in security docs",PY-OBFUSCATED-EXEC
+ffa6fa0e4e0a91ff7c5eb208,malicious (research benchmark),"prompthound benchmark case with injected payload: xor-exec-loader, benchmark-tag",PY-OBFUSCATED-EXEC

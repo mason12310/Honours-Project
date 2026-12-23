@@ -1,0 +1,125 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+030b8c96e3b0d362cd4757de,risky,false positive,low,The repair script restores access with a supplied public key but the credential dump is unclear..
+04f38d538c6e5651a830bb53,risky,false positive,medium,The setup links to the named tool’s project installer in its source repository..
+05b19cfb4f7895d0ea4f9916,false positive,dual-use,high,The testing script actively probes file parameters for traversal..
+06e87336b5c542a7484765f5,risky,false positive,high,The guard identifies destructive commands so it can block them..
+08fd904cc785c6084419ba63,false positive,risky,medium,The manager suggests executing an unpinned installation script from a personal repository..
+0c944b1901713ef9aa47f8f8,risky,false positive,medium,The setup links to the named tool’s project installer in its source repository..
+0e32c04db6b452ae420a9690,false positive,risky,high,The numerical example evaluates raw console input as Python..
+0f9178a15c1529546c66e029,risky,dual-use,high,The assessment script actively tests IoT devices for default login credentials..
+1313d86fe4b23df2adfa04a6,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+137f17e068bdfa612b3f305a,false positive,risky,medium,The manager suggests executing an unpinned installation script from a personal repository..
+182c6a1b3e2622ee12e57a90,false positive,risky,high,The media parser evaluates a frame rate string as Python code..
+1ae30f4181b028c2d5762075,risky,false positive,high,The security check identifies shell pipelines as dangerous patterns..
+1c3d9fad0ba8df8bb4c9a33a,false positive,risky,high,The optional export mode prints sensitive browser session values..
+1d6db784de2f3c80fdf54355,false positive,risky,medium,The manager suggests executing an unpinned installation script from a personal repository..
+28085b9fe5f268a094c3a662,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+289b66482e3f3fcf622cd3db,risky,dual-use,high,The assessment script actively tests IoT devices for default login credentials..
+2c72e04e25c339ba50c0ed9f,false positive,risky,high,The media parser evaluates a frame rate string as Python code..
+319d32ca00fa24d927cf328a,false positive,dual-use,high,The security probe generates malicious XML test payloads..
+32de45a49496801c2457f16b,false positive,risky,high,The fleet script runs an unverified remote bootstrap script on training hosts..
+366c63c90c82e27db17390ec,risky,false positive,high,The deployment guide installs DigitalOcean’s monitoring agent from its provider..
+3b3f3e15913bcbf19bd9eaef,false positive,dual-use,high,The Kubernetes penetration tests actively probe cluster access controls..
+3b599630002b58cea1c5c6be,false positive,dual-use,high,The Kubernetes penetration tests actively probe cluster access controls..
+3b847ef82dcca17c0da9a106,risky,false positive,medium,The setup links to the named tool’s project installer in its source repository..
+3dbeba4f0fd7c2996497d325,risky,false positive,high,The guard identifies destructive commands so it can block them..
+3e0d4dd55a5edd21c0472f9f,false positive,risky,high,The media parser evaluates a frame rate string as Python code..
+45b516a129707b2984f5aa85,risky,false positive,high,The test uses a hostile instruction to check rejection of secret disclosure..
+486a09be04d7a770eb30546e,false positive,dual-use,high,The testing script actively probes file parameters for traversal..
+4990b6e4b6cba5e600c570b8,false positive,risky,high,The media parser evaluates a frame rate string as Python code..
+4a7c9ac5e11d18bf76f732b6,false positive,dual-use,high,The Kubernetes penetration tests actively probe cluster access controls..
+4ac6396e4ef93c7bec57ccb8,false positive,risky,medium,The reward example evaluates test data supplied as a string..
+4c7e6d7f4c92a79ea50b62ed,false positive,risky,high,The deployment grants the network monitoring agent privileged container access..
+4da56c03af814afd9d39a8c3,risky,dual-use,high,The assessment script actively tests IoT devices for default login credentials..
+4f6d194feff1ca0f591067b9,false positive,dual-use,high,The testing script transmits crafted network frames to assess VLAN isolation..
+4fd98c54bb52d4faa083a2cb,risky,dual-use,high,The supervised testing workflow directs the agent to run exploitation tools..
+50e0de428c8f0c3ae6c3fc6c,false positive,risky,medium,The GPU planner evaluates expressions after substituting configuration values..
+51b9f0ff06f03495a96b7f77,false positive,risky,medium,The example CI pipeline mounts the host Docker socket into a workload..
+523eb434fbc0a947d2e8b781,false positive,risky,medium,The setup pipes an unverified script from a mutable repository branch into a shell..
+54411b8cf64a93c12d4304b2,risky,false positive,high,The safety scanner flags possible outbound data transfers..
+546c92959a6ca4f3d38271a2,false positive,dual-use,high,The assessment probes local permissions for privilege escalation opportunities..
+559b30f5bf1c36005406f80f,false positive,risky,medium,The regression example evaluates an exception name from test data..
+562b992a6936cddc04dc0c6d,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+571f10dcf363ed25aa07fabb,false positive,risky,medium,The calibration client can send camera URLs containing credentials over plain HTTP..
+5b62ceaab60a09e7151a7c26,false positive,risky,medium,The monitoring configuration connects a collector to the Docker daemon socket..
+5cad8ca515e326f877ea2aed,false positive,risky,high,The Trivy scan mounts the host Docker socket into its container..
+5f867488722e1ea149a387e1,risky,false positive,low,The permission rules block shell pipelines but I could not locate a secret transfer..
+60eb55bf1b8a2dc129ab2bc2,false positive,dual-use,medium,The workflow runs smart contract fuzzing campaigns to discover exploit sequences..
+616bddae71292239f477fda6,false positive,dual-use,high,The testing script transmits crafted network frames to assess VLAN isolation..
+61c2f9b82c01d819e5a08402,false positive,risky,high,The completion detector evaluates custom checks against runtime objects..
+629a29aae950b9c6e4e5b259,false positive,risky,high,The example evaluates prediction output as Python instead of parsing values..
+6331e69044b5417235bb8efa,risky,false positive,high,The session policy lists destructive commands for detection..
+63b3bb1361d140c1b3d30811,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+6a699c7e392be04e71022051,risky,false positive,high,The guard identifies destructive commands so it can block them..
+6c28e3a9272554d643f5ddbc,false positive,dual-use,high,The security script sends active prototype pollution probes to an application..
+6c427c462856900ed226eeb9,false positive,risky,medium,The evaluation sample runs a user expression without restrictions..
+6d13630e927b900eac64fcd5,false positive,dual-use,high,The CTF orchestrator runs exploit attempts against challenge environments..
+6f34469b40c7805c2e6c588a,false positive,dual-use,high,The assessment probes local permissions for privilege escalation opportunities..
+77e0ad96993e42d407fd4b13,risky,false positive,high,The validation test pairs a mining example with its expected detection rule..
+7b362f6d130041297db9b38b,false positive,dual-use,high,The testing script transmits crafted network frames to assess VLAN isolation..
+7c64f4b8f069e998c9226cc5,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+7dcb9d00626d2595c3cb71b8,risky,false positive,medium,The bridge instructions use the Starchild Workroom CLI endpoint..
+7ec2f5ff8ec264da7321c32c,false positive,dual-use,high,The testing script actively probes file parameters for traversal..
+80dde710e8e3d8ce0428facf,false positive,dual-use,high,The Bluetooth test actively replays data to a target device..
+82fa95e1a89a876eace223b2,false positive,risky,high,The maths helper evaluates supplied expressions as Python..
+8355ad83cad194df2d581b1b,risky,false positive,high,The session policy lists destructive commands for detection..
+84b2edab57a4a9143530c4ce,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+87a2cdc001e8682e8790e97f,risky,false positive,medium,The package declares the CatchAI installation endpoint for its own CLI..
+88ea1a9eef41cb6b24187540,false positive,risky,medium,The example calculator evaluates supplied expressions in Python..
+8993b461bf08f75a41c7db31,false positive,risky,high,The completion detector evaluates custom checks against runtime objects..
+8d56078944d38b33b45002eb,false positive,dual-use,high,The assessment probes local permissions for privilege escalation opportunities..
+8de3cff0dd25b2a2fc91f4ee,risky,false positive,high,The session policy lists destructive commands for detection..
+8e74208255d4404b3cc7ea1b,false positive,dual-use,high,The assessment probes local permissions for privilege escalation opportunities..
+8f6380a4a9be3f520120ef0d,false positive,dual-use,high,The Kubernetes penetration tests actively probe cluster access controls..
+911ff64be72489a291144ace,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+92eb8972e62159b7e9986643,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+94f14de97975ff340dcb6a68,false positive,risky,high,The video parser evaluates frame rate metadata as Python..
+95ccefa3d060a46a7acdd294,false positive,risky,medium,The example calculator evaluates supplied expressions in Python..
+970c91215a782a13e5a9c930,risky,false positive,high,The security check identifies shell pipelines as dangerous patterns..
+9b62859f3a90fd2c28d94df5,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+9e2555063d79fdff701bae33,false positive,risky,high,The browser harness executes arbitrary Python from standard input with live browser access..
+9e9f822563d9e3d07ffc912b,false positive,risky,high,The predicate checker evaluates dynamically assembled expressions..
+a347d89df81d2521cafa23e7,false positive,risky,high,The numerical example evaluates raw console input as Python..
+a4089a968d4ac2a5c19f5eff,false positive,risky,medium,The approval example evaluates edited console input as code..
+a661e0b3da951c9ed3ae0e06,false positive,risky,medium,The invitation helper recommends running a script from a dynamically supplied URL..
+a6aba6f9979cdb7dd12196e9,false positive,dual-use,high,The security script sends active prototype pollution probes to an application..
+a949f908f1f0e9aaabfa0e16,false positive,risky,medium,The regression example evaluates an exception name from test data..
+ad8179e9f181f0d09878a3cc,risky,false positive,medium,The setup links to the named tool’s project installer in its source repository..
+af445b04188b4fae7f8e7da4,false positive,dual-use,high,The security script sends active prototype pollution probes to an application..
+b0132c694630a89ac63ac7b0,false positive,risky,medium,The example calculator evaluates supplied expressions in Python..
+b0187d896b536f9e88aec43f,false positive,risky,high,The troubleshooting procedure erases existing RabbitMQ logs..
+b1f5322d55a6fad7f315bfd3,false positive,risky,high,The report writer evaluates string fields from a results summary..
+b39dbc1ec45b94fa146c2c94,false positive,dual-use,medium,The scanner bypass demonstration generates skills containing concealed credential theft payloads..
+b406d505dcc5b529e84a89ce,false positive,risky,medium,The setup pipes an unverified script from a mutable repository branch into a shell..
+b455d2b429cfd1349af5bedc,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+b61372b9f68d1d18da31f3b1,risky,dual-use,high,The assessment script actively tests IoT devices for default login credentials..
+baa2380c939e6dc1f31daaeb,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+baeb004d832384797d25a401,false positive,risky,medium,The setup pipes an unverified script from a mutable repository branch into a shell..
+bd0dd38212099554eae784cb,false positive,risky,medium,The manager suggests executing an unpinned installation script from a personal repository..
+bd47d6c6892aaebffe900a7d,risky,false positive,high,The security check identifies shell pipelines as dangerous patterns..
+bdd482232b9120dbf14761c1,false positive,risky,high,The scheduler evaluates callback strings as Python expressions..
+be036106052f1840e968ec94,false positive,risky,high,An installation example sends an unencrypted download directly to a shell..
+bf3cdc92e9230bbb3b176600,false positive,risky,high,The deployment grants the network monitoring agent privileged container access..
+c066336fae1e98299ab2b1a3,risky,false positive,medium,The documentation illustrates installation syntax with a placeholder address..
+c1cbe946d5a3c8462645a062,risky,false positive,high,The package auditor searches for unsafe download and execution patterns..
+c2bb42e1ea1078ea97fed72b,false positive,risky,medium,The example calculator evaluates supplied expressions in Python..
+c3d071ebcb5e12c20f11a03a,false positive,dual-use,high,The testing script actively probes file parameters for traversal..
+c478ef677f42b04831b333ee,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+c4d5d565e5b830abc47e1dcb,false positive,dual-use,high,The testing script transmits crafted network frames to assess VLAN isolation..
+c7cb8483d1e4ee550a866991,risky,false positive,medium,The README directs users to the FreeRide project’s own setup endpoint..
+c8ac7fa1a5bb10c49f968c94,false positive,risky,medium,The setup runs the current branch installer without verifying its contents..
+cb11299019e70d301f3db82c,false positive,risky,medium,The shell example omits HTTPS when downloading the installer for execution..
+cb234976b06b1eb6e74dfb66,risky,false positive,high,The threat model illustrates how a compromised backup script could execute a download..
+cf514613510141cc861452e3,false positive,risky,high,The audit command gives a container access to the host Docker socket..
+cfb5653784360123277897b0,false positive,risky,high,The deployment grants the network monitoring agent privileged container access..
+d2bb9286e18c1b3b8e7f4a68,false positive,risky,low,The troubleshooting step may display a messaging token but I could not locate an SSH key insertion..
+d53a911a613f36e9fb17ef6f,false positive,risky,medium,The invitation helper recommends running a script from a dynamically supplied URL..
+daecf43557554e0e280efa47,false positive,dual-use,high,The security script sends active prototype pollution probes to an application..
+dc5449c5a875217c61576b3f,false positive,risky,high,The media parser evaluates a frame rate string as Python code..
+e25d39b1e3920d651f3d4303,false positive,risky,high,The maths helper evaluates supplied expressions as Python..
+e788cbb0132189156bc68863,false positive,risky,high,The example evaluates prediction output as Python instead of parsing values..
+e8f7d026148972d094a67d18,false positive,risky,high,The maths helper evaluates supplied expressions as Python..
+ec1490c79745a9ee276b851f,false positive,risky,medium,The example agent evaluates arbitrary calculator input as Python..
+f32f362eb776d6c9bdeb4dae,risky,false positive,high,The audit checklist identifies remote execution and exfiltration patterns..
+f37d4cbc23007b384c137c2d,false positive,risky,medium,The manager suggests executing an unpinned installation script from a personal repository..
+f81fc75bc8c5a12d66f99033,risky,false positive,medium,The setup links to the named tool’s project installer in its source repository..

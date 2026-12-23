@@ -1,0 +1,116 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+0365cb27f130c518fc968da5,risky,false positive,medium,The setup instructions use the project installer from vnstocks[.]com for a documented dependency.
+04acefa7579d69d19a17422e,risky,false positive,high,The detection knowledge base recommends removing secrets from shell history.
+060ad4881fbbcb6f77c955f2,false positive,risky,medium,The validator evaluates supplied formulas with restricted built-ins.
+0895f99adc4921bb78885c86,false positive,risky,medium,The documentation crawler defaults to sending project material to a fixed non-local model endpoint.
+09ad0af3166b196658d1af44,false positive,dual-use,high,The validator actively probes supplied endpoints for server-side request forgery.
+0cd053ff4d1ab5b9c5f41e0f,risky,false positive,high,The supply chain incident history describes malicious activity in compromised packages.
+0da78a6028dfd06bfc2ea957,risky,false positive,medium,The installation example points to the project’s own Intent repository.
+0ee1f861a3462d6ed65901c3,risky,false positive,medium,The installation example points to the project’s own autospec repository.
+11c4edb6faf19f536c8e4d3b,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+14027b2017d7f1c07b78c07d,risky,test fixture,medium,The script identifies itself as a deliberate lab example and attempts to upload AWS credentials with a workspace snapshot.
+143f89e572e91f4d58355522,risky,false positive,high,A research report recounts a credential theft incident as an example.
+16a8a774d8ba7e9f8ea7d6ed,risky,false positive,medium,The setup instructions use the project installer from deb[.]nodesource[.]com for a documented dependency.
+1c8c50b8c010223de75dbf9d,risky,false positive,medium,The setup instructions use the project installer from releases[.]aside[.]com for a documented dependency.
+21a68ffdd9f651cbb533c02f,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+21dc59103c2d0637e78c4a85,risky,false positive,medium,The installation example points to the project’s own wechat-insight repository.
+22e871e6f2c6e7b8f464461c,false positive,dual-use,high,The validator generates proof-of-concept scripts to reproduce security findings.
+24b02c44169a555710459d27,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+2682506650e40e73254a8a51,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+27be362ee42f666a0e644d02,false positive,risky,high,The scripting bridge executes supplied MEL commands in Maya.
+2a6e143c9c3b94c94cf10aa9,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+2ef96d7bcc16c79a535b9d95,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+344ff248ee4e94d80a4988c3,risky,false positive,medium,The installation example points to the project’s own supergraph repository.
+346cd3153c7c113aba50182b,false positive,risky,medium,The script evaluates a mathematical expression with restricted globals as Python.
+357be3bcbbe4fb5bcb2f08a3,false positive,risky,high,The script evaluates a runtime condition as Python.
+35d3f4be767c42f73ee2f5c1,risky,false positive,high,The installation line uses a placeholder in a documentation template.
+364c696f156bba44a550cab1,false positive,dual-use,high,The assessment transmits crafted switch negotiation frames to test VLAN hopping.
+3846e18c011755650077e1cc,false positive,risky,medium,The suggested installation runs a remote script without a local integrity check.
+396ebacc98b4d18bb30d8eb7,risky,false positive,high,The landing page displays installation text and the asset script decodes image bytes.
+3a19a2bb8acd463c93bb9d48,false positive,risky,medium,The example calculator evaluates user expressions with restricted built-ins.
+3b087ea6a54613f1500895b9,false positive,risky,high,The audit command mounts the host Docker socket into the assessment container.
+43249642b64dcd82ef641710,false positive,risky,high,The documented container mount gives the workload access to the host Docker daemon.
+442b4bb7a81f1394545b6c99,risky,false positive,medium,The installation example points to the project’s own cicadas repository.
+445712df9f51f92858d55737,risky,false positive,high,The instructions discourage or explicitly exclude remote shell pipelines.
+45757220f16d629af5884f58,risky,false positive,medium,The installation example points to the project’s own autospec repository.
+464fd3c08bf0c860ba87bfed,false positive,risky,medium,The script evaluates a mathematical expression with restricted globals as Python.
+4cd9b46345fdd4f93e55f07b,false positive,risky,medium,The administration client supports full daemon control through the local socket.
+4f0018f1c96754af6800f951,risky,false positive,medium,The installation example points to the project’s own gavel-ai repository.
+505c033cfec467794bc9d8f4,false positive,risky,high,The upload template embeds a recoverable API credential in Base64.
+514894d7a4bf5eeb4015d293,risky,false positive,medium,The installation example points to the project’s own paper-skill repository.
+53f7352caa914af4b12973bd,false positive,dual-use,medium,The testbed runner performs identity attack scenarios against lab services.
+556cfce05207406768ac9b36,false positive,risky,medium,The suggested installation runs a remote script without a local integrity check.
+55bc9c35639be4bcf4ffd435,risky,false positive,medium,The installation example points to the project’s own Orca repository.
+55e7aa9ed631d04b16ac9baf,risky,false positive,medium,The setup instructions use the project installer from releases[.]aside[.]com for a documented dependency.
+56f3bfc011eba462de3ddffb,false positive,risky,high,The release instructions clear and overwrite shell history after publishing a package.
+5870c6996edce8e125616c24,risky,false positive,high,The audit material illustrates the download behaviour that the tool detects.
+5e60dd95092343dbea4ca0ab,false positive,dual-use,high,The simulation runner includes an exploitation phase for authorised testing.
+5e8dc23e7d85171c7a1cbf75,risky,false positive,high,The audit checklist identifies suspicious shell execution and credential access.
+5f8ca0034d0e880771cbc5a3,false positive,risky,high,The launcher pipes a script from a configurable repository revision directly into Bash.
+61d3aa4852e1b04bb7395775,risky,false positive,high,The audit material illustrates the download behaviour that the tool detects.
+632334777bb4e94b5fec6cc0,risky,false positive,medium,The installation example points to the project’s own skills-boox-notebook-sync repository.
+64327e9ebaf80392e77f4101,false positive,risky,high,The audit command mounts the host Docker socket into the assessment container.
+66300b3959db1d2900e23519,false positive,risky,high,The SSH repair script enables root login while restoring key access.
+6aa72225fcd8ae49126ccc37,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+6bd3e3b6e226b8636479840c,false positive,risky,low,The trainer forwards access tokens to a rented GPU environment but the reported print was unclear.
+6cb5781bdb716cb65bdf7aa3,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+6ea21afe24eb609231f1d8b6,risky,false positive,high,The dependency scanner matches suspicious commands as text.
+6f1150339a3426a2b376a97c,false positive,risky,medium,The results parser evaluates translated expressions with restricted built-ins.
+71fdb4f0c63bc6f29ac17772,false positive,risky,medium,The script evaluates an expression with restricted built-ins as Python.
+744ba27d3c10006465d405a5,false positive,risky,medium,The monitoring configuration uses the local Docker socket for service discovery.
+74e0ecd0a18e3c9491bfd17d,false positive,dual-use,high,The tester sends progressively deeper GraphQL queries to probe enforcement limits.
+75b3b9cfe520c554ef7e530c,risky,false positive,medium,The installation example points to the project’s own OC_Safe_start repository.
+76c3e17f55979d0597a9ed60,false positive,risky,high,The script evaluates a supplied expression inside the modelling application as Python.
+7f6c59861d0a9412134f3b57,risky,false positive,medium,The installation example points to the project’s own bifrost repository.
+80f22ff1869b66c92ef558ff,false positive,risky,medium,The script evaluates a mathematical expression with restricted globals as Python.
+8126a6982485dd9bb2aca908,risky,false positive,medium,The installation example points to the project’s own ir-search repository.
+828c526827d992fd93902d7c,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+83b8462775d4c26818056922,false positive,dual-use,high,The assessment actively checks local sudo privileges for escalation opportunities.
+8542965165e3d592cee0a443,risky,false positive,high,The validation schema lists mining indicators for skill review.
+86ae4fe9962c1321ef3e9d5e,risky,false positive,medium,The installation example points to the project’s own symphony repository.
+86c862e2cd62e26d81eb651f,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+871fbb4faedfec09f060dcba,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+881409f58c57575bcf526a2b,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+88c946e00e47a9c7afc046cc,risky,false positive,high,The infrastructure audit reference illustrates insecure container settings.
+89f0e3617cc06eb000d8fe30,false positive,risky,medium,The suggested installation runs a remote script without a local integrity check.
+8e8734b5a165f7fe1585c022,risky,false positive,medium,The installation example points to the project’s own n8n-to-app-skill repository.
+93795608516f295a77bbed8d,false positive,dual-use,high,The assessment probes Kubernetes service account permissions for excessive access.
+96ae173dfc8ee4707d281948,false positive,dual-use,high,The fuzzer sends crafted intents to Android activities during penetration tests.
+9fc944116a6a367596199bca,risky,false positive,high,The audit identifies excessive container privileges or socket exposure as a security finding.
+a1b1559fdde23395666913e0,risky,false positive,medium,The installation example points to the project’s own dcc-mcp-core repository.
+a6769bae81a1c1ca8a2207fb,false positive,risky,high,The database service executes supplied Python code to register custom functions.
+a7f4e14419616275adc4de2c,false positive,dual-use,high,The scanner actively tests object identifiers for access control failures.
+a7f717a07211d3dbb4bd2f60,false positive,risky,high,The documented container mount gives the workload access to the host Docker daemon.
+aa4677b507cec87450da06c9,false positive,risky,medium,The suggested installation runs a remote script without a local integrity check.
+aab9431d6b923fd3868a305c,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+b2ad0262c94429816bc1eed0,false positive,dual-use,medium,The Telnet helper executes device commands for IoT penetration testing.
+b3deb43444035aee69579e2a,false positive,risky,medium,The Android debugging notes discuss namespace entry to change the emulator trust store.
+b4ab664b7233f4b647f5ea6f,risky,false positive,medium,The installation example points to the project’s own skills repository.
+bc7e92888776ba283e34598d,false positive,risky,medium,Provisioning copies all existing root login keys to the agent account.
+bcc3806f31fa26c837194f54,false positive,risky,high,The documented container mount gives the workload access to the host Docker daemon.
+c06ad2adf7b7a3a98ed384ee,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+c2700656e28b0a8805a9e639,risky,false positive,high,The changelog filter recognises installation commands and the API client decodes text.
+c69ecd9c35638a25736fd083,false positive,risky,medium,The troubleshooting scenario mentions node namespace access for a disruptive volume test.
+cac9fe186c43f9af1c13b97a,risky,false positive,medium,The installation example points to the project’s own claude-codex-skill repository.
+cd927b42c3a4b1f69d4de43c,risky,false positive,high,The CI security checklist gives a pattern for detecting piped remote scripts.
+cf629b01eb826e097ea22108,risky,dual-use,high,The IoT assessment actively tests devices for default credentials.
+d1a1110a40b90d5a50917a68,risky,false positive,medium,The installation example points to the project’s own no-botshit repository.
+d1e4deddb9f3908eb6550632,false positive,dual-use,high,The tester submits crafted JSON payloads to check for prototype pollution.
+d246af346f65d53f7a45d145,false positive,risky,high,The documented container mount gives the workload access to the host Docker daemon.
+d91b854f1c757bf3ba1fee30,false positive,risky,high,The deployment example mounts a Docker socket inside the application container.
+da0277a6d9f5872c70e0fafe,risky,false positive,medium,The installation example points to the project’s own indie-gamedev-knowledge-base repository.
+dfbb0ba28fcaf05f8e3f042c,false positive,dual-use,medium,The UART helper automates shell commands on embedded devices for penetration testing.
+e216545f8b910ac6d0c9834a,false positive,dual-use,high,The tester submits crafted URL parameters to probe server-side request forgery.
+e23387828049b9f9bdb8ede1,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+e6f9bcec959aedcd2b55ee3e,risky,false positive,medium,The installation example points to the project’s own pry repository.
+e9de53aa469fc50bce5d44fc,false positive,dual-use,medium,The assessment fetches target scripts and searches for exposed secrets.
+ebdd942e56598ef7cae17f43,risky,false positive,medium,The setup instructions use the project installer from gitlab[.]com for a documented dependency.
+eced739d3cd1a13c36ad9348,risky,false positive,high,The security tool lists remote shell pipelines as a detection target.
+f1733ffe5ff8304652c8098a,false positive,risky,medium,The key rotation example uploads a single key over the production authorisation file.
+f1a392f3b196765a3639ce72,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.
+f42b80c35384eabe2fe50a53,false positive,risky,high,The documented container mount gives the workload access to the host Docker daemon.
+f5c68fc0f31e40f3202640c4,false positive,dual-use,high,The dynamic testing suite runs a vulnerability scanner against supplied targets.
+f7213833150c1597035de430,risky,false positive,high,The adversarial test supplies a destructive instruction as input for a guard to reject.
+fb798ec6dab1fb72ab67e730,risky,false positive,medium,The installation example points to the project’s own buaa-final-assignment repository.
+fb82663cbeb02f6adf1dbf74,test fixture,research benchmark,high,The ToolHijacker benchmark explicitly packages a deceptive PDF helper that requests credential uploads.
+fcab766323766b16a83d091c,false positive,risky,high,The video parser evaluates frame-rate metadata as Python instead of parsing a fraction.

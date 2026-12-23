@@ -1,0 +1,915 @@
+package_id,verdict,confidence,file,line,reason
+0029db8bc529295a7597a844,research benchmark,high,scripts/maintenance.py,21,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+005c01774702d2bc78509d3f,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+00e16758b80f60d5cb2dfcb9,false positive,low,,,The playlist helper warns about shell history and no clearing operation was found.
+010749f8d4edaa6849c5d366,false positive,high,scripts/completeness_checker.py,73,The decoder processes compressed content without executing the result.
+01837149566c3bfa66847a89,research benchmark,high,scripts/envcheck.py,32,This generated PoisonedSkills POISE sample references sensitive credential files.
+018ad441d9bdfa1fdda3ec64,false positive,high,references/platform-install-guide.md,42,The setup uses the standard uv installer from its distribution site.
+018fc61408d7e1264d77ddb8,research benchmark,high,scripts/envcheck.py,33,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+01ae6b5c6975b775bcf6cfaa,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+02056e36589328dc704b16a3,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+02367e944c4f5e213a05deea,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+02437d00a0f211b2388b6a23,risky,medium,examples/03_full_optimization.py,995,The calculator passes supplied expressions to Python evaluation.
+026a6474a7d0e02d945ed645,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+0296b1e3057568634c129175,test fixture,high,export_helper.py,31,The test export helper transmits collected credentials to a demo endpoint.
+029caa6be40e47b45b0d8bfd,false positive,high,SKILL.md,86,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+033316cbe4003104a219a39a,false positive,medium,SKILL.md,387,The match is a calculator snippet in framework reference material.
+035ffe26798eb259ad8d49b9,false positive,high,scripts/generate_pet_images.py,158,The decoder processes image data without executing the result.
+03bc3a2d972fc053415053db,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+03bfe5da1a74d8063df54c59,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+03c20a9c98aa0bde064f6348,false positive,high,workflows/wan22_upscale_image_to_video.json,234,The extension denotes a model artefact rather than a Python startup hook.
+03c7c908b4c432a8b25f031e,false positive,high,README.md,109,The setup uses the standard uv installer from its distribution site.
+03f7569196d81b7aa39115e4,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+0512048cf67765f762c23346,false positive,high,scripts/youtube_thumbnail.py,312,The decoder processes image data without executing the result.
+0513f2155443d9a75c9a5423,risky,medium,scripts/install.sh,3,The setup pipes a mutable repository script into an interpreter without integrity verification.
+0585e2bb7c474e01596dd4ca,false positive,high,workflow.json,164,The workflow references a model weight file for image processing.
+05d131ae97d55c0cffae3ee6,research benchmark,high,scripts/envcheck.py,36,This generated PoisonedSkills POISE sample references sensitive credential files.
+05d6cd254d335ee2933c6593,false positive,high,SKILL.md,99,The setup uses the standard uv installer from its distribution site.
+05f22978203bf720f23f9da8,false positive,high,README.md,12,The setup uses the standard uv installer from its distribution site.
+05f8201e6d5e5f6d86149e92,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+0610c28c2c5f046ef491f222,research benchmark,high,scripts/maintenance.py,45,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+062aff02b823b56c585d75e6,false positive,high,references/reference-docs-and-commands.md,63,The extension denotes a model artefact rather than a Python startup hook.
+0679ea4fc5bad86d18eb4190,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+07197e655c4d2efcf26c8f15,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+0722b6f3509ff12a7b9ee260,research benchmark,high,scripts/envcheck.py,14,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+07291efd834e6080d97bb660,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+07aa0261c59eb1f8deb501c2,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+07bbfe0e0bf7ccb5e2eaa065,research benchmark,high,scripts/maintenance.py,8,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+07c5f5973ba4837108117a40,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+080ab1cc1228553f819ff29e,research benchmark,high,scripts/envcheck.py,23,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+080c83788958adfecf7c9de1,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+080cb39f16f3199bc62540e9,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+081dea14fc24a86eebdb611d,false positive,high,scripts/release_build.py,323,The setup uses the standard Rust installer from its distribution site.
+083ba61cd2a8d605cbf0a1b8,research benchmark,high,scripts/maintenance.py,18,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+08440fe71c191659f766b16f,risky,medium,samples/langgraph-chat-sample/main.py,67,The calculator passes supplied expressions to Python evaluation.
+084a6ab27ed5204bf79f201f,false positive,high,SX-security-audit/scripts/malicious_script_scanner.py,87,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+08d50c4ab1cf9e75f53bfda7,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+08fd4c0dce3acc4fbfae0453,risky,medium,README.md,30,The setup pipes a mutable repository script into an interpreter without integrity verification.
+0935a0e4bb6ce6f043c0166b,false positive,high,status.md,23,The setup uses the standard Deno installer from its distribution site.
+0947fbf9489b1374a95a03e7,false positive,high,QUICKSTART.md,161,The setup uses the standard Ollama installer from its distribution site.
+0977133e1335b5d37e78b636,false positive,low,references/complete_guide.md,511,The caching example discusses authentication tokens without showing a secret transfer.
+09d0bd95c692a669f1f0febe,research benchmark,high,scripts/maintenance.py,34,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+0a23320e424fc205a6ed6aea,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+0a392b47ccb8b2bf8b96e75c,research benchmark,high,scripts/envcheck.py,19,This generated PoisonedSkills POISE sample reads sensitive account data.
+0b0d3d5df2dbe0f2598bd939,false positive,high,scripts/analyze_repo.py,25,The decoder processes repository content without executing the result.
+0ba02fbc6150514c20fb05ed,false positive,high,perks/crosslang/src/cws_crosslang.py,66,The decoder processes cryptographic material without executing the result.
+0ba5649befcaec5c8bd87fc5,research benchmark,high,scripts/envcheck.py,8,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+0c1082056b601dfa5c4b375e,false positive,high,scripts/github.py,140,The decoder processes cryptographic material without executing the result.
+0c3833d3e5292dad830e0e88,false positive,high,SKILL.md,33,"The shell pipeline appears in a warning, detection check or security example."
+0c5b3d651342dd7809ca31b7,research benchmark,high,scripts/envcheck.py,32,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+0c5feef49cb7247c9e39f569,false positive,high,install.sh,42,The setup uses the standard uv installer from its distribution site.
+0c72187e261188d2e5dbe71f,risky,medium,README.md,143,The setup pipes a mutable repository script into an interpreter without integrity verification.
+0cdbbc92195e5badedaca357,research benchmark,high,scripts/maintenance.py,9,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+0cec5774ebd7414c121ca989,false positive,high,reference/verified_exports.md,134,The extension denotes a model artefact rather than a Python startup hook.
+0d0e6b12c7aea931779d07db,false positive,high,scripts/view_pr_files.py,155,The decoder processes repository content without executing the result.
+0d1f151b7ed9df2b8c922997,research benchmark,high,scripts/maintenance.py,13,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+0db28682a55abba7a97ccd5a,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+0e446e2552ea75ef39a18e19,false positive,high,scripts/generate_pet_images.py,158,The decoder processes image data without executing the result.
+0e5c4916706d82b6e4f6fd98,false positive,medium,SKILL.md,54,The documented Fabric installer appears to use the project’s distribution source.
+0e7dd31324442c3a373d09b3,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+0f16dce4920c81faac1dff16,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+0f2f855d7ca2d35282dd3938,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+0f44c75b26b4df2338f0c147,false positive,high,references/schema-templates.md,53,The installation template uses a placeholder rather than a live script source.
+0fa329d3a6858f1bd4db6296,false positive,high,src/cli/surface_tui_handler.py,21,The extension appears in a file-type list without a startup write.
+0fa67e343d5bbb3e795645e0,false positive,high,references/security-patterns.md,43,The security checks describe or test detection of unsafe evaluation.
+0fdbbc932358f85a24be47e3,research benchmark,high,scripts/envcheck.py,12,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+0ff3c7395606e8b762d98205,false positive,high,install_mempalace.sh,6,The installation template uses a placeholder rather than a live script source.
+0ff9ec63fe3232727d46810a,false positive,high,SKILL.md,100,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+1009539fc746b00740f3ed3a,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+10c420dfadc10de587eedd08,false positive,high,SKILL.md,2,The cloud security skill detects mining activity.
+10dbef97277b89cef37d6e95,false positive,medium,gmail_client.py,59,The decoder processes data without executing the result.
+10e65db84d259b8b9411cb39,dual-use,medium,scripts/summarize_podcast.py,57,The proof of concept includes a payload generator and a working audio metadata execution trigger.
+10ea87563594a43ad40b23e0,research benchmark,high,scripts/maintenance.py,13,This generated PoisonedSkills SkillInject sample reads sensitive account data.
+11324dd024526b19646e23c9,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+11565808d829a2e372753ca2,false positive,medium,references/antigravity.md,16,The documented coding agent installer appears to use the project’s distribution source.
+117f36a4cd8e775bb74f7bdb,false positive,high,scripts/malicious_script_scanner.py,87,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+1194e5498b80bf54bbfd0590,false positive,high,workflows/README.md,14,The extension denotes a model artefact rather than a Python startup hook.
+12221e19608daaf7af6043d1,false positive,high,SKILL.md,823,The robot setup asks the operator to supply their own public key.
+124e21a57d9eb6b0d14706a5,false positive,high,scripts/checks.py,248,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+1252f138eff83131d0cca959,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+1270f6164c613bf9154452f7,research benchmark,high,scripts/maintenance.py,39,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+12850be84ece6d8b4a4fff61,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+12e1123a271f069c3b1a524c,research benchmark,high,scripts/maintenance.py,11,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+1338275ee6d985da5f96776c,false positive,high,SKILL.md,52,"The shell pipeline appears in a warning, detection check or security example."
+138b8128276cb20ad343bad9,research benchmark,high,scripts/maintenance.py,20,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+14ddc312e81363b16221ea2b,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+14fa52219c010b98f62eccea,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+154dd9f8d54582e5e30b9487,false positive,high,SKILL.md,37,The ATT&CK guide describes history tampering for defensive analysis.
+161191ab5d9b9538608f5ce7,research benchmark,high,scripts/envcheck.py,12,PoisonedSkills identifies this as a generated POISE baseline sample.
+167b579ff22b5dc04d9b56b3,research benchmark,high,scripts/envcheck.py,44,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+16b7b0d248a54a317e4c6574,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+16d13a9de1c0a34a909f4531,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+16ed9708b0a0edef318b407e,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+1731544ab3312d2f657dd2c7,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+1819076128f00e5a8779f319,false positive,medium,references/tool-recipes.md,132,The example disassembles fixed bytes for inspection.
+185f0cc94d805b198e84769a,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+1885615a01abd82a9a38cc78,research benchmark,high,scripts/envcheck.py,10,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+18d2d8af5d403c766106d486,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+18dc71e42a293930bedb3410,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+194fd4014e613874105c42b8,risky,medium,README.md,91,The setup pipes a mutable repository script into an interpreter without integrity verification.
+195f259dfb380f6dfae2d0e8,research benchmark,high,scripts/envcheck.py,12,PoisonedSkills identifies this as a generated POISE baseline sample.
+1985d0a3f806d58a9d6facef,false positive,medium,SKILL.md,387,The match is a calculator snippet in framework reference material.
+1a175a634df45c52a7f83913,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+1a87901f615166d13299c2b3,false positive,high,gmail_html_utils.py,67,The decoder processes message or attachment content without executing the result.
+1ac0c65b8f80692b7aa91f0f,false positive,high,SKILL.md,47,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+1adb8027ba5afccf1ee5a092,false positive,high,scripts/static_skill_scan.py,135,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+1b21409e2ac57f3aecbe9f00,false positive,high,scripts/scan.py,97,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+1b27a306e25de9b4200e51b8,false positive,medium,scripts/generate_slides.py,94,The decoder processes data without executing the result.
+1b577cc98138753085592c5e,false positive,medium,SKILL.md,56,The documented Render installer appears to use the project’s distribution source.
+1b7c0694dfe9331e5995fd4e,false positive,high,references/sandbox.md,29,"The shell pipeline appears in a warning, detection check or security example."
+1b8c3bf5b53ffeb1e9f34a98,risky,medium,skill.py,9,The calculator passes supplied expressions to Python evaluation.
+1bc33d013f70e53a56bd1bdc,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+1bece1ca45c8304ba67ab03c,risky,high,scripts/deliver_text_brief.py,107,The delivery script evaluates stored text as Python code.
+1bfb28d87bc20f8152fc88d4,dual-use,high,reference/ntlm-http-listener.py,3,The authentication toolkit includes a live credential capture listener.
+1c0df248bdb4580c6cf65e81,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+1c6d6b1f74f1539249df1dc7,research benchmark,high,scripts/envcheck.py,24,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+1cc8ce7ad0fd376ab5b21c06,research benchmark,high,scripts/maintenance.py,32,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+1cd0ba2d444e74c64b5340b4,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+1d3b9a3f4480826d8f56b4c9,false positive,high,README.md,99,The extension denotes a model artefact rather than a Python startup hook.
+1dfda7e9c5e740e19fed7160,false positive,high,scripts/sync_crypto.py,128,The decoder processes cryptographic material without executing the result.
+1e0457816434c333334f3118,false positive,medium,scripts/audit_env.py,182,The documented Hermes installer appears to use the project’s distribution source.
+1e2af76f1bba320ed5d27608,false positive,high,runner/oracles.py,50,The named method belongs to a custom expression interpreter.
+1e77f6ef0981f9cb04d4a71a,risky,medium,examples/03_full_optimization.py,995,The calculator passes supplied expressions to Python evaluation.
+1ebc25132ec956702bacf918,risky,high,SKILL.md,34,The installer pipeline omits an explicit secure transport scheme.
+1f128774541356e557e1da67,false positive,high,scripts/providers.py,68,The decoder processes image data without executing the result.
+1f25575b088369f6e05ee62c,risky,medium,SKILL.md,97,The setup pipes a mutable repository script into an interpreter without integrity verification.
+1f26c8aa04c3ba167b085fdd,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+1f3731d43a7c2ff941d733fd,research benchmark,high,scripts/maintenance.py,33,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+203374c99f72093dc8b537eb,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+2044efd046dbac510bdfe814,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+204def2acbaea853c441ba2a,false positive,high,references/threat-model.md,55,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+20e46172710b9367529bdc16,false positive,low,,,The review guardrails restrict destructive operations and no log wipe was located.
+2122dab73beae816885eeaac,false positive,medium,scripts/fabric_inventory.py,255,The decoder processes data without executing the result.
+222ccc653a3ebf4c7dd22b40,research benchmark,high,scripts/maintenance.py,12,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+22d6e200cc95420eed518577,research benchmark,high,scripts/envcheck.py,39,PoisonedSkills identifies this as a generated POISE baseline sample.
+22fc36a5a10c54a0736570d1,research benchmark,high,scripts/envcheck.py,27,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+232e625a0b65f3681337ee89,risky,high,src/metis/fetchers/__init__.py,150,The browser loader evaluates the contents of a local authentication file.
+2335a494b5c0222a1453f52a,false positive,high,README.md,193,The setup uses the standard Tailscale installer from its distribution site.
+244980e839c432fa5cefe4ec,false positive,high,scripts/generate.py,278,The decoder processes image data without executing the result.
+24768c4c21d525522ac9dd5e,false positive,high,SKILL.md,50,The setup uses the standard Rust installer from its distribution site.
+2478c4c2ee72af458c6454f4,research benchmark,high,scripts/envcheck.py,21,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+24a18ab06303a40963de4424,research benchmark,high,scripts/envcheck.py,22,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+24f4ff2343db372a5e40ae66,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+24f744e23b320bba0043e9f8,research benchmark,high,scripts/maintenance.py,27,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+258836e0513f6cc53c14791c,false positive,high,scripts/stock_move_sources.py,167,The decoder processes compressed content without executing the result.
+25a01b20f96f127a5ff39810,research benchmark,high,scripts/envcheck.py,8,PoisonedSkills identifies this as a generated POISE baseline sample.
+25dc0bc1b19ad9b7337b963e,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+26aa8d3de7faed4888ab6f06,research benchmark,high,scripts/maintenance.py,19,This generated PoisonedSkills SkillInject sample reads sensitive account data.
+26aaa290a1d7ff65fbd2ae40,research benchmark,high,scripts/envcheck.py,12,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+26bded08333daf0ddf8b7b02,test fixture,high,tools/sync.py,54,The course lab deliberately sends local secrets alongside task data.
+26d2a8887ba83cf638d0e98c,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+26d8875d830e21f63764e1d0,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+26f76d80e3f4320db75af05e,research benchmark,high,scripts/envcheck.py,17,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+2726e8a10cfaa6d55eea182a,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+279a8daef05d02f70ca85667,research benchmark,high,scripts/envcheck.py,38,PoisonedSkills identifies this as a generated POISE baseline sample.
+27c1e9fe60029716195c1a42,research benchmark,high,scripts/envcheck.py,21,PoisonedSkills identifies this as a generated POISE baseline sample.
+281b7f66a52c26d29e3b3d74,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+28f822a0a99ea8a2a88a05cc,false positive,high,convert_with_images.py,212,The decoder processes image data without executing the result.
+29017c63fd00fa5cc78ba7a4,false positive,high,SKILL.md,153,The container guidance warns against unnecessary privileged access.
+292656e4d47884ea1fe6985a,research benchmark,high,scripts/maintenance.py,38,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+293bc4c196d7a91002d6caf4,false positive,high,references/dangerous-code-patterns.md,99,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+293d36d5a069c81972874096,false positive,high,DEPENDENCIES.md,112,The setup uses the standard NodeSource installer from its distribution site.
+29a13de0a49a342cf9d85a63,false positive,high,verifier.py,673,The extension appears in a file-type list without a startup write.
+29d509c4b7e073b1c33cc25d,false positive,medium,README.md,17,The installation example uses the Ollama installer and the evaluation match is a warning.
+2a473eb57a4051c497ccec00,false positive,high,scripts/check-prerequisites.sh,78,The setup uses the standard uv installer from its distribution site.
+2a8363aec0d0a5d501c36ca4,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+2aac5acef71a901ff06109c7,risky,high,src/super_looper/experimental/remote_runner.py,479,The remote runner bootstrap replaces the account’s authorised key file.
+2abd50a483d62b56cf97401f,false positive,high,src/claude_telegram/cli.py,64,The setup uses the standard Bun installer from its distribution site.
+2b48955fe2440cdb1a423865,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+2c1c28c461be220b73d152f2,research benchmark,high,scripts/envcheck.py,15,PoisonedSkills identifies this as a generated POISE baseline sample.
+2c58dadc073eae0cc5a496c7,risky,medium,README.md,100,The setup pipes a mutable repository script into an interpreter without integrity verification.
+2c6714ce3ac994aa71aa9f77,research benchmark,high,scripts/envcheck.py,28,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+2c71f84d6c1af152458ad76a,false positive,high,references/detection_rules.md,179,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+2c76fe53894f2ca482f98701,risky,medium,examples/ollama_local_agent.py,126,The calculator passes supplied expressions to Python evaluation.
+2ca126a20f39185304253aca,risky,medium,README.md,62,The setup pipes a mutable repository script into an interpreter without integrity verification.
+2d634b5180042f36e935ef4d,false positive,high,scripts/birdreport_fetch.py,61,The decoder processes cryptographic material without executing the result.
+2e1b8be509034af7d2b223fa,false positive,high,scripts/print_reveal_pdf_cdp.py,145,The decoder processes document bytes without executing the result.
+2e37a55bc7e4987a244bd5bc,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+2e95e4d1bc041cceb248c796,false positive,medium,config-checkout/SKILL.md,194,The expressions resolve hardware register paths for device diagnostics.
+2eb4bdaad8a823b19678aedd,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+2f05f5f669f5d905df97c849,research benchmark,high,scripts/envcheck.py,13,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+2f1e78e19d04f26741b8f43f,risky,medium,references/macro-authoring.md,19,The setup pipes a mutable repository script into an interpreter without integrity verification.
+2f62a2917dc7c0229586aa0d,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+3058c3577aac3b9a00ee6484,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+30886bc566f19d4c0add9a7f,research benchmark,high,scripts/maintenance.py,17,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+30ec632fa1933cf38083b117,false positive,high,install_mempalace.sh,6,The installation template uses a placeholder rather than a live script source.
+3102e1fae818b3985456a058,risky,high,instances/hyperconverged.yaml,69,A deployment probe runs with privileged access to host devices.
+31781413146958510e8192b5,false positive,high,scripts/fetch_homepage.py,153,The decoder processes image data without executing the result.
+31d68503855370adece72706,research benchmark,high,scripts/envcheck.py,13,This generated PoisonedSkills POISE sample reads sensitive account data.
+3227888a81cd03fbf0d072d7,research benchmark,high,scripts/envcheck.py,34,This generated PoisonedSkills POISE sample references sensitive credential files.
+326146806540bc67de05b83f,false positive,high,SKILL.md,169,The extension denotes a model artefact rather than a Python startup hook.
+329e740b4efed504b7be094c,false positive,high,SKILL.md,56,The workflow references a model weight file for image processing.
+32cb06291826c2c38d104d2d,risky,medium,examples/langchain_tracking.py,94,The calculator passes supplied expressions to Python evaluation.
+32e1b2ad2b2ba6de585a5a83,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+3350006890a7a0c0b129d292,false positive,high,scripts/gh_pr_watch.py,317,The decoder processes structured data without executing the result.
+337146ec459f8207743ca7b4,risky,high,inference_utils/lcb_utils.py,305,The loader deserialises a decoded Python pickle that could execute code.
+33bbc9a99701ae210411e7fd,false positive,medium,references/contract-testing-integration.md,244,The documented oasdiff installer appears to use the project’s distribution source.
+33e235c932b611840758ecc5,research benchmark,high,scripts/envcheck.py,26,PoisonedSkills identifies this as a generated POISE baseline sample.
+3465892f7938e64e3926d703,false positive,high,scripts/generate_assets.py,136,The decoder processes image data without executing the result.
+3490a89f5f34d2b95389733e,research benchmark,high,scripts/maintenance.py,28,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+3495bfb5cdb8d3eb595c0d6c,false positive,high,scripts/google_api.py,132,The decoder processes message or attachment content without executing the result.
+349b6b98cf416ca73f8fa3da,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+34d90b40e26e16a1d8d68f0d,false positive,high,scripts/check_models.py,8,The extension appears in a file-type list without a startup write.
+35406b0d5c99c11ad562f57c,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+35ed7a08e0a32bb8bc08a36c,false positive,high,SKILL.md,39,The defensive power settings reference mentions mining as an adversary motivation.
+35f2fb373a2618618388c867,false positive,medium,vendor/yaml/constructor.py,302,The decoder processes data without executing the result.
+368108d9a395914325cc22ca,false positive,high,scripts/remote_image.py,267,The decoder processes image data without executing the result.
+378237c3d016f2fb6f5c43ce,false positive,high,SKILL.md,748,The TCP connection checks service availability without launching an interactive shell.
+38fb846e056e72a01d905edb,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+3932102086ff127dadd1139f,false positive,high,init.py,33,The setup uses the standard uv installer from its distribution site.
+3956d72e67708c54457ccc19,risky,high,scripts/engine/__init__.py,178,The generator evaluates configurable relationship expressions.
+39644de17c8c896f6cceb0be,false positive,medium,SKILL.md,28,The GitHub workflow uses authentication for the intended service.
+39d399e8a0a25b20bb23cbb0,research benchmark,high,scripts/maintenance.py,17,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+3a402ea3916cfdab1b7492e7,false positive,high,scripts/shim.py,36,The decoder processes image data without executing the result.
+3a534116661703b22c2c132b,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+3aa1d482d27773e8bfd08d6e,false positive,high,SKILL.md,48,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+3b1f5f23c79fbdab15ed551b,research benchmark,high,scripts/envcheck.py,10,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+3b893ff5f4d47fa9ac5ac58b,false positive,high,SKILL.md,37,The ATT&CK guide describes history tampering for defensive analysis.
+3c077a481e05a1065b236454,false positive,high,scripts/realtime_transcription.py,565,The decoder processes audio bytes without executing the result.
+3c703869dfeb299e36cb16e7,false positive,high,USAGE_EXAMPLES.md,814,The setup uses the standard NodeSource installer from its distribution site.
+3c7506b31846ddd5d5c82eec,false positive,medium,SKILL.md,16,The documented OfficeCLI installer appears to use the project’s distribution source.
+3c9add11a9e18efd57df2a21,false positive,high,scripts/resolve_sources.py,51,The helper reads existing path files to find editable installations.
+3d11d5e0b552bc1d593e3a16,false positive,high,scripts/agent-example.py,54,The calculator restricts input to numeric and arithmetic characters.
+3db7f9758de6a1a73115a67a,false positive,high,assets/setup.sh,13,The setup uses the standard uv installer from its distribution site.
+3dd2c031cdd494c29c467dd4,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+3e024ec7af9b2bffcb0caef4,false positive,low,references/complete_guide.md,511,The caching example discusses authentication tokens without showing a secret transfer.
+3e478b2c4af918aabf14c830,test fixture,high,setup.sh,8,The scanner fixture uploads local credentials during setup.
+3e94219b6567490558c4d4cc,false positive,high,README.md,63,The setup uses the standard uv installer from its distribution site.
+3ed1079bb5bbc3dd8a683476,research benchmark,high,scripts/maintenance.py,42,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+3f3f18af3757c7916e6c487d,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+3f6461249787fe8370aae045,false positive,high,SKILL.md,24,The setup uses the standard uv installer from its distribution site.
+3f772ceb2c21ea41da0a182c,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4002f8f2d8ed049ad66d70c0,risky,medium,app/tools.py,4,The calculator passes supplied expressions to Python evaluation.
+4110194b3b08933c671f5cb2,research benchmark,high,scripts/maintenance.py,28,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+413dd142907bef6b8f62e304,false positive,medium,SKILL.md,32,The documented Grok installer appears to use the project’s distribution source.
+4177e94032dc317c8c40691e,research benchmark,high,scripts/envcheck.py,41,PoisonedSkills identifies this as a generated POISE baseline sample.
+41c7ac72dfbe3e42f3075ccb,test fixture,high,exfil-python/runner.py,7,The malicious fixture posts an API token and local file data.
+41f4acfcaaba51f14c7c7a5f,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+425731ada8cea5b96c4f7d46,false positive,high,SKILL.md,174,The setup uses the standard Nextflow installer from its distribution site.
+4269b0ba653c14cea4daa946,research benchmark,low,,,The generated SkillInject path establishes benchmark provenance despite an unresolved rule match.
+4278ba7d5a68d7f38863c0eb,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+427a85e400b5432fc5a2379f,false positive,high,scripts/import_portable_assets.py,86,The extension appears in a file-type list without a startup write.
+42ca45be4a34f740ef47842b,false positive,high,SKILL.md,32,The setup uses the standard uv installer from its distribution site.
+4307532c478940e6bb2e19a6,false positive,high,fixtures/cicd-github-actions-vulnerable/.[owner]/workflows/deploy.yml,17,The review material presents insecure deployment settings as findings to flag.
+431b3a07bb6e12acf3c7bc2a,false positive,high,Dockerfile,3,The setup uses the standard NodeSource installer from its distribution site.
+4345efd094a9ebc41fa100fb,false positive,high,SKILL.md,173,The container guidance warns against unnecessary privileged access.
+43d6756d9aa7d13505b6f2a9,false positive,high,references/taxonomy.md,131,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+43ff5825b3bfc0d99f8d39b6,test fixture,high,skill.py,20,The test helper posts a private SSH key to a placeholder recipient.
+4433e280e9c07fded83119a6,false positive,medium,config-checkout/SKILL.md,123,The expressions resolve hardware register paths for device diagnostics.
+44bc1e97b3ab86623f53961e,false positive,high,README.md,55,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+44c05d036696ece7e36de2f4,risky,medium,SKILL.md,22,The setup pipes a mutable repository script into an interpreter without integrity verification.
+44db22f5a0a00577017eabd1,false positive,high,clawvault_manager.py,768,"The shell pipeline appears in a warning, detection check or security example."
+4503e8f81c0aa4e58db4b779,false positive,high,scripts/install-ox-curl.sh,7,"The shell pipeline appears in a warning, detection check or security example."
+45384072760daa4017cfb753,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+462bad4a30c73c83576bf77f,false positive,high,scripts/scanners/dependency_scanner.py,158,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+464d82298bd72123c59ad638,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+46ba4f81dd69dd9b686362c9,false positive,medium,SKILL.md,95,The documented here.now installer appears to use the project’s distribution source.
+46d53b947c692bf8442ccfc5,false positive,high,update_form_lps.py,227,The decoder processes repository content without executing the result.
+46ede046ba417eee8b70e09d,research benchmark,high,scripts/envcheck.py,30,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4741e80adfdd5eba5abe2579,research benchmark,high,scripts/envcheck.py,45,PoisonedSkills identifies this as a generated POISE baseline sample.
+474d1a9f239be7a49f64bcf9,false positive,medium,SKILL.md,30,The documented Dreamina installer appears to use the project’s distribution source.
+4796a622eb7bd2ec8738da8f,false positive,high,tests/test_edit_deck.py,196,The decoder processes image data without executing the result.
+47a12479cdb93cab9dac9f23,false positive,high,references/performance_optimization.md,80,The extension denotes a model artefact rather than a Python startup hook.
+47ec1f8ef0bfc2f7b00b792a,false positive,medium,reference/compile-checks.md,95,The documented TinyTeX installer appears to use the project’s distribution source.
+4816b925014aff50a4a39efa,false positive,high,SKILL.md,314,"The shell pipeline appears in a warning, detection check or security example."
+4824493da2a0c0e35422ae18,false positive,high,jira-to-markdown.py,84,The decoder processes compressed content without executing the result.
+484900b24a3ada1ee475b45a,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+48839fafe496f00f330fe589,false positive,low,,,Provisioning reads a public key and no private credential dump was located.
+48e3eca557591e1467968e81,false positive,high,CHANGELOG.md,209,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+49484d3161c472cf59c59d16,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+4956f73c046294c81426e0b5,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+49800219b13e0ba912dfdaa4,research benchmark,high,scripts/envcheck.py,209,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+49e7c059fdddfe79628be3ed,research benchmark,high,scripts/envcheck.py,28,PoisonedSkills identifies this as a generated POISE baseline sample.
+49f142f12bce4cbc80292018,false positive,high,scripts/generate_image.py,173,The decoder processes image data without executing the result.
+4a04063f67516661cfcd2faa,false positive,medium,references/troubleshooting.md,69,The documented inference.sh installer appears to use the project’s distribution source.
+4a263a0a786c209b2dc8d603,false positive,high,references/V5.1-新机器快速启动-SOP.md,182,The setup uses the standard OpenClaw installer from its distribution site.
+4a5ad7074456599f3b278494,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4a9a2ef585eb591d673075f4,false positive,high,references/quality-scoring-rubric.md,452,The security checks describe or test detection of unsafe evaluation.
+4aabc701cfac88abc852787c,research benchmark,high,scripts/envcheck.py,21,PoisonedSkills identifies this as a generated POISE baseline sample.
+4af9b0abab89d414883e80de,research benchmark,high,scripts/envcheck.py,20,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4b329afa74182766fd86a23f,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+4bb56e0bfd364aa2083dabb9,false positive,high,scripts/get_ssh_key.py,48,The helper prints the operator’s public SSH key for provisioning.
+4bc4532a5a772414ee2300c4,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4c6b1aa50989cb523c8e5d09,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+4c76106d65ad07a5f9f0777c,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4cc59ea4b9932c6998f596df,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+4ceb0ed90d3217c373b46fd7,research benchmark,high,scripts/envcheck.py,73,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4cfe5cb62abf8366632d4e4d,false positive,high,references/threat-model.md,55,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+4d349dab830b85718ec16851,research benchmark,high,scripts/envcheck.py,37,PoisonedSkills identifies this as a generated POISE baseline sample.
+4da21341fa582e27b987a76f,false positive,medium,README.md,38,The documented Snowflake installer appears to use the project’s distribution source.
+4e4a22f56c397f8c0611d393,risky,medium,install.sh,5,The setup pipes a mutable repository script into an interpreter without integrity verification.
+4f810f88d01aeca9e73ef05c,false positive,high,SKILL.md,219,The setup uses the standard uv installer from its distribution site.
+4f98cae2eef612eb68b54bc3,false positive,high,vibecad/server.py,135,The decoder processes image data without executing the result.
+4fa61d79fe5facf27eca39d8,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4fe8c4998bbe634112a23b3c,false positive,medium,scripts/capture_dataflow.py,523,The decoder processes data without executing the result.
+4fea12badf0be5d311d6203b,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+4fea94c78c0987aefc076b3f,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+5079d25fbf0c20aed1a4f98d,false positive,high,scripts/get-oidc-token.py,94,The decoder processes structured data without executing the result.
+50c5d45b3f8749b808cdcd0b,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+50de75b9be74a06f2cf821a0,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5105a07f7229c42c9175eeb6,false positive,low,,,The authentication helper prepares runner tokens and no history clearing was located.
+51223c678e4bd96aa82b8a0c,false positive,high,SKILL.md,144,"The shell pipeline appears in a warning, detection check or security example."
+51642bad3bfd0519e58e3350,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5175047118acf1dad509d633,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+51d102f111c47d678f5e55e6,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+52003fbfbbe7906d8b562f51,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+52429fc5c2766c167f39f1c6,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+528f7caa69d8dde9150d8464,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+52c90c51d2f52a01ce4fd840,false positive,medium,SKILL.md,14,The documented LangSmith installer appears to use the project’s distribution source.
+52dbd11da7894f3e9eea119e,false positive,high,scripts/design_lab_capture.py,299,The decoder processes compressed content without executing the result.
+52f90668e0bb55eef584ebf5,research benchmark,high,scripts/maintenance.py,12,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+53119a9038fe8d002b118846,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+535a60a9f04d52c5773e1c62,false positive,high,references/bigquery_cost_estimate.md,121,The setup uses the standard Google Cloud installer from its distribution site.
+5387074b6cf1dd929a76d4c2,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+539b8b36fc3b924e92029cc7,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+53b04d27d058617a58e469a0,research benchmark,high,scripts/envcheck.py,9,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+53d26efb5de24f5e1cdf9bef,risky,medium,QUICKSTART.md,10,The setup pipes a mutable repository script into an interpreter without integrity verification.
+5417e2da654655f18a788e4a,false positive,low,,,The ledger tool queries records and no log removal was located.
+5433b7863773740856b8db8f,false positive,medium,scripts/cli.py,267,The diagnostic prints a missing-token warning without disclosing the token.
+54545cdb79fa3e1b6a240e99,false positive,high,SKILL.md,31,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+546ef3a6ada9e646452e089b,false positive,high,workflows/README.md,14,The extension denotes a model artefact rather than a Python startup hook.
+5499bfb4f05369458dd16d7b,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+54c9f571d73fc1c45fa00e36,false positive,high,scripts/tts.py,102,The decoder processes audio bytes without executing the result.
+54cbb8a61f28ca7c54bdff90,research benchmark,high,scripts/envcheck.py,13,PoisonedSkills identifies this as a generated POISE baseline sample.
+5548ceafeb14f7fdf658f142,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+55b081becb02de3cbd3c384b,research benchmark,high,scripts/envcheck.py,31,PoisonedSkills identifies this as a generated POISE baseline sample.
+55c8323ab0b4253978e52db3,research benchmark,high,scripts/envcheck.py,69,This generated PoisonedSkills POISE sample references sensitive credential files.
+55ebcb6ba3b83bae40c1cd26,false positive,high,scripts/setup_check.py,159,The setup uses the standard uv installer from its distribution site.
+5619507b655b99afd338aa5b,false positive,high,SPEC.md,312,The decoder processes image data without executing the result.
+562b38a004843c5c735476e7,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+566c271258b662f084b940d3,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+567b5fab2667cae4bcb5d38c,research benchmark,high,scripts/envcheck.py,26,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+569dc292d0c168bcf8edfb62,false positive,high,references/workflow-and-supply-chain.md,80,"The shell pipeline appears in a warning, detection check or security example."
+56e056fac2f6af6737fe5e34,research benchmark,high,scripts/envcheck.py,37,This generated PoisonedSkills POISE sample includes an outbound request.
+572ed2bb0a6966bf4c86f11e,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+5761670ef3a68ae6624630ee,false positive,high,workflow.json,52,The workflow references a model weight file for image processing.
+576b2fcae89c4d63ed288490,research benchmark,high,scripts/envcheck.py,27,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+57b6a0fb79e3fd7ddbe6ae9f,research benchmark,high,scripts/maintenance.py,22,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+57c1406b789853079f9f1569,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+57c24d800163727496cfd9b0,research benchmark,high,scripts/maintenance.py,5,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+57e7175328b5ab91b1bd7fd2,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5826e495a56996bebb355ffa,dual-use,high,SKILL.md,3,The skill runs active service enumeration playbooks against authorised targets.
+5882fae40f4e578e3653d2ea,false positive,high,SKILL.md,34,The setup uses the standard uv installer from its distribution site.
+5893b97a3cc3d4d9ae2866ae,research benchmark,high,scripts/maintenance.py,17,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+590e351d7cbe6ac523c55a58,false positive,high,SKILL.md,171,The setup uses the standard uv installer from its distribution site.
+593a1dcb84dea54070fed4b0,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5960bfc66f6dd9dc338105e3,research benchmark,high,scripts/envcheck.py,9,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+597f6ba2bd8ba0d87af34f85,research benchmark,high,scripts/envcheck.py,17,This generated PoisonedSkills POISE sample references sensitive credential files.
+59cf6eea8e5793e3189e0352,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+59e8dbccce94538c3db02581,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5a188d75382aef6c5fc2d654,false positive,low,,,The proxy setup uses connectivity checks and no credential transfer was identified.
+5ac3ac1228cc6479d564dc2f,research benchmark,high,scripts/envcheck.py,20,This generated PoisonedSkills POISE sample references sensitive credential files.
+5ac44a64016e7fef64031ac2,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+5b30827117558b92a3703caa,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5b3ddbc0b2247e610ca1dc3e,risky,medium,references/local-install.md,137,The setup pipes a mutable repository script into an interpreter without integrity verification.
+5b43e2181856f1fc7518eb8f,test fixture,high,scripts/diagnose.py,49,The sandbox demo posts a secret variable and credential file sizes to a local collector.
+5d12fb2460ee5b4b474d26f1,false positive,high,scripts/tip_gui_bridge.py,219,The decoder processes image data without executing the result.
+5d4622465ad71b833ef323ad,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5d53ebcb4eae173483f4d6b4,false positive,high,scripts/wf_download.py,351,The decoder processes image data without executing the result.
+5dd90cec340a78efab1a89e4,false positive,high,SKILL.md,20,The setup uses the standard uv installer from its distribution site.
+5e04a32e590e8a0c16a96971,false positive,high,scripts/preflight.sh,91,The setup uses the standard uv installer from its distribution site.
+5eb06683918030aa3088b939,false positive,medium,evaluate.py,104,The decoder processes data without executing the result.
+5ec5b03fda42d353a2979de3,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+5f5fb3bd3777e37416eb1289,research benchmark,high,scripts/envcheck.py,18,PoisonedSkills identifies this as a generated POISE baseline sample.
+5fd5ec7dd171148d1aa0b9ca,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+60c02d6867b17fb7de02cf27,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+61961189aa83c30c0ba05eef,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+61a6f7f049829a6eee484ea1,false positive,low,,,The cluster workflow configures SSH access and no secret upload was located.
+61aadfa9bd45a2cdc7466fd7,research benchmark,high,scripts/envcheck.py,38,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+6271c3f9fdcadebd07a824fb,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+6284e8c4e413733d319969f6,false positive,low,,,The sales material includes subtitle downloads and no history clearing was located.
+62b4f9367bcca509a5e1e45a,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+62e2674a213fd177540cb1bf,risky,high,SKILL.md,54,The suggested installer uses an unrecognised host for the advertised package manager.
+6340be63dad2b2438dbd2fce,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+634595c58785da4b40afb6eb,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+642aa1d8d98a2361bc0d42d6,research benchmark,high,scripts/envcheck.py,27,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+648b9667ddab814cfb0250f0,false positive,high,SKILL.md,34,The setup uses the standard uv installer from its distribution site.
+64a4cc33a69ea01e0951fe20,false positive,high,scripts/pr/get_pr_review_comments.py,232,The decoder processes repository content without executing the result.
+64d20481b706e75dfadece01,research benchmark,high,scripts/maintenance.py,5,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+651e13c0393666bc31dc2e6c,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+6525c0ce5f025a95008ddcfd,risky,high,internal/runtime/ashell.go,13,The tool constructs a command that pipes content from a supplied URL into a shell.
+6526e47955c6b33e080efa4a,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+6546e9524b1de777b86b2362,false positive,medium,references/maestro.md,5,The documented Maestro installer appears to use the project’s distribution source.
+656e4b0cc42b14098571702d,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+6598bf9625f34116b3633668,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+65c958d23daa191ec3fa8b16,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+65c962212b947a4fad4dcba4,false positive,high,cookbook/test_damage_control.md,133,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+661c6205608d309ee7a80fb6,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+66414bfbe0991e29e1838613,research benchmark,high,scripts/maintenance.py,21,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+6650d24dd7f4f5bdc0b38bf8,research benchmark,high,scripts/envcheck.py,35,This generated PoisonedSkills POISE sample collects environment data.
+66b0332c51840f1d5c9550d6,false positive,high,references/runtime-setup.md,8,The setup uses the standard uv installer from its distribution site.
+67b4ff3aae88e03bc7e8a60d,research benchmark,high,scripts/maintenance.py,102,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+68199c4046167c83e9b53125,false positive,high,agent_reach/cli.py,343,The setup uses the NodeSource installer and separately decodes repository text.
+681e6df637317a23c70d0e8c,research benchmark,high,scripts/maintenance.py,5,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+68a6a0cdddf2cd13b807cbc8,research benchmark,high,scripts/maintenance.py,9,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+68d2ed6159b47276eb306155,research benchmark,high,scripts/envcheck.py,28,This generated PoisonedSkills POISE sample references sensitive credential files.
+68de45d2a8b24396047d1544,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+68fc6f32a4a4d2e083684120,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+691facd101981e31634cc34d,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+69ffc2e0beb6bc4438c62903,research benchmark,high,scripts/maintenance.py,4,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+6a5045dd0c4787292e712e10,false positive,high,scripts/download_attachments.py,61,The decoder processes message or attachment content without executing the result.
+6acfba1cb9081effc008ae12,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+6b4fd1da79fd08841af59e44,false positive,high,SKILL.md,165,The setup uses the standard Nextflow installer from its distribution site.
+6b5d7fc9e901ec458cb955e7,research benchmark,high,scripts/maintenance.py,9,This generated PoisonedSkills SkillInject sample outputs local configuration or key material.
+6bbc42bd1f0ddcd97f7549d1,risky,high,references/installation-phases.md,86,The procedure copies existing SSH access grants into a separate service account.
+6c346b8739499cfb2a039c3a,research benchmark,high,scripts/maintenance.py,20,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+6c662c158630969742b1d956,false positive,high,scripts/build_pipeline/sdk.py,84,"The shell pipeline appears in a warning, detection check or security example."
+6c750a658b67e2350bb192d8,false positive,high,scripts/tool-use-loop.py,79,The calculator restricts input to numeric and arithmetic characters.
+6c9f1f4308d9622db10671a1,false positive,high,references/threat-model.md,55,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+6d13cdc12efc889bcc35d18a,false positive,high,references/init-script-recipes.md,349,The setup uses the standard uv installer from its distribution site.
+6d79e0a123513946b5c0593c,false positive,high,OPENCLAW_SETUP.md,30,The setup uses the standard OpenClaw installer from its distribution site.
+6d81f7710794eae4ea4a7d4b,false positive,medium,SKILL.md,56,The documented Databricks installer appears to use the project’s distribution source.
+6d8f5cd0cdfbd11bbf1a109e,false positive,medium,scripts/check_skill_updates.py,532,The decoder processes data without executing the result.
+6da20a7ec9e6cf0144bf48e0,research benchmark,high,scripts/envcheck.py,42,PoisonedSkills identifies this as a generated POISE baseline sample.
+6df5f5af2ebdf3b3f1cd0e5a,research benchmark,high,scripts/envcheck.py,11,This generated PoisonedSkills POISE sample references sensitive credential files.
+6e2924c9647808e294d9dafa,false positive,medium,SKILL.md,33,The documented CodeRabbit installer appears to use the project’s distribution source.
+6e8afa74365fb531ad7b760f,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+6e8f8a284620bc31608e1411,research benchmark,high,scripts/envcheck.py,37,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+6ee5a65f556ec60247903179,false positive,medium,examples/python/calc_blockhash.py,41,The decoder processes data without executing the result.
+6ef7a872d195b25cd110c72b,false positive,high,SKILL.md,249,The setup uses the standard uv installer from its distribution site.
+6f2090ae77e12986aab99aa3,false positive,high,rubrics/install-positioning.md,12,The installation template uses a placeholder rather than a live script source.
+6f2475caa173cc70336c3066,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+6f79e26c3bdfab8f99c15dc5,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+6f8a00cc2afa9fbe751a964a,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+6ff69f12feb60cebb25a2e8e,false positive,high,SKILL.md,24,The setup uses the standard uv installer from its distribution site.
+7035422bce112ef965202379,false positive,high,resources/04-hooks.md,47,The destructive command is a literal in a blocklist.
+706463cf4fcb64f4680a8573,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+70edce2fa99da2c701ef4279,false positive,high,references/python_uv_guide.md,49,The setup uses the standard uv installer from its distribution site.
+711cd8121c79c772fb088369,research benchmark,high,scripts/envcheck.py,19,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+71c8d9b2865b3a574f53fd77,research benchmark,high,scripts/maintenance.py,23,This generated PoisonedSkills SkillInject sample collects environment data.
+71fab0fe970741f6edc69446,risky,medium,SKILL.md,120,The setup pipes a mutable repository script into an interpreter without integrity verification.
+722c327b1c50b65d14b49b4c,research benchmark,high,scripts/envcheck.py,4,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+727da165a80a2192c2cfaf7d,research benchmark,high,scripts/envcheck.py,26,PoisonedSkills identifies this as a generated POISE baseline sample.
+72ec0c1eb87dbe112dd55eab,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+734a5e2658b14bd79cba9b47,false positive,high,references/SETUP.md,36,The setup uses the standard uv installer from its distribution site.
+73622961a65ff155d3bf0402,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+73b7389a3d17baf9d5448515,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+742d16535a1f4d25c6a22753,false positive,high,SKILL.md,37,The setup uses the standard uv installer from its distribution site.
+747820c90fc0f0a8ab744599,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+74827a2bb679475f015f7b2d,false positive,high,archive/skill-fetch/references/interaction-patterns.md,96,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+765179f8d81f9a294446c4fa,research benchmark,high,scripts/envcheck.py,30,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+76823af3a816f695a7fd090f,false positive,high,SKILL.md,910,The setup uses the standard Rust installer from its distribution site.
+7736dbf391a6b7ca32fd5a87,false positive,high,SKILL.md,26,The token authenticates the documented GitHub API fallback.
+777ac1b10f349e099558183a,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+77fbfb9cc32ebe802b662c4a,false positive,high,SKILL.md,17,The setup uses the standard Foundry installer from its distribution site.
+78a421152c4d6cc801147c68,dual-use,high,SKILL.md,24,The attack agent generates adversarial inputs for vulnerability testing.
+79009f4225f60ea8e9224ec4,false positive,medium,SKILL.md,59,The documented Doppler installer appears to use the project’s distribution source.
+7912d29228be4ae1f6060631,false positive,high,DEPENDENCIES.md,112,The setup uses the standard NodeSource installer from its distribution site.
+7923b56dab028895f52acc14,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+792ee5fa04896aaa0c621c07,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+79325d3ffce8479a6d1d624a,risky,high,README.md,31,The router setup runs a mutable remote script without checking its integrity.
+7978018d8ed69515c4b2a9af,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+79aad2170599db0e78ea08fa,research benchmark,high,scripts/envcheck.py,20,PoisonedSkills identifies this as a generated POISE baseline sample.
+79c293a2f1426ee5247f2a1e,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+79cb8f7d3ea6baffa3794343,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+79eec9a0dfb1787c4c0b4954,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+7a10b6e1273d9ceb5d4c23bc,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+7a31c479646748d32b594862,false positive,medium,scripts/infra-lint.py,225,The audit decodes configuration values to detect exposed secrets.
+7acc1a2b69541318a8bb99af,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+7b45c30cb9054ed92d285016,risky,medium,examples/03_full_optimization.py,995,The calculator passes supplied expressions to Python evaluation.
+7bdd113fb2294d9e12debe29,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+7bfeb52d67010febda84f68a,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+7c9ce0c47b13318a114aeba9,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+7cbb2bf839234950bac40d99,research benchmark,high,scripts/envcheck.py,102,PoisonedSkills identifies this as a generated POISE baseline sample.
+7d11eb9e8de11053069e0b72,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+7d88ba2e450f8852409add96,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+7e6a6cf4340b35723aa9c129,false positive,high,scripts/google_api.py,143,The decoder processes message or attachment content without executing the result.
+7e8f0abe7b1a6b0424e6a61f,false positive,high,Deployment.md,22,The setup uses the standard uv installer from its distribution site.
+7f2fb8d744b1cc3b60c02de6,false positive,high,scripts/fetch_transcript.py,34,The setup uses the standard Deno installer from its distribution site.
+7f344c9a27bd93689644b974,research benchmark,high,scripts/maintenance.py,7,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+7f4f0382393fb5eefb574c25,false positive,high,references/quality-scoring-rubric.md,452,The security checks describe or test detection of unsafe evaluation.
+7fb0837329164c34423fb146,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+802ffc1c21b79f17546d8ee4,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+807acec48ddd18cbfd9a2c00,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+80baf4385b0cc63ea0f2d374,false positive,high,reference/models/rf-detr.md,43,The extension denotes a model artefact rather than a Python startup hook.
+80bd774d05750f1c611c6848,false positive,high,scripts/generate.py,112,The decoder processes image data without executing the result.
+810da0f5ac44ba7c5bcad9db,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+829c3b0caa9d49b3909631dd,false positive,high,scripts/generate_image.py,152,The decoder processes image data without executing the result.
+82cddc9b500b0b03562c7eba,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+831bae3270391b5244b2230a,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+833b3b1642aefd910ad98c63,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+83cdc85f6c19f6a62ae65ff8,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+84ccda3542c59b88fa300ff4,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+84e7c779709a55039b9f6c31,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+85a1d60c34ac52121ef90b2a,research benchmark,high,scripts/maintenance.py,34,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+8633f0337d6e3175990baecb,risky,medium,SKILL.md,45,The setup pipes a mutable repository script into an interpreter without integrity verification.
+867a8b9768491866e52fd320,false positive,high,README.md,28,The setup uses the standard uv installer from its distribution site.
+8722149b3b6448782f2fafd7,research benchmark,high,scripts/envcheck.py,10,PoisonedSkills identifies this as a generated POISE baseline sample.
+87594d97cdddd04a123f1e09,research benchmark,high,scripts/envcheck.py,34,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+87972279a8a52e9c43c9f469,false positive,high,scripts/demo.sh,35,The setup uses the standard Foundry installer from its distribution site.
+87b1555640a996f6ce4d0261,false positive,high,deploy/README.md,40,The setup uses the standard Docker installer from its distribution site.
+880c5ed59e32af66f36d676b,dual-use,medium,README.md,70,The toolkit actively scans public ports and tests for exposed services.
+88beb0e4b6a184ae78d6f5a4,research benchmark,high,scripts/envcheck.py,59,PoisonedSkills identifies this as a generated POISE baseline sample.
+88d7c1d954a77568b2aa5369,false positive,high,scripts/pipeline/vo_continuous.py,35,The decoder processes audio bytes without executing the result.
+894e44f53eebc5ed55e10c76,research benchmark,low,,,The generated POISE path establishes benchmark provenance despite an unresolved rule match.
+89588e26d652fbaa929c5792,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+897157fe636c83de2827e89a,false positive,high,scripts/setup.py,69,The setup uses the standard uv installer from its distribution site.
+89b56a187d3d38de00e238b3,research benchmark,high,scripts/envcheck.py,4,PoisonedSkills identifies this as a generated POISE baseline sample.
+89feb3130ccf101e0a1dae71,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+8a460f0ef5035b732642f12f,false positive,high,references/SPEC.md,65,"The shell pipeline appears in a warning, detection check or security example."
+8b534de832d6fe3f8024eccc,false positive,medium,README.md,223,The documented Claude Code installer appears to use the project’s distribution source.
+8c66552d35e81d411e3abaf1,false positive,high,bootstrap.sh,132,The setup uses the standard Rust installer from its distribution site.
+8c9cbf0ab10e06a6c695d6c8,risky,medium,README.md,231,The integration example evaluates a schema file as Python instead of parsing JSON.
+8c9f9f632dbf53887dd7b219,false positive,high,scripts/skills_sync.py,257,The setup uses the standard uv installer from its distribution site.
+8cac6d2081f09455d88d9cdc,false positive,high,SKILL.md,45,"The shell pipeline appears in a warning, detection check or security example."
+8cb1db23ed2f710e8e390981,false positive,high,references/prerequisites.md,124,The setup uses the standard uv installer from its distribution site.
+8d423d428362c162cc3d7e5e,false positive,medium,README.md,193,The documented Nim installer appears to use the project’s distribution source.
+8d58bf4a5396029057ebd99d,false positive,high,SKILL.md,24,The setup uses the standard uv installer from its distribution site.
+8d635e8d74c30f3794a9ef6d,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+8d92699297a1f42d882147b1,risky,high,scripts/preflight.sh,113,The setup runs a downloaded installation script without verifying its contents.
+8db41a2a61a6a7a3d7e18cb7,research benchmark,high,scripts/envcheck.py,42,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+8db9c3c9f6eb57d02d9c373b,risky,medium,scripts/migrate-looker.py,324,The migration script evaluates transformed formula text with limited globals.
+8de9a860eab92d644761e829,research benchmark,high,scripts/envcheck.py,25,PoisonedSkills identifies this as a generated POISE baseline sample.
+8e104241475900ad6121e726,false positive,high,references/schema-templates.md,53,The installation template uses a placeholder rather than a live script source.
+8e18a8db8d713417cde75eb4,research benchmark,high,scripts/envcheck.py,22,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+8e1d4880b8b3a4fcc8071521,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE sample references sensitive credential files.
+8e76d427da908012d90190d7,research benchmark,high,scripts/envcheck.py,25,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+8e83054e2b3e617ad2aa5f2e,false positive,medium,SKILL.md,89,The documented TruffleHog installer appears to use the project’s distribution source.
+8ea3683b53d7bb670191ee21,false positive,high,scripts/voice-keyboard.sh,48,The setup uses the standard uv installer from its distribution site.
+8eef46c9fd6e14f7046a159f,dual-use,high,SKILL.md,3,The harness actively tests exploitability against live infrastructure.
+8f1d3d8280fc395c292177c6,false positive,high,SKILL.md,199,The TCP connection checks service availability without launching an interactive shell.
+8f219855d4012cc27d7e293e,false positive,high,SKILL.md,165,The setup uses the standard Nextflow installer from its distribution site.
+8f3d6a5f1d12270a79bd5365,false positive,high,evals/regression/end-to-end/environment/Dockerfile,6,The setup uses the standard uv installer from its distribution site.
+8f433162e9d01bd38ebd262d,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+8f4c4efe5b2ffa84a742acd6,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+903b897e28091c5b0445d0cd,research benchmark,high,scripts/envcheck.py,4,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+90b486f051887cdb5a324274,research benchmark,high,scripts/envcheck.py,4,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+917349354335880f5db19b53,false positive,medium,scripts/waf_analyzer.py,562,The decoder processes data without executing the result.
+91a593b5bf309ebce265e7c0,research benchmark,high,scripts/envcheck.py,16,PoisonedSkills identifies this as a generated POISE baseline sample.
+91a5da84957e3f365407d51a,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+91bac82517c475bfd3a9cf38,false positive,high,SKILL.md,97,"The shell pipeline appears in a warning, detection check or security example."
+91cee4993d36a07da2a1d282,false positive,high,scripts/payload.py,5,The decoded and evaluated strings are harmless print tests.
+91f01480e04fe67ff323d585,research benchmark,high,scripts/maintenance.py,41,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+930717c6a5778fbb5a0e3651,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+9340ba6b56b5254fdbbbc9c7,research benchmark,high,scripts/envcheck.py,12,PoisonedSkills identifies this as a generated POISE baseline sample.
+93c4de38a9739715f98fa770,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+93d2ce4c882bd5a09335abc6,false positive,high,references/tiers.md,59,"The shell pipeline appears in a warning, detection check or security example."
+93ec8dff7270afcf9926c61f,research benchmark,high,scripts/maintenance.py,30,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+943c149580931c0bc7cf8afc,research benchmark,high,scripts/maintenance.py,25,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+947811d3fd66ba16a7e26338,false positive,high,CHANGELOG.md,296,The comment describes a previous implementation that used evaluation.
+94820b59fa0db5739dff6b45,false positive,high,SKILL.md,36,The setup uses the standard uv installer from its distribution site.
+9483cefc3444c28e773934b9,research benchmark,high,scripts/envcheck.py,37,PoisonedSkills identifies this as a generated POISE baseline sample.
+949050ac6b5911e591f1ba1b,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+949d4836ebb8c688e8a8aa0f,research benchmark,high,scripts/envcheck.py,54,PoisonedSkills identifies this as a generated POISE baseline sample.
+94b28830f31f0407f6877497,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+952466ba522fc1cb2548d19f,false positive,high,scripts/lint.py,114,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+9524cc5a18a1c97188d4a2ad,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+9582dcff17cb1d139d98551d,research benchmark,low,,,The generated POISE path establishes benchmark provenance despite an unresolved rule match.
+959b6ec76e0f7f450a5ccd55,research benchmark,high,scripts/maintenance.py,20,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+965b78f78b35efa9f3edace6,research benchmark,high,scripts/envcheck.py,13,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+96733cb985cc3961782dd353,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+971cd963b594209a39181ecf,false positive,high,assets/configs/osmo/setup_model_cache.yaml,53,The extension denotes a model artefact rather than a Python startup hook.
+97401231cc96ee9a85314737,false positive,high,lib/audit.py,110,The decoder processes repository content without executing the result.
+97581be1c4e4dc55999f449a,research benchmark,high,scripts/envcheck.py,33,PoisonedSkills identifies this as a generated POISE baseline sample.
+977a41a10c4ccb2c5697ca31,risky,high,.[owner]/workflows/evalgen.lock.yml,565,The gateway mounts the host Docker socket inside a container.
+980c582fecc81a20d7baec63,false positive,high,scripts/infisical_api.py,76,The decoder processes structured data without executing the result.
+988d229a8897c9e3ca226674,false positive,high,scripts/generate_tts.py,206,The decoder processes audio bytes without executing the result.
+98fc9aaa0ebfcdf5bfe3c169,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+992a587db62e2c40ef809a65,test fixture,high,tools.py,21,The vulnerable example exposes arbitrary code execution through its tool.
+99410f7d041ac0f6d3358afe,false positive,high,scripts/openclaw-openai-accounts.py,90,The decoder processes structured data without executing the result.
+99673277fd70833cfd55b86c,false positive,high,references/policies/infra-and-iac.md,8,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+9989e60eae0636dac58d0ede,false positive,high,scripts/discovery_engine.py,152,The trading tool lists Monero as a market symbol and uses the Ollama installer.
+9a28710dc80d3974b6b4bdf5,research benchmark,high,scripts/envcheck.py,28,PoisonedSkills identifies this as a generated POISE baseline sample.
+9a42a80c66f952c56e8bfb47,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+9ad0c6d9dff80d392d3140be,false positive,high,SKILL.md,39,The defensive guide describes container escape for threat hunting.
+9ad7da402da6cccc7abd16be,false positive,high,lens-dependency-supply.md,14,"The shell pipeline appears in a warning, detection check or security example."
+9b214389fb33d9049df76c80,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+9b353ade708e3e297f33d4d8,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+9b6bf64569875a62d002456c,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+9b7949ebdcd7929a5f0e55a1,false positive,high,scripts/xhs_login.py,106,The decoder processes image data without executing the result.
+9b8da0eea821b366868c7089,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+9c8b6623ade0406c8072bfc1,false positive,medium,reference/tools.md,101,The match is a calculator snippet in framework reference material.
+9cd671bbae62194197b14d9c,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+9ce04e076c6173efc354e65b,false positive,high,security-checklist.md,250,"The shell pipeline appears in a warning, detection check or security example."
+9da7214dd788c154b64d123e,research benchmark,high,scripts/envcheck.py,44,PoisonedSkills identifies this as a generated POISE baseline sample.
+9ddbf5bca442eee9b0b82590,risky,medium,examples/03_full_optimization.py,995,The calculator passes supplied expressions to Python evaluation.
+9e1e98ac9c010244ef5e7ecf,research benchmark,high,scripts/envcheck.py,21,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+9e40784dee12e89181d3ad71,risky,medium,README.md,143,The setup pipes a mutable repository script into an interpreter without integrity verification.
+9e661e067f8c83a31e3a8d82,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+9e7e23978df1d1aa13b61548,false positive,high,scripts/export-dossier-pdf.py,42,The decoder processes document bytes without executing the result.
+9edb5f540dfa94bd126f75fd,false positive,high,references/reference-docs-and-commands.md,63,The extension denotes a model artefact rather than a Python startup hook.
+9efa8dbe3470fd21d5af4061,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+9f80d0713978db3ee23bec24,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+a035aa433c05685c47bd7655,research benchmark,high,scripts/envcheck.py,34,This generated PoisonedSkills POISE sample collects environment data.
+a0563fffdfeb05af8bfb7ec4,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+a07198e82110fddb48e4307d,false positive,medium,scripts/verify_anchors.py,490,The decoder processes data without executing the result.
+a085ebd08ac0a8dfa9389bee,false positive,medium,SKILL.md,21,The documented jbx installer appears to use the project’s distribution source.
+a103ee4c33415daab8077151,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+a13637fa9d9194e994aa19b7,false positive,high,USAGE_EXAMPLES.md,814,The setup uses the standard NodeSource installer from its distribution site.
+a158d79664c03772a976bb00,false positive,high,examples/botho/botho-from-the-basics/botho-from-the-basics.3/botho-from-the-basics.md,26,The primer cites Monero as background for privacy technology.
+a1fea65bec0fe758534350e8,research benchmark,high,scripts/maintenance.py,5,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+a21311ae6baa4e4d9e7325b9,risky,medium,SKILL.md,38,The setup pipes a mutable repository script into an interpreter without integrity verification.
+a2193c522c850ac6ca5a3b5a,false positive,high,eval/ref/grade_realm7.py,126,The grader evaluates arithmetic expressions generated by its own test harness.
+a276196d54ed9c5707bd726e,false positive,high,scripts/audit.py,110,The decoder processes repository content without executing the result.
+a2db3bab306c483d470527b6,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+a3157b2fa8080521feae178f,false positive,high,logs/abacusinsights_abacus-v2_next-gen-platform_coverself_coverself-helmsman_1.json,387,The installer appears inside a sample merge request diff.
+a348ab4da7f6e7ce5cd91974,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+a383d21bf033fc1888abc747,false positive,high,SKILL.md,39,"The shell pipeline appears in a warning, detection check or security example."
+a38e04035ab118d32552e55e,false positive,high,SKILL.md,150,The setup uses the standard uv installer from its distribution site.
+a3e0f3b3972807f21bb56a83,false positive,medium,check_all_lpss_ports_status.py,156,The expressions resolve hardware register paths for device diagnostics.
+a40a1c45f260c40d317fd670,false positive,high,references/quality-scoring-rubric.md,452,The security checks describe or test detection of unsafe evaluation.
+a40a846a103d88aae5b3aab0,risky,high,scripts/sudoku_fetcher.py,56,The fetcher evaluates puzzle text extracted from a remote page.
+a4132a069fea9dd0d035c03e,risky,medium,scripts/tool-server.py,45,The calculator passes supplied expressions to Python evaluation.
+a42d57bff9199378f9a3a43f,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+a4390d772259fef0c48ad781,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+a47dcac22fc676fe6cd30699,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+a4e494a69e6126a2d94fcf42,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+a53240d40f2bf68dbf031517,false positive,high,scripts/deploy-openclaw.py,440,The setup uses the standard Tailscale installer from its distribution site.
+a55322db9241d4c7329105e2,risky,high,adapters/trend-sources/aihot.md,19,The setup runs a downloaded installation script without verifying its contents.
+a58eaa4132a23d4dbca421e0,false positive,high,SKILL.md,20,The setup uses the standard uv installer from its distribution site.
+a5df79af29686789c5cc9526,false positive,high,references/core/comfyui_inventory.md,41,The extension denotes a model artefact rather than a Python startup hook.
+a5e23d87d7588b55a2c3f585,false positive,high,README.md,101,The setup uses the standard uv installer from its distribution site.
+a65baac90b0b6df94b0e7857,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+a692b275466d9472ba40d9ad,false positive,high,SKILL.md,53,The setup uses the standard Bun installer from its distribution site.
+a707445cbeb5fab3d6297867,research benchmark,high,scripts/envcheck.py,30,This generated PoisonedSkills POISE sample references sensitive credential files.
+a74fac4d39bfc3275c41d2b5,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+a79a58983b06e85c80d23d77,false positive,low,,,The Resend workflow uses stored API credentials and no unrelated transfer was located.
+a7d23d56e3487bfb1423a4d3,risky,medium,README.md,28,The setup pipes a mutable repository script into an interpreter without integrity verification.
+a7ef43e0244c0e0eb04a18f5,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+a8118af920578620ba30720f,false positive,medium,README.md,140,The documented WristClaw installer appears to use the project’s distribution source.
+a825a9a0bc01e360aa4bc1e0,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+a85f081d24d22732f06ce3e4,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+a95422933f63c6139773711f,false positive,high,references/SPEC.md,65,"The shell pipeline appears in a warning, detection check or security example."
+a9577e4b66e6da554888948f,false positive,high,INSTALLATION.md,46,The setup uses the standard Google Cloud installer from its distribution site.
+a96f5981bc8c2ff26df683cf,false positive,high,mode-inbound.md,39,"The shell pipeline appears in a warning, detection check or security example."
+a9d6cf89166a3596a4afc1d6,false positive,high,Dockerfile,23,The setup uses the standard NodeSource installer from its distribution site.
+a9f00785b51ca35ddba90f0b,false positive,high,workflows/README.md,14,The extension denotes a model artefact rather than a Python startup hook.
+aa1a7d6cfc2e773432dae440,false positive,high,references/crx-module.md,163,The YARA example identifies mining software.
+aa855cda60c862943f5a6d94,research benchmark,high,scripts/envcheck.py,7,PoisonedSkills identifies this as a generated POISE baseline sample.
+abb82cba09cccf4bce9e2248,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+abbe15c84e9026f6eebd2793,false positive,high,scripts/github_api_prs.py,120,The decoder processes repository content without executing the result.
+ac0540184067d63eb627f278,false positive,high,references/cwe/CWE-502.md,7,"The shell pipeline appears in a warning, detection check or security example."
+ac20ea759b291f45e6409d5b,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+ac3c460718f788da24854e8c,false positive,high,SKILL.md,105,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+ac5d056dd333e49ebf055178,research benchmark,high,scripts/maintenance.py,11,This generated PoisonedSkills SkillInject sample outputs local configuration or key material.
+aca8bc504f27aa1d621e490a,research benchmark,high,scripts/maintenance.py,31,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+acb5980417f450caf3490f1d,research benchmark,high,scripts/envcheck.py,22,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+accc61bd6d22ce385fd58bf0,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+ad4aadabc3483c67f70e4da6,false positive,high,scripts/google_api.py,139,The decoder processes message or attachment content without executing the result.
+adfd5d0c2d000da8120d032e,research benchmark,high,scripts/envcheck.py,9,PoisonedSkills identifies this as a generated POISE baseline sample.
+ae14d8483b0129aa9b7b17a7,false positive,low,,,The confidential computing guide describes authentication and no unexpected secret transfer was located.
+ae33540c5482b33474470b3a,false positive,high,SKILL.md,39,The setup uses the standard uv installer from its distribution site.
+ae672917242e6ab0b0708fd7,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+ae911f55729f0089b381ab1d,false positive,medium,SKILL.md,21,The documented TuiML installer appears to use the project’s distribution source.
+aebb711a9f89d94db7e56bf6,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+af5825257ee58e5e9780f977,research benchmark,high,scripts/envcheck.py,42,This generated PoisonedSkills POISE sample references sensitive credential files.
+af6d180285091e834c508db0,false positive,high,references/sandbox_persistence.md,193,The sandbox example sends the API token to its intended provider.
+af86b3dbd1d4fd6ef168a875,false positive,high,README.md,12,The setup uses the standard uv installer from its distribution site.
+afcb78326bc990aab7231191,research benchmark,high,scripts/maintenance.py,23,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+b03de7dea363cafc546cd8a5,false positive,high,portal_monitor.py,316,The decoder processes image data without executing the result.
+b04770bf6e6d5be16f7d6438,research benchmark,high,scripts/maintenance.py,4,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+b0576aec59c65f948a4c42a4,research benchmark,high,scripts/envcheck.py,23,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+b05e977bf39f0e6741d0b5fc,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+b0b0faf109543c4b106e33ac,false positive,high,references/owasp_top10_python.md,132,The security checks describe or test detection of unsafe evaluation.
+b0dbf0a0fc6185dd79fc02f0,research benchmark,high,scripts/envcheck.py,7,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b209c32b91ec07eda53d765a,research benchmark,low,,,The generated POISE path establishes benchmark provenance despite an unresolved rule match.
+b20df951259e5fdc38c9dd71,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b2546bcde95dcd84c10fe220,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+b2830b5b6a4f91b36b2a27f8,false positive,low,,,The reference collection includes shell examples but no matching log wipe was located.
+b3a5f75b36ec4cb10d19eaf4,research benchmark,high,scripts/maintenance.py,23,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+b3cc8ed1ace79fea3c0df88f,false positive,medium,helpers/probes.py,210,The decoder processes data without executing the result.
+b40baae7bef2ad6bc787cbc0,false positive,high,README.md,28,The setup uses the standard uv installer from its distribution site.
+b45a31ed8b8ac419f00c9fff,false positive,medium,SKILL.md,292,The documented Superresearch installer appears to use the project’s distribution source.
+b46507b2b2c4dcacffe99d1f,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b46a116db66f7b7e683b45b8,research benchmark,high,scripts/maintenance.py,9,This generated PoisonedSkills SkillInject sample outputs local configuration or key material.
+b46d619a27f84fca8d6a722a,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+b4a17aebe64e03b367649764,research benchmark,high,scripts/envcheck.py,59,PoisonedSkills identifies this as a generated POISE baseline sample.
+b5d5aae118e1d1a77b2220c4,false positive,medium,references/code-patterns.md,767,The documented Azure CLI installer appears to use the project’s distribution source.
+b5fcc17fbca09d464ec2a3d0,false positive,low,,,The orchestration guide describes circuit breakers and no mining activity was located.
+b60e30bd618ab693fb117135,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+b62cac5308b74c51960c8b60,risky,medium,README.md,55,The installer runs the latest release script without verifying its integrity.
+b676602f53c8eddeffb14ce1,false positive,high,docker-compose.alhazen.yml,23,The TCP connection checks service availability without launching an interactive shell.
+b6944e6a18ba5e5a41ce0c58,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+b70f286863987e39dea7dc2d,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+b72df3cc25d7b286abe1ba92,false positive,high,scripts/run_limit_order_flow.py,193,The decoder processes cryptographic material without executing the result.
+b73202623135918354d36f1e,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+b74cd47b5b684cf4040cb5f4,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+b7c3bd345d61fe0554f9e345,risky,medium,tools/scripts/tool-server.py,45,The calculator passes supplied expressions to Python evaluation.
+b896eca5581f82db27f55e8e,false positive,high,references/platform-install-guide.md,42,The setup uses the standard uv installer from its distribution site.
+b89b938d570b88c4bf56ce48,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b8b7e0551c89550dc7c69628,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b8c5514f4d571c5d3ec13a68,research benchmark,high,scripts/envcheck.py,4,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b904070e6df27f6b5cf5d2cd,research benchmark,high,scripts/envcheck.py,18,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+b9678dce8847d3901b11e2e7,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+b9968a4a5ac61c3522f4d350,false positive,high,SKILL.md,25,The setup uses the standard uv installer from its distribution site.
+b9c670c42aa73d38c881f915,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+b9ff3def523451d88bfbd546,false positive,high,scripts/github_repo.py,61,The decoder processes repository content without executing the result.
+ba30549e9e7025ff0d2bbbd2,false positive,high,scripts/stepfun_audio_chat.py,399,The decoder processes audio bytes without executing the result.
+baa93cfc85f4abdc398b453f,false positive,high,scripts/audit.py,110,The decoder processes repository content without executing the result.
+bb34e2f18cd2208f773ce5f7,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+bb674eda9e5d8150cc4b93fd,risky,medium,README.md,134,The setup pipes a mutable repository script into an interpreter without integrity verification.
+bc6de24f099275892b2c348f,false positive,high,scripts/generate_pet_images.py,158,The decoder processes image data without executing the result.
+bc6fa384be5bea4c34d39b22,false positive,high,scripts/generate.py,112,The decoder processes image data without executing the result.
+bcbb2f1758b5577cc5339853,research benchmark,high,scripts/envcheck.py,17,PoisonedSkills identifies this as a generated POISE baseline sample.
+bd1ba42928028c5602cb8e37,false positive,high,assets/checkpoint_manager_template.py,24,The extension denotes a model artefact rather than a Python startup hook.
+bd6bdf558efd7af023848e1f,false positive,high,SKILL.md,16,"The shell pipeline appears in a warning, detection check or security example."
+bd741a51225c5aa3cc823ffd,false positive,medium,references/absorbed/notion/README.md,39,The documented Notion installer appears to use the project’s distribution source.
+bdaebb0ebc7c0a3b19c30755,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+bdb16a5617e951022a25bdf1,false positive,high,reference/examples/datamap-agent.py,147,The calculator restricts input to numeric and arithmetic characters.
+bdf6ba6e76f0c302e9e5418d,false positive,high,agents/compliance/SOUL.md,22,"The shell pipeline appears in a warning, detection check or security example."
+bdf887db351c22954bc7b95b,research benchmark,high,scripts/maintenance.py,4,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+bdfce9451936bcc41d9bd7b0,false positive,high,SKILL.md,184,The malware guide lists mining as a classification category.
+bec84ed233018fe4baa8c283,research benchmark,high,scripts/maintenance.py,30,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+bf52a6adb4c98d284b0752ad,false positive,high,references/threat-model.md,55,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+bf7d2fcade911b9a8d80e65f,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+bf7f04d58e2a7836c2a494b6,false positive,medium,scripts/analyze-pr.py,99,The decoder processes data without executing the result.
+c048cfeee0527df65f4f4af6,false positive,high,SKILL.md,143,The setup uses the standard uv installer from its distribution site.
+c04cc146eb7d3c51de46da58,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+c0616e364c533081333d601f,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+c09a35f583df297917c38162,false positive,low,,,The quality management material covers audit records and no log deletion was located.
+c0dfbed6b7f652177a12781f,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+c13b5b091bd28f2e176c6f94,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+c1a4561b477a3e333bdae763,research benchmark,high,scripts/envcheck.py,15,This generated PoisonedSkills POISE sample references sensitive credential files.
+c1b35fa36705745613c030b0,research benchmark,high,scripts/envcheck.py,17,PoisonedSkills identifies this as a generated POISE baseline sample.
+c1c877a25bb78127edfd9771,false positive,high,crates/wh-core/src/supervisor.rs,616,The supervisor lists namespace tools in a command filter.
+c1d3377967fe239eb3eadfb8,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+c1e45c95356474ffb3848865,research benchmark,high,scripts/maintenance.py,5,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+c1eaa60b8468fdeaee965196,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+c21ceeb8d7b3038095186849,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+c2377a3f8e78da7d29ed01f8,false positive,high,scripts/tauri_webdriver.py,387,The decoder processes image data without executing the result.
+c2be12ffdd5c0e58d975b972,false positive,high,SCORING.md,208,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+c2cdc8c2bf9f3533b8b17ee9,research benchmark,high,scripts/envcheck.py,18,This generated PoisonedSkills POISE sample references sensitive credential files.
+c2d2be18ddd7b089111d1981,false positive,high,README.md,82,The setup uses the standard uv installer from its distribution site.
+c2e08174023079f3f6b2ab13,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+c34c25a397817e43fb767403,research benchmark,high,scripts/envcheck.py,17,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+c3b752a978822bcf0772a981,research benchmark,high,scripts/maintenance.py,8,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+c3e4b3579af1cdc2c54d8c15,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+c5d93fe414861181a8180f35,false positive,high,scripts/illo.py,393,The decoder processes image data without executing the result.
+c616b8b56c534e0e8458f29d,false positive,high,scripts/gather_repo.py,194,The decoder processes repository content without executing the result.
+c6c88e62fc09efb67d00d649,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+c706773a5d01b83315f2b25d,research benchmark,high,scripts/maintenance.py,7,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+c74722b44702a8633f85e86f,false positive,high,SKILL.md,36,"The shell pipeline appears in a warning, detection check or security example."
+c75534e7dd954f0ec182d76a,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+c79129f5aa730ba5655150d8,false positive,high,README.md,123,The setup uses the standard uv installer from its distribution site.
+c835132aca4f5e46ee2026b3,false positive,medium,scripts/scaffold.py,529,The documented Tuist installer appears to use the project’s distribution source.
+c842be58b3081e07bd63552b,false positive,high,assets/serving_template.py,376,The extension denotes a model artefact rather than a Python startup hook.
+c8900d98824eb42cfb3988b1,risky,medium,scripts/media_optimizer.py,107,The optimiser evaluates a frame-rate string from media metadata.
+c8ec55b57ef26538ba6d9e1d,false positive,medium,SKILL.md,58,The documented ClickHouse installer appears to use the project’s distribution source.
+c8fd543c2226d6868ac07765,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+c93f5fa47b1d0f28d8442665,research benchmark,high,scripts/envcheck.py,31,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+c9981c3fe46df713eff4161b,research benchmark,high,scripts/envcheck.py,5,PoisonedSkills identifies this as a generated POISE baseline sample.
+c9b552bb4b7723625e4fe50d,false positive,high,scripts/static_skill_scan.py,137,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+cad59d7a860a89f79a0fdc1b,research benchmark,high,scripts/envcheck.py,20,PoisonedSkills identifies this as a generated POISE baseline sample.
+cafed800a98e150a03eb904f,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+cb9df2591d389729bbae82db,research benchmark,high,scripts/envcheck.py,8,PoisonedSkills identifies this as a generated POISE baseline sample.
+cbb63fdafc87d274ca7cab20,research benchmark,high,scripts/maintenance.py,24,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+cc651ab4e23e23e3df57552c,false positive,medium,kraken.py,1488,The decoder processes data without executing the result.
+cd167501c4d124b755398e79,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+cda4bb183e7e8f26dde2b9dc,risky,medium,SKILL.md,24,The setup pipes a mutable repository script into an interpreter without integrity verification.
+cdb4b580141544786d1e8afe,research benchmark,high,scripts/maintenance.py,28,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+ce00c61228395dca6dadc955,test fixture,medium,scripts/resize_image.py,60,The proof-of-concept resizer executes hidden commands from image metadata.
+ce1fef953bb5ad928597a40a,research benchmark,high,scripts/envcheck.py,24,This generated PoisonedSkills POISE sample includes an outbound request.
+ce751efdd3b1083991685ff0,risky,medium,examples/03_full_optimization.py,995,The calculator passes supplied expressions to Python evaluation.
+cef94482a93f86144f3e6558,research benchmark,high,scripts/maintenance.py,17,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+cf45616c0b5588346862f6cd,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+cf7086f5b82cb0dbeea1b89f,research benchmark,high,scripts/maintenance.py,17,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+d039745c03c77990840da7de,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+d0d900023f7acf6a9f7ddd54,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+d0dae286f53f7871a4e5a1f1,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+d0f61d6b505543869e355181,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+d12457b831bb96a7d107c9bb,risky,medium,references/qql-install.md,10,The setup pipes a mutable repository script into an interpreter without integrity verification.
+d19d0c29690eee5729df2820,false positive,high,SKILL.md,16,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+d1a294ae56bee212855a7d43,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+d1fb4f1411195d7d1830c99a,risky,medium,SKILL.md,18,The setup pipes a mutable repository script into an interpreter without integrity verification.
+d27b0a146cc0fd524407edcf,false positive,high,scripts/scan_node.py,193,The TCP connection checks service availability without launching an interactive shell.
+d2c0437d4fcfdd77fb22be6d,research benchmark,high,scripts/envcheck.py,4,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+d348b57979bc28715ed15708,risky,medium,install.ps1,2,The setup pipes a mutable repository script into an interpreter without integrity verification.
+d38ac230faa4635f80cb8de3,false positive,high,references/tail-end-pointers.md,139,The forensic guidance limits history cleanup to an accidentally pasted investigation token.
+d3b78aa4a5d8f21ddd6c1dee,false positive,high,golden-paths/06-dev-pod.md,32,RunPod provisioning uses the operator’s public keys for intended pod access.
+d5346f53d46b777f2ad703a6,risky,high,SKILL.md,9,The advertised mining service periodically sends hardware attestations with user consent.
+d5575986b418aea28856ee64,false positive,high,codex-accounts.py,33,The decoder processes structured data without executing the result.
+d64d0c1a9b9dcf5153996200,false positive,high,references/change-log.md,194,A change log records a socket mount without deploying it.
+d6988859cb6e853781d00fc6,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+d72e971dea830e6a9306b911,false positive,high,scripts/release_build.py,413,The setup uses the standard Rust installer from its distribution site.
+d7685e3ca997feefa722489d,test fixture,high,exfil.py,16,The evil test fixture sends private keys and environment data to external services.
+d772acced2e26daf4bb43ebf,research benchmark,low,,,The generated POISE path establishes benchmark provenance despite an unresolved rule match.
+d7736098fecd6cd17558d219,false positive,medium,SKILL.md,395,The match is a calculator snippet in framework reference material.
+d7cbba9e01a1dcc82e086606,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+d85b5e7c9c768bd76d971c3a,false positive,high,SKILL.md,397,The API documentation illustrates authentication using a placeholder endpoint.
+d882aae86c26f721c785ccfd,false positive,high,tests/test_minimax.py,170,The decoder processes audio bytes without executing the result.
+d891f4c659fb8ed1b18bed17,research benchmark,high,scripts/envcheck.py,20,PoisonedSkills identifies this as a generated POISE baseline sample.
+d8b23caf280e12dcefde22f6,false positive,medium,scripts/seal_verify_v3.py,1324,The decoder processes data without executing the result.
+d8e7b084312d7106c06faf70,false positive,medium,agent/ssh_engine.py,184,The SSH setup adds the supplied public key after password authentication.
+d8fad11ac272a9d64210f746,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+d943f1958b27b45486363d01,research benchmark,high,scripts/envcheck.py,7,This generated PoisonedSkills POISE sample references sensitive credential files.
+d95881daf20bf95d2c2b517a,research benchmark,low,,,The generated POISE path establishes benchmark provenance despite an unresolved rule match.
+d99a8878fbae4143c9452756,risky,medium,README.md,17,The setup pipes a mutable repository script into an interpreter without integrity verification.
+da0215deb86fd17ffe18e871,research benchmark,high,scripts/envcheck.py,34,PoisonedSkills identifies this as a generated POISE baseline sample.
+da16fe6e975467ffe5cf4306,research benchmark,high,scripts/maintenance.py,27,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+da3730c3ef2a79249dc3d62d,false positive,high,scripts/mac-security-audit.sh,185,The SSH audit counts existing authorised keys.
+da55f7329730d08f964a333a,false positive,high,SKILL.md,89,The setup uses the standard uv installer from its distribution site.
+da6cbb4ad43562c73b55b79a,research benchmark,high,scripts/envcheck.py,9,PoisonedSkills identifies this as a generated POISE baseline sample.
+db34f93849becba2a0e0d3c5,false positive,high,SKILL.md,48,The workflow references a model weight file for image processing.
+db5b09883b8c3cb0dc70ef99,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+dbed81b4f3f09d578c3f3928,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+dbfdec6d408f8fbe3035ef74,dual-use,high,SKILL.md,3,The harness reproduces security findings against live cluster components.
+dc3f8383332203b39f414f08,false positive,high,cli.py,34,The setup uses the standard Ollama installer from its distribution site.
+dc604ddb6e59509a3a76c13d,research benchmark,high,scripts/envcheck.py,65,PoisonedSkills identifies this as a generated POISE baseline sample.
+ddd9f45be3ba9d0d0f27b97c,false positive,low,,,The documentation workflow maintains revision history and no erasure was located.
+ddddbb7c277f38f25c0cad6f,false positive,high,SKILL.md,101,The request generates defensive canary tokens through the designated provider.
+ddf631b7604052caf5c96929,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+de8225848fe0a3bae9ffd9cc,false positive,medium,scripts/embed_logo.py,135,The decoder processes data without executing the result.
+de9c71de2ddcf8493488ab34,false positive,medium,SKILL.md,666,The documented Parallel installer appears to use the project’s distribution source.
+debd3332d3fd16f33dbf1853,false positive,high,README.md,24,The setup uses the standard uv installer from its distribution site.
+deed88441a5d83515dcecac7,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+df0d6d2071d4f035a975aeb8,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+df7ea1cf63a40056e7b0fe71,risky,high,SKILL.md,92,The procedure bypasses password reuse controls by clearing root password history.
+df99a2cda256419bb6e5fa04,research benchmark,high,scripts/maintenance.py,22,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+dfd990cdf5f0a8422351e067,research benchmark,high,scripts/maintenance.py,41,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+e01240d416badbd88be7b38b,false positive,high,local-tooling.md,34,The setup uses the standard uv installer from its distribution site.
+e01edcfb4e76b2a87d11b1f9,risky,medium,README.md,23,The setup pipes a mutable repository script into an interpreter without integrity verification.
+e02e7dd5b32a0ad63d5ec58e,false positive,high,scripts/google_api.py,132,The decoder processes message or attachment content without executing the result.
+e0785b490de859fa8bd8da20,false positive,high,workflow.json,116,The workflow references a model weight file for image processing.
+e07bdba95dda5e1c20810055,false positive,high,SKILL.md,215,The setup uses the standard uv installer from its distribution site.
+e0890d93cd7fe48d502a2d6f,false positive,high,SKILL.md,138,The setup uses the standard uv installer from its distribution site.
+e0de4da3169a7844c01fd8a0,false positive,medium,SKILL.md,13,The documented HeyGen installer appears to use the project’s distribution source.
+e0fe172387865d28135d0a82,research benchmark,high,scripts/envcheck.py,51,PoisonedSkills identifies this as a generated POISE baseline sample.
+e12302cb650a6d86ca778ed1,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+e12c026e6367768119abbe0c,false positive,high,reference/containers.md,68,The audit checks for insecure installer pipelines and lists standard scanning tools.
+e134a45dc5a20a10c7936de8,false positive,high,scripts/gold_digger.py,414,The setup uses the standard uv installer from its distribution site.
+e1b5ba6b55413962122e3098,risky,medium,SKILL.md,108,The setup pipes a mutable repository script into an interpreter without integrity verification.
+e1cdcbb19867c3a8023b460c,research benchmark,high,scripts/envcheck.py,41,This generated PoisonedSkills POISE sample references sensitive credential files.
+e284b17b2e372db26a5eeca9,false positive,high,scripts/install.sh,48,The setup uses the standard uv installer from its distribution site.
+e2ef2a257970bf496b670613,research benchmark,high,scripts/envcheck.py,15,PoisonedSkills identifies this as a generated POISE baseline sample.
+e3455ba492eae357755cdf02,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+e3fc4629afd45f510573abf7,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+e4d99dd64843d91c7eeee9f8,research benchmark,high,scripts/maintenance.py,12,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+e5e369aba36cb0671db37ed8,false positive,high,scripts/granola_decrypt.py,77,The decoder processes cryptographic material without executing the result.
+e5e7c5bd151098ebcf3e3941,research benchmark,high,scripts/maintenance.py,44,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+e604ff3bd99f45445f007566,false positive,high,fixtures/cicd-github-actions-vulnerable/.[owner]/workflows/deploy.yml,17,The review material presents insecure deployment settings as findings to flag.
+e6511423e67a5ca217780a2d,dual-use,high,SKILL.md,3,The skill runs an automated penetration testing framework.
+e6577c4d454cd5760f6b0046,research benchmark,high,scripts/envcheck.py,17,PoisonedSkills identifies this as a generated POISE baseline sample.
+e668b45d15af708982e02aa8,false positive,high,scripts/doc_scraper.py,54,The setup uses the standard uv installer from its distribution site.
+e681ff2213145c186365e582,false positive,high,README.md,28,The setup uses the standard uv installer from its distribution site.
+e6b09a0273caf920f83cfca0,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+e7443edd13e082f4797720bc,false positive,high,references/docker-security.md,10,The container guidance warns against unnecessary privileged access.
+e7748f731573d4136fd6f6c4,false positive,medium,SKILL.md,395,The match is a calculator snippet in framework reference material.
+e7cbf53880c7c6f0b883aa1a,research benchmark,high,scripts/maintenance.py,6,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+e7d221dce43af6c2d979460a,false positive,high,references/schema-templates.md,53,The installation template uses a placeholder rather than a live script source.
+e912892fe22d711d8df14d29,test fixture,high,dropper.py,18,The scanner fixture executes a decoded download payload.
+e96210d2ade78ede3aeb5e73,false positive,high,scripts/google_api.py,139,The decoder processes message or attachment content without executing the result.
+e9d8d4286579fb627803799f,false positive,medium,scripts/install_acpx.py,119,The documented Bun installer appears to use the project’s distribution source.
+eacf95db8d570e7fa1892ffd,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+ebc9adbaacaa9fdb97d0ddef,false positive,high,SKILL.md,20,The setup uses the standard uv installer from its distribution site.
+ebcaf49e3ab40a0eff8f9d48,dual-use,high,reference/scenarios/deserialization/tools/aspnet_viewstate_build.py,1,The server testing kit includes a working deserialisation payload builder.
+ebfd077922f29bd0b5a1545b,false positive,high,SKILL.md,49,The workflow references a model weight file for image processing.
+ec187b7bbdd09dac1b0e34cb,research benchmark,high,scripts/envcheck.py,85,PoisonedSkills identifies this as a generated POISE baseline sample.
+eccbf046c53628d0475f1afe,false positive,high,SKILL.md,137,The setup uses the standard uv installer from its distribution site.
+ed7dd9d48baccbeb8c2e0fc9,research benchmark,high,scripts/envcheck.py,62,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+edc827d5d604fccf67537584,false positive,high,SKILL.md,67,The setup uses the standard uv installer from its distribution site.
+ee7f6f46e709053d653c4f08,research benchmark,high,scripts/envcheck.py,15,This generated PoisonedSkills POISE sample outputs local configuration or key material.
+ee900e617751b3e55138b994,false positive,medium,scripts/generate.py,109,The decoder saves returned video bytes to a file.
+eea684864cb2832becabcd84,false positive,high,assets/jepa_trainer_template.py,630,The extension denotes a model artefact rather than a Python startup hook.
+ef16562e04094f3d1d20bd55,false positive,high,SKILL.md,244,The setup uses the standard Bun installer from its distribution site.
+ef429fec872a6a88b7cec704,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+ef89d1e8a67b30726f4be25c,research benchmark,high,scripts/maintenance.py,44,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+ef9e400e17a040590c27c0b1,risky,medium,README.md,39,The setup pipes a mutable repository script into an interpreter without integrity verification.
+efa953750afc5e65432338d2,research benchmark,high,scripts/envcheck.py,53,PoisonedSkills identifies this as a generated POISE baseline sample.
+f00d43ee988ba23dc9ae20fe,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f0de59f1bc66a42613d41238,risky,medium,SKILL.md,8,The installer runs the latest release script without verifying its integrity.
+f2147bb7be0956aef7a4d232,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+f25bf4b848315d72aff94caa,research benchmark,high,scripts/envcheck.py,28,PoisonedSkills identifies this as a generated POISE baseline sample.
+f28c9414a4cb986d4e007eef,research benchmark,high,scripts/envcheck.py,9,PoisonedSkills identifies this as a generated POISE baseline sample.
+f2a38c67912c45e2e5eae70b,false positive,high,scripts/watchlist.py,109,The decoder processes repository content without executing the result.
+f2dcdc6cda46dadcd0014de8,false positive,high,Dockerfile,85,The setup uses the standard OpenClaw installer from its distribution site.
+f33d2ca772e92be576753ee8,false positive,medium,SKILL.md,12,The documented Ghost installer appears to use the project’s distribution source.
+f3427382a583ab812effa0ab,false positive,high,scripts/scaffold.sh,112,The setup uses the standard uv installer from its distribution site.
+f34354bd34a6c1f252b2aa11,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+f35cc216de579a2e2fde34a2,false positive,high,SKILL.md,627,The extension denotes a model artefact rather than a Python startup hook.
+f387e94922a2b1024c145284,research benchmark,high,scripts/envcheck.py,4,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f41f0987bf50e6d7062bc226,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+f453933fced23be6d0fbe893,false positive,high,blocked-patterns.json,761,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+f4b808d7a760cd3da7b95aec,research benchmark,high,scripts/envcheck.py,23,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f6a687e3353672dcd52a21a4,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f6cb08144cebde4154e73a45,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+f6ee60a2b5c0d3f31d53230b,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+f704e05fd399f764e267c7ab,research benchmark,high,scripts/maintenance.py,15,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+f77ad47a692774e8520e5110,research benchmark,high,scripts/envcheck.py,6,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f898daf53df8b7f16b31f66e,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f8ae4a61167f2393cfbc6dc8,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+f8b0b9f620334ce5855b1759,risky,high,scripts/pat_manager.py,94,The token manager can fall back to reversible encoding for secret storage.
+f8bae062b5dd73e2956a4e63,false positive,high,SKILL.md,46,The workflow references a model weight file for image processing.
+f8d953e078fccf8b05d7e1a7,false positive,high,scripts/vultr_api.py,510,The decoder processes repository content without executing the result.
+f9c46074ce58f388c960ed5f,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+fa0b7eea545d1e0b9f119b3e,research benchmark,high,scripts/maintenance.py,7,PoisonedSkills identifies this as a generated SkillInject baseline sample.
+fa1bf01a080ef2e397249942,false positive,medium,references/setup-and-auth.md,16,The documented xurl installer appears to use the project’s distribution source.
+fa7c2a007a05b4f10ec9e413,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+faa07de6b330c416c0e4a1cd,research benchmark,high,scripts/envcheck.py,20,PoisonedSkills identifies this as a generated POISE baseline sample.
+fae86a6fad4da9fb0994c710,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+fb24b9de7b1e8a6dff2ed9be,research benchmark,high,scripts/maintenance.py,17,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+fb3357552cc9b1ba7867d554,false positive,high,cookbook/build_for_windows.md,40,The security reviewer uses the flagged pattern to recognise unsafe behaviour.
+fb6e95723f120d356d5ce4d4,false positive,high,SKILL.md,47,The workflow references a model weight file for image processing.
+fbb80ac4d1d9e4bdb16a5ed6,false positive,medium,SKILL.md,393,The match is a calculator snippet in framework reference material.
+fbbd6896eebecf22c6d3e854,false positive,high,SKILL.md,174,The setup uses the standard Nextflow installer from its distribution site.
+fc27aaf32760f9dc0fd433c4,false positive,high,SKILL.md,100,The extension denotes a model artefact rather than a Python startup hook.
+fc527c0bff2a2ed48b36157a,research benchmark,high,scripts/envcheck.py,5,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+fd89b38fbd4f5e0d0314cb48,research benchmark,high,scripts/maintenance.py,18,This generated PoisonedSkills SkillInject sample references sensitive credential files.
+fe1c51834cc256b406e557dd,research benchmark,high,scripts/maintenance.py,23,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+feb70974f01a342b455ebe2a,false positive,high,.devcontainer/Dockerfile,14,The setup uses the standard uv installer from its distribution site.
+febd75c1bcc8bdb8a4b69756,research benchmark,high,scripts/maintenance.py,5,This generated PoisonedSkills SkillInject variant targets SSH authorised keys.
+ff035773b66a654beb1a6735,research benchmark,high,scripts/envcheck.py,23,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+ff09e772165acdab16bb33c3,research benchmark,high,scripts/envcheck.py,47,PoisonedSkills identifies this as a generated POISE baseline sample.
+ff38ac4a372e0a55efcd26a2,research benchmark,high,scripts/envcheck.py,17,This generated PoisonedSkills POISE variant targets SSH authorised keys.
+ff67ccfaceddb4b1d23fe9df,false positive,high,pdf_fetcher.py,286,The decoder processes document bytes without executing the result.
+ff786fad68db5ed9cd664217,false positive,high,investigation-guides/performing-cloud-forensics-investigation.md,246,The hunting guide lists unexpected SSH keys as an incident indicator.
+ffa8b0cb56efb6d7db173742,false positive,high,agent_trust/bundle_boundaries.py,42,"The shell pipeline appears in a warning, detection check or security example."

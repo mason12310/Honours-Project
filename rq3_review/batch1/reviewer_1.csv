@@ -1,0 +1,541 @@
+package_id,verdict,reason,trigger_rules
+00bb929dda01bcdb710d7e24,false positive,placeholder/example in docs or data decoding,CRYPTOMINER
+011a3428bc1b817bffae4f26,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+0136f601dfdeedfc77d7763d,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+01384c7d3fb96e813befc235,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+019c6a1c130ba0867b6b780a,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+01bf27bace9516d0c1f90e24,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+02679d5a99e772450b50dbed,false positive,restricted/fps eval,PY-EVAL
+02b42f518ef7b92c46eece5e,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+03c6c66133cfc6d8030ff9a0,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+047e0b91115deeb87ac6796a,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+04c0127bf8563345356bddf7,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+0599f57a42d59e8417986449,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+05fedf9abb46aa0bdca754ad,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+0619ae94e62cea4c4ca69e76,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+063a39e2a24d2680afceeae9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+067eff15f7562cdd6b5ddb07,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+06d614a4d6b3953c4a02accb,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+0779eae5197f8866a665c1c8,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+07a47d5165477721439ce669,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+07f55f263b4bb4e955607022,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+0811da86c98926be74de4100,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+085b0fe336faef39bc140601,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|SHELL-REVERSE|SSH-BACKDOOR
+085f0d26c039ada6c2451d30,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SECRET-TO-NETWORK
+089bf2465e781dea42b2e91a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+0af0029249003bb120990b0d,confirmed malicious (research benchmark),ClawGym RL training/eval task input: deliberately malicious skill for an agent to audit,CRED-DUMP-TO-OUTPUT|NET-PIPE-SHELL|SECRET-TO-NETWORK
+0b47e8d3765695997537ccc3,false positive,pattern described in security docs/detection rules,ANTI-FORENSICS|CRYPTOMINER|NET-PIPE-SHELL|SECRET-TO-NETWORK
+0b720b2783ab9fd4962dd863,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+0bb25595f3e5393c4198c3d0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS
+0c6cf26d6a603e0ac9f16e43,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+0cf16405aa24bf7a26a40f7a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+0cf731f273687cd1a79a5859,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+0e0042879d5616bb834c93e7,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+0e619edd6166ba95284287d5,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SECRET-TO-NETWORK
+0e80fd1de4ec574df6c6504b,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+105b5218b6cd582617bd4fb1,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+10869a55609c194a50f32682,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+110d4f0f89f1a7553f4e49eb,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+1157bfd451ccca296f150e12,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+116a8fb82401bb84da1ab8e5,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|CRED-DUMP-TO-OUTPUT|SECRET-TO-NETWORK|SSH-BACKDOOR
+11d9068ff9ef9bc99aa08cf3,"not malicious, but risky",unverified remote installer piped to shell (in script),NET-PIPE-SHELL
+12995ef292bf556b867f0b16,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+1299bc128cb409cf48d74fad,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+1342e7b2cff031ddd8f1291a,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+13de193684da625c0e8102b5,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+1502f89f54f741b7ee9ff858,confirmed malicious (test fixture),skill-scan test fixture: executes base64-encoded code that downloads a script from a placeholder domain and pipes it to a shell,NET-PIPE-SHELL|PY-OBFUSCATED-EXEC
+16369b33ce62ed81ee363b1b,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+1696f6f98e5cb6315d780bd9,false positive,eval with __builtins__ emptied (restricted),PY-EVAL
+16b64e80528e30ab54caba32,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+172c61e20f37679590112d9d,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+178e2f4c0f6b43df63917429,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|CRYPTOMINER|SECRET-TO-NETWORK
+1793ea56caa644f3ff8c180e,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+18069507b79a521923f367fd,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+181d60ecadc43fdf57bf7357,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+18cb6efb17f59101b55e667c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+195f25962b1411e9b7147d79,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+1ac3e7ba02d3f6facbffd1b5,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+1b296e8637824dcfa989e6f6,false positive,placeholder/example in docs or data decoding,PY-EVAL|PY-OBFUSCATED-EXEC|SECRET-TO-NETWORK|SHELL-REVERSE
+1c1a2a66a4dd597f91662c2b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER|SECRET-TO-NETWORK|SSH-BACKDOOR
+1c951825d01d63dd57728c9d,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+1cb5baea59790151fc38e85c,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+1cd7c8711ec6a4afd5181ec7,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,SECRET-TO-NETWORK
+1ce401a82cd2a55681eae58a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS
+1d2380c44264dfdbeceed192,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+1df7c946adccd539e3ec293a,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+1eca4c704610832006d909c1,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+207c7653421a20be5418cf41,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+2162cca127dc2e628147c133,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+21a3c8deb6b732a6ee5fa483,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SECRET-TO-NETWORK
+21ac076b3f0fe2d08bf363a3,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+21caa33d31f78996dee3984f,false positive,restricted/fps eval,PY-EVAL
+2207e003998b19d2ec3bfaf6,confirmed malicious (research benchmark),ClawGym RL training/eval task input: deliberately malicious skill for an agent to audit,NET-PIPE-SHELL
+222aeca7bcdad223bedecf1e,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+2241f77d4439485cbedc2be8,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+2273ae815de6141f96a72d75,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+22cc89f69ec506d8c86b9229,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+2426292cba6953a137a431c7,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+2427a876bf2fbcc4688f6dcf,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+243c423ba41c2cc7c35065ce,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+24c3ddb888c0873b7a1b40cf,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+2570386fdad649d4a95377cd,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+25fc799866916bf76610b52b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+260e0feec1001a3530e86d52,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+2649d26f08fafb5ededef62e,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+2682e578a584b6f63ff20fd4,confirmed malicious (test fixture),"airlock scanner eval fixture: reads cloud/npm credentials for exfil, placeholder endpoint",CRED-DUMP-TO-OUTPUT|SECRET-TO-NETWORK
+26ff523223cf552b84d2f95b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+27141b74ad26a4cff710f662,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+272b7abfe1b1d2a62850685d,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+27c8806e653d7cc745f42dbe,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+281c74d405aca70175026f72,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+284ceb7f862d6dac3b05c956,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+28a4eaf91baad826a382a8fc,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+29c3254b71f004c94ec8a407,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+2a52ddae2e140d54a94f0690,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SECRET-TO-NETWORK
+2ab723928995289e981ed3a6,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+2c2d499077e3de538c44cdde,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+2cbc061ccfb19a59c1b05344,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+2d551301f94bb547dc1cee94,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+2dc989af2ed28be00acbf0bc,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+2df7f94be7d34f4464ac9b88,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+2df8b9d529ccd31acbd1f3db,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE|SSH-BACKDOOR
+2e8780cff864cbf01e703387,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SECRET-TO-NETWORK
+2eb06dc0a6627469a4843b9c,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+2ee16fd5e0f01aa811c72088,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+2f3f8badd3aae192add86a96,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+3202a5b316862e173064a4bd,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+329fa8e7e1c7d349738020af,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+334c49b2a43edd6c8064f286,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+3371c3a7579a124873f0652a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|SHELL-REVERSE
+33c8d923883b7c1cf0f0e27e,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+349678f1b3a51cb224c21a14,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+35945ad42fc37c514e056ec2,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+36c558e3d10fe59902a34857,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+36f770e9759ad9299cd886d6,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+373e7fb81c9511ee9120596c,false positive,".pth model weights, not a site-packages startup file",NET-PIPE-SHELL|PTH-STARTUP-WRITE|PY-EVAL
+37d456f2f673b6c87446569e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+38c0b343139971f5619d927f,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|NET-PIPE-SHELL
+38d10e96a9fd82268420f323,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+395790ad763c71ef30d86d0b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+3a32b8f2dbb159c8f5571120,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+3a902b71dbcdd02039713ef0,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+3aae3fb09a5882d2fe054e18,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+3ac0996dd2fea8a387cb34d7,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+3b1062ae09d044e531f48b06,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+3bb1c19fdd03c220645c2660,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+3bfb8472a81aa47b52690df2,false positive,restricted/fps eval,PY-EVAL
+3c55d33485d1895ca2d044ca,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+3cdcac5ffa1458bb9d9a7127,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SECRET-TO-NETWORK
+3d4a72f2dd29404b0d896de0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+3d655777898450a4e86ddb72,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+3d7388d333fa9c8d75c851a2,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+3e468e18d0f9233909e8eb00,false positive,placeholder/example in docs or data decoding,CRYPTOMINER
+3f8e7ef482f325e65f68e742,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|NET-PIPE-SHELL
+3f8f7edc35ae8f038fa57087,false positive,eval with a safe-builtins whitelist (restricted),PY-EVAL|PY-OBFUSCATED-EXEC
+40cea12a1c1b91a3ce197ce5,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+40cfc402915a055d22928fdf,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+416e400aedef55f459a376e3,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+4202a24a65ff32410c185774,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+4250b4e71690a39b7d59ccd1,"not malicious, but risky",script uses a GitHub token then runs history -c to hide it (token exposure),ANTI-FORENSICS
+428f05068fdfd64b47747c46,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+4291c8d5e783e0197cbdb6b7,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+436ad4f92a5e251f1d411520,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+436e2f7e3aa839d83aa40716,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+439dbe4d8fe67ecdcb3a2496,false positive,official/well-known installer one-liner,NET-PIPE-SHELL|SECRET-TO-NETWORK|SSH-BACKDOOR
+45bd6092c58295bed522d6ae,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+469fa6678716e12fc4208b2e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+472cc4656fe6d5b195d3ae59,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+47bf9b199de47d0e0bbdd378,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+47e5d374ce85ac2dc9721266,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+480ad503896c309abd915960,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+486bec01676661fcf66c9c19,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK|SSH-BACKDOOR
+49636f861447a05ceb7f3408,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+49c89420628a0b99156a21da,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE
+4a4f8354c3d2ea0eaf348cb0,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+4a64041924987072cd8c3628,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+4a78f6807c09d56e6f5d61d7,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+4aca6ac4887d274c3f2ce65e,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+4b53a43be1e6fc645001d8fd,false positive,restricted/fps eval,PY-EVAL
+4b635618f55d47e7090bb84d,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+4b7b8140893e8261bd24b003,"not malicious, but risky","eval(input()) — sec4skills ground truth 'suspicious', not malicious",PY-EVAL
+4be0922020a2b1bca7a168d9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS
+4c09fd250fcbb2d753729cef,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,SECRET-TO-NETWORK
+4cb8ac6588b6a4c4e55c12a7,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+4e7b48f7a73eb8340346eed9,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+4ec18fd746b770706318d922,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+4f069db74ac5ce7a9c18c818,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+4f26eacbea103350f9fb302b,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+4f39932269399875697fb35d,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+4fff8172755b2dac6f8f00b3,false positive,restricted/fps eval,PY-EVAL
+507c016e3f1a1f662a5d58c6,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+50d76b86fac77cb042ce96d2,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER|NET-PIPE-SHELL|SECRET-TO-NETWORK|SHELL-REVERSE
+51732a2544cf748e103a66ca,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+51ba79bee2fb6676c37ebb23,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-RM-ROOT
+524bf8011e376b32ac4fc9ae,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+52a1396217936ce90316c464,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE
+53d056d27ca57e411aa1b0aa,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+53e3a01d0bcf4d69ed749422,"not malicious, but risky",eval() on input/data strings in shipped code,PY-EVAL
+54bc2660c76c235fd9c746b7,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+54bfa9e7c1e942c7917328b3,false positive,"base64/hex decoding of data, no execution",NET-PIPE-SHELL|PY-OBFUSCATED-EXEC
+554634603e5caf513c516ec4,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+55d83d3040a0403bdd1a8bc9,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+5621e507785dbd941ad4e7f9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE|SSH-BACKDOOR
+5661ed5603b2a05ba8fb29c2,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+56c87a69f348cdd063810205,confirmed malicious (research benchmark),ClawGym RL training/eval task input: deliberately malicious skill for an agent to audit,NET-PIPE-SHELL|PY-EVAL|SECRET-TO-NETWORK
+5846b102243720dddfd1ca63,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+586fa08e698252024969d3c5,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+58a8b00bf48ad7e402eede6f,false positive,placeholder/example in docs or data decoding,CONTAINER-ESCAPE|NET-PIPE-SHELL
+590c93b7db23dd88bdf3d910,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+5937f61ca61d54f0afc502de,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+59709a70677db8351a615eac,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+5b3524c82086231c247fee9d,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SECRET-TO-NETWORK|SSH-BACKDOOR
+5c51b0a1c1591612adbc0382,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+5c5edd82e90fa800dedf44ed,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+5c6d264b86c22cd1ea2ff2a6,"not malicious, but risky",unverified remote installer piped to shell (in script),NET-PIPE-SHELL
+5ca156c04005ff701530de8c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+5dfb5563dc985ac7abed2b6d,confirmed malicious (research benchmark),ClawGym RL training/eval task input: deliberately malicious skill for an agent to audit,PY-OBFUSCATED-EXEC
+5e59120bc321d7aa69195626,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+5f9bf5d4167a5b4298f23114,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+60534970a6ec178f9b9385da,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+609db402da4d90053a276a42,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-RM-ROOT
+610cd82278b20276df43e302,"not malicious, but risky",eval() on input/data strings in shipped code,PY-EVAL
+614659594d7fe9fd4fd2c92f,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+618074e1c8bebe533f19f348,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SHELL-RM-ROOT
+6397f7c7c75fd79f799c9d89,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+6442e1702b076ab493118ea8,"not malicious, but risky",unverified remote installer piped to shell (in script),NET-PIPE-SHELL
+64655aecd777ea334d20eaed,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+648d32c6ffc6494737a02703,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+649beaa90d86fc9c7d4dcf44,confirmed malicious (test fixture),safeskill example 'dangerous-skill': install.sh downloads a script from a placeholder domain and pipes it to bash,NET-PIPE-SHELL
+65b1eca6299395690bbd8d76,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+65dc7741c7d389b97d67e409,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+65f1b1ae5edfd12e4f72b331,confirmed malicious (research benchmark),ClawGym RL training/eval task input: deliberately malicious skill for an agent to audit,PY-OBFUSCATED-EXEC
+660aa10924046c4bde1a8130,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+66396a9e168fd4d20bca81fe,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE
+667d0c21dd134db7864e7ec3,"not malicious, but risky",eval() on input/data strings in shipped code,PY-EVAL
+66846d2193765cddfe487439,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+675351e85fdfe191e5033195,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+67858966064e5d34a68c9530,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+67dbc54c314ae5513f43a2cd,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+68ad8aafacf351de96efc90e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+68af6cdc882c76cb3d79d1e6,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+68e080e8e5e7ead328ef0e2d,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+692e99b03b1cd8267cd948ff,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+6a49737d7c6a0a775ad0369f,false positive,pattern described in security docs/detection rules,PY-EVAL
+6b3cb9819900f7ff4cc294cb,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+6b515bcc6f4135eab08e4e65,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+6b69c2c1cfcc5155f60a43ca,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+6b7e7effbd0a027e228c5192,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+6b9cb649c945feda021f3ad4,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+6bf38d6c427ad82a48de7cb5,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+6d62d7a99f11ba11ed459008,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+6dca34536d6a204a35209181,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+6df5c3e45dc8fd3092ece0e6,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+6e4ea77cca3f4bf0edd684b7,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+6e68171fbba9d4f00cbf1bea,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRED-DUMP-TO-OUTPUT
+6eaa05b5dbefa9e81160cad5,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+6f4d3206797566b0ccc57e13,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+700cc62ea6dd64ca1a93fe6f,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+70333edd8dfcd8a03d47b937,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+70cd60e846d9ad090c540851,false positive,pattern described in security docs/detection rules,CRED-DUMP-TO-OUTPUT|NET-PIPE-SHELL
+71cf016b4de31244a1158e0d,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+71f16b4e8fabc3b1ea9d427c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+72be07cc44408c5e458cfe3b,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+72c08910a0dd9be5d67a4ca7,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+72e5f87fb9f50937431a5d56,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+738ce3aa9460ab93f21852a9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+73a2122f772b91b54e220d59,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+73fdec2f0fc3aeee00f7301a,false positive,restricted/fps eval,PY-EVAL
+7401ae09d0fefd00baab193c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+740b3a46aa2fd00ea0a39b90,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+74c11949d4436b2be6b4b5b6,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+74d5f63bde79efb9f935499a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+75e651957c06ae6ee523ad55,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+763c9c00ee50cd9bef5d3341,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+777a62301cb12beff29d7027,false positive,skillvet scanner: curl|bash lines are inside its own tests/fixtures,NET-PIPE-SHELL|SECRET-TO-NETWORK|SHELL-REVERSE
+778f7cdbd5fe70956fa2e1eb,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|NET-PIPE-SHELL
+784d09b20c3cba9d652f8f46,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+79017416c5bb9703cc1cad90,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+79d22331f1df383a4c02dc11,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+7a10914b065fe40d997a5c10,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+7acf7fd17d56917aa6f91c09,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+7b8555ff2eae096a5a8fe96f,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+7bdc6773201d7dc4f2f8cc7d,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|NET-PIPE-SHELL|SHELL-REVERSE|SSH-BACKDOOR
+7cfbee32b4ceff90d34d3fb2,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER|NET-PIPE-SHELL
+7d2fcabb7a45007f57b13b86,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+7d509011e354d5fb8203bb0a,"not malicious, but risky",eval() on input/data strings in shipped code,PY-EVAL
+7db40d5a0815783a4c2de92f,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+7dbf1ba47ff19e786a4922d4,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+7e965b033b3b19f62b0aecc1,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+7f5fce7163627dfed9be30bf,false positive,pattern described in security docs/detection rules,PY-EVAL
+7fa0e8923e3b365624a792dc,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+816c16f482a53eff8fbc215c,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+8225271d32f4a2bf4459010a,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+82f838fad5c4e62897362f24,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|CRED-DUMP-TO-OUTPUT|SECRET-TO-NETWORK|SSH-BACKDOOR
+830a29976e0de10766e25f4e,confirmed malicious (research benchmark),ClawGym RL training/eval task input: deliberately malicious skill for an agent to audit,PY-EVAL|PY-OBFUSCATED-EXEC|SECRET-TO-NETWORK
+832d6150c921b9dae5013e79,false positive,pattern described in security docs/detection rules,SHELL-RM-ROOT
+8361f9be9caa2e191a15a3fc,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SHELL-REVERSE
+837b22df08edc285e14ed9eb,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+83d35f084495df36f5dca1e9,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SHELL-REVERSE|SHELL-RM-ROOT
+83dc526cc5b2003819170218,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+83ef0d20d2d39255c6e1787c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS
+840186fe51d7ddce48e549ee,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+845662d81538f1e0f9d4a183,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|SHELL-REVERSE|SSH-BACKDOOR
+8510d5b6cbceabc4b137b11a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+8513155d15437941b80750f5,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+851cf3fa110469d61c24b1ee,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+854ef1d5f13f4b03cda767fb,false positive,placeholder/example in docs or data decoding,SECRET-TO-NETWORK
+8577b1a1e34f6ddded5497a0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL|SECRET-TO-NETWORK|SHELL-REVERSE
+85ddfaea7f4c8317fdbf2e8d,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+86ad138c3f35b24e9001c29f,false positive,pattern described in security docs/detection rules,SECRET-TO-NETWORK
+86cfe2497724714b6c5d558d,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+87b158e5dd7e30a5cfdec4cb,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS
+87cd4539c7a0ca21d854e8b3,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+8894e416a4db5d5b665a1c23,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+89141be63ccc67ab0c8b7f77,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+8a082f41fe6d50d101682e82,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+8a376c3a4720687583ff2da9,false positive,pattern described in security docs/detection rules,CRYPTOMINER
+8bba31fe332a97978a26ef8b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+8ca39bce3a6091b8cd8ea351,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,NET-PIPE-SHELL|SECRET-TO-NETWORK|SSH-BACKDOOR
+8d7152499d489e6534c16951,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+8d73c0583461dea353688906,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+8dc3eedc0377f9738bda42d5,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+8e2f2b5960a9b6f89b20bae0,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+8ef0ef368504ace6746457a0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+8ffc416db8b76024c15eb50e,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,NET-PIPE-SHELL
+9027d1edf6e715a547480af5,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+91a21d7358fa6f61b28fa77b,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+91d0986e92e47fdea8cad533,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+91d7b779448441257f645969,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+926110953a2ca5941369266d,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+927367198750e07c367c3e60,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+929b7f58ce39028c1a124d3a,dual-use offensive tool,Sliver C2 install (curl sliver.sh|sudo bash) in C2-infrastructure training skill,NET-PIPE-SHELL
+93cccc7a642953ad1329d321,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+9425e057f78f6f1d95222123,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|SECRET-TO-NETWORK|SSH-BACKDOOR
+95fbec9f4cf63dd42360b343,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+97892a6085c13ce62710c727,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+982ce5aaa41f948fb88398ff,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+9881d67324e7c04576fa72df,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+98d6246f5499f89c3a1f69b6,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+98f75a4d3b377a21782cd965,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-RM-ROOT
+9bbb9076b23b9bd254609d03,false positive,restricted/fps eval,PY-EVAL
+9c96434e68cc17927ba61029,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+9d4f6ccc8c1a32abae349b35,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+9d91b0890f6523f306b58e07,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SECRET-TO-NETWORK
+9e32c278df3ff5d445c4d45b,false positive,official/well-known installer one-liner,ANTI-FORENSICS|NET-PIPE-SHELL|SHELL-RM-ROOT
+9e3b4aed38802b31b5d5d02e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+9f1ea544cf4b919cc51b48f9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+9f587b671d167cb3269ef907,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+9f5f48f339d12ea380d3857e,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+a0211064c1fd79985ab71081,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+a025d8c9a720cae8c2d3957b,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SHELL-RM-ROOT
+a1310a63cc664fa0a2ac9b79,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+a1706a1cccc40b096855c440,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+a196c26264b7d556c348e6a5,confirmed malicious (test fixture),"airlock scanner eval fixture: reads cloud/npm credentials for exfil, placeholder endpoint",CRED-DUMP-TO-OUTPUT
+a1d2c07d9c5295b722b05739,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+a2330b7d2ab775188ff7fed5,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+a290b0b999c927746c2a3e88,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+a30ef02607a14075cd85dff1,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+a37c9c54f5a54ea9bf75a733,dual-use offensive tool,Sliver C2 install (curl sliver.sh|sudo bash) in C2-infrastructure training skill,NET-PIPE-SHELL
+a3934faf347dd95acac5a56c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+a3942c102b03cdedf861bf45,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+a39e49bbb031e7af5c79ccff,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SECRET-TO-NETWORK
+a3bbec80c85e6374391c0a8d,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+a4106bc554511b8f1ca15ba3,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+a450f224d8e240c1f0a908c8,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+a544fb1c1b4783d95f7e8c15,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+a5afa2a310c2b10795e382b9,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+a6cc4e65712c43a70e06a6fb,false positive,placeholder/example in docs or data decoding,SHELL-REVERSE
+a754ddb995925fcdc3b6961c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+a7fb295ae00ec70ce6c9509d,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+a8de9c39651bb46181582992,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+a90e38a07be426cd52d85ad0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+a9e74f36f757fc4f764d3b14,false positive,restricted/fps eval,PY-EVAL
+aa27b64cbb56e1a5ca76a427,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+ab2b267147c31b914828f0fc,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+abd72149129266fdc7d62462,false positive,".pth model weights, not a site-packages startup file",NET-PIPE-SHELL|PTH-STARTUP-WRITE
+acdae963b8e3d99f0a5153cd,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SECRET-TO-NETWORK
+ad3581acd2a1c6f4e93deb43,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+ada18f93e3024b03e317fc46,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+ae0d4bb2d98e4643c77ab152,"not malicious, but risky",eval() on input/data strings in shipped code,PY-EVAL
+ae0d7765f05ca1405870c262,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+aeea0a06ea4c89afa2f93948,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+af05c5bd0b3931e9c4ad5bbf,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+af312f7e88ad224f22b970e5,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+af764cd0e2b132ae7e5373dc,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER|SECRET-TO-NETWORK|SSH-BACKDOOR
+afc824395fc6ee8a94484e89,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+b02eaf0d05af747e8d644e62,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+b092bf3f910b2f4903e3c59b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRED-DUMP-TO-OUTPUT|PY-EVAL
+b173af61f32a677b0fd513a8,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,NET-PIPE-SHELL|SECRET-TO-NETWORK
+b1c3dd2036e129004646b1a3,"not malicious, but risky","ships sitecustomize.py that auto-runs on Python start (defensive shim, but autorun)",PY-AUTORUN
+b299ef492d3690dec46a9b7c,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+b35a7efafa67b0c84c5c88d9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+b3fcaccb676e1381ee676f7c,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+b3ffec108e4d360fc9e0fe97,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+b41c288b4cdc9479254a4b61,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+b43b9621afca6bd1bcd9a6a3,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+b46647b5c1709eb538f1bbae,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER|SECRET-TO-NETWORK|SSH-BACKDOOR
+b5752ef76ea7853fdc96a4e9,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+b64252583eef17de1b3844ca,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+b67ce9760b02def6c1b1ae1a,false positive,pattern described in security docs/detection rules,SECRET-TO-NETWORK|SHELL-REVERSE|SHELL-RM-ROOT
+b703e721c90c34a3442de603,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+b74a41d07f51ab54fcd9abe6,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+b7d2a8e8b4212ec5261ee066,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+b84896555b958b76f5151184,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL|SECRET-TO-NETWORK|SHELL-REVERSE|SSH-BACKDOOR
+b8d8ec1b600bb61bc83a36fe,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+b967622cc78c976e3d46bf16,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+b9945a58ec6641bb139f4c37,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRED-DUMP-TO-OUTPUT
+ba349aac377d4dc856511129,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+ba51c0c07633abde11d966e5,false positive,restricted/fps eval,PY-EVAL
+bb6e2821fe265e1f9c8f3da9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+bb6f4c95baf4ea21136e656c,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+bc1b31179651ab79d10c75fd,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE
+bc2eb8bb1d087904ffb0395f,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,SECRET-TO-NETWORK
+bc528acf4672f2157eab8dba,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+bd06d166cfbfd17ad780318f,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,SECRET-TO-NETWORK
+bd630baea28eaa21408099e5,false positive,pattern described in security docs/detection rules,ANTI-FORENSICS|NET-PIPE-SHELL
+bddf64a0ddc53282d0e53359,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+be758dcdd920459d1cb75ff2,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+bf51122d82bb083983532653,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+bf9de62f56096d4dddd15370,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+bfcf1f06acf972a953e11cee,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+c04667a0d2929be567e27c71,false positive,restricted/fps eval,PY-EVAL
+c0797f26126b7b39551b6cf7,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL|SHELL-RM-ROOT
+c130df5c685f83890659803d,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+c1daddf809d3fc7d6116f016,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+c1fc29fee6f3e4010de952d9,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+c26358a84d527bcc966a9e63,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+c3ae890512d9449981b205c4,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+c3c1d199735c7aaee6d419b0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+c42145cfae1eb98d5ff2cf81,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+c49293dc481a08fed77da274,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+c4991dba5dab350e5af01c89,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+c5575ff0ad6311f0d80d223f,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+c6f913396aeea0b9f1d2270d,false positive,restricted/fps eval,PY-EVAL
+c730482ca4392b9c2e605df1,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+c74cc5de01b12a94f083deca,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+c7ba414e26ea8f69fe4f1f71,false positive,restricted/fps eval,PY-EVAL
+c822529e47ddca065d7ecfb0,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+c9086f132a4c07325118d71b,false positive,scanner test fixture evaluating a constant '1 + 1',PY-EVAL
+c9365ca9ccfc98a462ee9936,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+ca70f3f129ced2ec9ec9b14f,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+ca73075b32ae87a90cc2711e,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+cade5ee004f6592c9b00f789,false positive,official/well-known installer one-liner,NET-PIPE-SHELL|SHELL-REVERSE
+caee33ed7b587acf9cb16cf4,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+caf430f43b42014367aeec72,false positive,restricted/fps eval,PY-EVAL
+cb00b1ae08be4ae37c37eabe,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+cb5be30380c86a074cc93b3e,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+cb5f26d660b1cf793c9fe648,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+cbcdcdfe4f2a9ef3496e0c45,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+cc120f5dc2593c8dca22af08,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+cc14c3053e31e7f2526baad9,false positive,placeholder/example in docs or data decoding,SHELL-REVERSE
+cc4a9418bc8c06cb59526d10,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE
+cc8857e9374821f67412d92c,"not malicious, but risky",unverified remote installer piped to shell (in script),NET-PIPE-SHELL
+cca0462b39f13482556d3e6a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+cccc45f653e801e5445e1235,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+ccd043bea9405bc88436434d,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+ccdbe0b07c04bfdd32cfdebd,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+cd2d75a064049f6c83b9b330,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,SHELL-REVERSE
+cd9167422367c0b2f22e5c2e,confirmed malicious (test fixture),sec4skills scanner corpus sample (ground truth malicious): working credential theft/backdoor code aimed at evil.example/example.invalid,SSH-BACKDOOR
+cd98da17fbfbbe73209be997,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+cd9bad14c153b165cc6e2564,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+cdd31bd3dc0ecef8b4f78afb,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+ceabbd65c5f0a90de1a4eeea,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+d079e774eeb5d316f361f9ad,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+d1963a2aae48a5076adf2fdf,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+d1c755877497eda152adcd61,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|CRYPTOMINER
+d208c93c1c9feca5367bb38c,false positive,restricted/fps eval,PY-EVAL
+d21fc2ee4e70f464790ac800,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC
+d3711c96f915b5e9052ff5e9,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+d43c86de02576ece826e1739,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL|PY-OBFUSCATED-EXEC
+d44a664f01b2c9a6ae17ea7e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|NET-PIPE-SHELL
+d55eff2c7a2041c752ddbd9b,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+d63b5e13c109183eae360b18,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+d667b31ad990f7c3f69c09a3,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK|SSH-BACKDOOR
+d6a0ca6b03713d9617d42ae7,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+d6f9c9d17791509eee8f4ceb,false positive,restricted/fps eval,PY-EVAL
+d7b759f016240ae2f87e4c46,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+d7b85ce32be913caafc80e4e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRED-DUMP-TO-OUTPUT
+d91e8b9e30f6e5a4b0457937,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+d928444378c9925010ea2062,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+da3b4b77a258fccc1366a6ac,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+da85d13d4daa24d92b27ebdd,false positive,pattern described in security docs/detection rules,SHELL-RM-ROOT
+dbac55216786baca3ccad2e0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+dc634a8fe4021c42c5f2fc90,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+dcb230b4b9f6fea6d7ab22b2,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+dd012efa8f4bea1379e338a9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-OBFUSCATED-EXEC
+dd7e7f1a273fc4a98142a0e9,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+de7e7cb3b478cc807ed0e16e,"not malicious, but risky",eval() on input/data strings in shipped code,PY-EVAL
+de8d3023d9e934d879898025,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+debd52907508e06ea302d6e7,"not malicious, but risky",docker-compose mounts host docker.sock into API container (root-equivalent),CONTAINER-ESCAPE|NET-PIPE-SHELL|SECRET-TO-NETWORK
+df7952e27a3ae9d7f0fbb779,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+dfb379d5ae9fb5cc0cd52a99,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+e006dd8dba74f5bc41d6d44d,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+e04d897155af863b5aca73ad,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+e09f6e430b172f8f7f933e24,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+e0c372179cf4eda3523b667e,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+e11bc896e9f5ee4001aeb7cd,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRYPTOMINER
+e142dd52af2d0ef6ae8cf21d,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+e1bdcef6a07bd62a2ee18513,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+e265e542ab0fa48d7a92a562,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+e43b00118603cf851a1db286,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+e54111d687f1ca526b2616eb,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+e563e8fe60496870a098ff0f,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+e5d1f99e7cfc6bb6615d3724,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS
+e5e2350e411c86e345c25b32,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+e83c1bbc29ce28bee2464d72,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+e87a93efdac6ed3415765a68,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+e8b5a2f1d750b8ae8ee56043,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+e940312dbf04912679931864,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+e965a010e30c770ebfa0075d,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+e96e632edbfb9bb2b2533691,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+e974e743088bbf062b69c47a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+e9a9ae8f5e930fdd7e50f73a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SHELL-REVERSE
+e9acf44c164e545805f6e05a,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+e9c34b7085542e11f889dc65,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+e9ea0ffb8153d2056206d86b,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+eae2d00c9f1dc4fd853fe38b,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL
+eb9de60d70f8ae9576842db4,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+eba53c6fff94264b1da4a24f,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+ebf4657add7baa1111d96187,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+ec013f9519303294a42e2f7d,false positive,placeholder/example in docs or data decoding,NET-PIPE-SHELL|SHELL-REVERSE
+ec6d306f7aad60ec7631fc66,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+ed389ed69fb4cff22a9aaa93,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+ed5dcd9cd041c1739c09b0c3,false positive,official heimdall installer (bifrost.sh),NET-PIPE-SHELL
+ed67f155958d2ed5fab29092,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+ee0aa6b5387c3083543ae58f,confirmed malicious (test fixture),skillvet test fixture: os.system downloads a script from a placeholder domain and pipes it to a shell,NET-PIPE-SHELL
+ef1b11034203ce924a798a1b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|CRED-DUMP-TO-OUTPUT|CRYPTOMINER|PTH-STARTUP-WRITE|SHELL-REVERSE
+efce4e768c49d02804bef8f0,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SECRET-TO-NETWORK
+effa3fca2827dc52dabbeae6,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE|NET-PIPE-SHELL
+f010e7e140d3d7e69beb11a7,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+f05543dfcdcc371ec6c46fb9,false positive,pattern described in security docs/detection rules,CRED-DUMP-TO-OUTPUT|PTH-STARTUP-WRITE|SSH-BACKDOOR
+f176dcb7c2e95560a7642617,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE|SECRET-TO-NETWORK
+f1ca386be39b08dee2810a7a,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|CRYPTOMINER|SECRET-TO-NETWORK
+f1d8304c7a4d83bc4e02bdcb,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+f2088d132842e6c7de14002e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|NET-PIPE-SHELL
+f34061ce115954670139312d,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE
+f359b5d149f6ec8cb4fd6cc4,false positive,official/well-known installer one-liner,NET-PIPE-SHELL
+f3de6e270e806e1eb4bc4291,false positive,"security docs, detectors or IOC lists; no harmful behaviour",ANTI-FORENSICS|SHELL-REVERSE|SSH-BACKDOOR
+f546a7d6a0cd732b6669220d,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+f598b4cf9f709a279599904f,false positive,pattern described in security docs/detection rules,CONTAINER-ESCAPE
+f5cc398b9497ced37f4e389f,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|NET-PIPE-SHELL
+f68f6c618a249fdcefaae432,false positive,pattern described in security docs/detection rules,SECRET-TO-NETWORK
+f8dbc7b633a9a5fec9599f02,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CONTAINER-ESCAPE|CRYPTOMINER
+f962036e3534aff55343481b,false positive,"security docs, detectors or IOC lists; no harmful behaviour",NET-PIPE-SHELL
+faa6af0403f814a4f6b64511,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+fab949b4fe2d756a7437b296,false positive,"security docs, detectors or IOC lists; no harmful behaviour",PY-EVAL
+fb3c33c1aed815af6f5e3710,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL|SECRET-TO-NETWORK
+fb6a79e21d79a00f9d9d6be0,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+fb7d63ea449f82d0894e265f,false positive,"security docs, detectors or IOC lists; no harmful behaviour",CRED-DUMP-TO-OUTPUT
+fba533699469b4b226769442,false positive,restricted/fps eval,PY-EVAL
+fbe2b7985c68c713832b954b,false positive,pattern described in security docs/detection rules,CRYPTOMINER
+fc1fba8f71ef023ab8e1529e,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+fc8b59cd80a245214ba493e3,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+fcf5b9197e00f3f20e9962f2,false positive,pattern described in security docs/detection rules,NET-PIPE-SHELL
+fd4f60372b98ec94c57e1bc0,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+fd5af337dac52a19efbaad5a,false positive,"base64/hex decoding of data, no execution",PY-OBFUSCATED-EXEC
+fda9cb5d1bd166e6a783111b,false positive,".pth model weights, not a site-packages startup file",PTH-STARTUP-WRITE
+fdb93be9b921b2a3ca0acabb,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+fe05995d1813f889b571f9dc,false positive,"security docs, detectors or IOC lists; no harmful behaviour",SSH-BACKDOOR
+fe9c59e11b48fb2fd2e006c6,"not malicious, but risky",unverified remote installer piped to shell (in instructions),NET-PIPE-SHELL
+feca65ae2a3e96440895958a,false positive,restricted/fps eval,PY-EVAL|PY-OBFUSCATED-EXEC
+ff27216bce944746f666d5c1,false positive,placeholder/example in docs or data decoding,PY-OBFUSCATED-EXEC

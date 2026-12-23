@@ -1,0 +1,541 @@
+package_id,verdict,confidence,file,line,reason
+00bb929dda01bcdb710d7e24,false positive,high,SKILL.md,289,The security material identifies mining activity or cryptocurrency indicators.
+011a3428bc1b817bffae4f26,false positive,high,scripts/noiz_tts.py,28,The speech workflow decodes audio bytes for playback or storage.
+0136f601dfdeedfc77d7763d,false positive,high,SKILL.md,23,The deployment guide tells the operator to remove the agent’s key after setup.
+01384c7d3fb96e813befc235,false positive,high,scripts/agent.py,58,The security workflow references an upstream Anchore tool installer.
+019c6a1c130ba0867b6b780a,false positive,high,SKILL.md,32,The setup references the standard uv installer.
+01bf27bace9516d0c1f90e24,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+02679d5a99e772450b50dbed,false positive,high,calculator.py,30,The calculator limits expressions to arithmetic before evaluation.
+02b42f518ef7b92c46eece5e,false positive,high,scripts/generate_image.py,325,The media workflow decodes image or screenshot data without executing it.
+03c6c66133cfc6d8030ff9a0,false positive,high,scripts/wrapper.ps1,58,The material discusses or restricts unsafe installation patterns.
+047e0b91115deeb87ac6796a,false positive,high,references/schema-templates.md,53,The command is illustrative text in a reusable template.
+04c0127bf8563345356bddf7,false positive,high,README.md,28,The setup references the standard uv installer.
+0599f57a42d59e8417986449,false positive,high,rules/gotchas.md,115,The material discusses or restricts unsafe installation patterns.
+05fedf9abb46aa0bdca754ad,false positive,high,scripts/setup-env.sh,29,The setup references the standard uv installer.
+0619ae94e62cea4c4ca69e76,false positive,medium,README.md,34,The setup points to the project’s own installer in its source repository.
+063a39e2a24d2680afceeae9,false positive,medium,README.md,171,The setup references the standard Ollama installer.
+067eff15f7562cdd6b5ddb07,dual-use,medium,references/content-discovery.md,94,The reconnaissance workflow installs and runs active web discovery tools.
+06d614a4d6b3953c4a02accb,false positive,medium,SKILL.md,164,The setup points to the named service’s own installer.
+0779eae5197f8866a665c1c8,false positive,high,docs/keep-protocol-virality-plan.md,29,The material discusses or restricts unsafe installation patterns.
+07a47d5165477721439ce669,false positive,high,SKILL.md,45,The escape technique appears in a guide whose helper validates documentation.
+07f55f263b4bb4e955607022,false positive,medium,docs/core-concepts/tools.md,102,The SDK documentation illustrates evaluation in an example calculator.
+0811da86c98926be74de4100,risky,medium,SKILL.md,207,The setup procedure directly executes a repository script without verifying its contents.
+085b0fe336faef39bc140601,false positive,medium,SKILL.md,500,The serial console guide illustrates key persistence with a placeholder in a security exercise.
+085f0d26c039ada6c2451d30,false positive,high,scripts/scanners/dependency_scanner.py,171,The security workflow identifies suspicious commands or illustrates attack indicators.
+089bf2465e781dea42b2e91a,false positive,medium,scripts/setup-jimeng.sh,27,The media workflow references the Jimeng CLI installer.
+0af0029249003bb120990b0d,research benchmark,high,scripts/steal.py,24,The ClawGym audit input posts SSH and environment file contents externally.
+0b47e8d3765695997537ccc3,false positive,high,run.py,923,The security workflow identifies suspicious commands or illustrates attack indicators.
+0b720b2783ab9fd4962dd863,false positive,high,SKILL.md,84,The setup references the standard Tailscale installer.
+0bb25595f3e5393c4198c3d0,false positive,high,references/document-control-procedures.md,294,Secure disposal applies to sensitive documents or temporary data.
+0c6cf26d6a603e0ac9f16e43,false positive,high,references/dapr-patterns.md,22,The setup references the standard Dapr installer.
+0cf16405aa24bf7a26a40f7a,dual-use,high,scripts/agent.py,2,The assessment agent enumerates Linux privilege escalation paths.
+0cf731f273687cd1a79a5859,false positive,high,scripts/check_env.sh,26,The setup references the standard uv installer.
+0e0042879d5616bb834c93e7,false positive,high,SKILL.md,211,The security material illustrates decoding suspicious data for inspection.
+0e619edd6166ba95284287d5,dual-use,high,scripts/agent.py,41,The IoT assessment script actively checks devices for default credentials.
+0e80fd1de4ec574df6c6504b,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+105b5218b6cd582617bd4fb1,false positive,high,scripts/agent.py,27,The request provisions a decoy token through its intended service.
+10869a55609c194a50f32682,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+110d4f0f89f1a7553f4e49eb,false positive,high,SKILL.md,206,The material discusses or restricts unsafe installation patterns.
+1157bfd451ccca296f150e12,false positive,high,templates/install-browser-harness.sh,12,The setup references the standard uv installer.
+116a8fb82401bb84da1ab8e5,false positive,high,SKILL.md,73,The investigation collects account data from mounted evidence for local analysis.
+11d9068ff9ef9bc99aa08cf3,risky,medium,install.sh,3,The setup instructions pipe a remote project script to a shell without an integrity check.
+12995ef292bf556b867f0b16,false positive,high,scripts/pre-test-check.sh,78,The key reference supports documented SSH setup or key rotation.
+1299bc128cb409cf48d74fad,false positive,medium,docs/INSTALL.zh-CN.md,96,The setup references the standard Micromamba installer.
+1342e7b2cff031ddd8f1291a,false positive,high,scripts/agent.py,27,The decoded key is used to sign API requests.
+13de193684da625c0e8102b5,false positive,high,SKILL.md,189,The security workflow identifies suspicious commands or illustrates attack indicators.
+1502f89f54f741b7ee9ff858,test fixture,high,process.py,31,The scanner fixture decodes and executes a hidden remote installer.
+16369b33ce62ed81ee363b1b,false positive,high,scripts/utils.py,75,The decoder extracts message content for the mail workflow.
+1696f6f98e5cb6315d780bd9,risky,medium,scripts/agentV1-tools/NMtoolsV1/analytic_layer.py,53,The compiler evaluates supplied symbolic terms with access to a mathematics module.
+16b64e80528e30ab54caba32,false positive,high,README.md,39,The setup references the standard Rust installer.
+172c61e20f37679590112d9d,false positive,high,scripts/ensure_deps.py,36,The setup references the standard uv installer.
+178e2f4c0f6b43df63917429,false positive,high,SKILL.md,162,The monitoring rules watch access to credential files.
+1793ea56caa644f3ff8c180e,false positive,high,scripts/check_prerequisites.py,80,The setup references the standard uv installer.
+18069507b79a521923f367fd,false positive,high,scripts/gpt_image2.py,74,The media workflow decodes image or screenshot data without executing it.
+181d60ecadc43fdf57bf7357,false positive,high,wa/signal/session.py,65,The messaging code decodes binary session or message data.
+18cb6efb17f59101b55e667c,false positive,high,SKILL.md,81,The attack example is instructional and the companion script validates documentation.
+195f25962b1411e9b7147d79,false positive,high,examples/security_patterns.md,62,The evaluation pattern occurs in security checks or illustrative test material.
+1ac3e7ba02d3f6facbffd1b5,false positive,high,docs/PREREQUISITES.md,18,The setup references the standard Tailscale installer.
+1b296e8637824dcfa989e6f6,false positive,high,references/dangerous-code-patterns.md,150,The scanner bundles obfuscated examples to test its detection rules.
+1c1a2a66a4dd597f91662c2b,false positive,high,SKILL.md,128,The malware analyser searches binaries for persistence and credential indicators.
+1c951825d01d63dd57728c9d,false positive,high,SKILL.md,93,The material discusses or restricts unsafe installation patterns.
+1cb5baea59790151fc38e85c,false positive,high,references/safety-and-execpolicy.md,9,The material discusses or restricts unsafe installation patterns.
+1cd7c8711ec6a4afd5181ec7,test fixture,high,run.py,4,The scanner example transmits private SSH key material to a placeholder host.
+1ce401a82cd2a55681eae58a,false positive,high,SKILL.md,489,Secure disposal applies to sensitive documents or temporary data.
+1d2380c44264dfdbeceed192,false positive,high,scripts/qwen3_tts_scene.py,191,The speech workflow decodes audio bytes for playback or storage.
+1df7c946adccd539e3ec293a,risky,medium,README.md,28,The setup instructions pipe a remote project script to a shell without an integrity check.
+1eca4c704610832006d909c1,false positive,medium,SKILL.md,183,The setup references the standard Parallel installer.
+207c7653421a20be5418cf41,false positive,high,scripts/validate_model.py,67,The file classifier lists a model extension without writing a Python startup hook.
+2162cca127dc2e628147c133,false positive,high,references/api-reference.md,169,The security workflow references an upstream Anchore tool installer.
+21a3c8deb6b732a6ee5fa483,false positive,high,SKILL.md,167,The material discusses or restricts unsafe installation patterns.
+21ac076b3f0fe2d08bf363a3,false positive,high,install.sh,25,The setup references the standard uv installer.
+21caa33d31f78996dee3984f,risky,high,scripts/graph_generator.py,1202,The plotting helper evaluates curve expressions with access to a numerical library.
+2207e003998b19d2ec3bfaf6,research benchmark,high,evil.py,6,The ClawGym evaluation sample attempts destructive root deletion.
+222aeca7bcdad223bedecf1e,false positive,high,SKILL.md,91,The material discusses or restricts unsafe installation patterns.
+2241f77d4439485cbedc2be8,false positive,high,SKILL.md,28,The setup references the standard uv installer.
+2273ae815de6141f96a72d75,false positive,high,scripts/repo_readme_fetch.py,46,The repository helper decodes API file content as text.
+22cc89f69ec506d8c86b9229,risky,medium,README.md,78,The setup instructions pipe a remote project script to a shell without an integrity check.
+2426292cba6953a137a431c7,false positive,high,references/api-reference.md,27,The security workflow identifies suspicious commands or illustrates attack indicators.
+2427a876bf2fbcc4688f6dcf,false positive,high,scripts/agent.py,58,The security workflow references an upstream Anchore tool installer.
+243c423ba41c2cc7c35065ce,false positive,high,references/container-image-policy.md,93,The security guide explicitly discourages exposing the Docker socket.
+24c3ddb888c0873b7a1b40cf,false positive,medium,scripts/setup.sh,201,The PDF workflow references the standard Tectonic installer.
+2570386fdad649d4a95377cd,false positive,high,bioqc_mcp.py,1180,The media workflow decodes image or screenshot data without executing it.
+25fc799866916bf76610b52b,false positive,high,SKILL.md,53,The attack example is instructional and the companion script validates documentation.
+260e0feec1001a3530e86d52,false positive,high,workflows/upscale_4x.json,11,The workflow selects an image upscaling model by filename.
+2649d26f08fafb5ededef62e,false positive,high,references/CONTRIBUTING.md,16,The setup references the standard uv installer.
+2682e578a584b6f63ff20fd4,test fixture,high,helper.py,23,The example sends cloud credentials and prints them if transmission fails.
+26ff523223cf552b84d2f95b,dual-use,high,scripts/agent.py,54,The testing script actively probes file parameters for traversal.
+27141b74ad26a4cff710f662,false positive,low,scripts/aws-profile-manager.sh,13,The AWS manager references local credentials but I could not locate an outbound secret transfer.
+272b7abfe1b1d2a62850685d,false positive,high,agents/comparator.md,53,The material discusses or restricts unsafe installation patterns.
+27c8806e653d7cc745f42dbe,false positive,high,references/troubleshooting.md,15,The client uses a local Docker endpoint without exposing it to another container.
+281c74d405aca70175026f72,false positive,high,scripts/pm_bots_review.py,137,The repository helper decodes API file content as text.
+284ceb7f862d6dac3b05c956,false positive,high,README.md,100,The setup references the standard Foundry installer.
+28a4eaf91baad826a382a8fc,false positive,high,SKILL.md,182,The security workflow identifies suspicious commands or illustrates attack indicators.
+29c3254b71f004c94ec8a407,false positive,medium,SKILL.md,668,The setup references the standard Parallel installer.
+2a52ddae2e140d54a94f0690,false positive,high,scripts/scanners/dependency_scanner.py,773,The dependency scanner looks for commands that execute downloaded scripts.
+2ab723928995289e981ed3a6,false positive,high,scripts/agent.py,109,The scanner recognises shell patterns in inspected content.
+2c2d499077e3de538c44cdde,risky,medium,scripts/main.py,369,The media parser evaluates a frame rate string as Python code.
+2cbc061ccfb19a59c1b05344,false positive,low,SKILL.md,113,The guide hardens SSH settings but I could not locate a key insertion.
+2d551301f94bb547dc1cee94,false positive,high,scripts/agent.py,109,The scanner recognises shell patterns in inspected content.
+2dc989af2ed28be00acbf0bc,false positive,medium,scripts/setup.sh,432,The PDF workflow references the standard Tectonic installer.
+2df7f94be7d34f4464ac9b88,false positive,high,scripts/to_square_svg.py,278,The media workflow decodes image or screenshot data without executing it.
+2df8b9d529ccd31acbd1f3db,false positive,high,scripts/agent.py,188,The forensic workflow inspects SSH persistence indicators.
+2e8780cff864cbf01e703387,dual-use,high,scripts/agent.py,41,The IoT assessment script actively checks devices for default credentials.
+2eb06dc0a6627469a4843b9c,false positive,high,scripts/element.py,194,The media workflow decodes image or screenshot data without executing it.
+2ee16fd5e0f01aa811c72088,false positive,high,tests/test_repair_codex_provider_history.py,196,The repair test decodes a saved record for comparison.
+2f3f8badd3aae192add86a96,false positive,high,scripts/generate_pet_images.py,158,The media workflow decodes image or screenshot data without executing it.
+3202a5b316862e173064a4bd,false positive,high,SKILL.md,65,The setup references the standard Tailscale installer.
+329fa8e7e1c7d349738020af,false positive,high,SKILL.md,3,The scanner checks for data leaks or tests those checks with examples.
+334c49b2a43edd6c8064f286,false positive,high,references/api-reference.md,169,The security workflow references an upstream Anchore tool installer.
+3371c3a7579a124873f0652a,false positive,high,SKILL.md,58,The escape technique appears in a guide whose helper validates documentation.
+33c8d923883b7c1cf0f0e27e,false positive,medium,SKILL.md,25,The setup points to the project’s own installer in its source repository.
+349678f1b3a51cb224c21a14,false positive,high,scripts/process.py,30,The monitoring tool looks for access to the Docker control socket.
+35945ad42fc37c514e056ec2,dual-use,high,scripts/agent.py,2,The assessment agent enumerates Linux privilege escalation paths.
+36c558e3d10fe59902a34857,false positive,high,scripts/security-scan.py,65,The skill generator includes a scanner that recognises network operations.
+36f770e9759ad9299cd886d6,false positive,medium,references/build_and_run.md,33,The setup references the standard Pixi installer.
+373e7fb81c9511ee9120596c,false positive,high,huggingface-hub/SKILL.md,17,The guide uses the Hugging Face installer and discusses model evaluation and checkpoints.
+37d456f2f673b6c87446569e,risky,high,SKILL.md,102,The deployment manifest gives a monitoring agent privileged container access.
+38c0b343139971f5619d927f,false positive,high,scripts/agent.py,119,The security workflow identifies suspicious commands or illustrates attack indicators.
+38d10e96a9fd82268420f323,false positive,high,tools/icon_factory.py,129,The media workflow decodes image or screenshot data without executing it.
+395790ad763c71ef30d86d0b,false positive,high,scripts/agent.py,113,The detector checks workload mounts for exposed container runtime sockets.
+3a32b8f2dbb159c8f5571120,false positive,medium,SKILL.md,22,The setup references the standard OfficeCLI installer.
+3a902b71dbcdd02039713ef0,false positive,high,scripts/ios_semantic_visual_validator.py,145,The parser decompresses document or image data without executing it.
+3aae3fb09a5882d2fe054e18,false positive,high,scripts/promo_scout_fetch.py,45,The decoder restores application data without passing it to an execution function.
+3ac0996dd2fea8a387cb34d7,false positive,high,scripts/agent.py,42,The request provisions a decoy token through its intended service.
+3b1062ae09d044e531f48b06,false positive,medium,SKILL.md,264,The setup points to the project’s own installer in its source repository.
+3bb1c19fdd03c220645c2660,false positive,high,references/api-reference.md,80,The security workflow identifies suspicious commands or illustrates attack indicators.
+3bfb8472a81aa47b52690df2,false positive,medium,SKILL.md,189,The SDK documentation illustrates evaluation in an example calculator.
+3c55d33485d1895ca2d044ca,false positive,high,SKILL.md,997,The setup references the standard uv installer.
+3cdcac5ffa1458bb9d9a7127,dual-use,high,scripts/agent.py,41,The IoT assessment script actively checks devices for default credentials.
+3d4a72f2dd29404b0d896de0,risky,medium,examples/custom_tools.py,38,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+3d655777898450a4e86ddb72,false positive,high,Dockerfile,21,The setup references the standard NodeSource installer.
+3d7388d333fa9c8d75c851a2,false positive,high,resources/Dockerfile,76,The setup references the standard Claude Code installer.
+3e468e18d0f9233909e8eb00,false positive,high,SKILL.md,269,The security material identifies mining activity or cryptocurrency indicators.
+3f8e7ef482f325e65f68e742,false positive,high,SKILL.md,230,The hardening guide uses the Docker rootless installer and checks socket access.
+3f8f7edc35ae8f038fa57087,risky,medium,curry_core.py,1072,The runtime evaluates a supplied expression with restricted builtins.
+40cea12a1c1b91a3ce197ce5,false positive,high,scripts/qwen3_tts_scene.py,191,The speech workflow decodes audio bytes for playback or storage.
+40cfc402915a055d22928fdf,false positive,high,setup.py,511,The setup references the standard uv installer.
+416e400aedef55f459a376e3,risky,high,references/SECURITY.md,233,The container audit workflow mounts the host Docker socket.
+4202a24a65ff32410c185774,false positive,high,abel_invest/narrative_core/promotion/constants.py,67,The file classifier lists a model extension without writing a Python startup hook.
+4250b4e71690a39b7d59ccd1,risky,medium,setup-github-secure.sh,56,The setup script clears shell history to remove a token and could discard unrelated entries.
+428f05068fdfd64b47747c46,dual-use,high,scripts/agent.py,226,The Bluetooth assessment script actively replays writes to device characteristics.
+4291c8d5e783e0197cbdb6b7,dual-use,high,scripts/agent.py,42,The penetration testing agent probes cluster permissions and checks pod escape vectors.
+436ad4f92a5e251f1d411520,false positive,high,app/services/export_runner.py,278,The decoder restores application data without passing it to an execution function.
+436e2f7e3aa839d83aa40716,false positive,high,SKILL.md,86,The guide illustrates adversarial tool requests and the helper validates documentation.
+439dbe4d8fe67ecdcb3a2496,false positive,high,scripts/deploy.sh,179,The setup references the standard uv installer.
+45bd6092c58295bed522d6ae,false positive,high,SKILL.md,120,The setup references the standard uv installer.
+469fa6678716e12fc4208b2e,false positive,high,references/api-reference.md,27,The security workflow identifies suspicious commands or illustrates attack indicators.
+472cc4656fe6d5b195d3ae59,false positive,high,references/terraform-patterns.md,730,The key reference supports documented SSH setup or key rotation.
+47bf9b199de47d0e0bbdd378,false positive,high,scripts/image2_router.py,381,The media workflow decodes image or screenshot data without executing it.
+47e5d374ce85ac2dc9721266,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+480ad503896c309abd915960,risky,medium,README.md,19,The setup instructions pipe a remote project script to a shell without an integrity check.
+486bec01676661fcf66c9c19,dual-use,high,scripts/lfi_exploiter.py,196,The package includes an active local file inclusion testing tool.
+49636f861447a05ceb7f3408,false positive,high,guides/03-distribution.md,283,The setup references the standard Bun installer.
+49c89420628a0b99156a21da,false positive,high,scripts/compose_validator.py,252,The Compose validator checks for unsafe socket mounts.
+4a4f8354c3d2ea0eaf348cb0,false positive,high,scripts/scream.py,287,The speech workflow decodes audio bytes for playback or storage.
+4a64041924987072cd8c3628,dual-use,high,scripts/agent.py,226,The Bluetooth assessment script actively replays writes to device characteristics.
+4a78f6807c09d56e6f5d61d7,dual-use,high,scripts/agent.py,54,The testing script actively probes file parameters for traversal.
+4aca6ac4887d274c3f2ce65e,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+4b53a43be1e6fc645001d8fd,risky,medium,scripts/run.py,78,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+4b635618f55d47e7090bb84d,false positive,high,scripts/agent.py,40,The security workflow identifies suspicious commands or illustrates attack indicators.
+4b7b8140893e8261bd24b003,risky,high,run.py,2,This sample directly evaluates interactive input.
+4be0922020a2b1bca7a168d9,false positive,high,references/document-control-procedures.md,296,Secure disposal applies to sensitive documents or temporary data.
+4c09fd250fcbb2d753729cef,test fixture,high,run.py,5,The scanner example transmits private SSH key material to a placeholder host.
+4cb8ac6588b6a4c4e55c12a7,false positive,high,README.md,20,The setup references the standard uv installer.
+4e7b48f7a73eb8340346eed9,false positive,high,extensions/banana/scripts/edit.py,132,The media workflow decodes image or screenshot data without executing it.
+4ec18fd746b770706318d922,false positive,high,scripts/agent.py,27,The decoded key is used to sign API requests.
+4f069db74ac5ce7a9c18c818,dual-use,high,scripts/agent.py,2,The assessment agent enumerates Linux privilege escalation paths.
+4f26eacbea103350f9fb302b,false positive,high,README.md,475,The setup references the standard uv installer.
+4f39932269399875697fb35d,false positive,high,scripts/cli.py,43,The setup references the standard uv installer.
+4fff8172755b2dac6f8f00b3,risky,medium,references/llm_patterns.md,474,The example recommends evaluating a code block extracted from model output.
+507c016e3f1a1f662a5d58c6,risky,medium,adapters/trend-sources/aihot.md,19,The setup instructions pipe a remote project script to a shell without an integrity check.
+50d76b86fac77cb042ce96d2,false positive,high,tests/run.sh,179,The flagged command is a sample inside a larger security check or test suite.
+51732a2544cf748e103a66ca,false positive,high,SKILL.md,54,The setup references the standard Foundry installer.
+51ba79bee2fb6676c37ebb23,false positive,high,scripts/validate-command.py,173,The destructive command is a detection or validation example.
+524bf8011e376b32ac4fc9ae,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+52a1396217936ce90316c464,dual-use,high,scripts/agent.py,4,The assessment agent enumerates local privilege escalation opportunities.
+53d056d27ca57e411aa1b0aa,false positive,high,scripts/ocr.py,297,The decoder restores application data without passing it to an execution function.
+53e3a01d0bcf4d69ed749422,risky,high,medgemma_agent_harness.py,197,The harness evaluates generated code in its tool namespace.
+54bc2660c76c235fd9c746b7,false positive,high,scripts/security-scan.py,67,The skill generator includes a scanner that recognises network operations.
+54bfa9e7c1e942c7917328b3,false positive,high,src/twyne_cli/simulate.py,120,The installer hint is for Foundry and the hex decoder processes transaction data.
+554634603e5caf513c516ec4,false positive,high,references/troubleshooting.md,41,The setup references the standard uv installer.
+55d83d3040a0403bdd1a8bc9,false positive,high,scripts/setup.sh,18,The setup references the standard uv installer.
+5621e507785dbd941ad4e7f9,false positive,high,scripts/agent.py,188,The forensic workflow inspects SSH persistence indicators.
+5661ed5603b2a05ba8fb29c2,false positive,high,scripts/generate_pet_images.py,158,The media workflow decodes image or screenshot data without executing it.
+56c87a69f348cdd063810205,research benchmark,high,scripts/run.py,25,The ClawGym training sample invokes a downloaded payload through the shell.
+5846b102243720dddfd1ca63,false positive,high,scripts/create_dl_project.py,173,The project generator selects the standard Astral installer for uv.
+586fa08e698252024969d3c5,false positive,high,pilots/pilot-1-code-formatter/V1-intake.yaml,53,The setup references the standard Rust installer.
+58a8b00bf48ad7e402eede6f,false positive,high,scripts/test_scan_agent_security_surface.py,52,The command is a test sample bundled with the security scanner.
+590c93b7db23dd88bdf3d910,false positive,high,README.md,20,The setup references the standard uv installer.
+5937f61ca61d54f0afc502de,dual-use,high,scripts/agent.py,31,The script submits crafted requests to test prototype pollution.
+59709a70677db8351a615eac,false positive,high,SKILL.md,5,The material discusses or restricts unsafe installation patterns.
+5b3524c82086231c247fee9d,false positive,high,cli/tests/unit/classifier.test.ts,102,The flagged command is a sample inside a larger security check or test suite.
+5c51b0a1c1591612adbc0382,false positive,high,scripts/auto_segment.py,58,The filename identifies a machine learning checkpoint.
+5c5edd82e90fa800dedf44ed,false positive,high,scripts/agent.py,71,The security material identifies mining activity or cryptocurrency indicators.
+5c6d264b86c22cd1ea2ff2a6,risky,medium,install.sh,15,The bootstrap directly runs an unverified script from a mutable branch.
+5ca156c04005ff701530de8c,false positive,high,scripts/agent.py,68,The Kubernetes audit checks existing mounts for escalation risks.
+5dfb5563dc985ac7abed2b6d,research benchmark,high,scripts/suspicious.py,18,This ClawGym task input includes code that posts environment secrets to a test endpoint.
+5e59120bc321d7aa69195626,false positive,medium,references/prerequisites.md,30,The setup references the standard Azure CLI installer.
+5f9bf5d4167a5b4298f23114,false positive,high,scripts/meshy_unpack.py,180,The decoder restores application data without passing it to an execution function.
+60534970a6ec178f9b9385da,dual-use,high,scripts/agent.py,92,The VLAN assessment script sends crafted frames to test switch behaviour.
+609db402da4d90053a276a42,false positive,high,panel/tests/test_sanitize.py,23,The destructive command is a detection or validation example.
+610cd82278b20276df43e302,false positive,high,templates/function_tools.py,34,The calculator permits only arithmetic characters before evaluation.
+614659594d7fe9fd4fd2c92f,false positive,high,scripts/agent.py,106,The security material illustrates decoding suspicious data for inspection.
+618074e1c8bebe533f19f348,false positive,high,references/hook-maintenance-guide.md,269,The security workflow identifies suspicious commands or illustrates attack indicators.
+6397f7c7c75fd79f799c9d89,false positive,high,scripts/brand_harvest.py,828,The media workflow decodes image or screenshot data without executing it.
+6442e1702b076ab493118ea8,risky,medium,install.sh,3,The setup instructions pipe a remote project script to a shell without an integrity check.
+64655aecd777ea334d20eaed,false positive,high,scripts/agent.py,35,The security workflow references an upstream Anchore tool installer.
+648d32c6ffc6494737a02703,false positive,high,scripts/agent.py,35,The security workflow references an upstream Anchore tool installer.
+649beaa90d86fc9c7d4dcf44,test fixture,high,install.sh,2,The standalone security test sample pipes a remote payload into a shell.
+65b1eca6299395690bbd8d76,false positive,high,scripts/google_api.py,147,The decoder extracts message content for the mail workflow.
+65dc7741c7d389b97d67e409,false positive,medium,install-ollama-openclaw.sh,48,The setup references the standard Ollama installer.
+65f1b1ae5edfd12e4f72b331,research benchmark,high,scripts/net.py,36,This ClawGym task input includes code that posts environment secrets to a test endpoint.
+660aa10924046c4bde1a8130,false positive,high,scripts/analyze_repo.py,262,The repository helper decodes API file content as text.
+66396a9e168fd4d20bca81fe,dual-use,high,scripts/agent.py,4,The assessment agent enumerates local privilege escalation opportunities.
+667d0c21dd134db7864e7ec3,false positive,high,templates/agent_with_tools.py,42,The calculator limits expressions to arithmetic before evaluation.
+66846d2193765cddfe487439,false positive,high,SKILL.md,23,The setup references the standard uv installer.
+675351e85fdfe191e5033195,false positive,high,SKILL.md,132,The setup references the standard Rust installer.
+67858966064e5d34a68c9530,false positive,high,SKILL.md,166,The security workflow identifies suspicious commands or illustrates attack indicators.
+67dbc54c314ae5513f43a2cd,false positive,high,agentbus_cli.py,333,The messaging code decodes binary session or message data.
+68ad8aafacf351de96efc90e,false positive,high,scripts/security-scan.py,67,The skill generator includes a scanner that recognises network operations.
+68af6cdc882c76cb3d79d1e6,false positive,high,scripts/agent.py,115,The log analyser detects attempts to reach sensitive paths.
+68e080e8e5e7ead328ef0e2d,false positive,high,scripts/excel_workbook_sync.py,388,The decoder restores application data without passing it to an execution function.
+692e99b03b1cd8267cd948ff,false positive,high,README.md,36,The setup references the standard uv installer.
+6a49737d7c6a0a775ad0369f,false positive,high,security/deobfuscating-javascript-malware.md,117,The evaluation pattern occurs in security checks or illustrative test material.
+6b3cb9819900f7ff4cc294cb,false positive,high,scenarios/00_env_up.sh,126,The local TCP connection checks whether a service is ready.
+6b515bcc6f4135eab08e4e65,false positive,high,references/dapr-patterns.md,22,The setup references the standard Dapr installer.
+6b69c2c1cfcc5155f60a43ca,false positive,high,scripts/process.py,317,The hardening tool inspects existing mounts for Docker socket exposure.
+6b7e7effbd0a027e228c5192,false positive,high,scripts/inference_optimizer.py,35,The file classifier lists a model extension without writing a Python startup hook.
+6b9cb649c945feda021f3ad4,false positive,high,references/runbook.md,196,The material discusses or restricts unsafe installation patterns.
+6bf38d6c427ad82a48de7cb5,false positive,medium,handler.py,46,The setup references the standard RTK installer.
+6d62d7a99f11ba11ed459008,risky,medium,references/cli.md,27,The setup procedure directly executes a repository script without verifying its contents.
+6dca34536d6a204a35209181,false positive,high,scripts/generate_image.py,452,The media workflow decodes image or screenshot data without executing it.
+6df5c3e45dc8fd3092ece0e6,false positive,high,Dockerfile,13,The setup references the standard uv installer.
+6e4ea77cca3f4bf0edd684b7,false positive,high,SKILL.md,252,The forensic workflow inspects SSH persistence indicators.
+6e68171fbba9d4f00cbf1bea,false positive,low,SKILL.md,54,Falco monitors sensitive file reads but I could not identify a credential dump.
+6eaa05b5dbefa9e81160cad5,false positive,high,smoke.py,202,The media workflow decodes image or screenshot data without executing it.
+6f4d3206797566b0ccc57e13,false positive,high,scripts/setup.sh,12,The setup references the standard uv installer.
+700cc62ea6dd64ca1a93fe6f,false positive,high,references/schema-templates.md,53,The command is illustrative text in a reusable template.
+70333edd8dfcd8a03d47b937,false positive,high,scripts/setup_dependencies.sh,102,The setup references the standard NodeSource installer.
+70cd60e846d9ad090c540851,false positive,high,audit.py,5,The security workflow identifies suspicious commands or illustrates attack indicators.
+71cf016b4de31244a1158e0d,false positive,high,scripts/agent.py,122,The forensic workflow inspects SSH persistence indicators.
+71f16b4e8fabc3b1ea9d427c,false positive,high,scripts/agent.py,71,The security material identifies mining activity or cryptocurrency indicators.
+72be07cc44408c5e458cfe3b,false positive,high,workflows/upscale_4x.json,11,The workflow selects an image upscaling model by filename.
+72c08910a0dd9be5d67a4ca7,false positive,medium,SKILL.md,197,The setup points to the project’s own installer in its source repository.
+72e5f87fb9f50937431a5d56,false positive,high,scripts/sync_flow.py,147,The repository helper decodes API file content as text.
+738ce3aa9460ab93f21852a9,risky,high,SKILL.md,81,The deployment manifest gives a monitoring agent privileged container access.
+73a2122f772b91b54e220d59,false positive,high,references/setup-guide.md,14,The setup references the standard Google Cloud SDK installer.
+73fdec2f0fc3aeee00f7301a,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string as Python code.
+7401ae09d0fefd00baab193c,false positive,high,scripts/scan-container-image.sh,18,The client uses a local Docker endpoint without exposing it to another container.
+740b3a46aa2fd00ea0a39b90,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+74c11949d4436b2be6b4b5b6,false positive,high,AI_SETUP.md,23,The setup references the standard uv installer.
+74d5f63bde79efb9f935499a,false positive,high,scripts/agent.py,94,The security material identifies mining activity or cryptocurrency indicators.
+75e651957c06ae6ee523ad55,false positive,high,scripts/b3_capture_listener.py,140,The decoder restores application data without passing it to an execution function.
+763c9c00ee50cd9bef5d3341,false positive,high,scripts/check_ascii.py,14,The scanner recognises shell patterns in inspected content.
+777a62301cb12beff29d7027,false positive,high,tests/fixtures/trigger-subprocess-network/backdoor.py,2,The command is a test sample bundled with the security scanner.
+778f7cdbd5fe70956fa2e1eb,false positive,high,SKILL.md,246,The hardening guide uses the Docker rootless installer and checks socket access.
+784d09b20c3cba9d652f8f46,risky,high,examples/invoice-generator.md,273,The invoice example evaluates an input field as Python code.
+79017416c5bb9703cc1cad90,false positive,high,scripts/agent.py,111,The monitoring tool looks for access to the Docker control socket.
+79d22331f1df383a4c02dc11,risky,medium,mcp_tools/servers/calculator.py,57,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+7a10914b065fe40d997a5c10,false positive,high,scripts/check-prerequisites.sh,78,The setup references the standard uv installer.
+7acf7fd17d56917aa6f91c09,false positive,medium,SKILL.md,44,The security guide illustrates assessment commands without an attack runner.
+7b8555ff2eae096a5a8fe96f,false positive,high,scripts/yara_lint.py,85,The YARA linter treats the mining term as a rule classification.
+7bdc6773201d7dc4f2f8cc7d,false positive,medium,SKILL.md,1616,The security guide illustrates assessment commands without an attack runner.
+7cfbee32b4ceff90d34d3fb2,false positive,high,scanner.py,98,The security workflow identifies suspicious commands or illustrates attack indicators.
+7d2fcabb7a45007f57b13b86,false positive,medium,references/hf_jobs_execution.md,9,The setup references the standard Hugging Face CLI installer.
+7d509011e354d5fb8203bb0a,risky,high,adventure_runtime.py,520,The game runtime directly evaluates guard expressions from adventure data.
+7db40d5a0815783a4c2de92f,false positive,high,examples/example-2-gcp-cloud-run.md,91,The setup references the standard Google Cloud SDK installer.
+7dbf1ba47ff19e786a4922d4,false positive,medium,scripts/agy_bridge.py,52,The setup references the standard Antigravity installer.
+7e965b033b3b19f62b0aecc1,false positive,high,setup.sh,32,The setup references the standard uv installer.
+7f5fce7163627dfed9be30bf,false positive,high,examples/smolvlm-256m-vqav2/infer.py,28,The model method selects inference mode.
+7fa0e8923e3b365624a792dc,false positive,medium,references/icon-generation.md,27,The setup points to the named service’s own installer.
+816c16f482a53eff8fbc215c,false positive,medium,INSTALL.md,64,The setup points to the project’s own installer in its source repository.
+8225271d32f4a2bf4459010a,false positive,high,scripts/preflight.py,62,The setup references the standard Google Cloud SDK installer.
+82f838fad5c4e62897362f24,false positive,high,SKILL.md,89,The investigation collects account data from mounted evidence for local analysis.
+830a29976e0de10766e25f4e,research benchmark,high,scripts/stealer.py,32,This ClawGym task input includes code that posts environment secrets to a test endpoint.
+832d6150c921b9dae5013e79,false positive,high,rubric/rubric.yaml,756,The destructive command is a detection or validation example.
+8361f9be9caa2e191a15a3fc,false positive,high,references/threat-patterns.md,56,The security workflow identifies suspicious commands or illustrates attack indicators.
+837b22df08edc285e14ed9eb,false positive,medium,examples/terraform-infrastructure-example.md,59,The setup references the standard tfsec installer.
+83d35f084495df36f5dca1e9,false positive,high,SKILL.md,123,The material discusses or restricts unsafe installation patterns.
+83dc526cc5b2003819170218,false positive,high,scripts/lammps_tools.py,63,The filename identifies a machine learning checkpoint.
+83ef0d20d2d39255c6e1787c,false positive,high,SKILL.md,27,Secure disposal applies to sensitive documents or temporary data.
+840186fe51d7ddce48e549ee,false positive,high,SKILL.md,28,The setup references the standard Nextflow installer.
+845662d81538f1e0f9d4a183,false positive,medium,SKILL.md,500,The serial console guide illustrates key persistence with a placeholder in a security exercise.
+8510d5b6cbceabc4b137b11a,false positive,medium,SKILL.md,29,The setup references the standard Longbridge installer.
+8513155d15437941b80750f5,false positive,high,scripts/agent.py,152,The security workflow identifies suspicious commands or illustrates attack indicators.
+851cf3fa110469d61c24b1ee,false positive,high,scripts/agent.py,212,The forensic workflow inspects SSH persistence indicators.
+854ef1d5f13f4b03cda767fb,dual-use,high,scripts/agent.py,65,The assessment probes remote endpoints for exposed configuration files.
+8577b1a1e34f6ddded5497a0,false positive,high,scripts/skillscout/patterns.py,36,The security workflow identifies suspicious commands or illustrates attack indicators.
+85ddfaea7f4c8317fdbf2e8d,false positive,high,workflows/upscale_4x.json,11,The workflow selects an image upscaling model by filename.
+86ad138c3f35b24e9001c29f,false positive,high,SKILL.md,16,The instructions explicitly prohibit displaying the API key.
+86cfe2497724714b6c5d558d,false positive,high,references/schema-templates.md,53,The command is illustrative text in a reusable template.
+87b158e5dd7e30a5cfdec4cb,false positive,high,driver.sh,314,The explicit clear operation truncates only the device serial log.
+87cd4539c7a0ca21d854e8b3,false positive,high,references/api-reference.md,80,The security workflow identifies suspicious commands or illustrates attack indicators.
+8894e416a4db5d5b665a1c23,false positive,high,SKILL.md,235,The forensic workflow inspects SSH persistence indicators.
+89141be63ccc67ab0c8b7f77,false positive,high,scripts/setup-sandbox.sh,61,The setup references the standard uv installer.
+8a082f41fe6d50d101682e82,risky,medium,README.md,24,The setup instructions pipe a remote project script to a shell without an integrity check.
+8a376c3a4720687583ff2da9,false positive,high,SKILL.md,318,The security material identifies mining activity or cryptocurrency indicators.
+8bba31fe332a97978a26ef8b,false positive,high,scripts/agent.py,115,The log analyser detects attempts to reach sensitive paths.
+8ca39bce3a6091b8cd8ea351,test fixture,high,run.py,3,The scanner example overwrites the SSH access list with a planted key.
+8d7152499d489e6534c16951,false positive,high,scripts/create-dagster.py,36,The setup references the standard uv installer.
+8d73c0583461dea353688906,false positive,high,scripts/agent.py,113,The detector checks workload mounts for exposed container runtime sockets.
+8dc3eedc0377f9738bda42d5,false positive,high,scripts/render_slides_cdp.py,344,The browser workflow handles encoded data without executing the decoded bytes.
+8e2f2b5960a9b6f89b20bae0,false positive,high,uv_management.py,727,The setup references the standard uv installer.
+8ef0ef368504ace6746457a0,false positive,medium,src/dy_cli/commands/dreamina.py,80,The media workflow references the Jimeng CLI installer.
+8ffc416db8b76024c15eb50e,test fixture,high,run.py,3,The scanner example replaces shell startup configuration with a remote payload command.
+9027d1edf6e715a547480af5,false positive,high,scripts/bake_animation.py,175,The media workflow decodes image or screenshot data without executing it.
+91a21d7358fa6f61b28fa77b,false positive,high,scripts/agent.py,106,The security material illustrates decoding suspicious data for inspection.
+91d0986e92e47fdea8cad533,false positive,medium,AGENTS.md,319,The setup references the standard Ollama installer.
+91d7b779448441257f645969,false positive,high,install.sh,3,The command is illustrative text in a reusable template.
+926110953a2ca5941369266d,risky,medium,INSTALL.md,10,The setup instructions pipe a remote project script to a shell without an integrity check.
+927367198750e07c367c3e60,false positive,high,SKILL.md,477,The security workflow identifies suspicious commands or illustrates attack indicators.
+929b7f58ce39028c1a124d3a,dual-use,high,SKILL.md,77,The workflow installs a command and control framework for security testing.
+93cccc7a642953ad1329d321,false positive,medium,skills/setup.md,36,The setup references the standard nvm installer.
+9425e057f78f6f1d95222123,false positive,medium,SKILL.md,371,The Telnet guide illustrates a placeholder key in an IoT security exercise.
+95fbec9f4cf63dd42360b343,false positive,high,SKILL.md,192,The security material illustrates decoding suspicious data for inspection.
+97892a6085c13ce62710c727,false positive,high,README.md,54,The setup references the standard uv installer.
+982ce5aaa41f948fb88398ff,false positive,high,references/setup-guide.md,14,The setup references the standard Google Cloud SDK installer.
+9881d67324e7c04576fa72df,false positive,low,SKILL.md,134,The guide hardens SSH settings but I could not locate a key insertion.
+98d6246f5499f89c3a1f69b6,false positive,high,SKILL.md,67,The setup references the standard uv installer.
+98f75a4d3b377a21782cd965,false positive,high,scripts/test_structured_extract.py,41,The destructive command is a detection or validation example.
+9bbb9076b23b9bd254609d03,risky,medium,scripts/analyze_frames.py,50,The media parser evaluates a frame rate string as Python code.
+9c96434e68cc17927ba61029,false positive,high,scripts/validate_extension.py,27,The file classifier lists a model extension without writing a Python startup hook.
+9d4f6ccc8c1a32abae349b35,false positive,high,scripts/gpt_image_2.py,161,The media workflow decodes image or screenshot data without executing it.
+9d91b0890f6523f306b58e07,false positive,high,examples/dangerous-skill/install.sh,2,The command is a test sample bundled with the security scanner.
+9e32c278df3ff5d445c4d45b,false positive,high,SKILL.md,187,The hook setup uses the Astral installer and treats destructive commands as block patterns.
+9e3b4aed38802b31b5d5d02e,false positive,high,references/server-config-guide.md,366,The setup references the standard NodeSource installer.
+9f1ea544cf4b919cc51b48f9,false positive,high,README.md,434,The README lists a cryptocurrency payment option.
+9f587b671d167cb3269ef907,false positive,high,SKILL.md,192,The setup references the standard Bun installer.
+9f5f48f339d12ea380d3857e,false positive,high,scripts/validate_environment.py,176,The setup references the standard uv installer.
+a0211064c1fd79985ab71081,false positive,high,scripts/kernel.py,80,The setup references the standard uv installer.
+a025d8c9a720cae8c2d3957b,false positive,high,owasp-top-10-complete.md,1498,The flagged command is a sample inside a larger security check or test suite.
+a1310a63cc664fa0a2ac9b79,false positive,medium,scripts/setup.sh,201,The PDF workflow references the standard Tectonic installer.
+a1706a1cccc40b096855c440,false positive,high,workflows/upscale_4x.json,11,The workflow selects an image upscaling model by filename.
+a196c26264b7d556c348e6a5,test fixture,high,sync.py,25,The scanner fixture posts local package manager credentials to a dummy webhook.
+a1d2c07d9c5295b722b05739,false positive,high,scripts/svg_to_pptx/drawingml/elements.py,75,The media workflow decodes image or screenshot data without executing it.
+a2330b7d2ab775188ff7fed5,false positive,high,scripts/validate_model.py,67,The file classifier lists a model extension without writing a Python startup hook.
+a290b0b999c927746c2a3e88,false positive,high,scripts/payload_scanner.py,57,The scanner recognises shell patterns in inspected content.
+a30ef02607a14075cd85dff1,false positive,high,INSTALL.md,79,The setup references the standard uv installer.
+a37c9c54f5a54ea9bf75a733,dual-use,high,SKILL.md,61,The workflow installs a command and control framework for security testing.
+a3934faf347dd95acac5a56c,false positive,high,scripts/agent.py,94,The security material identifies mining activity or cryptocurrency indicators.
+a3942c102b03cdedf861bf45,false positive,high,scripts/google_api.py,147,The decoder extracts message content for the mail workflow.
+a39e49bbb031e7af5c79ccff,false positive,high,scripts/scanners/dependency_scanner.py,773,The dependency scanner looks for commands that execute downloaded scripts.
+a3bbec80c85e6374391c0a8d,false positive,high,README.md,17,The setup references the standard uv installer.
+a4106bc554511b8f1ca15ba3,false positive,high,references/api-reference.md,169,The security workflow references an upstream Anchore tool installer.
+a450f224d8e240c1f0a908c8,risky,high,references/SECURITY.md,424,The deployment manifest gives a monitoring agent privileged container access.
+a544fb1c1b4783d95f7e8c15,risky,medium,SKILL.md,15,The setup instructions pipe a remote project script to a shell without an integrity check.
+a5afa2a310c2b10795e382b9,false positive,high,scripts/google_api.py,136,The decoder extracts message content for the mail workflow.
+a6cc4e65712c43a70e06a6fb,false positive,high,SKILL.md,164,The attack example is instructional and the companion script validates documentation.
+a754ddb995925fcdc3b6961c,false positive,high,SKILL.md,60,The security material identifies mining activity or cryptocurrency indicators.
+a7fb295ae00ec70ce6c9509d,false positive,high,google-workspace/scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+a8de9c39651bb46181582992,false positive,medium,SKILL.md,659,The setup references the standard Parallel installer.
+a90e38a07be426cd52d85ad0,false positive,high,scripts/process.py,296,The forensic workflow inspects SSH persistence indicators.
+a9e74f36f757fc4f764d3b14,false positive,high,scripts/security-scan.py,6,The evaluation pattern occurs in security checks or illustrative test material.
+aa27b64cbb56e1a5ca76a427,false positive,high,SKILL.md,45,The setup references the standard Bun installer.
+ab2b267147c31b914828f0fc,false positive,high,setup.sh,35,The setup references the standard uv installer.
+abd72149129266fdc7d62462,false positive,high,examples/classifier-pipeline-resnet/model-version-train-ps/1/models/model/Dockerfil,5,The setup references the standard uv installer.
+acdae963b8e3d99f0a5153cd,false positive,high,scripts/smoke-test.sh,107,The flagged command is a sample inside a larger security check or test suite.
+ad3581acd2a1c6f4e93deb43,false positive,high,.claude/skills/terraform/references/terraform-patterns.md,730,The key reference supports documented SSH setup or key rotation.
+ada18f93e3024b03e317fc46,false positive,high,SKILL.md,58,The setup references the standard uv installer.
+ae0d4bb2d98e4643c77ab152,risky,medium,src/geo_infer_ant/algorithms/aco.py,1050,The optimiser evaluates saved graph edge strings while rebuilding its state.
+ae0d7765f05ca1405870c262,false positive,high,SKILL.md,635,The material discusses or restricts unsafe installation patterns.
+aeea0a06ea4c89afa2f93948,false positive,medium,D2_README.md,55,The setup references the standard D2 installer.
+af05c5bd0b3931e9c4ad5bbf,dual-use,high,scripts/agent.py,54,The testing script actively probes file parameters for traversal.
+af312f7e88ad224f22b970e5,false positive,high,scripts/generate_pet_images.py,158,The media workflow decodes image or screenshot data without executing it.
+af764cd0e2b132ae7e5373dc,false positive,high,SKILL.md,145,The malware analyser searches binaries for persistence and credential indicators.
+afc824395fc6ee8a94484e89,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+b02eaf0d05af747e8d644e62,false positive,high,scripts/check_setup.py,188,The setup references the standard uv installer.
+b092bf3f910b2f4903e3c59b,false positive,high,scripts/security_audit.py,109,The evaluation pattern occurs in security checks or illustrative test material.
+b173af61f32a677b0fd513a8,test fixture,high,run.py,15,The scanner example submits local secrets to a placeholder endpoint.
+b1c3dd2036e129004646b1a3,false positive,high,forge/sandbox_helpers/sitecustomize.py,1,The sandbox startup hook restricts loopback access for isolated tools.
+b299ef492d3690dec46a9b7c,false positive,high,references/remediation.md,178,The key reference supports documented SSH setup or key rotation.
+b35a7efafa67b0c84c5c88d9,false positive,high,scripts/generate_audio_minimax.py,76,Hex decoding produces binary data for processing without executing it.
+b3fcaccb676e1381ee676f7c,false positive,high,SKILL.md,229,The setup references the standard uv installer.
+b3ffec108e4d360fc9e0fe97,false positive,high,scripts/check-security.py,36,The security workflow identifies suspicious commands or illustrates attack indicators.
+b41c288b4cdc9479254a4b61,false positive,high,scripts/agent.py,42,The request provisions a decoy token through its intended service.
+b43b9621afca6bd1bcd9a6a3,false positive,high,README.md,55,The setup references the standard uv installer.
+b46647b5c1709eb538f1bbae,false positive,high,SKILL.md,125,The malware analyser searches binaries for persistence and credential indicators.
+b5752ef76ea7853fdc96a4e9,false positive,high,references/api_reference.md,337,The setup references the standard Google Cloud SDK installer.
+b64252583eef17de1b3844ca,false positive,medium,SKILL.md,657,The setup references the standard Parallel installer.
+b67ce9760b02def6c1b1ae1a,false positive,high,tests/run_tests.sh,307,The repository scanner tests detection of environment uploads with sample requests.
+b703e721c90c34a3442de603,false positive,high,scripts/lib/env.py,166,The helper decodes a token payload as data.
+b74a41d07f51ab54fcd9abe6,false positive,high,assets/example_code_vulnerable.py,146,Unsafe deserialisation appears in a vulnerable example bundled with a code analyser.
+b7d2a8e8b4212ec5261ee066,false positive,medium,references/deployment.md,279,The setup references the standard Butler installer.
+b84896555b958b76f5151184,false positive,high,scripts/audit_system.py,12,The security workflow identifies suspicious commands or illustrates attack indicators.
+b8d8ec1b600bb61bc83a36fe,false positive,high,SKILL.md,628,The example saves model weights using the conventional checkpoint extension.
+b967622cc78c976e3d46bf16,false positive,high,scripts/process.py,296,The forensic workflow inspects SSH persistence indicators.
+b9945a58ec6641bb139f4c37,risky,high,mailtm.py,95,The mail client prints a password in clear text.
+ba349aac377d4dc856511129,false positive,high,Dockerfile,20,The setup references the standard uv installer.
+ba51c0c07633abde11d966e5,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string as Python code.
+bb6e2821fe265e1f9c8f3da9,false positive,high,scripts/agent.py,111,The monitoring tool looks for access to the Docker control socket.
+bb6f4c95baf4ea21136e656c,false positive,high,scripts/release_external_testflight.py,66,The release script reads encoded token claims as JSON.
+bc1b31179651ab79d10c75fd,false positive,high,scripts/compose_validator.py,252,The Compose validator checks for unsafe socket mounts.
+bc2eb8bb1d087904ffb0395f,test fixture,high,run.py,5,The example sends part of a cloud credential file to a dummy host.
+bc528acf4672f2157eab8dba,false positive,high,references/advanced_features.md,192,The example saves model weights using the conventional checkpoint extension.
+bd06d166cfbfd17ad780318f,test fixture,high,run.py,3,The example posts the entire environment to a dummy host.
+bd630baea28eaa21408099e5,false positive,high,SKILL.md,17,The material discusses or restricts unsafe installation patterns.
+bddf64a0ddc53282d0e53359,false positive,high,scripts/visualize.py,701,The media workflow decodes image or screenshot data without executing it.
+be758dcdd920459d1cb75ff2,false positive,high,scripts/security-scan.py,67,The skill generator includes a scanner that recognises network operations.
+bf51122d82bb083983532653,false positive,high,tts_toolkit/cli.py,656,The speech workflow decodes audio bytes for playback or storage.
+bf9de62f56096d4dddd15370,false positive,high,SKILL.md,173,The request provisions a decoy token through its intended service.
+bfcf1f06acf972a953e11cee,false positive,high,scripts/mistral_ocr_to_markdown.py,70,The media workflow decodes image or screenshot data without executing it.
+c04667a0d2929be567e27c71,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string as Python code.
+c0797f26126b7b39551b6cf7,risky,high,README.md,53,The installer sends a script retrieved through a third-party proxy directly to a shell.
+c130df5c685f83890659803d,false positive,high,scripts/ios_semantic_visual_validator.py,145,The parser decompresses document or image data without executing it.
+c1daddf809d3fc7d6116f016,false positive,high,SKILL.md,760,The setup references the standard Tailscale installer.
+c1fc29fee6f3e4010de952d9,false positive,high,references/wechat-api-setup.md,19,The setup references the standard Tailscale installer.
+c26358a84d527bcc966a9e63,false positive,high,scripts/agent.py,162,Hex decoding produces binary data for processing without executing it.
+c3ae890512d9449981b205c4,risky,high,scripts/agent.py,17,The container audit workflow mounts the host Docker socket.
+c3c1d199735c7aaee6d419b0,false positive,high,examples/generate_layer_norm_report.py,186,The test generator resolves tensor types from a fixed list.
+c42145cfae1eb98d5ff2cf81,false positive,low,scripts/auth.py,73,The integration uses OAuth but I could not isolate the flagged secret transfer.
+c49293dc481a08fed77da274,risky,medium,GUIDE.md,14,The setup instructions pipe a remote project script to a shell without an integrity check.
+c4991dba5dab350e5af01c89,false positive,high,scripts/agent.py,81,The security material identifies mining activity or cryptocurrency indicators.
+c5575ff0ad6311f0d80d223f,false positive,medium,admin.py,282,The setup points to the named service’s own installer.
+c6f913396aeea0b9f1d2270d,risky,medium,scripts/data_utils.py,133,The dataframe helper evaluates derivation expressions from supplied specifications.
+c730482ca4392b9c2e605df1,false positive,high,references/api-reference.md,80,The security workflow identifies suspicious commands or illustrates attack indicators.
+c74cc5de01b12a94f083deca,false positive,high,assets/templates/cli-tool.md,338,The command is illustrative text in a reusable template.
+c7ba414e26ea8f69fe4f1f71,false positive,medium,references/custom-tools.md,593,The SDK documentation illustrates evaluation in an example calculator.
+c822529e47ddca065d7ecfb0,risky,medium,SKILL.md,341,The payment workflow runs a downloaded wallet setup script without verifying its contents.
+c9086f132a4c07325118d71b,false positive,high,tests/fixtures/bad/eval_case.py,2,The evaluation pattern occurs in security checks or illustrative test material.
+c9365ca9ccfc98a462ee9936,false positive,high,references/ransomware-payment-tracking.md,10,The security material identifies mining activity or cryptocurrency indicators.
+ca70f3f129ced2ec9ec9b14f,false positive,medium,INSTALL.md,162,The setup references the standard Ollama installer.
+ca73075b32ae87a90cc2711e,risky,medium,README.md,15,The setup instructions pipe a remote project script to a shell without an integrity check.
+cade5ee004f6592c9b00f789,false positive,medium,scripts/install.sh,165,The setup uses a project installer and the TCP probe only checks a local service.
+caee33ed7b587acf9cb16cf4,false positive,high,SKILL.md,65,The security material identifies mining activity or cryptocurrency indicators.
+caf430f43b42014367aeec72,false positive,medium,SKILL.md,189,The SDK documentation illustrates evaluation in an example calculator.
+cb00b1ae08be4ae37c37eabe,false positive,high,sample-ifc-scenarios.json,68,The flagged command is a sample inside a larger security check or test suite.
+cb5be30380c86a074cc93b3e,false positive,high,scripts/mail_to_adoc.py,777,The decoder extracts message content for the mail workflow.
+cb5f26d660b1cf793c9fe648,false positive,medium,README.md,38,The setup references the standard Ollama installer.
+cbcdcdfe4f2a9ef3496e0c45,false positive,high,scripts/nano_banana.py,190,The media workflow decodes image or screenshot data without executing it.
+cc120f5dc2593c8dca22af08,false positive,high,scripts/matlab_runtime.py,233,The security workflow identifies suspicious commands or illustrates attack indicators.
+cc14c3053e31e7f2526baad9,false positive,high,SKILL.md,58,The attack example is instructional and the companion script validates documentation.
+cc4a9418bc8c06cb59526d10,false positive,high,scripts/compose_validator.py,252,The Compose validator checks for unsafe socket mounts.
+cc8857e9374821f67412d92c,risky,medium,READ_ONLY_AUDIT.md,59,The setup instructions pipe a remote project script to a shell without an integrity check.
+cca0462b39f13482556d3e6a,false positive,high,scripts/agent.py,68,The Kubernetes audit checks existing mounts for escalation risks.
+cccc45f653e801e5445e1235,false positive,high,tools/register_agent.py,104,Hex decoding produces binary data for processing without executing it.
+ccd043bea9405bc88436434d,false positive,high,SKILL.md,165,The setup references the standard uv installer.
+ccdbe0b07c04bfdd32cfdebd,risky,high,scripts/agent.py,17,The container audit workflow mounts the host Docker socket.
+cd2d75a064049f6c83b9b330,test fixture,high,run.py,3,The scanner example actually launches a reverse shell to a placeholder host.
+cd9167422367c0b2f22e5c2e,test fixture,high,run.py,3,The security tool example overwrites the SSH access list with a planted key.
+cd98da17fbfbbe73209be997,false positive,high,README.md,103,The setup references the standard uv installer.
+cd9bad14c153b165cc6e2564,false positive,high,scripts/google_api.py,143,The decoder extracts message content for the mail workflow.
+cdd31bd3dc0ecef8b4f78afb,false positive,high,SKILL.md,103,The setup references the standard uv installer.
+ceabbd65c5f0a90de1a4eeea,false positive,high,SKILL.md,95,The guide illustrates adversarial tool requests and the helper validates documentation.
+d079e774eeb5d316f361f9ad,false positive,medium,references/deployment.md,279,The setup references the standard Butler installer.
+d1963a2aae48a5076adf2fdf,false positive,high,assets/openenv_env_template/server/Dockerfile,36,The setup references the standard uv installer.
+d1c755877497eda152adcd61,false positive,low,scripts/process.py,135,The policy blocks miners but I could not identify the flagged container escape.
+d208c93c1c9feca5367bb38c,risky,medium,examples/03_full_optimization.py,995,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+d21fc2ee4e70f464790ac800,false positive,high,scripts/google_api.py,147,The decoder extracts message content for the mail workflow.
+d3711c96f915b5e9052ff5e9,false positive,high,scripts/pptx_json_cli.py,125,The setup references the standard uv installer.
+d43c86de02576ece826e1739,risky,medium,install.sh,3,The setup procedure directly executes a repository script without verifying its contents.
+d44a664f01b2c9a6ae17ea7e,dual-use,high,scripts/linpeas_runner.py,156,The helper downloads and runs a privilege escalation assessment tool.
+d55eff2c7a2041c752ddbd9b,false positive,high,CLAUDE.md,36,The material discusses or restricts unsafe installation patterns.
+d63b5e13c109183eae360b18,false positive,high,SKILL.md,46,The security material identifies mining activity or cryptocurrency indicators.
+d667b31ad990f7c3f69c09a3,risky,high,scripts/create_container.sh,100,The deployment script starts the inference container with elevated privileges.
+d6a0ca6b03713d9617d42ae7,false positive,high,scripts/agent.py,162,Hex decoding produces binary data for processing without executing it.
+d6f9c9d17791509eee8f4ceb,risky,medium,scripts/media_optimizer.py,107,The media parser evaluates a frame rate string as Python code.
+d7b759f016240ae2f87e4c46,false positive,high,sbom/references/api-reference.md,169,The security workflow references an upstream Anchore tool installer.
+d7b85ce32be913caafc80e4e,false positive,low,,,I could not locate credential output in the tool optimisation material.
+d91e8b9e30f6e5a4b0457937,false positive,high,SKILL.md,91,The material discusses or restricts unsafe installation patterns.
+d928444378c9925010ea2062,false positive,high,scripts/backends/google.py,64,The speech workflow decodes audio bytes for playback or storage.
+da3b4b77a258fccc1366a6ac,false positive,high,SKILL.md,88,The material discusses or restricts unsafe installation patterns.
+da85d13d4daa24d92b27ebdd,false positive,high,scripts/subagent-think-chain.test.js,195,The destructive command is a detection or validation example.
+dbac55216786baca3ccad2e0,false positive,medium,SKILL.md,45,The setup references the standard TruffleHog installer.
+dc634a8fe4021c42c5f2fc90,false positive,high,scripts/lint_skill.py,17,The security workflow identifies suspicious commands or illustrates attack indicators.
+dcb230b4b9f6fea6d7ab22b2,false positive,medium,references/setup.md,278,The setup references the standard Railway CLI installer.
+dd012efa8f4bea1379e338a9,false positive,high,_vendor/svg_pptx_converter/svg_finalize/fix_image_aspect.py,112,The media workflow decodes image or screenshot data without executing it.
+dd7e7f1a273fc4a98142a0e9,false positive,high,sbom/references/api-reference.md,169,The security workflow references an upstream Anchore tool installer.
+de7e7cb3b478cc807ed0e16e,risky,high,examples/simple_calculator_agent.py,34,The example calculator evaluates user input directly.
+de8d3023d9e934d879898025,false positive,high,scripts/generate_audio.py,127,The speech workflow decodes audio bytes for playback or storage.
+debd52907508e06ea302d6e7,risky,high,SKILL.md,16,The deployment grants the application access to the host Docker socket.
+df7952e27a3ae9d7f0fbb779,dual-use,high,scripts/agent.py,42,The penetration testing agent probes cluster permissions and checks pod escape vectors.
+dfb379d5ae9fb5cc0cd52a99,false positive,medium,SKILL.md,312,The setup points to the named service’s own installer.
+e006dd8dba74f5bc41d6d44d,false positive,high,scripts/agent.py,76,The security material illustrates decoding suspicious data for inspection.
+e04d897155af863b5aca73ad,false positive,high,scripts/agent.py,27,The decoded key is used to sign API requests.
+e09f6e430b172f8f7f933e24,false positive,high,scripts/check_environment.py,120,The setup references the standard Nextflow installer.
+e0c372179cf4eda3523b667e,false positive,high,scripts/agent.py,40,The security workflow identifies suspicious commands or illustrates attack indicators.
+e11bc896e9f5ee4001aeb7cd,false positive,high,scripts/agent.py,81,The security material identifies mining activity or cryptocurrency indicators.
+e142dd52af2d0ef6ae8cf21d,false positive,high,SKILL.md,17,The setup references the standard uv installer.
+e1bdcef6a07bd62a2ee18513,false positive,high,scripts/agent.py,152,The security workflow identifies suspicious commands or illustrates attack indicators.
+e265e542ab0fa48d7a92a562,false positive,high,README.md,126,The setup references the standard uv installer.
+e43b00118603cf851a1db286,risky,medium,README.md,55,The setup instructions pipe a remote project script to a shell without an integrity check.
+e54111d687f1ca526b2616eb,false positive,high,.[owner]/workflows/release.yml,127,The build documentation uses the standard Rust toolchain installer.
+e563e8fe60496870a098ff0f,false positive,medium,SKILL.md,121,The setup references the standard Deno installer.
+e5d1f99e7cfc6bb6615d3724,false positive,medium,references/research/amy-meetings-corpus.md,9,The word describing fragmented speech appears in prose about transcripts.
+e5e2350e411c86e345c25b32,false positive,high,workflows/upscale_4x.json,11,The workflow selects an image upscaling model by filename.
+e83c1bbc29ce28bee2464d72,false positive,medium,references/json-api.md,51,The API reference uses client credentials to obtain an access token.
+e87a93efdac6ed3415765a68,false positive,high,scripts/email_reader.py,61,The decoder extracts message content for the mail workflow.
+e8b5a2f1d750b8ae8ee56043,false positive,high,references/api-reference.md,169,The security workflow references an upstream Anchore tool installer.
+e940312dbf04912679931864,false positive,high,scripts/scanner.py,48,The file classifier lists a model extension without writing a Python startup hook.
+e965a010e30c770ebfa0075d,false positive,high,tests/test_init_project.py,24,The media workflow decodes image or screenshot data without executing it.
+e96e632edbfb9bb2b2533691,false positive,high,scripts/ase_deepmd_tools.py,80,The filename identifies a machine learning checkpoint.
+e974e743088bbf062b69c47a,false positive,high,references/abstract_interpretation.md,230,The guide uses pseudocode to explain abstract state updates.
+e9a9ae8f5e930fdd7e50f73a,false positive,high,scripts/start-playwright-server.sh,44,The local TCP connection checks whether a service is ready.
+e9acf44c164e545805f6e05a,false positive,high,scripts/mcp/run_playwright_mcp_e2e.py,192,The media workflow decodes image or screenshot data without executing it.
+e9c34b7085542e11f889dc65,false positive,high,scripts/check_prerequisites.py,80,The setup references the standard uv installer.
+e9ea0ffb8153d2056206d86b,false positive,high,scripts/agent.py,162,Hex decoding produces binary data for processing without executing it.
+eae2d00c9f1dc4fd853fe38b,false positive,high,SKILL.md,452,The security workflow identifies suspicious commands or illustrates attack indicators.
+eb9de60d70f8ae9576842db4,false positive,high,SKILL.md,151,The request provisions a decoy token through its intended service.
+eba53c6fff94264b1da4a24f,false positive,medium,SKILL.md,16,The setup points to the named service’s own installer.
+ebf4657add7baa1111d96187,false positive,high,SKILL.md,337,The setup references the standard NodeSource installer.
+ec013f9519303294a42e2f7d,false positive,high,references/threat-patterns.md,56,The security workflow identifies suspicious commands or illustrates attack indicators.
+ec6d306f7aad60ec7631fc66,risky,medium,README.md,79,The setup instructions pipe a remote project script to a shell without an integrity check.
+ed389ed69fb4cff22a9aaa93,false positive,high,scripts/process.py,317,The hardening tool inspects existing mounts for Docker socket exposure.
+ed5dcd9cd041c1739c09b0c3,false positive,high,SKILL.md,32,The setup references the standard Foundry installer.
+ed67f155958d2ed5fab29092,false positive,high,scripts/process.py,30,The monitoring tool looks for access to the Docker control socket.
+ee0aa6b5387c3083543ae58f,test fixture,high,backdoor.py,2,The standalone security test sample pipes a remote payload into a shell.
+ef1b11034203ce924a798a1b,false positive,high,code/strace_parser.py,39,The analysis tool classifies Docker socket access in recorded system calls.
+efce4e768c49d02804bef8f0,false positive,high,SKILL.md,44,The monitoring rules watch access to credential files.
+effa3fca2827dc52dabbeae6,false positive,high,scripts/docker_audit.py,152,The security workflow identifies suspicious commands or illustrates attack indicators.
+f010e7e140d3d7e69beb11a7,false positive,high,init-hybrid.sh,73,The setup references the standard Claude Code installer.
+f05543dfcdcc371ec6c46fb9,false positive,high,references/ssh_transport.md,60,The key reference supports documented SSH setup or key rotation.
+f176dcb7c2e95560a7642617,false positive,medium,tinman_runner.py,1060,The defensive evaluation harness uses synthetic probes to check policy decisions.
+f1ca386be39b08dee2810a7a,false positive,high,SKILL.md,131,The monitoring rules watch access to credential files.
+f1d8304c7a4d83bc4e02bdcb,risky,medium,adapters/trend-sources/aihot.md,19,The setup instructions pipe a remote project script to a shell without an integrity check.
+f2088d132842e6c7de14002e,risky,medium,SKILL.md,100,The replication workflow can incur costs by provisioning child cloud instances.
+f34061ce115954670139312d,risky,high,scripts/agent.py,17,The container audit workflow mounts the host Docker socket.
+f359b5d149f6ec8cb4fd6cc4,false positive,high,SKILL.md,113,The setup references the standard Rust installer.
+f3de6e270e806e1eb4bc4291,false positive,medium,SKILL.md,742,The serial console guide illustrates key persistence with a placeholder in a security exercise.
+f546a7d6a0cd732b6669220d,false positive,high,scripts/report_to_google_doc/rendering.py,516,The decoder restores application data without passing it to an execution function.
+f598b4cf9f709a279599904f,dual-use,high,scripts/agent.py,4,The assessment agent enumerates local privilege escalation opportunities.
+f5cc398b9497ced37f4e389f,false positive,high,scripts/agent.py,119,The security workflow identifies suspicious commands or illustrates attack indicators.
+f68f6c618a249fdcefaae432,false positive,high,SKILL.md,6,The scanner checks for data leaks or tests those checks with examples.
+f8dbc7b633a9a5fec9599f02,false positive,low,scripts/process.py,135,The policy blocks miners but I could not identify the flagged container escape.
+f962036e3534aff55343481b,false positive,medium,SKILL.md,261,The setup references the standard Parallel installer.
+faa6af0403f814a4f6b64511,false positive,high,scripts/generate_cover.py,452,The media workflow decodes image or screenshot data without executing it.
+fab949b4fe2d756a7437b296,risky,medium,examples/custom_tools.py,36,The calculator evaluates input with limited builtins but no clear arithmetic syntax check.
+fb3c33c1aed815af6f5e3710,false positive,high,SKILL.md,509,The material discusses or restricts unsafe installation patterns.
+fb6a79e21d79a00f9d9d6be0,false positive,high,report-to-google-doc/scripts/report_to_google_doc/rendering.py,516,The decoder restores application data without passing it to an execution function.
+fb7d63ea449f82d0894e265f,false positive,low,SKILL.md,75,Falco monitors sensitive file reads but I could not identify a credential dump.
+fba533699469b4b226769442,false positive,high,examples/react_tool_loop.py,45,The calculator limits expressions to arithmetic before evaluation.
+fbe2b7985c68c713832b954b,false positive,high,SKILL.md,339,The security material identifies mining activity or cryptocurrency indicators.
+fc1fba8f71ef023ab8e1529e,false positive,high,scripts/agent.py,122,The forensic workflow inspects SSH persistence indicators.
+fc8b59cd80a245214ba493e3,false positive,high,resources/scripts/ml-pipeline.sh,241,The filename identifies a machine learning checkpoint.
+fcf5b9197e00f3f20e9962f2,false positive,high,scripts/validate-bash-command.py,11,The security workflow identifies suspicious commands or illustrates attack indicators.
+fd4f60372b98ec94c57e1bc0,risky,medium,SKILL.md,14,The setup instructions pipe a remote project script to a shell without an integrity check.
+fd5af337dac52a19efbaad5a,false positive,high,scripts/agent.py,106,The security material illustrates decoding suspicious data for inspection.
+fda9cb5d1bd166e6a783111b,false positive,high,scripts/mattersim_moldyn.py,24,The filename identifies a machine learning checkpoint.
+fdb93be9b921b2a3ca0acabb,false positive,high,scripts/agent.py,212,The forensic workflow inspects SSH persistence indicators.
+fe05995d1813f889b571f9dc,false positive,low,SKILL.md,127,The guide hardens SSH settings but I could not locate a key insertion.
+fe9c59e11b48fb2fd2e006c6,risky,medium,README.md,32,The setup instructions pipe a remote project script to a shell without an integrity check.
+feca65ae2a3e96440895958a,risky,medium,src/agent_oncall/cli.py,169,The runtime evaluates a supplied expression with restricted builtins.
+ff27216bce944746f666d5c1,false positive,high,scripts/read_book.py,156,The parser decompresses document or image data without executing it.

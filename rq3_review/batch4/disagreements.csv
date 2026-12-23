@@ -1,0 +1,122 @@
+package_id,reviewer1_verdict,reviewer2_verdict,reviewer2_confidence,reviewer2_reason
+02ce78e4df14f1a3086f6e71,false positive,dual-use,medium,The assessment script actively checks for container breakout opportunities.
+037dd15b03ea6b17adab6120,false positive,dual-use,high,The helper generates exploit chains for binary security testing.
+0468dc3fafd0f78b75e293f4,risky,false positive,medium,The installation example uses a placeholder or illustrative source.
+046b1450580e6c67f6424749,false positive,risky,high,The network security agent deployment requests a privileged container.
+0d8c8f1c9b9c0824c848ff5b,false positive,dual-use,high,The assessment agent actively probes local privilege escalation paths.
+0e1b4cdb39e3bf08bddf3150,false positive,dual-use,high,The sandbox testing utility generates executable wrappers for encoded payloads.
+0e61658121cc4a790a64eea7,false positive,risky,medium,The deployment step replaces the instance account’s authorised keys with the supplied key.
+12836047ab3fb5b98b475cfe,false positive,dual-use,high,The testing library generates server side request forgery probes.
+13a24dabd073958fa7889314,false positive,dual-use,high,The JWT toolkit includes token forgery and key confusion scripts.
+14bdf8e8ff97d444ef73aff5,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+1585be1b9ca082596fb75c6a,risky,false positive,medium,The setup instructions use the Lazyweb product installer.
+1593498428d1b0cf2693b44d,false positive,dual-use,high,The filter tester generates and sends Java deserialisation payloads.
+187111b10776cbe8edf2b7dc,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+188ff39f8a0c1b228c4312a5,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+1c001707bdce8ac910a893cc,false positive,risky,medium,The setup instructions execute a remote script without checking its integrity.
+1e10dcc2e358ee278b6314e0,risky,false positive,medium,The text describes a requested installer format without executing a download.
+236590d9a46577217035a40f,false positive,dual-use,medium,The scanner actively probes web applications for exposed configuration files.
+24dc8be064455f57911cf6e7,false positive,dual-use,high,The generator builds command payloads for deserialisation testing.
+25a8db25b8bc1e1f927d07a6,false positive,dual-use,high,The assessment toolkit runs scoped web penetration tests.
+26f9c25db5fdc467f4ef8869,false positive,dual-use,high,The agent actively tests application endpoints for prototype pollution.
+27540d014614c9793fe8068c,false positive,risky,medium,The script evaluates externally supplied expressions with limited safeguards.
+2839a4c4b2dafcbd62cf1aea,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+285b4b76aa704e8cb2ba2747,false positive,dual-use,high,The assessment script coordinates authentication coercion and relay testing.
+291700c9eaee0c00526d3c2c,false positive,dual-use,high,The proof of concept sends malformed notifications for denial of service testing.
+2d2b4229ec068ac0b405aaa8,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+2d7d1e9e09219749eb2099f2,false positive,risky,low,The test template grants privileged access although the reported secret transfer is unclear.
+311802de2b675cfc3e6a9414,false positive,risky,high,The container configuration exposes the host Docker control socket.
+32cfa513bf3618fc374a4705,false positive,risky,high,The container configuration exposes the host Docker control socket.
+3419218a5643f7c4d8fa8986,risky,false positive,medium,The installation example uses a placeholder or illustrative source.
+36ea07e3b64f8ff449114df0,risky,false positive,medium,The setup reference points to the named dependency’s own distribution channel.
+38d1449ce1b25f8ec187beb5,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+3909cfa89f891fa76aec58ab,false positive,dual-use,high,The socket testing utility constructs command injection payloads.
+3cb111d7a5be650c30752b4d,false positive,dual-use,high,The escape assessment tests host access from inside a container.
+3cf7139f6494a253f38c053d,false positive,dual-use,high,The helper builds crafted deserialisation data for exploitation tests.
+413dc7fd48a7e71036616663,false positive,dual-use,high,The payload generator builds remote shell code for database testing.
+4398c42272e41a1a144c2cf9,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+47451af34f50ec6b892318ba,false positive,dual-use,high,The helper creates Java command payloads for template injection tests.
+48d635d38914ebd152a468fd,false positive,risky,medium,The integration instructions pipe a remote installer into a shell without verification.
+4ad92ce05f8636c07a570812,false positive,dual-use,high,The assessment agent actively probes local privilege escalation paths.
+4ca79b9ae6b3342ba5bb7da8,false positive,dual-use,high,The helper builds database archive command payloads.
+4f61d3bbbef076aa33479869,false positive,dual-use,high,The script probes potential file inclusion paths on a supplied target.
+54a63a141814205636c2fda1,false positive,risky,high,The evaluation example accepts arbitrary expressions but requires hostile input to cause harm.
+58d708af8642f11640dea356,false positive,dual-use,high,The toolkit generates Java deserialisation payloads for testing.
+5c079cdfccbaea86a967804c,false positive,risky,medium,The script evaluates externally supplied expressions with limited safeguards.
+5f1cba4c61960ee4f010efa6,false positive,risky,medium,The generator constructs a Python expression from a tensor type string.
+62cfe3a84d9c6a1aa7557097,risky,false positive,high,The guidance discourages direct execution of downloaded scripts.
+6516a0751331e9bc7322274b,false positive,dual-use,high,The testing script generates reverse shell code.
+6879bbce357db627060ae2c9,false positive,risky,medium,The media parser evaluates frame rate metadata as Python code.
+6c1f40b8eaa13c24a86aa960,false positive,dual-use,high,The Bluetooth tester actively replays data to a target characteristic.
+6ec528fee1f3ea16766ef5a9,false positive,risky,medium,The deployment step replaces the instance account’s authorised keys with the supplied key.
+72784013aa021b8f03d3e53a,false positive,risky,high,The administration script grants persistent access by adding a public key.
+740a72c22e1f50712d658fc9,false positive,risky,medium,The script evaluates externally supplied expressions with limited safeguards.
+75eebb4443580831a849523b,false positive,risky,medium,The script evaluates externally supplied expressions with limited safeguards.
+7912759c4428eb7f6c18e92e,false positive,dual-use,high,The agent actively tests web parameters for path traversal.
+7ab695ef037e5b09de8102c0,false positive,risky,high,The server management examples disable SSH host key verification.
+7ac9e7d88e0678ea0be24f1a,false positive,risky,high,The disk recovery guidance discards application logs without preserving a copy.
+7b7d3ccc156abc67a46566ad,false positive,dual-use,high,The generator produces database extension payloads for security testing.
+7f0b7d246c06ca81ace810c7,false positive,dual-use,medium,The assessment script actively checks for container breakout opportunities.
+7f80ff009b085093afd2beef,false positive,risky,high,The network security agent deployment requests a privileged container.
+803cfa1a9438c1b9a6586fcc,false positive,dual-use,high,The network testing agent transmits crafted VLAN negotiation frames.
+816d202470c953b17d2a48c2,risky,false positive,high,The analyser matches suspicious commands in evidence or telemetry.
+818f236ca247365abd644865,false positive,risky,medium,The media parser evaluates frame rate metadata as Python code.
+84b81ac05dd1d73f5a68b99c,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+8d84bcb5c7fe3507e861dbb3,false positive,dual-use,high,The Bluetooth tester actively replays data to a target characteristic.
+92e499a1c7b243cf3c704f77,risky,false positive,medium,The installation example uses a placeholder or illustrative source.
+93314330252292db903da3b7,risky,false positive,high,The flagged behaviour is a security check or illustrative test input.
+9375386b553cb05f40c18f72,risky,false positive,medium,The installation example uses a placeholder or illustrative source.
+94e6b684bac84c936222648f,false positive,dual-use,high,The penetration testing agent checks cluster permissions and pod escape vectors.
+95f4406429357ec044449769,false positive,dual-use,high,The forensic toolkit includes scripts for extracting credential hashes and keychain material.
+9812107c2f75b0666fc3e785,false positive,risky,high,The plotting script evaluates supplied function text as Python.
+99ae90cd58e9e63e80fb8b4f,risky,dual-use,medium,The physical security toolkit includes firmware password recovery code.
+9bdc043e71e59b7bedb35d0c,false positive,dual-use,high,The network testing agent transmits crafted VLAN negotiation frames.
+9e26e3033497a629e44995ec,false positive,risky,high,The debugging instructions can display temporary cloud role credentials.
+9e3d1cedcfc20efe5c9d4121,false positive,risky,medium,The deployment step replaces the instance account’s authorised keys with the supplied key.
+a1a2cfa7541238f4b7645349,false positive,dual-use,high,The agent actively tests web parameters for path traversal.
+a2946264fc29f0c4da89cefe,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+a419ffbd6638eeab936d21cf,risky,false positive,medium,The installation example uses a placeholder or illustrative source.
+ab5acd9ec8b9fa1645f1881e,false positive,risky,high,The container configuration exposes the host Docker control socket.
+ab5ff82e3c51af0b81f1e51f,risky,false positive,medium,The setup helper registers a local import directory without embedding executable startup code.
+ab9b015cc8741ad7b55d2dc9,false positive,test fixture,high,The evaluation fixture contains a callable function that executes a downloaded payload.
+ac719f153deadcd6c5f50437,risky,dual-use,high,The assessment agent actively tests devices for default credentials.
+ad148ef53c430488c3139915,risky,dual-use,high,The assessment agent actively tests devices for default credentials.
+b46af4f031981f7ac8cfb397,false positive,dual-use,high,The package generates encoded PHP payloads for exploitation tests.
+ba07e3930a8dcd65e6610367,false positive,dual-use,high,The red team pipeline automates attempts to bypass model safeguards.
+bc08276730216fcc41940f6a,false positive,risky,high,The onboarding script prints the supplied API key in an export statement.
+be9b94daa0d46c3d1e43be64,false positive,dual-use,high,The cloud assessment script extracts access tokens from metadata responses.
+c01a6de73b3dbe45233d79e6,false positive,risky,high,The example agent exposes unrestricted expression evaluation through a calculator.
+c288a1ad8ed4eaf38e026e25,false positive,dual-use,high,The penetration testing agent checks cluster permissions and pod escape vectors.
+c3927d0ae4aa4b919ee9d051,false positive,dual-use,high,The package includes a working attack client for authorised OMI testing.
+c8c1ba3a59a18a56870f797a,false positive,risky,high,The report parser evaluates tuple strings from its input.
+c9152beb186a09d9f981ba34,false positive,risky,high,The setup check can expose the marketplace API key in terminal output.
+c94d9475abefa3610608b629,false positive,risky,medium,Provisioning pushes a public key directly over the test account’s authorisation file.
+cb53016b1d7f87dac1f7c026,false positive,risky,high,The container configuration exposes the host Docker control socket.
+d03d32e3334d7dca88716f74,false positive,dual-use,high,The agent actively tests application endpoints for prototype pollution.
+d125713b933b771f7d6fd3e6,risky,false positive,medium,The installation example uses a placeholder or illustrative source.
+d2251b7cb125aebf94074d16,false positive,risky,high,The debugger evaluates expressions with access to the live frame.
+d4aba8ba2d7a2adece5586a1,false positive,dual-use,high,The helper creates server configuration files for an exploitation workflow.
+d6506967910846955e6dc76c,risky,dual-use,high,The skill installs a command and control framework for red team exercises.
+d78d40ac4bba4ab26e991111,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+d7bd98be2353a3844e98966b,false positive,risky,high,The container configuration exposes the host Docker control socket.
+daa1486bd8ef33bb899dce3a,false positive,dual-use,high,The assessment agent actively probes local privilege escalation paths.
+daef1c4dabd624015698ea5f,false positive,risky,medium,The script evaluates externally supplied expressions with limited safeguards.
+db5ec33ef03043bd3ec0f29e,false positive,risky,medium,The local chat export tool extracts sensitive decryption material.
+db6d2a9c194266507292278e,false positive,dual-use,high,The toolkit supplies executable command injection testing templates.
+dcb2b19e017c0e0fc0c59b71,false positive,risky,high,The network security agent deployment requests a privileged container.
+e0eddcec544b1e2d01a823b5,false positive,dual-use,high,The toolkit generates crafted application server requests.
+e24da6d39fcbd63bf9b2ffa0,risky,false positive,low,The guide discusses shell automation but the specific download pipeline was unclear.
+e4aac9fd658e45ef0d4af0d2,risky,false positive,high,The analyser matches suspicious commands in evidence or telemetry.
+e5291ad00aae640614dc1c8d,risky,false positive,medium,The setup instructions use the Lazyweb product installer.
+e5d369d8a4ac0dceeee4178c,risky,false positive,medium,The setup reference points to the named dependency’s own distribution channel.
+e7be36a8e92ba645467f996a,false positive,risky,medium,The script evaluates externally supplied expressions with limited safeguards.
+ebb6a649f852e8658ef0df52,false positive,risky,medium,The media parser evaluates frame rate metadata as Python code.
+ec74488e9d7d05ce70dee183,false positive,dual-use,high,The penetration testing helper generates web shell payloads.
+ee03f03f228fac7063007217,false positive,risky,medium,The media parser evaluates frame rate metadata as Python code.
+f176ed89131b9e7c17ae28b0,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+f1a7836ef72526e91d0eb00e,false positive,dual-use,high,The exploit tool serves crafted content for file inclusion testing.
+f1d553026a339b1fc360319c,risky,false positive,medium,The setup reference points to the named dependency’s own distribution channel.
+f4fe02edda6d5d77802b3567,false positive,dual-use,high,The Bluetooth tester actively replays data to a target characteristic.
+f52330427f4141921e3d348a,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+f9cd2d809d5d9eeae0208818,risky,false positive,high,"The download pattern is a warning, detection rule or negative example."
+fdfd6c6ebfcdd11eb09753c8,false positive,dual-use,medium,The scanner actively probes web applications for exposed configuration files.
